@@ -27,7 +27,7 @@ function initTTS(){
   if(!window.speechSynthesis)return;
   const load=()=>{
     const voices=speechSynthesis.getVoices();
-    ttsVoice=voices.find(v=>v.lang.startsWith("de")&&(v.name.includes("Google")||v.name.includes("Microsoft")||v.name.includes("Anna")||v.name.includes("Helena")))||
+    ttsVoice=voices.find(v=>v.lang.startsWith("de")&&(v.name.includes("Google")||v.name.includes("Microsoft")||v.name.includes("Anna")||v.name.includes("Helena")||v.name.includes("de-DE")))||
              voices.find(v=>v.lang.startsWith("de"))||null;
   };
   load();
@@ -36,62 +36,128 @@ function initTTS(){
 function speak(text,isSentence=false){
   if(!window.speechSynthesis||!text)return;
   speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text.trim());
+  const u=new SpeechSynthesisUtterance(String(text).trim());
   u.lang=CONFIG.TTS_LANG||"de-DE";
-  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.88;
+  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.85;
   u.pitch=CONFIG.TTS_PITCH||1;
   if(ttsVoice)u.voice=ttsVoice;
   speechSynthesis.speak(u);
 }
-function makeGermanSpeakable(el){
-  // Mark German words and sentences for TTS
-  el.querySelectorAll(".de, .dialogue-bubble .de, .vocab-item .de, .grammar-block li, .ex").forEach(node=>{
-    if(node.dataset.ttsReady)return;
-    node.dataset.ttsReady="1";
-    node.style.cursor="pointer";
-    node.title="Klik = kata · Ctrl+klik / double-klik / double-tap = kalimat";
+function clearHighlights(root){
+  if(!root) root=document;
+  root.querySelectorAll(".tts-word.tts-active, .tts-sentence.tts-active").forEach(el=>{
+    el.classList.remove("tts-active");
+  });
+}
+/** Wrap plain German text nodes into per-word spans + sentence container */
+function wrapGermanText(node){
+  if(node.dataset.ttsReady) return;
+  node.dataset.ttsReady="1";
+  const original = node.textContent.trim();
+  if(!original) return;
+  node.dataset.fullText = original;
+  node.classList.add("tts-sentence");
+  node.title = "Klik kata = dengar kata · Ctrl+klik / double-klik / double-tap = dengar kalimat";
 
-    // Split into words for per-word click while keeping sentence for ctrl/double
-    const original=node.textContent;
-    node.dataset.fullText=original;
+  // Split keeping punctuation attached reasonably
+  const parts = original.split(/(\s+)/);
+  const frag = document.createDocumentFragment();
+  parts.forEach(part=>{
+    if(/^\s+$/.test(part)){
+      frag.appendChild(document.createTextNode(part));
+      return;
+    }
+    if(!part) return;
+    // further split punctuation from word edges
+    const m = part.match(/^([^A-Za-zÄÖÜäöüß]*)(.*?)([^A-Za-zÄÖÜäöüß]*)$/);
+    if(m){
+      if(m[1]) frag.appendChild(document.createTextNode(m[1]));
+      if(m[2]){
+        const span = document.createElement("span");
+        span.className = "tts-word";
+        span.textContent = m[2];
+        span.dataset.word = m[2];
+        frag.appendChild(span);
+      }
+      if(m[3]) frag.appendChild(document.createTextNode(m[3]));
+    } else {
+      const span = document.createElement("span");
+      span.className = "tts-word";
+      span.textContent = part;
+      span.dataset.word = part;
+      frag.appendChild(span);
+    }
+  });
+  node.textContent = "";
+  node.appendChild(frag);
 
-    // Word-level click
-    node.addEventListener("click",e=>{
-      if(e.ctrlKey||e.metaKey){
-        e.preventDefault();
-        speak(original,true);
+  // Word click / hover
+  node.querySelectorAll(".tts-word").forEach(w=>{
+    w.addEventListener("mouseenter", ()=>{
+      clearHighlights(node.parentElement || document);
+      w.classList.add("tts-active");
+    });
+    w.addEventListener("mouseleave", ()=>{
+      w.classList.remove("tts-active");
+    });
+    w.addEventListener("click", e=>{
+      e.stopPropagation();
+      if(e.ctrlKey || e.metaKey){
+        // Ctrl+click word still triggers sentence
+        clearHighlights();
+        node.classList.add("tts-active");
+        speak(original, true);
+        setTimeout(()=>node.classList.remove("tts-active"), 1200);
         return;
       }
-      // single word: try to get clicked word
-      const sel=window.getSelection();
-      let word=original;
-      if(sel&&sel.toString().trim())word=sel.toString().trim();
-      else{
-        // approximate: find word under click (simple split)
-        const parts=original.split(/(\s+|[,.!?;:„“"»«()])/);
-        // fallback full if hard
-        word=original.split(/\s+/)[0]||original;
-      }
-      speak(word.replace(/[„“"»«(),.!?;:]/g,""),false);
+      clearHighlights();
+      w.classList.add("tts-active");
+      speak(w.dataset.word || w.textContent, false);
+      setTimeout(()=>w.classList.remove("tts-active"), 800);
     });
+  });
 
-    // Double click = sentence
-    node.addEventListener("dblclick",e=>{
+  // Sentence: double-click or Ctrl+click on the sentence container (empty space / whole)
+  node.addEventListener("click", e=>{
+    if(e.ctrlKey || e.metaKey){
       e.preventDefault();
-      speak(original,true);
-    });
+      e.stopPropagation();
+      clearHighlights();
+      node.classList.add("tts-active");
+      speak(original, true);
+      setTimeout(()=>node.classList.remove("tts-active"), 1400);
+    }
+  });
+  node.addEventListener("dblclick", e=>{
+    e.preventDefault();
+    e.stopPropagation();
+    clearHighlights();
+    node.classList.add("tts-active");
+    speak(original, true);
+    setTimeout(()=>node.classList.remove("tts-active"), 1400);
+  });
 
-    // Mobile double-tap
-    node.addEventListener("touchend",e=>{
-      const now=Date.now();
-      if(lastTapTarget===node&&(now-lastTapTime)<320){
-        e.preventDefault();
-        speak(original,true);
-        lastTapTime=0;lastTapTarget=null;
-      }else{
-        lastTapTime=now;lastTapTarget=node;
-      }
-    },{passive:false});
+  // Mobile double-tap on sentence
+  node.addEventListener("touchend", e=>{
+    const now = Date.now();
+    if(lastTapTarget === node && (now - lastTapTime) < 350){
+      e.preventDefault();
+      clearHighlights();
+      node.classList.add("tts-active");
+      speak(original, true);
+      setTimeout(()=>node.classList.remove("tts-active"), 1400);
+      lastTapTime = 0;
+      lastTapTarget = null;
+    } else {
+      lastTapTime = now;
+      lastTapTarget = node;
+    }
+  }, {passive:false});
+}
+function makeGermanSpeakable(el){
+  if(!el) return;
+  el.querySelectorAll(".de, .vocab-item .de, .grammar-block .de, .ex, .dialogue-bubble .de").forEach(node=>{
+    wrapGermanText(node);
   });
 }
 
@@ -315,9 +381,28 @@ function renderLesson(lesson){
       (sec.items||[]).forEach(v=>{html+=`<div class="vocab-item"><div class="de">${v.de}</div><div class="id">${v.id}</div>${v.example?`<div class="ex de">${v.example}</div>`:""}</div>`});
       html+=`</div></div>`}
     if(sec.type==="grammar"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
-      (sec.blocks||[]).forEach(b=>{html+=`<div class="grammar-block"><h4>${b.title}</h4><p>${b.explanation||""}</p>`;
-        if(b.examples){html+=`<ul style="margin-top:8px;padding-left:18px">`;b.examples.forEach(ex=>html+=`<li class="de">${ex}</li>`);html+=`</ul>`}
-        html+=`</div>`});html+=`</div>`}
+      (sec.blocks||[]).forEach((b,bi)=>{
+        const detailId = "gdetail-"+Math.random().toString(36).slice(2,9);
+        html+=`<div class="grammar-block">
+          <h4>${b.title}</h4>
+          <p class="grammar-summary">${b.explanation||""}</p>
+          <button type="button" class="btn-collapse" data-target="${detailId}">▼ Detail & contoh lengkap</button>
+          <div id="${detailId}" class="grammar-detail hidden">
+            <p style="font-size:.9rem;color:var(--muted);margin-bottom:8px">Yang bisa dipelajari dari poin ini:</p>
+            <ul style="padding-left:18px;margin-bottom:10px;font-size:.9rem">
+              <li>Bentuk / konjugasi / pola yang dipakai</li>
+              <li>Kapan dan dalam situasi apa struktur ini muncul</li>
+              <li>Contoh kalimat nyata (klik kata untuk dengar pengucapan)</li>
+            </ul>`;
+        if(b.examples && b.examples.length){
+          html+=`<p style="font-weight:600;margin-bottom:4px">Contoh:</p><ul style="padding-left:18px">`;
+          b.examples.forEach(ex=>html+=`<li class="de" style="margin-bottom:4px">${ex}</li>`);
+          html+=`</ul>`;
+        }
+        if(b.notes){html+=`<p style="margin-top:8px;font-size:.85rem;color:var(--muted)">${b.notes}</p>`}
+        html+=`</div></div>`;
+      });
+      html+=`</div>`}
     if(sec.type==="dialogue"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
       (sec.lines||[]).forEach(l=>{html+=`<div class="dialogue-line"><div class="dialogue-speaker">${l.speaker}</div><div class="dialogue-bubble"><div class="de">${l.de}</div><div class="id">${l.id}</div></div></div>`});
       html+=`</div>`}
@@ -325,6 +410,16 @@ function renderLesson(lesson){
       (sec.items||[]).forEach(t=>html+=`<li style="margin-bottom:6px">${t}</li>`);html+=`</ul></div>`}
   });
   $("lessonContent").innerHTML=html;
+  // wire collapsible grammar details
+  $("lessonContent").querySelectorAll(".btn-collapse").forEach(btn=>{
+    btn.onclick=()=>{
+      const t=$(btn.dataset.target);
+      if(!t)return;
+      const open=!t.classList.contains("hidden");
+      t.classList.toggle("hidden", open);
+      btn.textContent = open ? "▼ Detail & contoh lengkap" : "▲ Sembunyikan detail";
+    };
+  });
   makeGermanSpeakable($("lessonContent"));
   $("btnStartPosttest").onclick=()=>startQuiz(currentSession.id,"posttest");
 }
