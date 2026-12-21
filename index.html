@@ -45,7 +45,7 @@
       <input type="hidden" id="authMode" value="login" />
       <div class="form-group" id="fullNameGroup" class="form-group hidden"><label>Nama Lengkap</label><input type="text" id="authFullName" placeholder="Contoh: Budi Santoso" autocomplete="name" /></div>
       <div class="form-group"><label>Username</label><input type="text" id="authName" placeholder="Contoh: budi" autocomplete="username" /></div>
-      <div class="form-group"><label>Password (min. 4)</label><input type="password" id="authPass" placeholder="••••" autocomplete="current-password" /></div>
+      <div class="form-group"><label>Password (min. 4)</label><input type="password" id="authPass" placeholder="Masukkan password" autocomplete="current-password" /></div>
       <button class="btn btn-primary btn-block" id="authBtn">Masuk</button>
       <p class="text-center mt-3" style="font-size:.9rem"><a href="#" id="authToggle">Belum punya akun? Daftar</a></p>
       <p class="text-center mt-2" style="font-size:.8rem;color:var(--muted)"><a href="#" id="linkAdminLogin">Login Admin</a></p>
@@ -57,7 +57,7 @@
     <div class="auth-box card">
       <h2>Panel Admin</h2>
       <p class="sub">Password disimpan di Script Properties (bukan di kode)</p>
-      <div class="form-group"><label>Password Admin</label><input type="password" id="adminPassInput" placeholder="••••••••" /></div>
+      <div class="form-group"><label>Password Admin</label><input type="password" id="adminPassInput" placeholder="Password admin" /></div>
       <button class="btn btn-primary btn-block" id="adminLoginBtn">Masuk Admin</button>
       <p class="text-center mt-3"><a href="#" id="backFromAdminAuth">← Kembali</a></p>
     </div>
@@ -82,7 +82,7 @@
     <div id="adminAdd" class="card hidden">
       <div class="form-group"><label>Username baru</label><input type="text" id="newUserName" /></div>
       <div class="form-group"><label>Nama Lengkap</label><input type="text" id="newUserFullName" /></div>
-      <div class="form-group"><label>Password</label><input type="password" id="newUserPass" /></div>
+      <div class="form-group"><label>Password</label><input type="password" id="newUserPass" placeholder="Password" /></div>
       <button class="btn btn-primary btn-block" id="btnCreateUser">Buat Peserta</button>
     </div>
     <div id="adminUnlock" class="card hidden">
@@ -172,7 +172,7 @@
     <div class="card">
       <div class="form-group"><label>Username (tidak bisa diubah)</label><input type="text" id="profileName" disabled /></div>
       <div class="form-group"><label>Nama Lengkap</label><input type="text" id="profileFullName" placeholder="Nama lengkapmu" /></div>
-      <div class="form-group"><label>Password Baru (kosongkan jika tidak ganti)</label><input type="password" id="profileNewPass" placeholder="min. 4 karakter" /></div>
+      <div class="form-group"><label>Password Baru (kosongkan jika tidak ganti)</label><input type="password" id="profileNewPass" placeholder="Kosongkan jika tidak ganti" /></div>
       <button class="btn btn-primary btn-block" id="btnSaveProfile">Simpan Profil</button>
     </div>
     <div class="card mt-3">

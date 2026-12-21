@@ -348,8 +348,11 @@ async function doAuth(isReg){
   }
 }
 function enterApp(){
-  $("userNameDisplay").textContent=currentUser.fullName||currentUser.name;
-  $("avatarLetter").textContent=(currentUser.fullName||currentUser.name).charAt(0).toUpperCase();
+  const displayName = (currentUser.fullName && currentUser.fullName.trim() && currentUser.fullName.trim() !== currentUser.name)
+    ? currentUser.fullName.trim()
+    : currentUser.name;
+  $("userNameDisplay").textContent = displayName;
+  $("avatarLetter").textContent = displayName.charAt(0).toUpperCase();
   page("home");renderLevels();
 }
 function logout(){
@@ -740,8 +743,9 @@ async function init(){
   // restore session
   try{
     const saved=JSON.parse(localStorage.getItem("adp_user")||"null");
-    if(saved){currentUser=saved;loadLocalProgress();enterApp()}
-  }catch(e){}
+    if(saved && saved.name){currentUser=saved;loadLocalProgress();enterApp()}
+    else page("auth");
+  }catch(e){ page("auth"); }
 
   // events
   $("authBtn").onclick=()=>doAuth($("authMode").value==="register");
@@ -780,6 +784,9 @@ async function init(){
     if(t.dataset.tab==="unlock")loadAdminUnlockCodes();
   });
 
+  // password visibility toggles
+  initPasswordToggles();
+
   // bottom nav
   $$(".nav-item").forEach(n=>n.onclick=()=>{
     const p=n.dataset.page;
@@ -789,5 +796,32 @@ async function init(){
     else if(p==="home"){renderLevels();page("home")}
   });
 }
+
+function initPasswordToggles(){
+  document.querySelectorAll('input[type="password"]').forEach(input=>{
+    if(input.dataset.toggleReady) return;
+    input.dataset.toggleReady = "1";
+    const wrap = document.createElement("div");
+    wrap.className = "password-wrap";
+    wrap.style.cssText = "position:relative;display:flex;align-items:center;";
+    input.parentNode.insertBefore(wrap, input);
+    wrap.appendChild(input);
+    input.style.paddingRight = "42px";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "pwd-toggle";
+    btn.innerHTML = "👁️";
+    btn.title = "Tampilkan/sembunyikan password";
+    btn.style.cssText = "position:absolute;right:10px;background:none;border:none;cursor:pointer;font-size:1.1rem;padding:4px;color:var(--muted);line-height:1;";
+    btn.onclick = (e)=>{
+      e.preventDefault();
+      const isText = input.type === "text";
+      input.type = isText ? "password" : "text";
+      btn.innerHTML = isText ? "👁️" : "🙈";
+    };
+    wrap.appendChild(btn);
+  });
+}
+
 document.addEventListener("DOMContentLoaded",init);
 })();

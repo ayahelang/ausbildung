@@ -25,7 +25,7 @@ function doPost(e) {
 
     switch (action) {
       case "register":
-        result = registerUser(data.name, data.pass);
+        result = registerUser(data.name, data.pass, data.fullName);
         break;
       case "login":
         result = loginUser(data.name, data.pass);
@@ -43,7 +43,7 @@ function doPost(e) {
         result = adminListUsers(data.adminToken);
         break;
       case "adminCreateUser":
-        result = adminCreateUser(data.adminToken, data.name, data.pass);
+        result = adminCreateUser(data.adminToken, data.name, data.pass, data.fullName);
         break;
       case "adminUpdateUser":
         result = adminUpdateUser(data.adminToken, data.oldName, data.newName, data.newPass);
@@ -214,9 +214,10 @@ function issueAdminToken_() {
 }
 
 /* ========== USER AUTH ========== */
-function registerUser(name, pass) {
+function registerUser(name, pass, fullName) {
   name = String(name || "").trim();
   pass = String(pass || "");
+  fullName = String(fullName || "").trim() || name;
   if (name.length < 2) return { ok: false, msg: "Nama minimal 2 karakter" };
   if (pass.length < 4) return { ok: false, msg: "Password minimal 4 karakter" };
 
@@ -230,8 +231,8 @@ function registerUser(name, pass) {
   }
   const salt = Utilities.getUuid().slice(0, 8);
   const hash = hashPass_(pass, salt);
-  sheet.appendRow([name, hash, salt, new Date().toISOString(), "", "user", ""]);
-  return { ok: true, user: { name: name, fullName: name } };
+  sheet.appendRow([name, hash, salt, new Date().toISOString(), "", "user", fullName]);
+  return { ok: true, user: { name: name, fullName: fullName } };
 }
 
 function loginUser(name, pass) {
@@ -341,9 +342,9 @@ function adminListUsers(token) {
   return { ok: true, users: users };
 }
 
-function adminCreateUser(token, name, pass) {
+function adminCreateUser(token, name, pass, fullName) {
   if (!checkAdminToken_(token)) return { ok: false, msg: "Unauthorized" };
-  return registerUser(name, pass);
+  return registerUser(name, pass, fullName);
 }
 
 function adminUpdateUser(token, oldName, newName, newPass) {
