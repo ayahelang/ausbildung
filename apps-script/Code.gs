@@ -72,6 +72,9 @@ function doPost(e) {
       case "useUnlockCode":
         result = useUnlockCode(data.code, data.name);
         break;
+      case "dbStatus":
+        result = dbStatus(data.adminToken);
+        break;
       default:
         result = { ok: false, msg: "Unknown action: " + action };
     }
@@ -83,7 +86,7 @@ function doPost(e) {
 }
 
 function doGet() {
-  return json_({ ok: true, service: "Ausbildung Deutsch Prep API", version: "2.0" });
+  return json_({ ok: true, service: "Ausbildung Deutsch Prep API", version: "2.1" });
 }
 
 function json_(obj) {
@@ -93,18 +96,52 @@ function json_(obj) {
 
 /* ========== SHEET BOOTSTRAP ========== */
 function getSS() {
-  const files = DriveApp.getFilesByName(SS_NAME);
-  if (files.hasNext()) {
-    const ss = SpreadsheetApp.open(files.next());
-    ensureSheets_(ss);
-    return ss;
+  const props = PropertiesService.getScriptProperties();
+  const savedId = props.getProperty("SPREADSHEET_ID");
+  if (savedId) {
+    try {
+      const ss = SpreadsheetApp.openById(savedId);
+      ensureSheets_(ss);
+      return ss;
+    } catch (e) {
+      // Invalid ID, continue to search
+      props.deleteProperty("SPREADSHEET_ID");
+    }
   }
-  // Create new spreadsheet
+
+  // Search all spreadsheets with this name; prefer the one with most users
+  const files = DriveApp.getFilesByName(SS_NAME);
+  var bestSS = null;
+  var bestCount = -1;
+  while (files.hasNext()) {
+    try {
+      const file = files.next();
+      const ss = SpreadsheetApp.open(file);
+      const sh = ss.getSheetByName("Users");
+      var count = 0;
+      if (sh && sh.getLastRow() > 1) count = sh.getLastRow() - 1;
+      if (count > bestCount) {
+        bestCount = count;
+        bestSS = ss;
+      }
+    } catch (err) {
+      // Skip files we cannot open
+    }
+  }
+
+  if (bestSS) {
+    ensureSheets_(bestSS);
+    props.setProperty("SPREADSHEET_ID", bestSS.getId());
+    return bestSS;
+  }
+
+  // Create brand new spreadsheet
   const ss = SpreadsheetApp.create(SS_NAME);
   const sh = ss.getActiveSheet();
   sh.setName("Users");
-  sh.appendRow(["name", "passHash", "salt", "created", "lastLogin", "role"]);
+  sh.appendRow(["name", "passHash", "salt", "created", "lastLogin", "role", "fullName"]);
   ensureSheets_(ss);
+  props.setProperty("SPREADSHEET_ID", ss.getId());
   return ss;
 }
 
@@ -250,7 +287,7 @@ function getProgress(name) {
       const score = Number(data[i][3]) || 0;
       if (!progress[sid]) progress[sid] = {};
       progress[sid][type] = score;
-      if (type === "posttest" && score >= 90) progress[sid].completed = true;
+      if ((type === "posttest" && score >= 90) || type === "unlock") progress[sid].completed = true;
     }
   }
   return { ok: true, progress: progress };
@@ -406,6 +443,24 @@ function updateProfile(name, fullName, newPass) {
     }
   }
   return { ok: false, msg: "User tidak ditemukan" };
+}
+
+function dbStatus(token) {
+  if (!checkAdminToken_(token)) return { ok: false, msg: "Unauthorized" };
+  const ss = getSS();
+  const usersSheet = ss.getSheetByName("Users");
+  const progressSheet = ss.getSheetByName("Progress");
+  const scoresSheet = ss.getSheetByName("Scores");
+  return {
+    ok: true,
+    spreadsheetId: ss.getId(),
+    spreadsheetName: ss.getName(),
+    userCount: usersSheet ? Math.max(0, usersSheet.getLastRow() - 1) : 0,
+    progressRows: progressSheet ? Math.max(0, progressSheet.getLastRow() - 1) : 0,
+    scoreRows: scoresSheet ? Math.max(0, scoresSheet.getLastRow() - 1) : 0,
+    version: "2.1",
+    note: "Jika userCount 0 tapi kamu yakin ada data lama, cek Google Drive untuk file 'Ausbildung_Deutsch_Prep_DB' lainnya."
+  };
 }
 
 /* ========== UNLOCK CODES ========== */

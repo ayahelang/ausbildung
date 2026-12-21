@@ -1,0 +1,62 @@
+Revisi Database Connection (22 Des 2026)
+========================================
+
+Masalah yang ditemukan
+----------------------
+- Koneksi ke Google Apps Script (GAS) sebenarnya SEHAT dari browser
+  (POST login / adminLogin berhasil, response JSON valid).
+- Namun spreadsheet yang dipakai script saat ini KOSONG (0 user, 0 skor).
+  Itu sebabnya:
+  - User yang pernah daftar sebelumnya tidak bisa login ("Nama tidak ditemukan")
+  - Panel admin menampilkan "Belum ada peserta" / tidak ada data Google Sheet
+
+Penyebab kemungkinan:
+- Ada lebih dari satu file spreadsheet bernama "Ausbildung_Deutsch_Prep_DB"
+  di Google Drive, dan script mengambil yang kosong.
+- Atau spreadsheet lama terhapus / permission berubah sehingga script
+  membuat yang baru (kosong).
+
+Perbaikan di Code.gs (v2.1)
+---------------------------
+1. getSS() sekarang lebih pintar:
+   - Jika sudah ada SPREADSHEET_ID di Script Properties → pakai itu.
+   - Jika belum, scan SEMUA file bernama "Ausbildung_Deutsch_Prep_DB",
+     pilih yang paling banyak usernya, lalu kunci ID-nya ke Script Properties.
+   - Hanya buat spreadsheet baru jika benar-benar tidak ada yang ditemukan.
+2. Action baru "dbStatus" (butuh adminToken) yang mengembalikan:
+   - jumlah user, progress, skor
+   - nama & ID spreadsheet
+3. getProgress sekarang menganggap type="unlock" sebagai completed
+   (agar unlock via kode tersimpan permanen di database).
+
+Perbaikan di js/app.js
+----------------------
+1. Panel Admin sekarang menampilkan kotak status database di atas tab:
+   "📊 Database terhubung — X peserta · Y progress · Z skor"
+   + peringatan jika userCount = 0.
+2. Saat user memakai kode unlock, progress-nya juga di-sync diam-diam
+   ke database (type=unlock, score=100) supaya tetap terbuka di device lain.
+3. LocalStorage tetap dipakai hanya sebagai cache kecepatan (progress lokal
+   ditampilkan dulu, lalu di-overwrite/merge dari database). Data penting
+   (login, skor, unlock) tetap wajib ke Google Sheet.
+
+Langkah wajib di sisi kamu
+--------------------------
+1. Buka project Apps Script (script.google.com)
+2. Ganti seluruh isi Code.gs dengan versi baru dari repo ini
+3. Deploy → Manage deployments → New deployment → Web app
+   - Execute as: Me
+   - Who has access: Anyone
+4. Copy URL Web App yang BARU
+5. Paste ke js/config.js → GAS_URL
+6. Upload file yang berubah (atau zip ini) ke GitHub Pages / hosting
+7. Masuk Panel Admin → lihat kotak status di atas.
+   - Jika userCount > 0 → data lama berhasil terdeteksi. Login user lama harusnya bisa.
+   - Jika masih 0 → spreadsheet yang dipakai kosong. Cek Google Drive secara manual
+     untuk file "Ausbildung_Deutsch_Prep_DB" yang lain, lalu (opsional) set
+     Script Property SPREADSHEET_ID = ID spreadsheet yang benar.
+
+Catatan
+-------
+Fitur lain (TTS, grammar collapsible, unlock 90%, profil, dll) tidak diubah.
+LocalStorage hanya cache; sumber kebenaran tetap Google Sheet.

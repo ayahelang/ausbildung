@@ -1,4 +1,5 @@
 /* Ausbildung Deutsch Prep – Config
+ * Revisi DB 22 Des 2026: getSS lebih pintar + dbStatus. Setelah update Code.gs, WAJIB New Deployment lalu update GAS_URL di sini.
    GAS_URL diganti setelah deploy Apps Script.
    Password admin TIDAK disimpan di sini – hanya di Script Properties.
 */

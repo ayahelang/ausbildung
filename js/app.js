@@ -415,6 +415,8 @@ async function useUnlockCode(code,sid){
   progress[sid].unlockedByCode=true;
   progress[sid].posttest=progress[sid].posttest??0;
   saveLocal();
+  // Sync unlock to database (type=unlock) so it persists across devices
+  api("saveProgress",{name:currentUser.name,sessionId:sid,type:"unlock",score:100}).catch(()=>{});
   toast("Sesi berhasil dibuka dengan kode! ✅");
   // re-render level
   const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===sid));
@@ -630,9 +632,29 @@ async function doAdminLogin(){
   const res=await api("adminLogin",{password:pass});
   $("adminLoginBtn").disabled=false;
   if(!res.ok)return toast(res.msg||"Gagal");
-  adminToken=res.adminToken;page("admin");loadAdminUsers();loadAdminUnlockCodes();
+  adminToken=res.adminToken;page("admin");loadAdminUsers();loadAdminUnlockCodes();loadDbStatus();
   toast("Admin login berhasil");
 }
+async function loadDbStatus(){
+  const res=await api("dbStatus",{adminToken});
+  let statusEl=document.getElementById("dbStatusBox");
+  if(!statusEl){
+    statusEl=document.createElement("div");
+    statusEl.id="dbStatusBox";
+    statusEl.style.cssText="background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;padding:10px 12px;margin-bottom:14px;font-size:.85rem;color:#0369a1";
+    const adminSection=document.getElementById("admin");
+    if(adminSection) adminSection.insertBefore(statusEl, adminSection.querySelector(".tabs")||adminSection.firstChild.nextSibling);
+  }
+  if(!res||!res.ok){
+    statusEl.innerHTML="⚠️ Status database: tidak bisa di-query ("+(res&&res.msg||"error")+")";
+    return;
+  }
+  statusEl.innerHTML=`📊 Database terhubung<br>
+    <strong>${res.userCount}</strong> peserta · <strong>${res.progressRows}</strong> progress · <strong>${res.scoreRows}</strong> skor<br>
+    <span style="font-size:.75rem;opacity:.8">Sheet: ${res.spreadsheetName} (${res.spreadsheetId.slice(0,8)}...)</span>
+    ${res.userCount===0?'<br><span style="color:#b45309">Belum ada user. Jika data lama hilang, cek Google Drive untuk file spreadsheet "Ausbildung_Deutsch_Prep_DB" yang lain.</span>':''}`;
+}
+
 async function loadAdminUsers(){
   const res=await api("adminListUsers",{adminToken});
   if(!res.ok)return toast(res.msg||"Gagal muat user");
