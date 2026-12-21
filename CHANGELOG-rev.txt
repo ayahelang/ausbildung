@@ -1,0 +1,15 @@
+Revisi TTS + Grammar collapsible
+================================
+File yang berubah:
+- js/app.js
+- css/style.css
+
+Perbaikan:
+1. TTS per-kata sekarang benar: setiap kata Jerman di-wrap jadi <span class="tts-word">.
+   Klik kata mana saja → kata itu yang diucapkan (bukan selalu kata pertama).
+2. Hover kata → highlight biru.
+3. Ctrl+klik / double-click / double-tap pada kalimat → highlight hijau + TTS seluruh kalimat.
+4. Bagian Grammatik sekarang punya tombol "Detail & contoh lengkap" (collapsible)
+   yang menjelaskan apa yang bisa dipelajari dari ringkasan tersebut + contoh.
+
+Cara pakai: replace file yang sama di root project kamu.
