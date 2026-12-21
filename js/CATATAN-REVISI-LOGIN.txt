@@ -1,0 +1,61 @@
+Revisi khusus LOGIN (21 Des 2026)
+==================================
+
+File yang diganti:
+  js/app.js  →  salin dari folder ini ke repo / GitHub Pages
+
+Apa yang diperbaiki
+-------------------
+1. Login/register SEKARANG WAJIB lewat database (Google Apps Script / Spreadsheet)
+   ketika GAS_URL sudah di-set. Tidak lagi diam-diam jatuh ke localStorage.
+
+   Penyebab bug sebelumnya:
+   - Jika fetch ke GAS gagal (timeout, 405, HTML error page), kode lama
+     memanggil localApi (localStorage).
+   - Akun yang dibuat admin lewat panel (tersimpan di Spreadsheet) tidak ada
+     di localStorage browser → muncul "nama belum terdaftar" / sejenisnya.
+   - Itu yang kamu alami dengan akun "elang".
+
+2. Login lebih cepat (UX bertahap):
+   - Setelah server bilang OK → langsung masuk ke halaman depan (home).
+   - Progress dari local cache dipakai dulu (instant).
+   - Sync progress dari database jalan di background, lalu refresh level
+     kalau masih di home.
+
+3. Local fallback (kalau GAS belum di-set) sekarang case-insensitive
+   (sama seperti di Code.gs) supaya "Elang" / "elang" / "ELANG" sama.
+
+4. Timeout fetch 12 detik + deteksi response HTML/error dari GAS
+   supaya error-nya jelas, bukan "nama belum terdaftar" palsu.
+
+PENTING — GAS_URL saat ini RUSAK
+--------------------------------
+URL di config.js:
+  https://script.google.com/macros/s/AKfycbweP9SdQxw_2NezmSJn_sCTKeg1DLd7VFbytqOvltk900px7XMOPhl4t33K4S_QJEdVUw/exec
+
+Hasil tes: HTTP 405 + halaman error Google Drive.
+Artinya deployment Web App sudah tidak valid (sering terjadi kalau script
+di-edit tanpa "New deployment", atau deployment dihapus).
+
+Tanpa redeploy GAS, login cloud TIDAK akan bisa (dan itu yang benar —
+sekarang error-nya jujur: "Tidak bisa terhubung ke database...").
+
+Langkah wajib di sisi kamu
+--------------------------
+1. Buka script.google.com → project Ausbildung
+2. Pastikan isi Code.gs = versi terbaru dari repo (apps-script/Code.gs)
+3. Deploy → New deployment → Web app
+   - Execute as: Me
+   - Who has access: Anyone
+4. Copy URL Web App yang baru
+5. Tempel ke js/config.js → GAS_URL
+6. Commit + push (atau upload app.js + config.js yang sudah diperbaiki)
+7. Coba login lagi dengan akun "elang" (atau buat ulang lewat Admin
+   jika sheet Users kosong di deployment baru)
+
+Setelah GAS hidup lagi, login akan:
+  - selalu cek Spreadsheet (bukan localStorage)
+  - case-insensitive (Elang = elang)
+  - langsung masuk home, progress sync di background
+
+Fitur lain (TTS, unlock 90%, admin CRUD, profil, dll) tidak diubah.

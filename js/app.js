@@ -173,11 +173,46 @@ function loadLocalProgress(){
 }
 
 async function api(action,data={}){
-  if(!CONFIG.GAS_URL||CONFIG.GAS_URL.includes("YOUR_DEPLOYMENT"))return localApi(action,data);
+  // Auth actions (login/register) MUST hit the database when GAS_URL is set.
+  // Do not silently fall back to localStorage for login — that is why
+  // accounts created by admin in the spreadsheet appear as "belum terdaftar".
+  const isAuth = action==="login" || action==="register";
+  const useGas = CONFIG.GAS_URL && !String(CONFIG.GAS_URL).includes("YOUR_DEPLOYMENT");
+  if(!useGas) return localApi(action,data);
+
   try{
-    const res=await fetch(CONFIG.GAS_URL,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action,...data})});
-    return await res.json();
-  }catch(e){console.warn(e);return localApi(action,data)}
+    const controller = new AbortController();
+    const timeoutId = setTimeout(()=>controller.abort(), 12000); // 12s max
+    const res = await fetch(CONFIG.GAS_URL,{
+      method:"POST",
+      headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify({action,...data}),
+      signal: controller.signal
+    });
+    clearTimeout(timeoutId);
+
+    // GAS sometimes returns HTML error pages (405/redirect) — treat as failure
+    const ct = (res.headers.get("content-type")||"").toLowerCase();
+    const raw = await res.text();
+    if(!res.ok || ct.includes("text/html") || raw.trim().startsWith("<!")){
+      throw new Error("GAS unavailable (HTTP "+res.status+")");
+    }
+    let json;
+    try{ json = JSON.parse(raw); }catch(_){ throw new Error("Invalid JSON from server"); }
+    return json;
+  }catch(e){
+    console.warn("api error:", action, e);
+    // For login/register: NEVER fall back to localStorage when GAS is configured.
+    // User accounts live in the spreadsheet; local fallback causes "nama belum terdaftar".
+    if(isAuth || CONFIG.USE_LOCAL_FALLBACK === false){
+      const msg = e.name==="AbortError"
+        ? "Koneksi ke server terlalu lama. Coba lagi."
+        : "Tidak bisa terhubung ke database. Coba lagi atau hubungi admin (GAS perlu di-redeploy).";
+      return {ok:false, msg};
+    }
+    // Non-auth actions may still use local fallback
+    return localApi(action,data);
+  }
 }
 
 function localApi(action,data){
@@ -185,14 +220,17 @@ function localApi(action,data){
   const codes=JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]");
 
   if(action==="register"){
-    if(users[data.name])return{ok:false,msg:"Nama sudah dipakai"};
+    const exists = Object.keys(users).some(k=>k.toLowerCase()===String(data.name||"").toLowerCase());
+    if(exists)return{ok:false,msg:"Nama sudah dipakai"};
     users[data.name]={name:data.name,fullName:data.fullName||data.name,pass:data.pass,created:Date.now()};
     localStorage.setItem("adp_users",JSON.stringify(users));
     return{ok:true,user:{name:data.name,fullName:data.fullName||data.name}};
   }
   if(action==="login"){
-    if(!users[data.name]||users[data.name].pass!==data.pass)return{ok:false,msg:"Nama atau password salah"};
-    return{ok:true,user:{name:data.name,fullName:users[data.name].fullName||data.name}};
+    // case-insensitive name match (same as GAS)
+    const key = Object.keys(users).find(k=>k.toLowerCase()===String(data.name||"").toLowerCase());
+    if(!key||users[key].pass!==data.pass)return{ok:false,msg:"Nama atau password salah"};
+    return{ok:true,user:{name:users[key].name||key,fullName:users[key].fullName||key}};
   }
   if(action==="updateProfile"){
     if(!users[data.name])return{ok:false,msg:"User tidak ditemukan"};
@@ -271,12 +309,43 @@ async function doAuth(isReg){
   const fullName=($("authFullName")&&$("authFullName").value.trim())||name;
   if(name.length<2)return toast("Nama minimal 2 karakter");
   if(pass.length<4)return toast("Password minimal 4 karakter");
-  $("authBtn").disabled=true;
-  const res=await api(isReg?"register":"login",{name,pass,fullName});
-  $("authBtn").disabled=false;
-  if(!res.ok)return toast(res.msg||"Gagal");
-  currentUser=res.user;loadLocalProgress();saveLocal();enterApp();
-  toast(isReg?"Berhasil daftar! 🎉":"Selamat datang!");
+
+  const btn=$("authBtn");
+  const originalText=btn.textContent;
+  btn.disabled=true;
+  btn.textContent=isReg?"Mendaftar...":"Masuk...";
+
+  try{
+    // 1) Auth against database (GAS) — required for multi-user
+    const res=await api(isReg?"register":"login",{name,pass,fullName});
+    if(!res.ok){
+      toast(res.msg||"Gagal");
+      return;
+    }
+
+    // 2) Instant enter: use local progress cache first so UI appears immediately
+    currentUser=res.user;
+    loadLocalProgress();
+    saveLocal();
+    enterApp(); // → home page right away
+    toast(isReg?"Berhasil daftar! 🎉":"Selamat datang!");
+
+    // 3) Background: sync progress from database, then refresh levels if still on home
+    api("getProgress",{name:currentUser.name}).then(r=>{
+      if(!r||!r.ok||!r.progress)return;
+      // merge server progress over local (server is source of truth for scores)
+      Object.keys(r.progress).forEach(sid=>{
+        progress[sid]=Object.assign({}, progress[sid]||{}, r.progress[sid]);
+      });
+      saveLocal();
+      if(document.getElementById("home")?.classList.contains("active")){
+        renderLevels();
+      }
+    }).catch(()=>{});
+  }finally{
+    btn.disabled=false;
+    btn.textContent=originalText;
+  }
 }
 function enterApp(){
   $("userNameDisplay").textContent=currentUser.fullName||currentUser.name;
