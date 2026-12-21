@@ -1,0 +1,144 @@
+{
+  "title": "Ausbildung Deutsch Prep – Dari Nol sampai B1",
+  "description": "Kursus terstruktur bilingual (Jerman + Indonesia) untuk mempersiapkan sertifikat Goethe / telc B1 bagi lulusan SMK Indonesia yang ingin ikut program Ausbildung.",
+  "target": "B1 (Goethe-Zertifikat B1 / telc Deutsch B1)",
+  "levels": [
+    {
+      "id": "a1",
+      "name": "A1 – Anfänger",
+      "nameId": "A1 – Pemula",
+      "emoji": "🌱",
+      "color": "#22c55e",
+      "sessions": [
+        {
+          "id": "a1-s1",
+          "order": 1,
+          "title": "Hallo & Vorstellung",
+          "titleId": "Halo & Perkenalan",
+          "topics": ["Salam", "Perkenalan diri", "Negara & Bahasa", "Alphabet"],
+          "grammar": ["sein", "Personalpronomen", "W-Fragen"],
+          "duration": "45–60 menit",
+          "hasPretest": false,
+          "hasPosttest": true
+        },
+        {
+          "id": "a1-s2",
+          "order": 2,
+          "title": "Zahlen, Zeit & Familie",
+          "titleId": "Angka, Waktu & Keluarga",
+          "topics": ["Angka 0–100", "Waktu & Hari", "Keluarga", "Umur"],
+          "grammar": ["haben", "Possessivartikel", "Zahlen"],
+          "duration": "45–60 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "a1-s3",
+          "order": 3,
+          "title": "Alltag & Essen",
+          "titleId": "Sehari-hari & Makanan",
+          "topics": ["Rutinitas", "Makanan & Minuman", "Belanja", "Harga"],
+          "grammar": ["Verben Präsens", "möchten", "Akkusativ intro"],
+          "duration": "50–70 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "a1-s4",
+          "order": 4,
+          "title": "Wohnen & Orte",
+          "titleId": "Tempat Tinggal & Lokasi",
+          "topics": ["Rumah", "Ruangan", "Kota", "Arah"],
+          "grammar": ["Artikel der/die/das", "es gibt", "Lokalpräpositionen"],
+          "duration": "50–70 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2 – Grundkenntnisse",
+      "nameId": "A2 – Dasar",
+      "emoji": "🌿",
+      "color": "#3b82f6",
+      "sessions": [
+        {
+          "id": "a2-s1",
+          "order": 5,
+          "title": "Vergangenheit & Erlebnisse",
+          "titleId": "Bentuk Lampau & Pengalaman",
+          "topics": ["Perfekt", "Cerita singkat", "Liburan"],
+          "grammar": ["Perfekt haben/sein", "weil / dass"],
+          "duration": "60–80 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "a2-s2",
+          "order": 6,
+          "title": "Gesundheit & Alltag",
+          "titleId": "Kesehatan & Kehidupan Sehari-hari",
+          "topics": ["Tubuh", "Dokter", "Perasaan"],
+          "grammar": ["Modalverben", "Dativ intro"],
+          "duration": "60–80 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "a2-s3",
+          "order": 7,
+          "title": "Arbeit & Ausbildung Intro",
+          "titleId": "Kerja & Pengenalan Ausbildung",
+          "topics": ["Pekerjaan", "Ausbildung", "Jadwal"],
+          "grammar": ["Nebensätze", "Futur I", "würde"],
+          "duration": "60–80 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "name": "B1 – Selbstständig",
+      "nameId": "B1 – Mandiri",
+      "emoji": "🌳",
+      "color": "#8b5cf6",
+      "sessions": [
+        {
+          "id": "b1-s1",
+          "order": 8,
+          "title": "Meinung & Argumentation",
+          "titleId": "Pendapat & Argumentasi",
+          "topics": ["Pendapat", "Pro-kontra", "Email & Forum"],
+          "grammar": ["obwohl/trotzdem", "deshalb", "Konjunktiv II"],
+          "duration": "70–90 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "b1-s2",
+          "order": 9,
+          "title": "Beruf & Bewerbung",
+          "titleId": "Profesi & Melamar Kerja",
+          "topics": ["CV", "Wawancara", "Deskripsi kerja"],
+          "grammar": ["um ... zu", "Passiv intro", "Adjektiv"],
+          "duration": "70–90 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        },
+        {
+          "id": "b1-s3",
+          "order": 10,
+          "title": "Prüfungsvorbereitung B1",
+          "titleId": "Persiapan Ujian B1",
+          "topics": ["Format Goethe/telc", "Strategi 4 modul", "Redemittel"],
+          "grammar": ["Review B1 structures"],
+          "duration": "90–120 menit",
+          "hasPretest": true,
+          "hasPosttest": true
+        }
+      ]
+    }
+  ]
+}

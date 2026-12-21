@@ -1,0 +1,127 @@
+{
+  "sessionId": "b1-s2",
+  "type": "pretest",
+  "title": "Pre-Test: Review Meinung",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Meiner Meinung nach = ?",
+      "options": [
+        "Menurut saya",
+        "Tidak setuju",
+        "Harus",
+        "Bisa"
+      ],
+      "answer": 0,
+      "explain": "Menurut saya."
+    },
+    {
+      "id": 2,
+      "q": "deshalb = ?",
+      "options": [
+        "meskipun",
+        "oleh karena itu",
+        "jika",
+        "atau"
+      ],
+      "answer": 1,
+      "explain": "oleh karena itu."
+    },
+    {
+      "id": 3,
+      "q": "obwohl membuka?",
+      "options": [
+        "kalimat utama",
+        "anak kalimat verb akhir",
+        "pertanyaan",
+        "perintah"
+      ],
+      "answer": 1,
+      "explain": "anak kalimat."
+    },
+    {
+      "id": 4,
+      "q": "Ich würde gerne lebih?",
+      "options": [
+        "kasar",
+        "sopan",
+        "salah",
+        "informal"
+      ],
+      "answer": 1,
+      "explain": "sopan."
+    },
+    {
+      "id": 5,
+      "q": "Vorteil = ?",
+      "options": [
+        "kerugian",
+        "keuntungan",
+        "pendapat",
+        "masalah"
+      ],
+      "answer": 1,
+      "explain": "keuntungan."
+    },
+    {
+      "id": 6,
+      "q": "Nachteil = ?",
+      "options": [
+        "keuntungan",
+        "kerugian",
+        "contoh",
+        "waktu"
+      ],
+      "answer": 1,
+      "explain": "kerugian."
+    },
+    {
+      "id": 7,
+      "q": "trotzdem = ?",
+      "options": [
+        "karena",
+        "meskipun begitu",
+        "jika",
+        "atau"
+      ],
+      "answer": 1,
+      "explain": "meskipun begitu."
+    },
+    {
+      "id": 8,
+      "q": "Ich finde, dass = ?",
+      "options": [
+        "Saya rasa bahwa",
+        "Saya harus",
+        "Saya bisa",
+        "Saya dari"
+      ],
+      "answer": 0,
+      "explain": "Saya rasa bahwa."
+    },
+    {
+      "id": 9,
+      "q": "Einerseits ... andererseits = ?",
+      "options": [
+        "satu sisi ... sisi lain",
+        "hanya satu alasan",
+        "perintah",
+        "sapaan"
+      ],
+      "answer": 0,
+      "explain": "pro-kontra."
+    },
+    {
+      "id": 10,
+      "q": "Argumentasi B1 butuh?",
+      "options": [
+        "hanya pendapat",
+        "pendapat + alasan",
+        "hanya sapa",
+        "hanya angka"
+      ],
+      "answer": 1,
+      "explain": "+ alasan."
+    }
+  ]
+}

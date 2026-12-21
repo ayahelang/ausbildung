@@ -1,0 +1,127 @@
+{
+  "sessionId": "a1-s2",
+  "type": "pretest",
+  "title": "Pre-Test: Review Hallo & Vorstellung",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Ich heiße artinya?",
+      "options": [
+        "Saya berasal dari",
+        "Nama saya",
+        "Saya punya",
+        "Saya tinggal"
+      ],
+      "answer": 1,
+      "explain": "Nama saya."
+    },
+    {
+      "id": 2,
+      "q": "Guten Tag dipakai?",
+      "options": [
+        "Hanya pagi",
+        "Siang/formal",
+        "Hanya malam",
+        "Hanya tidur"
+      ],
+      "answer": 1,
+      "explain": "Siang/formal."
+    },
+    {
+      "id": 3,
+      "q": "Woher kommst du? jawaban:",
+      "options": [
+        "Ich heiße Budi",
+        "Ich komme aus Indonesien",
+        "Mir geht es gut",
+        "Guten Morgen"
+      ],
+      "answer": 1,
+      "explain": "Ich komme aus ..."
+    },
+    {
+      "id": 4,
+      "q": "Huruf khusus Jerman?",
+      "options": [
+        "ä ö ü ß",
+        "ñ",
+        "ç",
+        "ł"
+      ],
+      "answer": 0,
+      "explain": "ä ö ü ß."
+    },
+    {
+      "id": 5,
+      "q": "Ich verstehe nicht = ?",
+      "options": [
+        "Saya tidak punya",
+        "Saya tidak mengerti",
+        "Saya tidak datang",
+        "Saya tidak tinggal"
+      ],
+      "answer": 1,
+      "explain": "tidak mengerti."
+    },
+    {
+      "id": 6,
+      "q": "Freut mich = ?",
+      "options": [
+        "Sampai jumpa",
+        "Senang berkenalan",
+        "Apa kabar",
+        "Terima kasih"
+      ],
+      "answer": 1,
+      "explain": "Senang berkenalan."
+    },
+    {
+      "id": 7,
+      "q": "Sie (formal) selalu?",
+      "options": [
+        "huruf kecil",
+        "huruf kapital",
+        "tidak dipakai",
+        "sama dengan du"
+      ],
+      "answer": 1,
+      "explain": "Kapital."
+    },
+    {
+      "id": 8,
+      "q": "Guten Morgen = ?",
+      "options": [
+        "Selamat pagi",
+        "Selamat siang",
+        "Selamat malam",
+        "Sampai jumpa"
+      ],
+      "answer": 0,
+      "explain": "Selamat pagi."
+    },
+    {
+      "id": 9,
+      "q": "Wie geht es dir? = ?",
+      "options": [
+        "Siapa namamu?",
+        "Apa kabar?",
+        "Dari mana?",
+        "Berapa umur?"
+      ],
+      "answer": 1,
+      "explain": "Apa kabar?"
+    },
+    {
+      "id": 10,
+      "q": "Danke = ?",
+      "options": [
+        "Tolong",
+        "Terima kasih",
+        "Permisi",
+        "Halo"
+      ],
+      "answer": 1,
+      "explain": "Terima kasih."
+    }
+  ]
+}

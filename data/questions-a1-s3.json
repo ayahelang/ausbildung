@@ -1,0 +1,307 @@
+{
+  "sessionId": "a1-s3",
+  "type": "posttest",
+  "title": "Post-Test: Sehari-hari & Makanan (25 soal)",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Saya lapar = ?",
+      "options": [
+        "Ich habe Durst",
+        "Ich habe Hunger",
+        "Ich bin Hunger",
+        "Ich esse Hunger"
+      ],
+      "answer": 1,
+      "explain": "Hunger = lapar."
+    },
+    {
+      "id": 2,
+      "q": "Ich möchte einen Kaffee = ?",
+      "options": [
+        "Saya punya kopi",
+        "Saya mau kopi",
+        "Saya minum kopi",
+        "Saya beli kopi"
+      ],
+      "answer": 1,
+      "explain": "möchten = ingin sopan."
+    },
+    {
+      "id": 3,
+      "q": "Was kostet das? = ?",
+      "options": [
+        "Apa ini?",
+        "Berapa harganya?",
+        "Di mana?",
+        "Kapan?"
+      ],
+      "answer": 1,
+      "explain": "Berapa harganya?"
+    },
+    {
+      "id": 4,
+      "q": "das Frühstück = ?",
+      "options": [
+        "makan siang",
+        "sarapan",
+        "makan malam",
+        "camilan"
+      ],
+      "answer": 1,
+      "explain": "sarapan."
+    },
+    {
+      "id": 5,
+      "q": "Cara paling sopan memesan:",
+      "options": [
+        "Gib mir Wasser!",
+        "Ich will Wasser",
+        "Ich möchte Wasser, bitte",
+        "Wasser jetzt"
+      ],
+      "answer": 2,
+      "explain": "Ich möchte ..., bitte."
+    },
+    {
+      "id": 6,
+      "q": "lecker = ?",
+      "options": [
+        "mahal",
+        "enak",
+        "panas",
+        "dingin"
+      ],
+      "answer": 1,
+      "explain": "enak/lezat."
+    },
+    {
+      "id": 7,
+      "q": "Ich _____ um 6 Uhr auf.",
+      "options": [
+        "stehe",
+        "stehe auf",
+        "aufstehe",
+        "stehe ich"
+      ],
+      "answer": 1,
+      "explain": "trennbar: stehe ... auf."
+    },
+    {
+      "id": 8,
+      "q": "Möchtest du Tee oder Kaffee? = ?",
+      "options": [
+        "Kamu punya teh?",
+        "Kamu mau teh atau kopi?",
+        "Kamu minum apa?",
+        "Kamu jual teh?"
+      ],
+      "answer": 1,
+      "explain": "mau ... atau ..."
+    },
+    {
+      "id": 9,
+      "q": "der Reis = ?",
+      "options": [
+        "roti",
+        "nasi",
+        "mie",
+        "daging"
+      ],
+      "answer": 1,
+      "explain": "nasi."
+    },
+    {
+      "id": 10,
+      "q": "Setelah menerima sesuatu bilang:",
+      "options": [
+        "Bitte",
+        "Danke",
+        "Tschüss",
+        "Guten Tag"
+      ],
+      "answer": 1,
+      "explain": "Danke."
+    },
+    {
+      "id": 11,
+      "q": "das Mittagessen = ?",
+      "options": [
+        "sarapan",
+        "makan siang",
+        "makan malam",
+        "minuman"
+      ],
+      "answer": 1,
+      "explain": "makan siang."
+    },
+    {
+      "id": 12,
+      "q": "das Abendessen = ?",
+      "options": [
+        "sarapan",
+        "makan siang",
+        "makan malam",
+        "camilan"
+      ],
+      "answer": 2,
+      "explain": "makan malam."
+    },
+    {
+      "id": 13,
+      "q": "Ich habe Durst = ?",
+      "options": [
+        "Saya lapar",
+        "Saya haus",
+        "Saya lelah",
+        "Saya sakit"
+      ],
+      "answer": 1,
+      "explain": "haus."
+    },
+    {
+      "id": 14,
+      "q": "trinken = ?",
+      "options": [
+        "makan",
+        "minum",
+        "beli",
+        "masak"
+      ],
+      "answer": 1,
+      "explain": "minum."
+    },
+    {
+      "id": 15,
+      "q": "essen = ?",
+      "options": [
+        "minum",
+        "makan",
+        "tidur",
+        "kerja"
+      ],
+      "answer": 1,
+      "explain": "makan."
+    },
+    {
+      "id": 16,
+      "q": "das Brot = ?",
+      "options": [
+        "nasi",
+        "roti",
+        "daging",
+        "air"
+      ],
+      "answer": 1,
+      "explain": "roti."
+    },
+    {
+      "id": 17,
+      "q": "das Wasser = ?",
+      "options": [
+        "kopi",
+        "air",
+        "teh",
+        "susu"
+      ],
+      "answer": 1,
+      "explain": "air."
+    },
+    {
+      "id": 18,
+      "q": "der Kaffee = ?",
+      "options": [
+        "teh",
+        "kopi",
+        "susu",
+        "air"
+      ],
+      "answer": 1,
+      "explain": "kopi."
+    },
+    {
+      "id": 19,
+      "q": "kaufen = ?",
+      "options": [
+        "menjual",
+        "membeli",
+        "memasak",
+        "membayar"
+      ],
+      "answer": 1,
+      "explain": "membeli."
+    },
+    {
+      "id": 20,
+      "q": "bezahlen = ?",
+      "options": [
+        "membeli",
+        "membayar",
+        "memesan",
+        "mengambil"
+      ],
+      "answer": 1,
+      "explain": "membayar."
+    },
+    {
+      "id": 21,
+      "q": "bitte dalam konteks pesan = ?",
+      "options": [
+        "terima kasih",
+        "tolong/silakan",
+        "sampai jumpa",
+        "permisi"
+      ],
+      "answer": 1,
+      "explain": "tolong/silakan."
+    },
+    {
+      "id": 22,
+      "q": "Ich esse gerne ... = ?",
+      "options": [
+        "Saya tidak suka",
+        "Saya suka makan ...",
+        "Saya masak ...",
+        "Saya beli ..."
+      ],
+      "answer": 1,
+      "explain": "gerne = senang/suka."
+    },
+    {
+      "id": 23,
+      "q": "der Apfel = ?",
+      "options": [
+        "pisang",
+        "apel",
+        "jeruk",
+        "anggur"
+      ],
+      "answer": 1,
+      "explain": "apel."
+    },
+    {
+      "id": 24,
+      "q": "am Morgen = ?",
+      "options": [
+        "pada malam",
+        "pada pagi",
+        "pada siang",
+        "pada sore"
+      ],
+      "answer": 1,
+      "explain": "pada pagi."
+    },
+    {
+      "id": 25,
+      "q": "Was möchten Sie? (di kafe) = ?",
+      "options": [
+        "Siapa nama Anda?",
+        "Anda mau apa?",
+        "Dari mana?",
+        "Berapa umur?"
+      ],
+      "answer": 1,
+      "explain": "Anda mau apa?"
+    }
+  ]
+}

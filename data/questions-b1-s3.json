@@ -1,0 +1,307 @@
+{
+  "sessionId": "b1-s3",
+  "type": "posttest",
+  "title": "Post-Test: Persiapan Ujian B1 (25 soal)",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Modul membaca Goethe B1?",
+      "options": [
+        "Hören",
+        "Lesen",
+        "Schreiben",
+        "Sprechen"
+      ],
+      "answer": 1,
+      "explain": "Lesen."
+    },
+    {
+      "id": 2,
+      "q": "Skor minimum per modul?",
+      "options": [
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "answer": 1,
+      "explain": "60/100."
+    },
+    {
+      "id": 3,
+      "q": "Schreiben B1 biasanya berapa tugas?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "3 tugas."
+    },
+    {
+      "id": 4,
+      "q": "Sprechen B1 dilakukan?",
+      "options": [
+        "sendiri",
+        "berpasangan",
+        "kelompok besar",
+        "tertulis"
+      ],
+      "answer": 1,
+      "explain": "pair."
+    },
+    {
+      "id": 5,
+      "q": "Frasa mulai pendapat forum?",
+      "options": [
+        "Ich habe Hunger",
+        "Meiner Meinung nach ...",
+        "Was kostet?",
+        "Guten Appetit"
+      ],
+      "answer": 1,
+      "explain": "Meiner Meinung nach."
+    },
+    {
+      "id": 6,
+      "q": "Goethe B1 modul bisa?",
+      "options": [
+        "hanya sekaligus",
+        "terpisah modular",
+        "tidak diulang",
+        "hanya di Jerman"
+      ],
+      "answer": 1,
+      "explain": "modular."
+    },
+    {
+      "id": 7,
+      "q": "Strategi Listening?",
+      "options": [
+        "dengar sekali saja",
+        "latihan rutin + 2× jika boleh",
+        "tidak perlu",
+        "hanya skrip"
+      ],
+      "answer": 1,
+      "explain": "rutin."
+    },
+    {
+      "id": 8,
+      "q": "Visa Ausbildung level umum?",
+      "options": [
+        "A1",
+        "A2",
+        "B1",
+        "C1"
+      ],
+      "answer": 2,
+      "explain": "B1."
+    },
+    {
+      "id": 9,
+      "q": "Usul ide di Sprechen?",
+      "options": [
+        "Ich bin müde",
+        "Ich schlage vor, dass wir ...",
+        "Was kostet?",
+        "Ich habe Hunger"
+      ],
+      "answer": 1,
+      "explain": "Ich schlage vor."
+    },
+    {
+      "id": 10,
+      "q": "Setelah website ini langkah?",
+      "options": [
+        "langsung ujian tanpa latihan",
+        "ulangi tes + model resmi + praktik bicara",
+        "berhenti",
+        "hanya A1"
+      ],
+      "answer": 1,
+      "explain": "latihan lanjut."
+    },
+    {
+      "id": 11,
+      "q": "Hören durasi kira-kira?",
+      "options": [
+        "10 menit",
+        "40 menit",
+        "90 menit",
+        "5 menit"
+      ],
+      "answer": 1,
+      "explain": "~40 menit."
+    },
+    {
+      "id": 12,
+      "q": "Lesen durasi?",
+      "options": [
+        "30",
+        "65",
+        "90",
+        "15"
+      ],
+      "answer": 1,
+      "explain": "65 menit."
+    },
+    {
+      "id": 13,
+      "q": "Schreiben durasi?",
+      "options": [
+        "30",
+        "60",
+        "90",
+        "15"
+      ],
+      "answer": 1,
+      "explain": "60 menit."
+    },
+    {
+      "id": 14,
+      "q": "Sprechen + persiapan?",
+      "options": [
+        "tanpa persiapan",
+        "~15 menit + 15 menit persiapan",
+        "1 jam",
+        "5 menit"
+      ],
+      "answer": 1,
+      "explain": "15+15."
+    },
+    {
+      "id": 15,
+      "q": "Provider sertifikat diterima visa?",
+      "options": [
+        "sembarang kursus",
+        "Goethe / telc / ÖSD",
+        "hanya sekolah lokal",
+        "hanya online gratis"
+      ],
+      "answer": 1,
+      "explain": "ALTE: Goethe telc ÖSD."
+    },
+    {
+      "id": 16,
+      "q": "B2 lebih sering diminta di?",
+      "options": [
+        "semua bidang",
+        "keperawatan/perawatan",
+        "hanya IT",
+        "tidak pernah"
+      ],
+      "answer": 1,
+      "explain": "perawatan."
+    },
+    {
+      "id": 17,
+      "q": "Email informal sapaan?",
+      "options": [
+        "Sehr geehrte",
+        "Hallo / Liebe ...",
+        "Herr Direktor",
+        "Tidak ada sapaan"
+      ],
+      "answer": 1,
+      "explain": "Hallo/Liebe."
+    },
+    {
+      "id": 18,
+      "q": "Penutup email ramah?",
+      "options": [
+        "Hochachtungsvoll saja",
+        "Liebe Grüße / Viele Grüße",
+        "Tschüss saja",
+        "Tidak perlu"
+      ],
+      "answer": 1,
+      "explain": "Liebe Grüße."
+    },
+    {
+      "id": 19,
+      "q": "Di Sprechen planning, frasa?",
+      "options": [
+        "Ich schlage vor / Was hältst du von",
+        "Nur ja/nein",
+        "Hanya diam",
+        "Hanya angka"
+      ],
+      "answer": 0,
+      "explain": "usul & tanya pendapat."
+    },
+    {
+      "id": 20,
+      "q": "Lulus modul artinya?",
+      "options": [
+        "50 poin",
+        "minimal 60 poin",
+        "100 wajib",
+        "tidak ada minimum"
+      ],
+      "answer": 1,
+      "explain": "≥60."
+    },
+    {
+      "id": 21,
+      "q": "Fokus ujian B1?",
+      "options": [
+        "kesempurnaan grammar 100%",
+        "komunikasi jelas + struktur",
+        "hanya kosakata A1",
+        "hanya listening"
+      ],
+      "answer": 1,
+      "explain": "komunikasi jelas."
+    },
+    {
+      "id": 22,
+      "q": "Latihan menulis: ideal?",
+      "options": [
+        "tidak perlu",
+        "2–3 email latihan/minggu",
+        "1 tahun sekali",
+        "hanya copy"
+      ],
+      "answer": 1,
+      "explain": "rutin."
+    },
+    {
+      "id": 23,
+      "q": "Rekam diri berbicara berguna?",
+      "options": [
+        "tidak",
+        "ya, evaluasi pelafalan & kelancaran",
+        "hanya buang waktu",
+        "hanya untuk guru"
+      ],
+      "answer": 1,
+      "explain": "ya."
+    },
+    {
+      "id": 24,
+      "q": "Ziel level website ini?",
+      "options": [
+        "A1 saja",
+        "B1 siap ujian",
+        "C2",
+        "hanya kosakata"
+      ],
+      "answer": 1,
+      "explain": "B1."
+    },
+    {
+      "id": 25,
+      "q": "Konsistensi belajar = ?",
+      "options": [
+        "opsional",
+        "kunci utama lulus B1",
+        "tidak penting",
+        "hanya bakat"
+      ],
+      "answer": 1,
+      "explain": "kunci utama."
+    }
+  ]
+}

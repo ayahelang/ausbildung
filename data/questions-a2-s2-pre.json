@@ -1,0 +1,127 @@
+{
+  "sessionId": "a2-s2",
+  "type": "pretest",
+  "title": "Pre-Test: Review Perfekt",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Ich bin nach Hause _____ .",
+      "options": [
+        "gegangen",
+        "gemacht",
+        "gegessen",
+        "gesehen"
+      ],
+      "answer": 0,
+      "explain": "gegangen."
+    },
+    {
+      "id": 2,
+      "q": "Perfekt = haben/sein + ?",
+      "options": [
+        "Infinitiv",
+        "Partizip II akhir",
+        "Präteritum",
+        "Imperativ"
+      ],
+      "answer": 1,
+      "explain": "Partizip II."
+    },
+    {
+      "id": 3,
+      "q": "Gestern habe ich _____ .",
+      "options": [
+        "gearbeitet",
+        "arbeiten",
+        "arbeite",
+        "bin gearbeitet"
+      ],
+      "answer": 0,
+      "explain": "gearbeitet."
+    },
+    {
+      "id": 4,
+      "q": "Verb gerak → ?",
+      "options": [
+        "haben",
+        "sein",
+        "werden",
+        "können"
+      ],
+      "answer": 1,
+      "explain": "sein."
+    },
+    {
+      "id": 5,
+      "q": "Was hast du gestern gemacht? = ?",
+      "options": [
+        "sekarang",
+        "kemarin",
+        "besok",
+        "nanti"
+      ],
+      "answer": 1,
+      "explain": "kemarin."
+    },
+    {
+      "id": 6,
+      "q": "schon = ?",
+      "options": [
+        "belum",
+        "sudah",
+        "nanti",
+        "tidak"
+      ],
+      "answer": 1,
+      "explain": "sudah."
+    },
+    {
+      "id": 7,
+      "q": "weil → verb di?",
+      "options": [
+        "awal",
+        "akhir anak kalimat",
+        "hilang",
+        "tengah"
+      ],
+      "answer": 1,
+      "explain": "akhir."
+    },
+    {
+      "id": 8,
+      "q": "gewesen dari?",
+      "options": [
+        "haben",
+        "sein",
+        "machen",
+        "gehen"
+      ],
+      "answer": 1,
+      "explain": "sein."
+    },
+    {
+      "id": 9,
+      "q": "Ich habe Pizza _____ .",
+      "options": [
+        "essen",
+        "gegessen",
+        "aß",
+        "isst"
+      ],
+      "answer": 1,
+      "explain": "gegessen."
+    },
+    {
+      "id": 10,
+      "q": "noch nicht = ?",
+      "options": [
+        "sudah",
+        "belum",
+        "selalu",
+        "pernah"
+      ],
+      "answer": 1,
+      "explain": "belum."
+    }
+  ]
+}

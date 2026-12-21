@@ -1,0 +1,307 @@
+{
+  "sessionId": "b1-s1",
+  "type": "posttest",
+  "title": "Post-Test: Meinung & Argumentation (25 soal)",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Meiner Meinung nach = ?",
+      "options": [
+        "Menurut saya",
+        "Tidak setuju",
+        "Tidak tahu",
+        "Harus"
+      ],
+      "answer": 0,
+      "explain": "Menurut pendapat saya."
+    },
+    {
+      "id": 2,
+      "q": "obwohl vs trotzdem benar?",
+      "options": [
+        "obwohl = meskipun, verb di akhir",
+        "trotzdem = meskipun verb di akhir",
+        "sama persis",
+        "obwohl tidak di B1"
+      ],
+      "answer": 0,
+      "explain": "obwohl anak kalimat."
+    },
+    {
+      "id": 3,
+      "q": "Ich will nach DE. _____ lerne ich Deutsch.",
+      "options": [
+        "Obwohl",
+        "Deshalb",
+        "Wenn",
+        "Ob"
+      ],
+      "answer": 1,
+      "explain": "Deshalb = oleh karena itu."
+    },
+    {
+      "id": 4,
+      "q": "Lebih sopan 'saya ingin':",
+      "options": [
+        "Ich will",
+        "Ich würde gerne",
+        "Ich muss",
+        "Ich darf"
+      ],
+      "answer": 1,
+      "explain": "würde gerne."
+    },
+    {
+      "id": 5,
+      "q": "Der Vorteil ist = ?",
+      "options": [
+        "Kerugian",
+        "Keuntungan",
+        "Pendapat",
+        "Masalah"
+      ],
+      "answer": 1,
+      "explain": "keuntungan."
+    },
+    {
+      "id": 6,
+      "q": "_____ es schwer ist, mache ich weiter.",
+      "options": [
+        "Deshalb",
+        "Obwohl",
+        "Darum",
+        "Trotzdem"
+      ],
+      "answer": 1,
+      "explain": "Obwohl."
+    },
+    {
+      "id": 7,
+      "q": "Frasa bagus mulai pendapat?",
+      "options": [
+        "Ich bin müde",
+        "Ich finde, dass ...",
+        "Was kostet das?",
+        "Ich habe Hunger"
+      ],
+      "answer": 1,
+      "explain": "Ich finde, dass."
+    },
+    {
+      "id": 8,
+      "q": "Einerseits ... andererseits untuk?",
+      "options": [
+        "hitung",
+        "dua sisi pro-kontra",
+        "sapa",
+        "pesan"
+      ],
+      "answer": 1,
+      "explain": "pro-kontra."
+    },
+    {
+      "id": 9,
+      "q": "Schreiben B1 penting?",
+      "options": [
+        "hanya pendek",
+        "beri alasan weil/deshalb",
+        "tanpa struktur",
+        "hanya A1 vocab"
+      ],
+      "answer": 1,
+      "explain": "alasan + struktur."
+    },
+    {
+      "id": 10,
+      "q": "Trotzdem posisi?",
+      "options": [
+        "hanya akhir",
+        "posisi 1 atau tengah",
+        "hanya anak kalimat",
+        "tidak boleh"
+      ],
+      "answer": 1,
+      "explain": "adverb posisi 1/tengah."
+    },
+    {
+      "id": 11,
+      "q": "Ich bin der Meinung, dass = ?",
+      "options": [
+        "Saya rasa bahwa",
+        "Saya harus",
+        "Saya bisa",
+        "Saya tidak"
+      ],
+      "answer": 0,
+      "explain": "berpendapat bahwa."
+    },
+    {
+      "id": 12,
+      "q": "Nachteil = ?",
+      "options": [
+        "keuntungan",
+        "kerugian",
+        "pendapat",
+        "contoh"
+      ],
+      "answer": 1,
+      "explain": "kerugian."
+    },
+    {
+      "id": 13,
+      "q": "darum / deswegen mirip?",
+      "options": [
+        "obwohl",
+        "deshalb",
+        "wenn",
+        "ob"
+      ],
+      "answer": 1,
+      "explain": "deshalb."
+    },
+    {
+      "id": 14,
+      "q": "trotzdem contoh benar?",
+      "options": [
+        "Trotzdem ich müde bin, lerne ich",
+        "Ich bin müde. Trotzdem lerne ich",
+        "Trotzdem lerne, ich müde",
+        "Ich trotzdem bin müde"
+      ],
+      "answer": 1,
+      "explain": "kalimat terpisah + trotzdem."
+    },
+    {
+      "id": 15,
+      "q": "Konjunktiv II sering pakai?",
+      "options": [
+        "machte",
+        "würde + infinitif",
+        "hat gemacht",
+        "ist gegangen"
+      ],
+      "answer": 1,
+      "explain": "würde + inf."
+    },
+    {
+      "id": 16,
+      "q": "Aus diesem Grund = ?",
+      "options": [
+        "meskipun",
+        "oleh karena itu",
+        "jika",
+        "atau"
+      ],
+      "answer": 1,
+      "explain": "oleh karena itu."
+    },
+    {
+      "id": 17,
+      "q": "Di forum B1, struktur baik?",
+      "options": [
+        "hanya 1 kalimat",
+        "pendapat + alasan + contoh",
+        "hanya tanya",
+        "hanya sapa"
+      ],
+      "answer": 1,
+      "explain": "pendapat+alasan+contoh."
+    },
+    {
+      "id": 18,
+      "q": "Was hältst du von ...? = ?",
+      "options": [
+        "Berapa harga?",
+        "Bagaimana pendapatmu tentang?",
+        "Di mana?",
+        "Kapan?"
+      ],
+      "answer": 1,
+      "explain": "pendapat tentang."
+    },
+    {
+      "id": 19,
+      "q": "obwohl saya lelah, saya belajar – benar:",
+      "options": [
+        "Obwohl ich müde bin, lerne ich",
+        "Obwohl ich bin müde, lerne ich",
+        "Obwohl müde ich bin",
+        "Ich obwohl müde lerne"
+      ],
+      "answer": 0,
+      "explain": "verb di akhir: bin."
+    },
+    {
+      "id": 20,
+      "q": "Redemittel artinya?",
+      "options": [
+        "kosakata angka",
+        "frasa siap pakai",
+        "tata bahasa",
+        "huruf"
+      ],
+      "answer": 1,
+      "explain": "frasa siap pakai."
+    },
+    {
+      "id": 21,
+      "q": "Ich finde es gut, weil ... pola?",
+      "options": [
+        "pendapat + alasan",
+        "hanya pendapat",
+        "hanya alasan",
+        "perintah"
+      ],
+      "answer": 0,
+      "explain": "pendapat+alasan."
+    },
+    {
+      "id": 22,
+      "q": "B1 butuh bisa?",
+      "options": [
+        "hanya menyapa",
+        "menyatakan & membela pendapat",
+        "hanya angka",
+        "hanya makanan"
+      ],
+      "answer": 1,
+      "explain": "argumentasi."
+    },
+    {
+      "id": 23,
+      "q": "Liebe Grüße dipakai di?",
+      "options": [
+        "email formal sangat kaku",
+        "email informal/semi",
+        "hanya lisan",
+        "tidak pernah"
+      ],
+      "answer": 1,
+      "explain": "penutup email ramah."
+    },
+    {
+      "id": 24,
+      "q": "Zusammenfassend kann man sagen = ?",
+      "options": [
+        "Pertama-tama",
+        "Secara ringkas dapat dikatakan",
+        "Sebaliknya",
+        "Selain itu"
+      ],
+      "answer": 1,
+      "explain": "kesimpulan."
+    },
+    {
+      "id": 25,
+      "q": "Latihan berbicara B1: idealnya?",
+      "options": [
+        "tidak perlu",
+        "1–2 menit topik sederhana tiap hari",
+        "hanya tulis",
+        "hanya dengar"
+      ],
+      "answer": 1,
+      "explain": "praktik lisan rutin."
+    }
+  ]
+}

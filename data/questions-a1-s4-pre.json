@@ -1,0 +1,127 @@
+{
+  "sessionId": "a1-s4",
+  "type": "pretest",
+  "title": "Pre-Test: Review Alltag & Essen",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Sopan: saya mau kopi = ?",
+      "options": [
+        "Ich will Kaffee",
+        "Ich möchte einen Kaffee, bitte",
+        "Gib Kaffee",
+        "Ich bin Kaffee"
+      ],
+      "answer": 1,
+      "explain": "möchte ... bitte."
+    },
+    {
+      "id": 2,
+      "q": "Ich habe Hunger = ?",
+      "options": [
+        "Saya haus",
+        "Saya lapar",
+        "Saya lelah",
+        "Saya senang"
+      ],
+      "answer": 1,
+      "explain": "lapar."
+    },
+    {
+      "id": 3,
+      "q": "das Mittagessen = ?",
+      "options": [
+        "sarapan",
+        "makan siang",
+        "makan malam",
+        "camilan"
+      ],
+      "answer": 1,
+      "explain": "makan siang."
+    },
+    {
+      "id": 4,
+      "q": "Was kostet das? = ?",
+      "options": [
+        "Apa ini?",
+        "Berapa harganya?",
+        "Di mana?",
+        "Kapan?"
+      ],
+      "answer": 1,
+      "explain": "harga."
+    },
+    {
+      "id": 5,
+      "q": "Ich _____ Brot.",
+      "options": [
+        "trinke",
+        "esse",
+        "kaufe bin",
+        "heiße"
+      ],
+      "answer": 1,
+      "explain": "esse = makan."
+    },
+    {
+      "id": 6,
+      "q": "lecker = ?",
+      "options": [
+        "mahal",
+        "enak",
+        "dingin",
+        "panas"
+      ],
+      "answer": 1,
+      "explain": "enak."
+    },
+    {
+      "id": 7,
+      "q": "der Reis = ?",
+      "options": [
+        "roti",
+        "nasi",
+        "mie",
+        "air"
+      ],
+      "answer": 1,
+      "explain": "nasi."
+    },
+    {
+      "id": 8,
+      "q": "Danke = ?",
+      "options": [
+        "tolong",
+        "terima kasih",
+        "permisi",
+        "halo"
+      ],
+      "answer": 1,
+      "explain": "terima kasih."
+    },
+    {
+      "id": 9,
+      "q": "frühstücken = ?",
+      "options": [
+        "makan malam",
+        "sarapan",
+        "tidur",
+        "kerja"
+      ],
+      "answer": 1,
+      "explain": "sarapan."
+    },
+    {
+      "id": 10,
+      "q": "Ich habe Durst = ?",
+      "options": [
+        "lapar",
+        "haus",
+        "lelah",
+        "sakit"
+      ],
+      "answer": 1,
+      "explain": "haus."
+    }
+  ]
+}

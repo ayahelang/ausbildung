@@ -1,0 +1,64 @@
+{
+  "sessionId": "a2-s3",
+  "title": "Arbeit & Ausbildung",
+  "titleId": "Kerja & Ausbildung",
+  "level": "A2",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 7",
+      "contentId": "Kosakata Arbeit, Ausbildung, Azubi, Betrieb + rencana masa depan.",
+      "contentDe": "Beruf und Ausbildung."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "Arbeit, Beruf, Ausbildung, Azubi, Betrieb",
+          "id": "kerja, profesi, pelatihan, peserta, perusahaan",
+          "example": "Ich mache eine Ausbildung."
+        },
+        {
+          "de": "Bewerbung, Lebenslauf, Vorstellungsgespräch",
+          "id": "lamaran, CV, wawancara",
+          "example": "Ich schreibe eine Bewerbung."
+        },
+        {
+          "de": "Ich möchte ... / nächstes Jahr / in der Zukunft",
+          "id": "Saya ingin / tahun depan / masa depan",
+          "example": "Nächstes Jahr gehe ich nach Deutschland."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "weil, wenn, dass",
+          "explanation": "Verb di akhir",
+          "examples": [
+            "..., weil ich eine Ausbildung machen will."
+          ]
+        },
+        {
+          "title": "würde / könnten",
+          "explanation": "Lebih sopan",
+          "examples": [
+            "Ich würde gerne ...",
+            "Könnten Sie ...?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Hafalkan: Ausbildung, Azubi, Betrieb, Bewerbung.",
+        "Latih jelaskan tujuanmu dalam 3 kalimat."
+      ]
+    }
+  ]
+}

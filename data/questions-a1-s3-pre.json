@@ -1,0 +1,127 @@
+{
+  "sessionId": "a1-s3",
+  "type": "pretest",
+  "title": "Pre-Test: Review Angka & Keluarga",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Umur 17 tahun = ?",
+      "options": [
+        "Ich habe 17 Jahre",
+        "Ich bin 17 Jahre alt",
+        "Ich bin 17",
+        "Ich komme 17"
+      ],
+      "answer": 1,
+      "explain": "Jahre alt."
+    },
+    {
+      "id": 2,
+      "q": "Hast du Geschwister? = ?",
+      "options": [
+        "Berapa umur?",
+        "Kamu punya saudara?",
+        "Siapa nama?",
+        "Dari mana?"
+      ],
+      "answer": 1,
+      "explain": "saudara."
+    },
+    {
+      "id": 3,
+      "q": "die Mutter = ?",
+      "options": [
+        "ayah",
+        "ibu",
+        "saudara",
+        "nenek"
+      ],
+      "answer": 1,
+      "explain": "ibu."
+    },
+    {
+      "id": 4,
+      "q": "Ich _____ einen Bruder.",
+      "options": [
+        "bin",
+        "habe",
+        "ist",
+        "heiße"
+      ],
+      "answer": 1,
+      "explain": "habe."
+    },
+    {
+      "id": 5,
+      "q": "Mittwoch = ?",
+      "options": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Jumat"
+      ],
+      "answer": 2,
+      "explain": "Rabu."
+    },
+    {
+      "id": 6,
+      "q": "zwanzig = ?",
+      "options": [
+        "12",
+        "20",
+        "30",
+        "22"
+      ],
+      "answer": 1,
+      "explain": "20."
+    },
+    {
+      "id": 7,
+      "q": "heute = ?",
+      "options": [
+        "besok",
+        "kemarin",
+        "hari ini",
+        "lusa"
+      ],
+      "answer": 2,
+      "explain": "hari ini."
+    },
+    {
+      "id": 8,
+      "q": "mein Vater = ?",
+      "options": [
+        "ayah kamu",
+        "ayah saya",
+        "ayah dia",
+        "ayah kami"
+      ],
+      "answer": 1,
+      "explain": "ayah saya."
+    },
+    {
+      "id": 9,
+      "q": "Wie alt bist du? = ?",
+      "options": [
+        "Siapa nama?",
+        "Berapa umur?",
+        "Dari mana?",
+        "Apa kabar?"
+      ],
+      "answer": 1,
+      "explain": "umur."
+    },
+    {
+      "id": 10,
+      "q": "die Eltern = ?",
+      "options": [
+        "anak",
+        "orang tua",
+        "saudara",
+        "teman"
+      ],
+      "answer": 1,
+      "explain": "orang tua."
+    }
+  ]
+}

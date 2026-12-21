@@ -1,0 +1,127 @@
+{
+  "sessionId": "b1-s3",
+  "type": "pretest",
+  "title": "Pre-Test: Review Bewerbung",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Vorstellungsgespräch = ?",
+      "options": [
+        "CV",
+        "wawancara",
+        "gaji",
+        "kontrak"
+      ],
+      "answer": 1,
+      "explain": "wawancara."
+    },
+    {
+      "id": 2,
+      "q": "um ... zu untuk?",
+      "options": [
+        "alasan",
+        "tujuan",
+        "waktu",
+        "tempat"
+      ],
+      "answer": 1,
+      "explain": "tujuan."
+    },
+    {
+      "id": 3,
+      "q": "zuverlässig = ?",
+      "options": [
+        "malas",
+        "dapat diandalkan",
+        "marah",
+        "lambat"
+      ],
+      "answer": 1,
+      "explain": "andal."
+    },
+    {
+      "id": 4,
+      "q": "Formal wawancara pakai?",
+      "options": [
+        "du",
+        "Sie",
+        "ihr",
+        "euch"
+      ],
+      "answer": 1,
+      "explain": "Sie."
+    },
+    {
+      "id": 5,
+      "q": "Bewerbung = ?",
+      "options": [
+        "wawancara",
+        "lamaran",
+        "CV",
+        "gaji"
+      ],
+      "answer": 1,
+      "explain": "lamaran."
+    },
+    {
+      "id": 6,
+      "q": "Lebenslauf = ?",
+      "options": [
+        "surat",
+        "CV",
+        "wawancara",
+        "libur"
+      ],
+      "answer": 1,
+      "explain": "CV."
+    },
+    {
+      "id": 7,
+      "q": "teamfähig = ?",
+      "options": [
+        "sendiri",
+        "kerja tim",
+        "malas",
+        "marah"
+      ],
+      "answer": 1,
+      "explain": "tim."
+    },
+    {
+      "id": 8,
+      "q": "lernbereit = ?",
+      "options": [
+        "tidak mau belajar",
+        "siap belajar",
+        "sudah pintar",
+        "bosan"
+      ],
+      "answer": 1,
+      "explain": "siap belajar."
+    },
+    {
+      "id": 9,
+      "q": "Passiv pakai?",
+      "options": [
+        "haben",
+        "werden + Partizip II",
+        "nur sein",
+        "können"
+      ],
+      "answer": 1,
+      "explain": "werden."
+    },
+    {
+      "id": 10,
+      "q": "motiviert = ?",
+      "options": [
+        "bosan",
+        "termotivasi",
+        "lelah",
+        "sakit"
+      ],
+      "answer": 1,
+      "explain": "termotivasi."
+    }
+  ]
+}

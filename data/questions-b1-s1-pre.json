@@ -1,0 +1,127 @@
+{
+  "sessionId": "b1-s1",
+  "type": "pretest",
+  "title": "Pre-Test: Review Arbeit & Ausbildung",
+  "questions": [
+    {
+      "id": 1,
+      "q": "die Ausbildung = ?",
+      "options": [
+        "univ",
+        "pelatihan vokasi dual",
+        "liburan",
+        "sampingan"
+      ],
+      "answer": 1,
+      "explain": "dual."
+    },
+    {
+      "id": 2,
+      "q": "Ich möchte eine Ausbildung machen = ?",
+      "options": [
+        "sudah ikut",
+        "ingin ikut",
+        "tidak mau",
+        "kerja di"
+      ],
+      "answer": 1,
+      "explain": "ingin."
+    },
+    {
+      "id": 3,
+      "q": "weil untuk?",
+      "options": [
+        "waktu",
+        "alasan",
+        "sapa",
+        "hitung"
+      ],
+      "answer": 1,
+      "explain": "alasan."
+    },
+    {
+      "id": 4,
+      "q": "Azubi = ?",
+      "options": [
+        "guru",
+        "peserta Ausbildung",
+        "bos",
+        "dokter"
+      ],
+      "answer": 1,
+      "explain": "peserta."
+    },
+    {
+      "id": 5,
+      "q": "Könnten Sie lebih?",
+      "options": [
+        "kasar",
+        "sopan",
+        "salah",
+        "sama du"
+      ],
+      "answer": 1,
+      "explain": "sopan."
+    },
+    {
+      "id": 6,
+      "q": "der Betrieb = ?",
+      "options": [
+        "sekolah",
+        "perusahaan",
+        "RS",
+        "kafe"
+      ],
+      "answer": 1,
+      "explain": "perusahaan."
+    },
+    {
+      "id": 7,
+      "q": "die Bewerbung = ?",
+      "options": [
+        "wawancara",
+        "lamaran",
+        "gaji",
+        "CV"
+      ],
+      "answer": 1,
+      "explain": "lamaran."
+    },
+    {
+      "id": 8,
+      "q": "frei haben = ?",
+      "options": [
+        "kerja",
+        "libur",
+        "sakit",
+        "belajar"
+      ],
+      "answer": 1,
+      "explain": "libur."
+    },
+    {
+      "id": 9,
+      "q": "werde + infinitif = ?",
+      "options": [
+        "lampau",
+        "Futur (akan)",
+        "perintah",
+        "pasif"
+      ],
+      "answer": 1,
+      "explain": "akan."
+    },
+    {
+      "id": 10,
+      "q": "der Chef = ?",
+      "options": [
+        "rekan",
+        "bos",
+        "siswa",
+        "tamu"
+      ],
+      "answer": 1,
+      "explain": "bos."
+    }
+  ]
+}

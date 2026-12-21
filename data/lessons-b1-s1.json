@@ -1,0 +1,64 @@
+{
+  "sessionId": "b1-s1",
+  "title": "Meinung & Argumentation",
+  "titleId": "Pendapat & Argumentasi",
+  "level": "B1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 8",
+      "contentId": "Menyatakan pendapat, pro-kontra, frasa ujian Schreiben & Sprechen.",
+      "contentDe": "Meinung äußern."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Redemittel",
+      "items": [
+        {
+          "de": "Meiner Meinung nach / Ich finde, dass",
+          "id": "Menurut saya / Saya rasa bahwa",
+          "example": "Meiner Meinung nach ist Deutsch wichtig."
+        },
+        {
+          "de": "Einerseits ... andererseits ...",
+          "id": "Di satu sisi ... di sisi lain",
+          "example": "Einerseits schwer, andererseits interessant."
+        },
+        {
+          "de": "Vorteil / Nachteil / deshalb / trotzdem / obwohl",
+          "id": "Keuntungan / kerugian / oleh karena itu / meskipun",
+          "example": "Deshalb lerne ich jeden Tag."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "obwohl / trotzdem",
+          "explanation": "obwohl + verb akhir; trotzdem adverb",
+          "examples": [
+            "Obwohl ich müde bin, lerne ich.",
+            "Trotzdem lerne ich."
+          ]
+        },
+        {
+          "title": "würde",
+          "explanation": "Kesopanan",
+          "examples": [
+            "Ich würde gerne eine Ausbildung machen."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Hafalkan 7 frasa pendapat.",
+        "Latihan: pendapat + 2 alasan + contoh."
+      ]
+    }
+  ]
+}

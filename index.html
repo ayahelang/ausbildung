@@ -1,1 +1,169 @@
-hi Kakang
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ausbildung Deutsch Prep – Latihan Bahasa Jerman B1 untuk SMK</title>
+  <meta name="description" content="Kursus bahasa Jerman terstruktur bilingual untuk sertifikat Goethe/telc B1. Khusus lulusan SMK Indonesia menuju Ausbildung. Pre-test, materi, post-test, progress tracking, panel admin." />
+  <meta name="keywords" content="Ausbildung, bahasa Jerman, B1, Goethe, telc, SMK, Indonesia" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ausbildung.silverhawk.web.id/" />
+  <meta property="og:title" content="Ausbildung Deutsch Prep – Siap B1 untuk Ausbildung" />
+  <meta property="og:description" content="Belajar bahasa Jerman dari nol sampai B1. Materi bilingual, pre-test & post-test, progress tracking." />
+  <meta property="og:image" content="https://ausbildung.silverhawk.web.id/assets/og-image.svg" />
+  <meta property="og:locale" content="id_ID" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ausbildung Deutsch Prep – Siap B1" />
+  <meta name="twitter:image" content="https://ausbildung.silverhawk.web.id/assets/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo"><div class="logo-icon">🇩🇪</div><span>Ausbildung Prep</span></div>
+      <div class="user-chip" id="userChip"><div class="avatar" id="avatarLetter">?</div><span id="userNameDisplay">Guest</span></div>
+    </div>
+  </header>
+
+  <!-- AUTH -->
+  <section id="auth" class="page">
+    <div class="auth-box card">
+      <h2 id="authTitle">Masuk</h2>
+      <p class="sub">Gratis untuk siswa SMK yang siap Ausbildung</p>
+      <input type="hidden" id="authMode" value="login" />
+      <div class="form-group"><label>Nama</label><input type="text" id="authName" placeholder="Contoh: Budi" autocomplete="username" /></div>
+      <div class="form-group"><label>Password (min. 4)</label><input type="password" id="authPass" placeholder="••••" autocomplete="current-password" /></div>
+      <button class="btn btn-primary btn-block" id="authBtn">Masuk</button>
+      <p class="text-center mt-3" style="font-size:.9rem"><a href="#" id="authToggle">Belum punya akun? Daftar</a></p>
+      <p class="text-center mt-2" style="font-size:.8rem;color:var(--muted)"><a href="#" id="linkAdminLogin">Login Admin</a></p>
+    </div>
+  </section>
+
+  <!-- ADMIN LOGIN -->
+  <section id="adminAuth" class="page">
+    <div class="auth-box card">
+      <h2>Panel Admin</h2>
+      <p class="sub">Password disimpan di Script Properties (bukan di kode)</p>
+      <div class="form-group"><label>Password Admin</label><input type="password" id="adminPassInput" placeholder="••••••••" /></div>
+      <button class="btn btn-primary btn-block" id="adminLoginBtn">Masuk Admin</button>
+      <p class="text-center mt-3"><a href="#" id="backFromAdminAuth">← Kembali</a></p>
+    </div>
+  </section>
+
+  <!-- ADMIN PANEL -->
+  <section id="admin" class="page">
+    <h2>Panel Admin</h2>
+    <p style="color:var(--muted);margin-bottom:12px">Kelola peserta course</p>
+    <div class="tabs">
+      <button class="tab active" data-tab="users">Peserta</button>
+      <button class="tab" data-tab="scores">Skor</button>
+      <button class="tab" data-tab="add">Tambah</button>
+    </div>
+    <div id="adminUsers" class="card">
+      <div id="usersList">Memuat...</div>
+    </div>
+    <div id="adminScores" class="card hidden">
+      <div id="scoresList">Memuat...</div>
+    </div>
+    <div id="adminAdd" class="card hidden">
+      <div class="form-group"><label>Nama baru</label><input type="text" id="newUserName" /></div>
+      <div class="form-group"><label>Password</label><input type="password" id="newUserPass" /></div>
+      <button class="btn btn-primary btn-block" id="btnCreateUser">Buat Peserta</button>
+    </div>
+    <button class="btn btn-outline btn-block mt-3" id="btnAdminLogout">Keluar Admin</button>
+  </section>
+
+  <!-- HOME -->
+  <section id="home" class="page">
+    <div class="hero">
+      <div class="badge">🎯 Target: Goethe / telc B1</div>
+      <h1>Siap Ausbildung dengan Bahasa Jerman</h1>
+      <p>Materi terstruktur bilingual · Pre-test & Post-test (25 soal) · Progress tersimpan</p>
+    </div>
+    <div id="levelList" class="level-grid"></div>
+    <div class="card mt-3 text-center">
+      <p style="font-size:.9rem;color:var(--muted);margin-bottom:12px">Visa Ausbildung umumnya butuh <strong>B1</strong>. Bidang perawatan sering minta B2.</p>
+      <button class="btn btn-outline" id="btnShare">📤 Bagikan ke WhatsApp</button>
+    </div>
+  </section>
+
+  <!-- LEVEL -->
+  <section id="level" class="page">
+    <button class="btn btn-outline mb-2" id="btnBackLevel">← Beranda</button>
+    <h2 id="levelTitle">Level</h2>
+    <p id="levelSubtitle" style="color:var(--muted);margin-bottom:16px"></p>
+    <div class="card"><div id="sessionList"></div></div>
+  </section>
+
+  <!-- LESSON -->
+  <section id="lesson" class="page">
+    <button class="btn btn-outline mb-2" id="btnBackSession">← Kembali</button>
+    <h2 id="sessionTitle">Sesi</h2>
+    <p id="sessionMeta" style="color:var(--muted);margin-bottom:16px;font-size:.9rem"></p>
+    <div id="lessonContent"></div>
+    <div class="mt-3"><button class="btn btn-primary btn-block" id="btnStartPosttest">Kerjakan Post-Test (25 soal) →</button></div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="page">
+    <div class="quiz-header">
+      <h3 id="quizTitle">Tes</h3>
+      <span id="quizProgress" style="color:var(--muted);font-size:.9rem">1 / 25</span>
+    </div>
+    <div class="card">
+      <div class="question-text" id="questionText"></div>
+      <div id="options"></div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+    <div class="flex gap-2">
+      <button class="btn btn-primary flex-1 hidden" id="btnNextQ">Soal Berikutnya →</button>
+      <button class="btn btn-accent flex-1 hidden" id="btnFinishQ">Lihat Hasil</button>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result" class="page">
+    <div class="card result-box">
+      <div class="result-score" id="resultScore">0</div>
+      <div id="resultStars" style="font-size:1.6rem;margin:8px 0">⭐</div>
+      <h3 id="resultMsg">Hasil</h3>
+      <p id="resultDetail" style="color:var(--muted)"></p>
+      <button class="btn btn-primary btn-block mt-3" id="btnContinue">Lanjut</button>
+    </div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="progress" class="page">
+    <div class="hero" style="padding-top:16px"><h2>Progress Belajar</h2><p id="progressSummary">0 / 0 sesi</p></div>
+    <div id="progressContent"></div>
+    <div class="card text-center"><button class="btn btn-outline" id="btnLogout">Keluar</button></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <div class="hero" style="padding-top:16px"><h2>Tentang</h2></div>
+    <div class="card">
+      <h3>Ausbildung Deutsch Prep</h3>
+      <p style="margin:10px 0;color:var(--muted)">Platform latihan bahasa Jerman untuk lulusan SMK Indonesia menuju program Ausbildung. Kurikulum CEFR A1→B1, bilingual, pre/post-test, tracking progress, panel admin.</p>
+      <p style="margin:10px 0;color:var(--muted)">Sertifikat visa: <strong>Goethe-Zertifikat B1</strong>, <strong>telc Deutsch B1</strong>, <strong>ÖSD B1</strong>.</p>
+      <hr style="margin:16px 0;border:none;border-top:1px solid var(--border)" />
+      <p style="font-size:.85rem;color:var(--muted)">Powered by <a href="https://silverhawk.web.id" target="_blank" rel="noopener">Silverhawk Network</a><br/>ausbildung.silverhawk.web.id</p>
+    </div>
+  </section>
+</div>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-page="home"><span class="icon">🏠</span>Beranda</button>
+  <button class="nav-item" data-page="progress"><span class="icon">📊</span>Progress</button>
+  <button class="nav-item" data-page="about"><span class="icon">ℹ️</span>Info</button>
+</nav>
+<div class="toast" id="toast"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

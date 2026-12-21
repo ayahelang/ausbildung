@@ -1,0 +1,307 @@
+{
+  "sessionId": "a2-s1",
+  "type": "posttest",
+  "title": "Post-Test: Perfekt / Bentuk Lampau (25 soal)",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Struktur Perfekt?",
+      "options": [
+        "Partizip + haben",
+        "haben/sein + Partizip II di akhir",
+        "hanya Partizip",
+        "sein + verb biasa"
+      ],
+      "answer": 1,
+      "explain": "haben/sein + Partizip II akhir."
+    },
+    {
+      "id": 2,
+      "q": "Ich _____ nach Hause gegangen.",
+      "options": [
+        "habe",
+        "bin",
+        "ist",
+        "hat"
+      ],
+      "answer": 1,
+      "explain": "gehen → sein."
+    },
+    {
+      "id": 3,
+      "q": "Ich _____ Pizza gegessen.",
+      "options": [
+        "bin",
+        "habe",
+        "ist",
+        "seid"
+      ],
+      "answer": 1,
+      "explain": "essen → haben."
+    },
+    {
+      "id": 4,
+      "q": "Gestern habe ich gearbeitet = ?",
+      "options": [
+        "Besok saya kerja",
+        "Kemarin saya bekerja",
+        "Saya sedang kerja",
+        "Saya tidak kerja"
+      ],
+      "answer": 1,
+      "explain": "Gestern = kemarin."
+    },
+    {
+      "id": 5,
+      "q": "Partizip II machen = ?",
+      "options": [
+        "gemacht",
+        "gemachen",
+        "machte",
+        "macht"
+      ],
+      "answer": 0,
+      "explain": "gemacht."
+    },
+    {
+      "id": 6,
+      "q": "Verb gerak biasanya pakai?",
+      "options": [
+        "haben",
+        "sein",
+        "werden",
+        "können"
+      ],
+      "answer": 1,
+      "explain": "sein."
+    },
+    {
+      "id": 7,
+      "q": "Ich bin müde, _____ ich gearbeitet habe.",
+      "options": [
+        "dass",
+        "weil",
+        "ob",
+        "wenn"
+      ],
+      "answer": 1,
+      "explain": "weil = karena."
+    },
+    {
+      "id": 8,
+      "q": "schon dalam 'Hast du schon gegessen?' = ?",
+      "options": [
+        "belum",
+        "sudah",
+        "nanti",
+        "selalu"
+      ],
+      "answer": 1,
+      "explain": "sudah."
+    },
+    {
+      "id": 9,
+      "q": "Dia perempuan sudah ke Berlin:",
+      "options": [
+        "Sie hat nach Berlin gegangen",
+        "Sie ist nach Berlin gegangen",
+        "Sie bin ...",
+        "Sie haben ..."
+      ],
+      "answer": 1,
+      "explain": "ist ... gegangen."
+    },
+    {
+      "id": 10,
+      "q": "Was hast du gestern gemacht? = ?",
+      "options": [
+        "Kamu ngapain sekarang?",
+        "Kamu ngapain kemarin?",
+        "Kamu mau ngapain?",
+        "Dari mana?"
+      ],
+      "answer": 1,
+      "explain": "kemarin."
+    },
+    {
+      "id": 11,
+      "q": "gegangen dari verb?",
+      "options": [
+        "machen",
+        "gehen",
+        "essen",
+        "sehen"
+      ],
+      "answer": 1,
+      "explain": "gehen."
+    },
+    {
+      "id": 12,
+      "q": "gewesen dari verb?",
+      "options": [
+        "haben",
+        "sein",
+        "werden",
+        "können"
+      ],
+      "answer": 1,
+      "explain": "sein."
+    },
+    {
+      "id": 13,
+      "q": "gegessen dari?",
+      "options": [
+        "trinken",
+        "essen",
+        "gehen",
+        "sehen"
+      ],
+      "answer": 1,
+      "explain": "essen."
+    },
+    {
+      "id": 14,
+      "q": "noch nicht = ?",
+      "options": [
+        "sudah",
+        "belum",
+        "selalu",
+        "tidak pernah"
+      ],
+      "answer": 1,
+      "explain": "belum."
+    },
+    {
+      "id": 15,
+      "q": "letzte Woche = ?",
+      "options": [
+        "minggu depan",
+        "minggu lalu",
+        "hari ini",
+        "kemarin"
+      ],
+      "answer": 1,
+      "explain": "minggu lalu."
+    },
+    {
+      "id": 16,
+      "q": "Ich bin in Bali gewesen = ?",
+      "options": [
+        "Saya akan ke Bali",
+        "Saya pernah/sudah di Bali",
+        "Saya dari Bali",
+        "Saya tidak ke Bali"
+      ],
+      "answer": 1,
+      "explain": "pernah di Bali."
+    },
+    {
+      "id": 17,
+      "q": "fahren (kendaraan) Perfekt pakai?",
+      "options": [
+        "haben",
+        "sein",
+        "werden",
+        "müssen"
+      ],
+      "answer": 1,
+      "explain": "sein (gerak)."
+    },
+    {
+      "id": 18,
+      "q": "gelesen Partizip dari?",
+      "options": [
+        "schreiben",
+        "lesen",
+        "sprechen",
+        "hören"
+      ],
+      "answer": 1,
+      "explain": "lesen."
+    },
+    {
+      "id": 19,
+      "q": "gesehen dari?",
+      "options": [
+        "hören",
+        "sehen",
+        "gehen",
+        "machen"
+      ],
+      "answer": 1,
+      "explain": "sehen."
+    },
+    {
+      "id": 20,
+      "q": "Wir haben Pizza _____ .",
+      "options": [
+        "essen",
+        "gegessen",
+        "aß",
+        "isst"
+      ],
+      "answer": 1,
+      "explain": "gegessen."
+    },
+    {
+      "id": 21,
+      "q": "Er ist mit dem Bus _____ .",
+      "options": [
+        "gekommen",
+        "kommen",
+        "kam",
+        "kommt"
+      ],
+      "answer": 0,
+      "explain": "gekommen."
+    },
+    {
+      "id": 22,
+      "q": "Früher = ?",
+      "options": [
+        "nanti",
+        "dulu",
+        "sekarang",
+        "besok"
+      ],
+      "answer": 1,
+      "explain": "dulu."
+    },
+    {
+      "id": 23,
+      "q": "Partizip II reguler biasanya berawalan?",
+      "options": [
+        "ver-",
+        "ge-",
+        "be-",
+        "er-"
+      ],
+      "answer": 1,
+      "explain": "ge- ... -t/-en."
+    },
+    {
+      "id": 24,
+      "q": "dass dalam anak kalimat: verb di?",
+      "options": [
+        "awal",
+        "tengah",
+        "akhir",
+        "hilang"
+      ],
+      "answer": 2,
+      "explain": "akhir."
+    },
+    {
+      "id": 25,
+      "q": "Ich habe Zeit gehabt = ?",
+      "options": [
+        "Saya punya waktu (sekarang)",
+        "Saya sudah punya waktu",
+        "Saya tidak punya waktu",
+        "Saya akan punya waktu"
+      ],
+      "answer": 1,
+      "explain": "sudah punya waktu."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "sessionId": "a2-s3",
+  "type": "posttest",
+  "title": "Post-Test: Arbeit & Ausbildung (25 soal)",
+  "questions": [
+    {
+      "id": 1,
+      "q": "die Ausbildung = ?",
+      "options": [
+        "universitas",
+        "pelatihan vokasi dual",
+        "kerja tetap",
+        "liburan"
+      ],
+      "answer": 1,
+      "explain": "dual training."
+    },
+    {
+      "id": 2,
+      "q": "Azubi kependekan?",
+      "options": [
+        "Auszubildender",
+        "Arbeiter",
+        "Angestellter",
+        "Ausländer"
+      ],
+      "answer": 0,
+      "explain": "peserta Ausbildung."
+    },
+    {
+      "id": 3,
+      "q": "Ich lerne Deutsch, _____ ich Ausbildung machen will.",
+      "options": [
+        "dass",
+        "weil",
+        "ob",
+        "wenn"
+      ],
+      "answer": 1,
+      "explain": "weil."
+    },
+    {
+      "id": 4,
+      "q": "Saya ingin ikut Ausbildung = ?",
+      "options": [
+        "Ich bin Ausbildung",
+        "Ich möchte eine Ausbildung machen",
+        "Ich habe Ausbildung",
+        "Ich komme Ausbildung"
+      ],
+      "answer": 1,
+      "explain": "möchte ... machen."
+    },
+    {
+      "id": 5,
+      "q": "der Betrieb = ?",
+      "options": [
+        "sekolah",
+        "perusahaan/tempat kerja",
+        "RS",
+        "stasiun"
+      ],
+      "answer": 1,
+      "explain": "perusahaan."
+    },
+    {
+      "id": 6,
+      "q": "Lebih sopan: Kannst du helfen?",
+      "options": [
+        "Musst du",
+        "Könnten Sie helfen?",
+        "Willst du",
+        "Darfst du"
+      ],
+      "answer": 1,
+      "explain": "Könnten Sie."
+    },
+    {
+      "id": 7,
+      "q": "die Bewerbung = ?",
+      "options": [
+        "wawancara",
+        "lamaran",
+        "gaji",
+        "kontrak"
+      ],
+      "answer": 1,
+      "explain": "lamaran."
+    },
+    {
+      "id": 8,
+      "q": "Nächstes Jahr _____ ich nach DE gehen.",
+      "options": [
+        "bin",
+        "habe",
+        "werde",
+        "kann"
+      ],
+      "answer": 2,
+      "explain": "werde (Futur)."
+    },
+    {
+      "id": 9,
+      "q": "Ich habe am Sonntag frei = ?",
+      "options": [
+        "kerja Minggu",
+        "libur Minggu",
+        "sakit Minggu",
+        "belajar Minggu"
+      ],
+      "answer": 1,
+      "explain": "libur."
+    },
+    {
+      "id": 10,
+      "q": "weil penting karena?",
+      "options": [
+        "hitung",
+        "beri alasan (ujian & percakapan)",
+        "sapa",
+        "pesan makanan"
+      ],
+      "answer": 1,
+      "explain": "alasan."
+    },
+    {
+      "id": 11,
+      "q": "der Beruf = ?",
+      "options": [
+        "hobi",
+        "profesi/pekerjaan",
+        "sekolah",
+        "liburan"
+      ],
+      "answer": 1,
+      "explain": "profesi."
+    },
+    {
+      "id": 12,
+      "q": "der Chef = ?",
+      "options": [
+        "rekan",
+        "bos",
+        "siswa",
+        "dokter"
+      ],
+      "answer": 1,
+      "explain": "bos."
+    },
+    {
+      "id": 13,
+      "q": "der Kollege = ?",
+      "options": [
+        "bos",
+        "rekan kerja",
+        "pelanggan",
+        "guru"
+      ],
+      "answer": 1,
+      "explain": "rekan kerja."
+    },
+    {
+      "id": 14,
+      "q": "die Schicht = ?",
+      "options": [
+        "gaji",
+        "shift/giliran kerja",
+        "libur",
+        "kontrak"
+      ],
+      "answer": 1,
+      "explain": "shift."
+    },
+    {
+      "id": 15,
+      "q": "die Ausbildungsvergütung = ?",
+      "options": [
+        "uang kuliah",
+        "tunjangan/gaji Azubi",
+        "denda",
+        "pajak"
+      ],
+      "answer": 1,
+      "explain": "gaji Azubi."
+    },
+    {
+      "id": 16,
+      "q": "sich bewerben = ?",
+      "options": [
+        "bekerja",
+        "melamar",
+        "resign",
+        "libur"
+      ],
+      "answer": 1,
+      "explain": "melamar."
+    },
+    {
+      "id": 17,
+      "q": "der Lebenslauf = ?",
+      "options": [
+        "wawancara",
+        "CV",
+        "surat lamaran",
+        "kontrak"
+      ],
+      "answer": 1,
+      "explain": "CV."
+    },
+    {
+      "id": 18,
+      "q": "das Vorstellungsgespräch = ?",
+      "options": [
+        "CV",
+        "wawancara",
+        "gaji",
+        "libur"
+      ],
+      "answer": 1,
+      "explain": "wawancara."
+    },
+    {
+      "id": 19,
+      "q": "wenn = ?",
+      "options": [
+        "karena",
+        "jika/waktu",
+        "meskipun",
+        "atau"
+      ],
+      "answer": 1,
+      "explain": "jika/ketika."
+    },
+    {
+      "id": 20,
+      "q": "dass → verb di?",
+      "options": [
+        "awal",
+        "akhir",
+        "tengah",
+        "hilang"
+      ],
+      "answer": 1,
+      "explain": "akhir anak kalimat."
+    },
+    {
+      "id": 21,
+      "q": "würde dipakai untuk?",
+      "options": [
+        "perintah kasar",
+        "kesopanan/hipotetis",
+        "angka",
+        "waktu"
+      ],
+      "answer": 1,
+      "explain": "sopan."
+    },
+    {
+      "id": 22,
+      "q": "In der Zukunft = ?",
+      "options": [
+        "dulu",
+        "di masa depan",
+        "sekarang",
+        "kemarin"
+      ],
+      "answer": 1,
+      "explain": "masa depan."
+    },
+    {
+      "id": 23,
+      "q": "nächstes Jahr = ?",
+      "options": [
+        "tahun lalu",
+        "tahun depan",
+        "bulan ini",
+        "minggu lalu"
+      ],
+      "answer": 1,
+      "explain": "tahun depan."
+    },
+    {
+      "id": 24,
+      "q": "Ich möchte als ... arbeiten = ?",
+      "options": [
+        "Saya sudah kerja sebagai",
+        "Saya ingin bekerja sebagai",
+        "Saya tidak mau",
+        "Saya dari"
+      ],
+      "answer": 1,
+      "explain": "ingin bekerja sebagai."
+    },
+    {
+      "id": 25,
+      "q": "Teamfähigkeit penting di?",
+      "options": [
+        "hanya sekolah",
+        "dunia kerja & Ausbildung",
+        "hanya liburan",
+        "tidak penting"
+      ],
+      "answer": 1,
+      "explain": "kerja & Ausbildung."
+    }
+  ]
+}

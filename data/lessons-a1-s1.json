@@ -1,0 +1,107 @@
+{
+  "sessionId": "a1-s1",
+  "title": "Hallo & Vorstellung",
+  "titleId": "Halo & Perkenalan",
+  "level": "A1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 1",
+      "contentId": "Belajar salam, perkenalan, dan alphabet Jerman. Bilingual agar pemula mudah ikut.",
+      "contentDe": "Begrüßungen und Vorstellung."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "Hallo / Guten Tag",
+          "id": "Halo informal / formal",
+          "example": "Guten Tag! Ich heiße Budi."
+        },
+        {
+          "de": "Guten Morgen / Abend / Nacht",
+          "id": "Pagi / Sore-malam / Selamat tidur",
+          "example": "Guten Morgen!"
+        },
+        {
+          "de": "Ich heiße ... / Ich bin ...",
+          "id": "Nama saya ... / Saya adalah ...",
+          "example": "Ich heiße Siti."
+        },
+        {
+          "de": "Woher kommst du?",
+          "id": "Dari mana kamu?",
+          "example": "Ich komme aus Indonesien."
+        },
+        {
+          "de": "Wie geht es dir?",
+          "id": "Apa kabar?",
+          "example": "Gut, danke!"
+        },
+        {
+          "de": "Freut mich / Ich verstehe nicht",
+          "id": "Senang berkenalan / Saya tidak mengerti",
+          "example": "Freut mich!"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "sein (Präsens)",
+          "explanation": "ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind",
+          "examples": [
+            "Ich bin Student.",
+            "Du bist aus Jakarta."
+          ]
+        },
+        {
+          "title": "W-Fragen",
+          "explanation": "Wie? Wo? Woher? Was? Wer?",
+          "examples": [
+            "Wie heißt du?",
+            "Woher kommst du?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Guten Tag! Ich heiße Tomas.",
+          "id": "Selamat siang! Nama saya Tomas."
+        },
+        {
+          "speaker": "B",
+          "de": "Hallo! Ich heiße Siti. Freut mich!",
+          "id": "Halo! Nama saya Siti. Senang berkenalan!"
+        },
+        {
+          "speaker": "A",
+          "de": "Woher kommst du?",
+          "id": "Dari mana kamu?"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich komme aus Indonesien.",
+          "id": "Saya dari Indonesia."
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Ucapkan keras-keras.",
+        "Bedakan du (informal) vs Sie (formal).",
+        "Hafalkan dialog dengan namamu sendiri."
+      ]
+    }
+  ]
+}

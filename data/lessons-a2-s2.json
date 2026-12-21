@@ -1,0 +1,57 @@
+{
+  "sessionId": "a2-s2",
+  "title": "Gesundheit & Modalverben",
+  "titleId": "Kesehatan & Modal",
+  "level": "A2",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 6",
+      "contentId": "Tubuh, sakit, dokter, dan modal verbs (können, müssen, sollen, wollen, dürfen).",
+      "contentDe": "Gesundheit und Modalverben."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "Kopf, Bauch, Rücken, krank, gesund, müde",
+          "id": "kepala, perut, punggung, sakit, sehat, lelah",
+          "example": "Mein Kopf tut weh."
+        },
+        {
+          "de": "Arzt, Krankenhaus, Tablette, Rezept",
+          "id": "dokter, RS, tablet, resep",
+          "example": "Ich muss zum Arzt."
+        },
+        {
+          "de": "können, müssen, sollen, wollen, dürfen",
+          "id": "bisa, harus, seharusnya, ingin, boleh",
+          "example": "Ich kann Deutsch sprechen."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Modalverben",
+      "blocks": [
+        {
+          "title": "Posisi",
+          "explanation": "Modal posisi 2, infinitif di akhir",
+          "examples": [
+            "Ich muss zum Arzt gehen.",
+            "Darf ich fragen?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Modal sangat sering di ujian & kerja.",
+        "Latih: Ich muss/kann/will/darf/soll + infinitif."
+      ]
+    }
+  ]
+}

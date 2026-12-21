@@ -1,0 +1,127 @@
+{
+  "sessionId": "a2-s3",
+  "type": "pretest",
+  "title": "Pre-Test: Review Gesundheit & Modal",
+  "questions": [
+    {
+      "id": 1,
+      "q": "Mein Kopf tut weh = ?",
+      "options": [
+        "lapar",
+        "kepala sakit",
+        "lelah",
+        "senang"
+      ],
+      "answer": 1,
+      "explain": "sakit kepala."
+    },
+    {
+      "id": 2,
+      "q": "müssen = ?",
+      "options": [
+        "bisa",
+        "harus",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 1,
+      "explain": "harus."
+    },
+    {
+      "id": 3,
+      "q": "Ich kann Deutsch = ?",
+      "options": [
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 1,
+      "explain": "bisa."
+    },
+    {
+      "id": 4,
+      "q": "Darf ich = ?",
+      "options": [
+        "Harus?",
+        "Boleh?",
+        "Bisa?",
+        "Mau?"
+      ],
+      "answer": 1,
+      "explain": "Boleh?"
+    },
+    {
+      "id": 5,
+      "q": "Modal posisi?",
+      "options": [
+        "akhir",
+        "posisi 2 + infinitif akhir",
+        "awal saja",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": "posisi 2."
+    },
+    {
+      "id": 6,
+      "q": "krank = ?",
+      "options": [
+        "sehat",
+        "sakit",
+        "lelah",
+        "lapar"
+      ],
+      "answer": 1,
+      "explain": "sakit."
+    },
+    {
+      "id": 7,
+      "q": "sollen = ?",
+      "options": [
+        "harus mutlak",
+        "seharusnya",
+        "boleh",
+        "bisa"
+      ],
+      "answer": 1,
+      "explain": "seharusnya."
+    },
+    {
+      "id": 8,
+      "q": "wollen = ?",
+      "options": [
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 3,
+      "explain": "ingin."
+    },
+    {
+      "id": 9,
+      "q": "die Tablette = ?",
+      "options": [
+        "resep",
+        "tablet",
+        "dokter",
+        "RS"
+      ],
+      "answer": 1,
+      "explain": "tablet."
+    },
+    {
+      "id": 10,
+      "q": "Mir geht es nicht gut = ?",
+      "options": [
+        "baik",
+        "tidak enak badan",
+        "lapar",
+        "senang"
+      ],
+      "answer": 1,
+      "explain": "tidak enak badan."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sessionId": "b1-s3",
+  "title": "Prüfungsvorbereitung B1",
+  "titleId": "Persiapan Ujian B1",
+  "level": "B1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 10",
+      "contentId": "Format Goethe/telc B1, strategi 4 modul, redemittel.",
+      "contentDe": "Prüfungsformat und Strategien."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Format",
+      "items": [
+        {
+          "de": "Lesen 65 Min",
+          "id": "Membaca – blog, artikel, iklan, opini",
+          "example": "Richtig/Falsch, Multiple Choice"
+        },
+        {
+          "de": "Hören ~40 Min",
+          "id": "Mendengar – pengumuman, dialog, radio",
+          "example": "Beberapa bagian 2×"
+        },
+        {
+          "de": "Schreiben 60 Min",
+          "id": "Menulis – email, forum, email formal",
+          "example": "~80+80+40 kata"
+        },
+        {
+          "de": "Sprechen ~15 Min pair",
+          "id": "Berbicara – rencana, presentasi, reaksi",
+          "example": "+15 menit persiapan"
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips lulus",
+      "items": [
+        "Minimal 60/100 per modul. Goethe modular (bisa ulang per modul).",
+        "Latihan listening tiap hari. Tulis 2–3 email/minggu. Rekam diri bicara 2 menit.",
+        "Provider diterima visa: Goethe, telc, ÖSD.",
+        "B1 cukup untuk visa Ausbildung (umum). B2 lebih aman untuk perawatan.",
+        "Setelah website ini: model tes resmi + praktik berbicara konsisten."
+      ]
+    }
+  ]
+}

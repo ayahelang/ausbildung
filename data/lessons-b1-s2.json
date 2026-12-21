@@ -1,0 +1,59 @@
+{
+  "sessionId": "b1-s2",
+  "title": "Beruf & Bewerbung",
+  "titleId": "Profesi & Melamar",
+  "level": "B1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 9",
+      "contentId": "Lamaran, CV, wawancara – langsung relevan cari tempat Ausbildung.",
+      "contentDe": "Bewerbung und Interview."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "Bewerbung, Lebenslauf, Anschreiben, Vorstellungsgespräch",
+          "id": "lamaran, CV, surat, wawancara",
+          "example": "Ich bewerbe mich um eine Stelle."
+        },
+        {
+          "de": "zuverlässig, motiviert, teamfähig, lernbereit, pünktlich",
+          "id": "andal, termotivasi, kerja tim, siap belajar, tepat waktu",
+          "example": "Ich bin zuverlässig und motiviert."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "um ... zu",
+          "explanation": "Tujuan",
+          "examples": [
+            "Ich lerne Deutsch, um eine Ausbildung zu machen."
+          ]
+        },
+        {
+          "title": "Passiv intro",
+          "explanation": "werden + Partizip II",
+          "examples": [
+            "Die Stelle wird ausgeschrieben."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Siapkan jawaban: Mengapa Ausbildung di Jerman?",
+        "Latih bicara 2 menit tentang dirimu.",
+        "Selalu Sie di wawancara."
+      ]
+    }
+  ]
+}

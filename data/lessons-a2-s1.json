@@ -1,0 +1,72 @@
+{
+  "sessionId": "a2-s1",
+  "title": "Vergangenheit",
+  "titleId": "Bentuk Lampau (Perfekt)",
+  "level": "A2",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 5",
+      "contentId": "Menceritakan masa lalu dengan Perfekt – kunci percakapan sehari-hari.",
+      "contentDe": "Das Perfekt."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Partizip II sering",
+      "items": [
+        {
+          "de": "gemacht, gegangen, gewesen, gehabt",
+          "id": "sudah buat/pergi/ada/punya",
+          "example": "Ich habe gearbeitet."
+        },
+        {
+          "de": "gegessen, getrunken, gesehen, gekommen",
+          "id": "makan/minum/lihat/datang",
+          "example": "Wir haben Pizza gegessen."
+        },
+        {
+          "de": "gestern, letzte Woche, schon, noch nicht",
+          "id": "kemarin, minggu lalu, sudah, belum",
+          "example": "Hast du schon gegessen?"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Perfekt",
+      "blocks": [
+        {
+          "title": "Struktur",
+          "explanation": "haben/sein + Partizip II di akhir",
+          "examples": [
+            "Ich habe gearbeitet.",
+            "Ich bin gegangen."
+          ]
+        },
+        {
+          "title": "sein vs haben",
+          "explanation": "Gerak/perpindahan → sein; lainnya → haben",
+          "examples": [
+            "gegangen, gefahren → sein",
+            "gemacht, gelesen → haben"
+          ]
+        },
+        {
+          "title": "weil / dass",
+          "explanation": "Verb di akhir anak kalimat",
+          "examples": [
+            "..., weil ich gearbeitet habe."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Hafalkan 20 Partizip II paling sering.",
+        "Latih: Gestern habe ich ..."
+      ]
+    }
+  ]
+}

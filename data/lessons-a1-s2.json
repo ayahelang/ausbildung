@@ -1,0 +1,81 @@
+{
+  "sessionId": "a1-s2",
+  "title": "Zahlen, Zeit & Familie",
+  "titleId": "Angka, Waktu & Keluarga",
+  "level": "A1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 2",
+      "contentId": "Angka 0–100, waktu, hari, dan keluarga.",
+      "contentDe": "Zahlen, Uhrzeit und Familie."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "null–zehn, zwanzig, hundert",
+          "id": "0–10, 20, 100",
+          "example": "Ich bin 18 Jahre alt."
+        },
+        {
+          "de": "heute / morgen / gestern",
+          "id": "hari ini / besok / kemarin",
+          "example": "Heute ist Montag."
+        },
+        {
+          "de": "Montag–Sonntag",
+          "id": "Senin–Minggu",
+          "example": "Am Samstag habe ich frei."
+        },
+        {
+          "de": "die Familie, Vater, Mutter, Eltern",
+          "id": "keluarga, ayah, ibu, orang tua",
+          "example": "Das ist meine Familie."
+        },
+        {
+          "de": "Bruder / Schwester / Geschwister",
+          "id": "saudara laki/perempuan",
+          "example": "Hast du Geschwister?"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "haben",
+          "explanation": "ich habe, du hast, er hat, wir haben...",
+          "examples": [
+            "Ich habe einen Bruder."
+          ]
+        },
+        {
+          "title": "Possessiv",
+          "explanation": "mein/dein/sein/ihr",
+          "examples": [
+            "Das ist mein Vater.",
+            "Ist das deine Schwester?"
+          ]
+        },
+        {
+          "title": "Umur",
+          "explanation": "Ich bin X Jahre alt.",
+          "examples": [
+            "Ich bin 17 Jahre alt."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Latih hitung 1–100 tiap hari.",
+        "Hafalkan hari Senin–Minggu."
+      ]
+    }
+  ]
+}

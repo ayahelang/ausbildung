@@ -1,0 +1,68 @@
+{
+  "sessionId": "a1-s4",
+  "title": "Wohnen & Orte",
+  "titleId": "Tempat Tinggal & Lokasi",
+  "level": "A1",
+  "sections": [
+    {
+      "type": "intro",
+      "title": "Sesi 4",
+      "contentId": "Rumah, ruangan, tempat di kota, arah.",
+      "contentDe": "Wohnung und Orte in der Stadt."
+    },
+    {
+      "type": "vocab",
+      "title": "📚 Kosakata",
+      "items": [
+        {
+          "de": "Wohnung, Haus, Zimmer, Küche, Bad",
+          "id": "apartemen, rumah, kamar, dapur, KM",
+          "example": "Ich wohne in einer Wohnung."
+        },
+        {
+          "de": "Bahnhof, Supermarkt, Schule, Krankenhaus",
+          "id": "stasiun, supermarket, sekolah, RS",
+          "example": "Wo ist der Bahnhof?"
+        },
+        {
+          "de": "links, rechts, geradeaus, in der Nähe, weit",
+          "id": "kiri, kanan, lurus, dekat, jauh",
+          "example": "Gehen Sie geradeaus."
+        },
+        {
+          "de": "neben, zwischen, vor, hinter",
+          "id": "di samping, di antara, di depan, di belakang",
+          "example": "Die Bank ist neben dem Park."
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "🧩 Grammatik",
+      "blocks": [
+        {
+          "title": "Artikel der/die/das",
+          "explanation": "Hafalkan bersama kata benda",
+          "examples": [
+            "der Bahnhof, die Schule, das Haus"
+          ]
+        },
+        {
+          "title": "es gibt",
+          "explanation": "Es gibt + Akkusativ",
+          "examples": [
+            "Es gibt einen Supermarkt hier."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "title": "💡 Tips",
+      "items": [
+        "Hafalkan artikel sejak awal.",
+        "Latih: Wo ist ...? Es gibt ..."
+      ]
+    }
+  ]
+}
