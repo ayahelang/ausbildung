@@ -8,5 +8,8 @@ const CONFIG = {
   SITE_NAME: "Ausbildung Deutsch Prep",
   SITE_URL: "https://ausbildung.silverhawk.web.id",
   SHARE_TEXT: "Halo! Aku lagi latihan bahasa Jerman buat Ausbildung di *Ausbildung Deutsch Prep*\nYuk ikut belajar juga!\n👉 https://ausbildung.silverhawk.web.id",
-  PASS_SCORE: 70
+  PASS_SCORE: 90,          // minimal 90% untuk unlock sesi berikutnya
+  TTS_LANG: "de-DE",
+  TTS_RATE: 0.92,
+  TTS_PITCH: 1.0
 };

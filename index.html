@@ -3,25 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Ausbildung Deutsch Prep – Latihan Bahasa Jerman B1 untuk SMK</title>
-  <meta name="description" content="Kursus bahasa Jerman terstruktur bilingual untuk sertifikat Goethe/telc B1. Khusus lulusan SMK Indonesia menuju Ausbildung. Pre-test, materi, post-test, progress tracking, panel admin." />
-  <meta name="keywords" content="Ausbildung, bahasa Jerman, B1, Goethe, telc, SMK, Indonesia" />
+  <title>Ausbildung Deutsch Prep – Latihan Bahasa Jerman A1–B2 untuk SMK</title>
+  <meta name="description" content="Kursus bahasa Jerman terstruktur bilingual untuk sertifikat Goethe/telc B1–B2. Khusus lulusan SMK Indonesia menuju Ausbildung. TTS pengucapan, pre-test & post-test, progress tracking, panel admin." />
+  <meta name="keywords" content="Ausbildung, bahasa Jerman, B1, B2, Goethe, telc, SMK, Indonesia, TTS" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ausbildung.silverhawk.web.id/" />
-  <meta property="og:title" content="Ausbildung Deutsch Prep – Siap B1 untuk Ausbildung" />
-  <meta property="og:description" content="Belajar bahasa Jerman dari nol sampai B1. Materi bilingual, pre-test & post-test, progress tracking." />
+  <meta property="og:title" content="Ausbildung Deutsch Prep – Siap B1/B2 untuk Ausbildung" />
+  <meta property="og:description" content="Belajar bahasa Jerman dari nol sampai B2. Materi bilingual, TTS pengucapan, pre-test & post-test, progress tracking." />
   <meta property="og:image" content="https://ausbildung.silverhawk.web.id/assets/og-image.svg" />
   <meta property="og:locale" content="id_ID" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ausbildung Deutsch Prep – Siap B1" />
+  <meta name="twitter:title" content="Ausbildung Deutsch Prep – Siap B1/B2" />
   <meta name="twitter:image" content="https://ausbildung.silverhawk.web.id/assets/og-image.svg" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <!-- Silverhawk Lock -->
+  <link rel="stylesheet" href="https://silverhawk.web.id/lock/lock.css">
 </head>
-<body>
+<body
+  data-shlock-mode="ultimate"
+  data-shlock-domain="ausbildung.silverhawk.web.id,localhost,127.0.0.1"
+  data-shlock-brand="Ausbildung Deutsch Prep"
+  data-shlock-social="https://silverhawk.web.id"
+>
 <div class="app">
   <header class="header">
     <div class="header-inner">
@@ -36,7 +43,8 @@
       <h2 id="authTitle">Masuk</h2>
       <p class="sub">Gratis untuk siswa SMK yang siap Ausbildung</p>
       <input type="hidden" id="authMode" value="login" />
-      <div class="form-group"><label>Nama</label><input type="text" id="authName" placeholder="Contoh: Budi" autocomplete="username" /></div>
+      <div class="form-group" id="fullNameGroup" class="form-group hidden"><label>Nama Lengkap</label><input type="text" id="authFullName" placeholder="Contoh: Budi Santoso" autocomplete="name" /></div>
+      <div class="form-group"><label>Username</label><input type="text" id="authName" placeholder="Contoh: budi" autocomplete="username" /></div>
       <div class="form-group"><label>Password (min. 4)</label><input type="password" id="authPass" placeholder="••••" autocomplete="current-password" /></div>
       <button class="btn btn-primary btn-block" id="authBtn">Masuk</button>
       <p class="text-center mt-3" style="font-size:.9rem"><a href="#" id="authToggle">Belum punya akun? Daftar</a></p>
@@ -58,11 +66,12 @@
   <!-- ADMIN PANEL -->
   <section id="admin" class="page">
     <h2>Panel Admin</h2>
-    <p style="color:var(--muted);margin-bottom:12px">Kelola peserta course</p>
+    <p style="color:var(--muted);margin-bottom:12px">Kelola peserta & password unlock</p>
     <div class="tabs">
       <button class="tab active" data-tab="users">Peserta</button>
       <button class="tab" data-tab="scores">Skor</button>
       <button class="tab" data-tab="add">Tambah</button>
+      <button class="tab" data-tab="unlock">Unlock Codes</button>
     </div>
     <div id="adminUsers" class="card">
       <div id="usersList">Memuat...</div>
@@ -71,9 +80,19 @@
       <div id="scoresList">Memuat...</div>
     </div>
     <div id="adminAdd" class="card hidden">
-      <div class="form-group"><label>Nama baru</label><input type="text" id="newUserName" /></div>
+      <div class="form-group"><label>Username baru</label><input type="text" id="newUserName" /></div>
+      <div class="form-group"><label>Nama Lengkap</label><input type="text" id="newUserFullName" /></div>
       <div class="form-group"><label>Password</label><input type="password" id="newUserPass" /></div>
       <button class="btn btn-primary btn-block" id="btnCreateUser">Buat Peserta</button>
+    </div>
+    <div id="adminUnlock" class="card hidden">
+      <h3 style="margin-bottom:12px">Password Unlock Sesi</h3>
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:12px">User yang skor post-test &lt; 90 bisa memakai kode ini untuk membuka sesi berikutnya.</p>
+      <div id="unlockCodesList">Memuat...</div>
+      <hr style="margin:16px 0;border:none;border-top:1px solid var(--border)" />
+      <div class="form-group"><label>Kode baru (min 4)</label><input type="text" id="newUnlockCode" placeholder="contoh: UNLOCK2026" /></div>
+      <div class="form-group"><label>Catatan (opsional)</label><input type="text" id="newUnlockNote" placeholder="untuk batch SMK X" /></div>
+      <button class="btn btn-primary btn-block" id="btnCreateUnlock">Buat Kode Unlock</button>
     </div>
     <button class="btn btn-outline btn-block mt-3" id="btnAdminLogout">Keluar Admin</button>
   </section>
@@ -81,13 +100,13 @@
   <!-- HOME -->
   <section id="home" class="page">
     <div class="hero">
-      <div class="badge">🎯 Target: Goethe / telc B1</div>
+      <div class="badge">🎯 Target: Goethe / telc B1–B2</div>
       <h1>Siap Ausbildung dengan Bahasa Jerman</h1>
-      <p>Materi terstruktur bilingual · Pre-test & Post-test (25 soal) · Progress tersimpan</p>
+      <p>Materi terstruktur bilingual · TTS pengucapan · Pre-test & Post-test · Unlock ≥90%</p>
     </div>
     <div id="levelList" class="level-grid"></div>
     <div class="card mt-3 text-center">
-      <p style="font-size:.9rem;color:var(--muted);margin-bottom:12px">Visa Ausbildung umumnya butuh <strong>B1</strong>. Bidang perawatan sering minta B2.</p>
+      <p style="font-size:.9rem;color:var(--muted);margin-bottom:12px">Visa Ausbildung umumnya butuh <strong>B1</strong>. Bidang perawatan & banyak perusahaan lebih suka <strong>B2</strong>.</p>
       <button class="btn btn-outline" id="btnShare">📤 Bagikan ke WhatsApp</button>
     </div>
   </section>
@@ -105,8 +124,11 @@
     <button class="btn btn-outline mb-2" id="btnBackSession">← Kembali</button>
     <h2 id="sessionTitle">Sesi</h2>
     <p id="sessionMeta" style="color:var(--muted);margin-bottom:16px;font-size:.9rem"></p>
+    <div class="card" style="margin-bottom:12px;padding:10px 14px;font-size:.85rem;background:var(--bg-soft,#f8fafc)">
+      🔊 <strong>TTS:</strong> Klik kata Jerman = dengar kata · <kbd>Ctrl</kbd>+klik / double-click / double-tap = dengar kalimat
+    </div>
     <div id="lessonContent"></div>
-    <div class="mt-3"><button class="btn btn-primary btn-block" id="btnStartPosttest">Kerjakan Post-Test (25 soal) →</button></div>
+    <div class="mt-3"><button class="btn btn-primary btn-block" id="btnStartPosttest">Kerjakan Post-Test →</button></div>
   </section>
 
   <!-- QUIZ -->
@@ -144,13 +166,29 @@
     <div class="card text-center"><button class="btn btn-outline" id="btnLogout">Keluar</button></div>
   </section>
 
+  <!-- PROFILE -->
+  <section id="profile" class="page">
+    <div class="hero" style="padding-top:16px"><h2>Profil Saya</h2></div>
+    <div class="card">
+      <div class="form-group"><label>Username (tidak bisa diubah)</label><input type="text" id="profileName" disabled /></div>
+      <div class="form-group"><label>Nama Lengkap</label><input type="text" id="profileFullName" placeholder="Nama lengkapmu" /></div>
+      <div class="form-group"><label>Password Baru (kosongkan jika tidak ganti)</label><input type="password" id="profileNewPass" placeholder="min. 4 karakter" /></div>
+      <button class="btn btn-primary btn-block" id="btnSaveProfile">Simpan Profil</button>
+    </div>
+    <div class="card mt-3">
+      <h3 style="margin-bottom:10px">Histori Skor & Pelajaran</h3>
+      <div id="profileHistory">Memuat...</div>
+    </div>
+  </section>
+
   <!-- ABOUT -->
   <section id="about" class="page">
     <div class="hero" style="padding-top:16px"><h2>Tentang</h2></div>
     <div class="card">
       <h3>Ausbildung Deutsch Prep</h3>
-      <p style="margin:10px 0;color:var(--muted)">Platform latihan bahasa Jerman untuk lulusan SMK Indonesia menuju program Ausbildung. Kurikulum CEFR A1→B1, bilingual, pre/post-test, tracking progress, panel admin.</p>
-      <p style="margin:10px 0;color:var(--muted)">Sertifikat visa: <strong>Goethe-Zertifikat B1</strong>, <strong>telc Deutsch B1</strong>, <strong>ÖSD B1</strong>.</p>
+      <p style="margin:10px 0;color:var(--muted)">Platform latihan bahasa Jerman untuk lulusan SMK Indonesia menuju program Ausbildung. Kurikulum CEFR A1→B2, bilingual, TTS pengucapan, pre/post-test (minimal 90% untuk unlock), tracking progress, panel admin, dan sistem password unlock.</p>
+      <p style="margin:10px 0;color:var(--muted)">Sertifikat yang relevan: <strong>Goethe-Zertifikat B1/B2</strong>, <strong>telc Deutsch B1/B2</strong>, <strong>ÖSD B1/B2</strong>.</p>
+      <p style="margin:10px 0;color:var(--muted);font-size:.9rem">Kurikulum mengacu pada deskripsi kompetensi CEFR & Goethe-Institut serta kebutuhan praktis Ausbildung (B1 minimum visa, B2 sering direkomendasikan).</p>
       <hr style="margin:16px 0;border:none;border-top:1px solid var(--border)" />
       <p style="font-size:.85rem;color:var(--muted)">Powered by <a href="https://silverhawk.web.id" target="_blank" rel="noopener">Silverhawk Network</a><br/>ausbildung.silverhawk.web.id</p>
     </div>
@@ -160,10 +198,13 @@
 <nav class="bottom-nav">
   <button class="nav-item active" data-page="home"><span class="icon">🏠</span>Beranda</button>
   <button class="nav-item" data-page="progress"><span class="icon">📊</span>Progress</button>
+  <button class="nav-item" data-page="profile"><span class="icon">👤</span>Profil</button>
   <button class="nav-item" data-page="about"><span class="icon">ℹ️</span>Info</button>
 </nav>
 <div class="toast" id="toast"></div>
 <script src="js/config.js"></script>
 <script src="js/app.js"></script>
+<!-- Silverhawk Lock -->
+<script src="https://silverhawk.web.id/lock/lock.js"></script>
 </body>
 </html>

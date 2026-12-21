@@ -1,50 +1,55 @@
 {
-  "sessionId": "b1-s3",
-  "title": "Prüfungsvorbereitung B1",
-  "titleId": "Persiapan Ujian B1",
-  "level": "B1",
+  "id": "b1-s3",
+  "title": "Sesi b1-s3",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 10",
-      "contentId": "Format Goethe/telc B1, strategi 4 modul, redemittel.",
-      "contentDe": "Prüfungsformat und Strategien."
+      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
+      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
     },
     {
       "type": "vocab",
-      "title": "📚 Format",
+      "title": "Wichtige Wörter / Kata Penting",
       "items": [
+        {"de": "die Ausbildung", "id": "pelatihan kejuruan / magang", "example": "Ich mache eine Ausbildung als Fachinformatiker."},
+        {"de": "der Betrieb", "id": "perusahaan / tempat kerja", "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."},
+        {"de": "die Berufsschule", "id": "sekolah kejuruan", "example": "Zweimal in der Woche gehe ich zur Berufsschule."},
+        {"de": "der Ausbilder", "id": "pembimbing / trainer", "example": "Mein Ausbilder erklärt mir alles genau."},
+        {"de": "die Prüfung", "id": "ujian", "example": "Am Ende der Ausbildung gibt es eine Prüfung."}
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Grammatik Fokus",
+      "blocks": [
         {
-          "de": "Lesen 65 Min",
-          "id": "Membaca – blog, artikel, iklan, opini",
-          "example": "Richtig/Falsch, Multiple Choice"
-        },
-        {
-          "de": "Hören ~40 Min",
-          "id": "Mendengar – pengumuman, dialog, radio",
-          "example": "Beberapa bagian 2×"
-        },
-        {
-          "de": "Schreiben 60 Min",
-          "id": "Menulis – email, forum, email formal",
-          "example": "~80+80+40 kata"
-        },
-        {
-          "de": "Sprechen ~15 Min pair",
-          "id": "Berbicara – rencana, presentasi, reaksi",
-          "example": "+15 menit persiapan"
+          "title": "Struktur penting",
+          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "examples": [
+            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
+            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
+            "Es ist wichtig, dass man pünktlich kommt."
+          ]
         }
       ]
     },
     {
+      "type": "dialogue",
+      "title": "Dialog Beispiel",
+      "lines": [
+        {"speaker": "Ausbilder", "de": "Guten Morgen! Wie war dein Wochenende?", "id": "Selamat pagi! Bagaimana akhir pekanmu?"},
+        {"speaker": "Azubi", "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.", "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."},
+        {"speaker": "Ausbilder", "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.", "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."}
+      ]
+    },
+    {
       "type": "tips",
-      "title": "💡 Tips lulus",
+      "title": "Tips Belajar",
       "items": [
-        "Minimal 60/100 per modul. Goethe modular (bisa ulang per modul).",
-        "Latihan listening tiap hari. Tulis 2–3 email/minggu. Rekam diri bicara 2 menit.",
-        "Provider diterima visa: Goethe, telc, ÖSD.",
-        "B1 cukup untuk visa Ausbildung (umum). B2 lebih aman untuk perawatan.",
-        "Setelah website ini: model tes resmi + praktik berbicara konsisten."
+        "Klik kata Jerman untuk dengar pengucapan per kata.",
+        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
+        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
+        "Catat kosakata baru dan praktikkan dengan lantang."
       ]
     }
   ]

@@ -1,0 +1,10 @@
+{
+  "title": "Pre-Test b2-s1",
+  "questions": [
+    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
+    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
+    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
+    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
+    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+  ]
+}

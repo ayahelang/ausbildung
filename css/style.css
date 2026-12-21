@@ -93,3 +93,28 @@ a{color:var(--primary-light);text-decoration:none}
 .tab{padding:8px 14px;border-radius:10px;border:2px solid var(--border);background:#fff;cursor:pointer;font-weight:600;font-size:.85rem}
 .tab.active{border-color:var(--primary);background:#e0f2fe;color:var(--primary)}
 @media(min-width:640px){.app{padding:0 24px 100px}.header{margin:0 -24px;padding-left:24px;padding-right:24px}}
+
+/* v3 additions */
+kbd {
+  background: #e2e8f0;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-family: inherit;
+}
+.de {
+  transition: background 0.15s;
+}
+.de:hover, .de:active {
+  background: rgba(59, 130, 246, 0.12);
+  border-radius: 3px;
+}
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+}
+#adminUnlock code {
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+}

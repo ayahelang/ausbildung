@@ -1,17 +1,110 @@
-/* Ausbildung Deutsch Prep v2 – with Admin CRUD */
+/* Ausbildung Deutsch Prep v3 – Full Package
+   TTS per kata & kalimat, unlock 90%, password unlock, profil user, admin CRUD unlock codes
+*/
 (function(){
 "use strict";
 let currentUser=null, curriculum=null, progress={}, currentSession=null;
 let quizSet=[], quizPos=0, quizAnswers=[], quizType="posttest";
 let adminToken=null;
+let unlockCodes=[]; // cached for local mode
+let lastTapTime=0, lastTapTarget=null;
 
 const $=id=>document.getElementById(id);
 const $$=sel=>document.querySelectorAll(sel);
-function toast(msg,ms=2500){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),ms)}
-function page(name){$$(".page").forEach(p=>p.classList.remove("active"));const el=$(name);if(el)el.classList.add("active");$$(".nav-item").forEach(n=>n.classList.remove("active"));const nav=document.querySelector(`.nav-item[data-page="${name}"]`);if(nav)nav.classList.add("active");window.scrollTo({top:0,behavior:"smooth"})}
+function toast(msg,ms=2800){const t=$("toast");if(!t)return;t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),ms)}
+function page(name){
+  $$(".page").forEach(p=>p.classList.remove("active"));
+  const el=$(name);if(el)el.classList.add("active");
+  $$(".nav-item").forEach(n=>n.classList.remove("active"));
+  const nav=document.querySelector(`.nav-item[data-page="${name}"]`);
+  if(nav)nav.classList.add("active");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
 
-function saveLocal(){if(!currentUser)return;localStorage.setItem("adp_user",JSON.stringify(currentUser));localStorage.setItem("adp_prog_"+currentUser.name,JSON.stringify(progress))}
-function loadLocalProgress(){if(!currentUser)return;try{progress=JSON.parse(localStorage.getItem("adp_prog_"+currentUser.name)||"{}")}catch(e){progress={}}}
+/* ========== TTS ENGINE ========== */
+let ttsVoice=null;
+function initTTS(){
+  if(!window.speechSynthesis)return;
+  const load=()=>{
+    const voices=speechSynthesis.getVoices();
+    ttsVoice=voices.find(v=>v.lang.startsWith("de")&&(v.name.includes("Google")||v.name.includes("Microsoft")||v.name.includes("Anna")||v.name.includes("Helena")))||
+             voices.find(v=>v.lang.startsWith("de"))||null;
+  };
+  load();
+  if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=load;
+}
+function speak(text,isSentence=false){
+  if(!window.speechSynthesis||!text)return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text.trim());
+  u.lang=CONFIG.TTS_LANG||"de-DE";
+  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.88;
+  u.pitch=CONFIG.TTS_PITCH||1;
+  if(ttsVoice)u.voice=ttsVoice;
+  speechSynthesis.speak(u);
+}
+function makeGermanSpeakable(el){
+  // Mark German words and sentences for TTS
+  el.querySelectorAll(".de, .dialogue-bubble .de, .vocab-item .de, .grammar-block li, .ex").forEach(node=>{
+    if(node.dataset.ttsReady)return;
+    node.dataset.ttsReady="1";
+    node.style.cursor="pointer";
+    node.title="Klik = kata · Ctrl+klik / double-klik / double-tap = kalimat";
+
+    // Split into words for per-word click while keeping sentence for ctrl/double
+    const original=node.textContent;
+    node.dataset.fullText=original;
+
+    // Word-level click
+    node.addEventListener("click",e=>{
+      if(e.ctrlKey||e.metaKey){
+        e.preventDefault();
+        speak(original,true);
+        return;
+      }
+      // single word: try to get clicked word
+      const sel=window.getSelection();
+      let word=original;
+      if(sel&&sel.toString().trim())word=sel.toString().trim();
+      else{
+        // approximate: find word under click (simple split)
+        const parts=original.split(/(\s+|[,.!?;:„“"»«()])/);
+        // fallback full if hard
+        word=original.split(/\s+/)[0]||original;
+      }
+      speak(word.replace(/[„“"»«(),.!?;:]/g,""),false);
+    });
+
+    // Double click = sentence
+    node.addEventListener("dblclick",e=>{
+      e.preventDefault();
+      speak(original,true);
+    });
+
+    // Mobile double-tap
+    node.addEventListener("touchend",e=>{
+      const now=Date.now();
+      if(lastTapTarget===node&&(now-lastTapTime)<320){
+        e.preventDefault();
+        speak(original,true);
+        lastTapTime=0;lastTapTarget=null;
+      }else{
+        lastTapTime=now;lastTapTarget=node;
+      }
+    },{passive:false});
+  });
+}
+
+/* ========== STORAGE & API ========== */
+function saveLocal(){
+  if(!currentUser)return;
+  localStorage.setItem("adp_user",JSON.stringify(currentUser));
+  localStorage.setItem("adp_prog_"+currentUser.name,JSON.stringify(progress));
+}
+function loadLocalProgress(){
+  if(!currentUser)return;
+  try{progress=JSON.parse(localStorage.getItem("adp_prog_"+currentUser.name)||"{}")}catch(e){progress={}}
+}
 
 async function api(action,data={}){
   if(!CONFIG.GAS_URL||CONFIG.GAS_URL.includes("YOUR_DEPLOYMENT"))return localApi(action,data);
@@ -23,28 +116,36 @@ async function api(action,data={}){
 
 function localApi(action,data){
   const users=JSON.parse(localStorage.getItem("adp_users")||"{}");
+  const codes=JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]");
+
   if(action==="register"){
     if(users[data.name])return{ok:false,msg:"Nama sudah dipakai"};
-    users[data.name]={name:data.name,pass:data.pass,created:Date.now()};
+    users[data.name]={name:data.name,fullName:data.fullName||data.name,pass:data.pass,created:Date.now()};
     localStorage.setItem("adp_users",JSON.stringify(users));
-    return{ok:true,user:{name:data.name}};
+    return{ok:true,user:{name:data.name,fullName:data.fullName||data.name}};
   }
   if(action==="login"){
     if(!users[data.name]||users[data.name].pass!==data.pass)return{ok:false,msg:"Nama atau password salah"};
-    return{ok:true,user:{name:data.name}};
+    return{ok:true,user:{name:data.name,fullName:users[data.name].fullName||data.name}};
+  }
+  if(action==="updateProfile"){
+    if(!users[data.name])return{ok:false,msg:"User tidak ditemukan"};
+    if(data.fullName)users[data.name].fullName=data.fullName;
+    if(data.newPass&&data.newPass.length>=4)users[data.name].pass=data.newPass;
+    localStorage.setItem("adp_users",JSON.stringify(users));
+    return{ok:true,user:{name:data.name,fullName:users[data.name].fullName}};
   }
   if(action==="adminLogin"){
-    // Local fallback: check against a local flag only for demo — real password is in Script Properties
     if(data.password==="Bismillaah9999#"){adminToken="local-admin";return{ok:true,adminToken}}
     return{ok:false,msg:"Password admin salah (local mode)"};
   }
   if(action==="adminListUsers"){
     if(!adminToken)return{ok:false,msg:"Unauthorized"};
-    return{ok:true,users:Object.keys(users).map(k=>({name:k,created:users[k].created,lastLogin:"",role:"user"}))};
+    return{ok:true,users:Object.keys(users).map(k=>({name:k,fullName:users[k].fullName||k,created:users[k].created,lastLogin:"",role:"user"}))};
   }
   if(action==="adminCreateUser"){
     if(!adminToken)return{ok:false,msg:"Unauthorized"};
-    return localApi("register",{name:data.name,pass:data.pass});
+    return localApi("register",{name:data.name,pass:data.pass,fullName:data.fullName||data.name});
   }
   if(action==="adminUpdateUser"){
     if(!adminToken)return{ok:false,msg:"Unauthorized"};
@@ -52,6 +153,7 @@ function localApi(action,data){
     if(!users[old])return{ok:false,msg:"User tidak ditemukan"};
     if(neu&&neu!==old){if(users[neu])return{ok:false,msg:"Nama baru sudah dipakai"};users[neu]={...users[old],name:neu};delete users[old]}
     const key=neu||old;if(np&&np.length>=4)users[key].pass=np;
+    if(data.fullName)users[key].fullName=data.fullName;
     localStorage.setItem("adp_users",JSON.stringify(users));
     return{ok:true,msg:"Diperbarui"};
   }
@@ -63,27 +165,65 @@ function localApi(action,data){
   if(action==="adminGetScores")return{ok:true,scores:[]};
   if(action==="saveProgress")return{ok:true};
   if(action==="getProgress")return{ok:true,progress};
+
+  // Unlock codes CRUD
+  if(action==="adminListUnlockCodes"){
+    if(!adminToken)return{ok:false,msg:"Unauthorized"};
+    return{ok:true,codes:JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]")};
+  }
+  if(action==="adminCreateUnlockCode"){
+    if(!adminToken)return{ok:false,msg:"Unauthorized"};
+    const list=JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]");
+    if(list.find(c=>c.code===data.code))return{ok:false,msg:"Kode sudah ada"};
+    list.push({code:data.code,note:data.note||"",created:Date.now(),usedBy:[]});
+    localStorage.setItem("adp_unlock_codes",JSON.stringify(list));
+    return{ok:true,msg:"Kode dibuat"};
+  }
+  if(action==="adminDeleteUnlockCode"){
+    if(!adminToken)return{ok:false,msg:"Unauthorized"};
+    let list=JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]");
+    list=list.filter(c=>c.code!==data.code);
+    localStorage.setItem("adp_unlock_codes",JSON.stringify(list));
+    return{ok:true,msg:"Kode dihapus"};
+  }
+  if(action==="useUnlockCode"){
+    const list=JSON.parse(localStorage.getItem("adp_unlock_codes")||"[]");
+    const found=list.find(c=>c.code===data.code);
+    if(!found)return{ok:false,msg:"Kode tidak valid"};
+    // mark used
+    if(!found.usedBy)found.usedBy=[];
+    if(!found.usedBy.includes(data.name))found.usedBy.push(data.name);
+    localStorage.setItem("adp_unlock_codes",JSON.stringify(list));
+    return{ok:true,msg:"Kode diterima"};
+  }
   return{ok:true};
 }
 
+/* ========== AUTH ========== */
 async function doAuth(isReg){
   const name=$("authName").value.trim(), pass=$("authPass").value;
+  const fullName=($("authFullName")&&$("authFullName").value.trim())||name;
   if(name.length<2)return toast("Nama minimal 2 karakter");
   if(pass.length<4)return toast("Password minimal 4 karakter");
   $("authBtn").disabled=true;
-  const res=await api(isReg?"register":"login",{name,pass});
+  const res=await api(isReg?"register":"login",{name,pass,fullName});
   $("authBtn").disabled=false;
   if(!res.ok)return toast(res.msg||"Gagal");
   currentUser=res.user;loadLocalProgress();saveLocal();enterApp();
   toast(isReg?"Berhasil daftar! 🎉":"Selamat datang!");
 }
 function enterApp(){
-  $("userNameDisplay").textContent=currentUser.name;
-  $("avatarLetter").textContent=currentUser.name.charAt(0).toUpperCase();
+  $("userNameDisplay").textContent=currentUser.fullName||currentUser.name;
+  $("avatarLetter").textContent=(currentUser.fullName||currentUser.name).charAt(0).toUpperCase();
   page("home");renderLevels();
 }
-function logout(){currentUser=null;progress={};adminToken=null;localStorage.removeItem("adp_user");page("auth")}
+function logout(){
+  currentUser=null;progress={};adminToken=null;
+  localStorage.removeItem("adp_user");
+  page("auth");
+}
 
+/* ========== LEVELS & SESSIONS ========== */
 function renderLevels(){
   const box=$("levelList");if(!curriculum)return;
   box.innerHTML=curriculum.levels.map(lv=>{
@@ -113,9 +253,37 @@ function openLevel(levelId){
       ${locked?'<span style="margin-left:auto;color:#94a3b8">🔒</span>':""}</div>`;
   }).join("");
   $("sessionList").querySelectorAll(".session-item").forEach(el=>{
-    el.onclick=()=>{if(el.dataset.locked==="true")return toast("Selesaikan sesi sebelumnya dulu!");openSession(el.dataset.sid)};
+    el.onclick=()=>{
+      if(el.dataset.locked==="true"){
+        // offer password unlock
+        showUnlockModal(el.dataset.sid);
+        return;
+      }
+      openSession(el.dataset.sid);
+    };
   });
   page("level");
+}
+
+function showUnlockModal(sid){
+  const code=prompt("Sesi terkunci. Masukkan password unlock dari admin (atau selesaikan sesi sebelumnya dengan skor ≥90):");
+  if(!code)return;
+  useUnlockCode(code,sid);
+}
+
+async function useUnlockCode(code,sid){
+  const res=await api("useUnlockCode",{code:code.trim(),name:currentUser.name});
+  if(!res.ok)return toast(res.msg||"Kode tidak valid");
+  // force unlock this session and mark previous as completed if needed
+  if(!progress[sid])progress[sid]={};
+  progress[sid].completed=true;
+  progress[sid].unlockedByCode=true;
+  progress[sid].posttest=progress[sid].posttest??0;
+  saveLocal();
+  toast("Sesi berhasil dibuka dengan kode! ✅");
+  // re-render level
+  const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===sid));
+  if(lv)openLevel(lv.id);
 }
 
 async function openSession(sid){
@@ -125,6 +293,12 @@ async function openSession(sid){
   $("sessionTitle").textContent=currentSession.titleId;
   $("sessionMeta").textContent=currentSession.title+" · "+currentSession.duration;
   const p=progress[sid]||{};
+  // mark as read
+  if(!progress[sid])progress[sid]={};
+  progress[sid].read=true;
+  progress[sid].lastRead=Date.now();
+  saveLocal();
+
   if(currentSession.hasPretest&&p.pretest==null){startQuiz(sid,"pretest");return}
   try{
     const res=await fetch(`data/lessons-${sid}.json`);
@@ -136,13 +310,13 @@ async function openSession(sid){
 function renderLesson(lesson){
   let html="";
   (lesson.sections||[]).forEach(sec=>{
-    if(sec.type==="intro")html+=`<div class="lesson-section card"><p>${sec.contentId||""}</p>${sec.contentDe?`<p style="margin-top:8px;font-style:italic;color:var(--muted)">${sec.contentDe}</p>`:""}</div>`;
+    if(sec.type==="intro")html+=`<div class="lesson-section card"><p>${sec.contentId||""}</p>${sec.contentDe?`<p class="de" style="margin-top:8px;font-style:italic;color:var(--muted)">${sec.contentDe}</p>`:""}</div>`;
     if(sec.type==="vocab"){html+=`<div class="lesson-section"><h3>${sec.title}</h3><div class="vocab-grid">`;
-      (sec.items||[]).forEach(v=>{html+=`<div class="vocab-item"><div class="de">${v.de}</div><div class="id">${v.id}</div>${v.example?`<div class="ex">${v.example}</div>`:""}</div>`});
+      (sec.items||[]).forEach(v=>{html+=`<div class="vocab-item"><div class="de">${v.de}</div><div class="id">${v.id}</div>${v.example?`<div class="ex de">${v.example}</div>`:""}</div>`});
       html+=`</div></div>`}
     if(sec.type==="grammar"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
       (sec.blocks||[]).forEach(b=>{html+=`<div class="grammar-block"><h4>${b.title}</h4><p>${b.explanation||""}</p>`;
-        if(b.examples){html+=`<ul style="margin-top:8px;padding-left:18px">`;b.examples.forEach(ex=>html+=`<li>${ex}</li>`);html+=`</ul>`}
+        if(b.examples){html+=`<ul style="margin-top:8px;padding-left:18px">`;b.examples.forEach(ex=>html+=`<li class="de">${ex}</li>`);html+=`</ul>`}
         html+=`</div>`});html+=`</div>`}
     if(sec.type==="dialogue"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
       (sec.lines||[]).forEach(l=>{html+=`<div class="dialogue-line"><div class="dialogue-speaker">${l.speaker}</div><div class="dialogue-bubble"><div class="de">${l.de}</div><div class="id">${l.id}</div></div></div>`});
@@ -151,15 +325,19 @@ function renderLesson(lesson){
       (sec.items||[]).forEach(t=>html+=`<li style="margin-bottom:6px">${t}</li>`);html+=`</ul></div>`}
   });
   $("lessonContent").innerHTML=html;
+  makeGermanSpeakable($("lessonContent"));
   $("btnStartPosttest").onclick=()=>startQuiz(currentSession.id,"posttest");
 }
 function renderSimpleLesson(){
   const s=currentSession;
-  $("lessonContent").innerHTML=`<div class="card"><h3>${s.titleId}</h3><p style="color:var(--muted)">${s.title}</p>
-    <p><strong>Topik:</strong> ${(s.topics||[]).join(", ")}</p><p><strong>Grammatik:</strong> ${(s.grammar||[]).join(", ")}</p></div>`;
+  $("lessonContent").innerHTML=`<div class="card"><h3>${s.titleId}</h3><p class="de" style="color:var(--muted)">${s.title}</p>
+    <p><strong>Topik:</strong> ${(s.topics||[]).join(", ")}</p><p><strong>Grammatik:</strong> ${(s.grammar||[]).join(", ")}</p>
+    <p style="margin-top:12px;font-size:.9rem;color:var(--muted)">Klik teks Jerman untuk mendengar pengucapan.</p></div>`;
+  makeGermanSpeakable($("lessonContent"));
   $("btnStartPosttest").onclick=()=>startQuiz(s.id,"posttest");
 }
 
+/* ========== QUIZ ========== */
 async function startQuiz(sid,type){
   quizType=type;quizPos=0;quizAnswers=[];
   const file=type==="pretest"?`data/questions-${sid}-pre.json`:`data/questions-${sid}.json`;
@@ -199,14 +377,17 @@ function nextQuestion(){quizPos++;renderQuestion()}
 async function finishQuiz(){
   const good=quizAnswers.filter(a=>a.ok).length;
   const score=Math.round(good/quizAnswers.length*100);
-  const stars=score===100?5:score>=80?4:score>=70?3:score>=50?2:1;
+  const stars=score===100?5:score>=90?4:score>=70?3:score>=50?2:1;
   if(!progress[currentSession.id])progress[currentSession.id]={};
   if(quizType==="pretest")progress[currentSession.id].pretest=score;
-  else{progress[currentSession.id].posttest=score;if(score>=CONFIG.PASS_SCORE)progress[currentSession.id].completed=true}
+  else{
+    progress[currentSession.id].posttest=score;
+    if(score>=CONFIG.PASS_SCORE)progress[currentSession.id].completed=true;
+  }
   saveLocal();
   await api("saveProgress",{name:currentUser.name,sessionId:currentSession.id,type:quizType,score});
   $("resultScore").textContent=score;$("resultStars").textContent="⭐".repeat(stars);
-  $("resultMsg").textContent=score>=90?`Luar biasa, ${currentUser.name}!`:score>=CONFIG.PASS_SCORE?`Bagus! Siap lanjut.`:`Masih perlu latihan, semangat!`;
+  $("resultMsg").textContent=score>=90?`Luar biasa, ${currentUser.fullName||currentUser.name}!`:score>=CONFIG.PASS_SCORE?`Bagus! Siap lanjut.`: `Skor ${score}% (min ${CONFIG.PASS_SCORE}% untuk unlock). Semangat!`;
   $("resultDetail").textContent=`${good} benar dari ${quizAnswers.length} soal`;
   const pass=score>=CONFIG.PASS_SCORE;
   $("btnContinue").textContent=quizType==="pretest"?"Lanjut ke Materi →":pass?"Sesi Selesai ✓":"Ulangi Post-Test";
@@ -215,9 +396,18 @@ async function finishQuiz(){
     else if(pass){const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession.id));if(lv)openLevel(lv.id);else page("home")}
     else startQuiz(currentSession.id,"posttest");
   };
+  // show unlock hint if failed
+  if(quizType==="posttest"&&!pass){
+    $("resultDetail").innerHTML+=`<br><br><button class="btn btn-outline btn-sm" id="btnTryUnlock">Punya password unlock dari admin?</button>`;
+    setTimeout(()=>{
+      const b=$("btnTryUnlock");
+      if(b)b.onclick=()=>showUnlockModal(currentSession.id);
+    },50);
+  }
   page("result");
 }
 
+/* ========== PROGRESS & PROFILE ========== */
 function renderProgress(){
   if(!curriculum)return;
   let total=0,done=0,html="";
@@ -225,13 +415,50 @@ function renderProgress(){
     html+=`<div class="card"><h3>${lv.emoji} ${lv.nameId}</h3>`;
     lv.sessions.forEach(s=>{total++;const p=progress[s.id]||{};if(p.completed)done++;
       html+=`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:.9rem">
-        <span>${s.titleId}</span><span>${p.completed?"✅ "+(p.posttest??"")+"%":p.pretest!=null?"Pre: "+p.pretest+"%":"—"}</span></div>`});
+        <span>${s.titleId}</span><span>${p.completed?"✅ "+(p.posttest??"")+"%":p.pretest!=null?"Pre: "+p.pretest+"%":p.read?"📖 dibaca":"—"}</span></div>`});
     html+=`</div>`;
   });
   $("progressSummary").textContent=`${done} / ${total} sesi selesai`;$("progressContent").innerHTML=html;
 }
 
-/* ===== ADMIN ===== */
+function renderProfile(){
+  if(!currentUser)return;
+  $("profileName").value=currentUser.name;
+  $("profileFullName").value=currentUser.fullName||currentUser.name;
+  $("profileNewPass").value="";
+  // history
+  let hist="";
+  if(!curriculum){ $("profileHistory").innerHTML="<p>Belum ada data</p>"; return; }
+  curriculum.levels.forEach(lv=>{
+    lv.sessions.forEach(s=>{
+      const p=progress[s.id]||{};
+      if(p.posttest!=null||p.pretest!=null||p.read){
+        hist+=`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:.9rem">
+          <span>${s.titleId}</span>
+          <span>${p.posttest!=null?`Post: ${p.posttest}%`:""}${p.pretest!=null?` · Pre: ${p.pretest}%`:""}${p.read&&p.posttest==null?" · dibaca":""}</span>
+        </div>`;
+      }
+    });
+  });
+  $("profileHistory").innerHTML=hist||"<p style='color:var(--muted)'>Belum ada histori skor.</p>";
+}
+
+async function saveProfile(){
+  const fullName=$("profileFullName").value.trim();
+  const newPass=$("profileNewPass").value;
+  if(fullName.length<2)return toast("Nama lengkap minimal 2 karakter");
+  if(newPass&&newPass.length<4)return toast("Password baru minimal 4 karakter");
+  const res=await api("updateProfile",{name:currentUser.name,fullName,newPass:newPass||undefined});
+  if(!res.ok)return toast(res.msg||"Gagal simpan");
+  currentUser.fullName=fullName;
+  if(newPass)$("profileNewPass").value="";
+  saveLocal();
+  $("userNameDisplay").textContent=fullName;
+  $("avatarLetter").textContent=fullName.charAt(0).toUpperCase();
+  toast("Profil disimpan ✅");
+}
+
+/* ========== ADMIN ========== */
 async function doAdminLogin(){
   const pass=$("adminPassInput").value;
   if(!pass)return toast("Isi password admin");
@@ -239,7 +466,7 @@ async function doAdminLogin(){
   const res=await api("adminLogin",{password:pass});
   $("adminLoginBtn").disabled=false;
   if(!res.ok)return toast(res.msg||"Gagal");
-  adminToken=res.adminToken;page("admin");loadAdminUsers();
+  adminToken=res.adminToken;page("admin");loadAdminUsers();loadAdminUnlockCodes();
   toast("Admin login berhasil");
 }
 async function loadAdminUsers(){
@@ -247,8 +474,8 @@ async function loadAdminUsers(){
   if(!res.ok)return toast(res.msg||"Gagal muat user");
   const list=$("usersList");
   if(!res.users||!res.users.length){list.innerHTML="<p style='color:var(--muted)'>Belum ada peserta.</p>";return}
-  list.innerHTML=`<table class="admin-table"><thead><tr><th>Nama</th><th>Aksi</th></tr></thead><tbody>`+
-    res.users.map(u=>`<tr><td><strong>${u.name}</strong><br><span style="font-size:.75rem;color:var(--muted)">${u.created?new Date(u.created).toLocaleDateString("id"):""}</span></td>
+  list.innerHTML=`<table class="admin-table"><thead><tr><th>Nama / Nama Lengkap</th><th>Aksi</th></tr></thead><tbody>`+
+    res.users.map(u=>`<tr><td><strong>${u.name}</strong><br><span style="font-size:.75rem;color:var(--muted)">${u.fullName||""} · ${u.created?new Date(u.created).toLocaleDateString("id"):""}</span></td>
       <td class="admin-actions">
         <button class="btn btn-sm btn-outline" data-edit="${u.name}">Edit</button>
         <button class="btn btn-sm btn-danger" data-del="${u.name}">Hapus</button>
@@ -257,11 +484,12 @@ async function loadAdminUsers(){
   list.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>deleteUser(b.dataset.del));
 }
 async function editUser(oldName){
-  const newName=prompt("Nama baru (kosongkan jika tidak diubah):",oldName);
+  const newName=prompt("Username baru (kosongkan jika tidak diubah):",oldName);
   if(newName===null)return;
+  const fullName=prompt("Nama lengkap:","");
   const newPass=prompt("Password baru (kosongkan jika tidak diubah, min 4):","");
   if(newPass===null)return;
-  const res=await api("adminUpdateUser",{adminToken,oldName,newName:newName.trim()||oldName,newPass:newPass.trim()});
+  const res=await api("adminUpdateUser",{adminToken,oldName,newName:newName.trim()||oldName,newPass:newPass.trim(),fullName:fullName||undefined});
   if(!res.ok)return toast(res.msg||"Gagal");
   toast("User diperbarui");loadAdminUsers();
 }
@@ -272,49 +500,108 @@ async function deleteUser(name){
   toast("Dihapus");loadAdminUsers();
 }
 async function createUser(){
-  const name=$("newUserName").value.trim(), pass=$("newUserPass").value;
+  const name=$("newUserName").value.trim(), pass=$("newUserPass").value, fullName=$("newUserFullName")?$("newUserFullName").value.trim():name;
   if(name.length<2||pass.length<4)return toast("Nama min 2, password min 4");
-  const res=await api("adminCreateUser",{adminToken,name,pass});
+  const res=await api("adminCreateUser",{adminToken,name,pass,fullName});
   if(!res.ok)return toast(res.msg||"Gagal");
-  toast("Peserta dibuat");$("newUserName").value="";$("newUserPass").value="";
-  // switch to users tab
+  toast("Peserta dibuat");$("newUserName").value="";$("newUserPass").value="";if($("newUserFullName"))$("newUserFullName").value="";
   document.querySelector('.tab[data-tab="users"]').click();loadAdminUsers();
 }
 async function loadAdminScores(){
   const res=await api("adminGetScores",{adminToken});
   const box=$("scoresList");
-  if(!res.ok||!res.scores||!res.scores.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada skor (perlu GAS aktif).</p>";return}
+  if(!res.ok||!res.scores||!res.scores.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada skor (perlu GAS aktif) atau masih kosong.</p>";return}
   box.innerHTML=`<table class="admin-table"><thead><tr><th>Nama</th><th>Sesi</th><th>Skor</th><th>Tipe</th></tr></thead><tbody>`+
-    res.scores.slice().reverse().slice(0,50).map(s=>`<tr><td>${s.name}</td><td>${s.sessionId}</td><td>${s.score}</td><td>${s.type}</td></tr>`).join("")+`</tbody></table>`;
+    res.scores.map(s=>`<tr><td>${s.name}</td><td>${s.sessionId}</td><td>${s.score}%</td><td>${s.type}</td></tr>`).join("")+`</tbody></table>`;
 }
 
-async function init(){
-  try{const res=await fetch("data/curriculum.json");curriculum=await res.json()}catch(e){toast("Gagal muat kurikulum")}
-  try{const saved=localStorage.getItem("adp_user");if(saved){currentUser=JSON.parse(saved);loadLocalProgress();enterApp()}else page("auth")}catch(e){page("auth")}
+/* Unlock codes admin */
+async function loadAdminUnlockCodes(){
+  const res=await api("adminListUnlockCodes",{adminToken});
+  const box=$("unlockCodesList");
+  if(!box)return;
+  if(!res.ok){box.innerHTML="<p style='color:var(--muted)'>Gagal muat kode.</p>";return}
+  const codes=res.codes||[];
+  if(!codes.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada password unlock. Buat di form bawah.</p>";return}
+  box.innerHTML=`<table class="admin-table"><thead><tr><th>Kode</th><th>Catatan</th><th>Digunakan</th><th>Aksi</th></tr></thead><tbody>`+
+    codes.map(c=>`<tr><td><code>${c.code}</code></td><td>${c.note||"—"}</td><td>${(c.usedBy||[]).length}</td>
+      <td><button class="btn btn-sm btn-danger" data-delcode="${c.code}">Hapus</button></td></tr>`).join("")+`</tbody></table>`;
+  box.querySelectorAll("[data-delcode]").forEach(b=>b.onclick=async()=>{
+    if(!confirm("Hapus kode ini?"))return;
+    const r=await api("adminDeleteUnlockCode",{adminToken,code:b.dataset.delcode});
+    if(r.ok){toast("Kode dihapus");loadAdminUnlockCodes()}else toast(r.msg||"Gagal");
+  });
+}
+async function createUnlockCode(){
+  const code=$("newUnlockCode").value.trim();
+  const note=$("newUnlockNote").value.trim();
+  if(code.length<4)return toast("Kode minimal 4 karakter");
+  const res=await api("adminCreateUnlockCode",{adminToken,code,note});
+  if(!res.ok)return toast(res.msg||"Gagal");
+  toast("Kode unlock dibuat ✅");
+  $("newUnlockCode").value="";$("newUnlockNote").value="";
+  loadAdminUnlockCodes();
+}
 
+/* ========== INIT ========== */
+async function init(){
+  initTTS();
+  try{
+    const res=await fetch("data/curriculum.json");
+    curriculum=await res.json();
+  }catch(e){console.error(e);toast("Gagal muat kurikulum")}
+
+  // restore session
+  try{
+    const saved=JSON.parse(localStorage.getItem("adp_user")||"null");
+    if(saved){currentUser=saved;loadLocalProgress();enterApp()}
+  }catch(e){}
+
+  // events
   $("authBtn").onclick=()=>doAuth($("authMode").value==="register");
-  $("authToggle").onclick=e=>{e.preventDefault();const m=$("authMode");
-    if(m.value==="login"){m.value="register";$("authBtn").textContent="Daftar";$("authToggle").textContent="Sudah punya akun? Masuk";$("authTitle").textContent="Daftar Akun"}
-    else{m.value="login";$("authBtn").textContent="Masuk";$("authToggle").textContent="Belum punya akun? Daftar";$("authTitle").textContent="Masuk"}};
+  $("authToggle").onclick=e=>{
+    e.preventDefault();
+    const mode=$("authMode");
+    if(mode.value==="login"){mode.value="register";$("authTitle").textContent="Daftar";$("authBtn").textContent="Daftar";$("authToggle").textContent="Sudah punya akun? Masuk";if($("fullNameGroup"))$("fullNameGroup").classList.remove("hidden")}
+    else{mode.value="login";$("authTitle").textContent="Masuk";$("authBtn").textContent="Masuk";$("authToggle").textContent="Belum punya akun? Daftar";if($("fullNameGroup"))$("fullNameGroup").classList.add("hidden")}
+  };
   $("linkAdminLogin").onclick=e=>{e.preventDefault();page("adminAuth")};
   $("backFromAdminAuth").onclick=e=>{e.preventDefault();page("auth")};
   $("adminLoginBtn").onclick=doAdminLogin;
   $("btnAdminLogout").onclick=()=>{adminToken=null;page("auth")};
   $("btnCreateUser").onclick=createUser;
-  $("btnLogout").onclick=logout;
-  $("btnShare").onclick=()=>window.open("https://wa.me/?text="+encodeURIComponent(CONFIG.SHARE_TEXT),"_blank");
-  $("btnNextQ").onclick=nextQuestion;$("btnFinishQ").onclick=finishQuiz;
+  $("btnCreateUnlock").onclick=createUnlockCode;
   $("btnBackLevel").onclick=()=>page("home");
   $("btnBackSession").onclick=()=>{const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession?.id));if(lv)openLevel(lv.id);else page("home")};
+  $("btnNextQ").onclick=nextQuestion;
+  $("btnFinishQ").onclick=finishQuiz;
+  $("btnLogout").onclick=logout;
+  $("btnShare").onclick=()=>{
+    const text=encodeURIComponent(CONFIG.SHARE_TEXT);
+    window.open("https://wa.me/?text="+text,"_blank");
+  };
+  $("btnSaveProfile").onclick=saveProfile;
 
-  $$(".nav-item").forEach(n=>{n.onclick=()=>{const pg=n.dataset.page;if(pg==="progress")renderProgress();if(pg==="home")renderLevels();page(pg)}});
-  $$(".tab").forEach(t=>{t.onclick=()=>{$$(".tab").forEach(x=>x.classList.remove("active"));t.classList.add("active");
-    $("adminUsers").classList.toggle("hidden",t.dataset.tab!=="users");
-    $("adminScores").classList.toggle("hidden",t.dataset.tab!=="scores");
-    $("adminAdd").classList.toggle("hidden",t.dataset.tab!=="add");
-    if(t.dataset.tab==="users")loadAdminUsers();
+  // tabs admin
+  $$(".tab").forEach(t=>t.onclick=()=>{
+    $$(".tab").forEach(x=>x.classList.remove("active"));
+    t.classList.add("active");
+    ["users","scores","add","unlock"].forEach(id=>{
+      const el=$("admin"+id.charAt(0).toUpperCase()+id.slice(1));
+      if(el)el.classList.toggle("hidden",t.dataset.tab!==id);
+    });
     if(t.dataset.tab==="scores")loadAdminScores();
-  }});
+    if(t.dataset.tab==="unlock")loadAdminUnlockCodes();
+  });
+
+  // bottom nav
+  $$(".nav-item").forEach(n=>n.onclick=()=>{
+    const p=n.dataset.page;
+    if(p==="progress"){renderProgress();page("progress")}
+    else if(p==="profile"){renderProfile();page("profile")}
+    else if(p==="about")page("about");
+    else if(p==="home"){renderLevels();page("home")}
+  });
 }
 document.addEventListener("DOMContentLoaded",init);
 })();

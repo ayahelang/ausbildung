@@ -57,6 +57,21 @@ function doPost(e) {
       case "hallOfFame":
         result = hallOfFame();
         break;
+      case "updateProfile":
+        result = updateProfile(data.name, data.fullName, data.newPass);
+        break;
+      case "adminListUnlockCodes":
+        result = adminListUnlockCodes(data.adminToken);
+        break;
+      case "adminCreateUnlockCode":
+        result = adminCreateUnlockCode(data.adminToken, data.code, data.note);
+        break;
+      case "adminDeleteUnlockCode":
+        result = adminDeleteUnlockCode(data.adminToken, data.code);
+        break;
+      case "useUnlockCode":
+        result = useUnlockCode(data.code, data.name);
+        break;
       default:
         result = { ok: false, msg: "Unknown action: " + action };
     }
@@ -95,10 +110,11 @@ function getSS() {
 
 function ensureSheets_(ss) {
   const needed = {
-    Users: ["name", "passHash", "salt", "created", "lastLogin", "role"],
+    Users: ["name", "passHash", "salt", "created", "lastLogin", "role", "fullName"],
     Progress: ["name", "sessionId", "type", "score", "timestamp"],
     Scores: ["name", "sessionId", "score", "type", "date"],
-    Config: ["key", "value"]
+    Config: ["key", "value"],
+    UnlockCodes: ["code", "note", "created", "usedBy"]
   };
   const existing = ss.getSheets().map(s => s.getName());
   Object.keys(needed).forEach(name => {
@@ -177,8 +193,8 @@ function registerUser(name, pass) {
   }
   const salt = Utilities.getUuid().slice(0, 8);
   const hash = hashPass_(pass, salt);
-  sheet.appendRow([name, hash, salt, new Date().toISOString(), "", "user"]);
-  return { ok: true, user: { name: name } };
+  sheet.appendRow([name, hash, salt, new Date().toISOString(), "", "user", ""]);
+  return { ok: true, user: { name: name, fullName: name } };
 }
 
 function loginUser(name, pass) {
@@ -192,7 +208,7 @@ function loginUser(name, pass) {
       const hash = hashPass_(pass, data[i][2]);
       if (hash === data[i][1]) {
         sheet.getRange(i + 1, 5).setValue(new Date().toISOString());
-        return { ok: true, user: { name: data[i][0], role: data[i][5] || "user" } };
+        return { ok: true, user: { name: data[i][0], fullName: data[i][6] || data[i][0], role: data[i][5] || "user" } };
       }
       return { ok: false, msg: "Password salah" };
     }
@@ -234,7 +250,7 @@ function getProgress(name) {
       const score = Number(data[i][3]) || 0;
       if (!progress[sid]) progress[sid] = {};
       progress[sid][type] = score;
-      if (type === "posttest" && score >= 70) progress[sid].completed = true;
+      if (type === "posttest" && score >= 90) progress[sid].completed = true;
     }
   }
   return { ok: true, progress: progress };
@@ -362,4 +378,102 @@ function adminGetScores(token) {
     });
   }
   return { ok: true, scores: rows.slice(-200) };
+}
+
+
+/* ========== PROFILE ========== */
+function updateProfile(name, fullName, newPass) {
+  name = String(name || "").trim();
+  const ss = getSS();
+  const sheet = ss.getSheetByName("Users");
+  const data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    if (String(data[i][0]).toLowerCase() === name.toLowerCase()) {
+      if (fullName) {
+        // fullName column may be index 6
+        if (data[0].length < 7) {
+          // add header if missing
+          sheet.getRange(1, 7).setValue("fullName");
+        }
+        sheet.getRange(i + 1, 7).setValue(String(fullName));
+      }
+      if (newPass && String(newPass).length >= 4) {
+        const salt = data[i][2];
+        const hash = hashPass_(newPass, salt);
+        sheet.getRange(i + 1, 2).setValue(hash);
+      }
+      return { ok: true, user: { name: name, fullName: fullName || data[i][6] || name } };
+    }
+  }
+  return { ok: false, msg: "User tidak ditemukan" };
+}
+
+/* ========== UNLOCK CODES ========== */
+function adminListUnlockCodes(token) {
+  if (!checkAdminToken_(token)) return { ok: false, msg: "Unauthorized" };
+  const ss = getSS();
+  const sheet = ss.getSheetByName("UnlockCodes");
+  if (!sheet) return { ok: true, codes: [] };
+  const data = sheet.getDataRange().getValues();
+  const codes = [];
+  for (var i = 1; i < data.length; i++) {
+    if (!data[i][0]) continue;
+    codes.push({
+      code: String(data[i][0]),
+      note: String(data[i][1] || ""),
+      created: data[i][2],
+      usedBy: String(data[i][3] || "").split(",").filter(Boolean)
+    });
+  }
+  return { ok: true, codes: codes };
+}
+
+function adminCreateUnlockCode(token, code, note) {
+  if (!checkAdminToken_(token)) return { ok: false, msg: "Unauthorized" };
+  code = String(code || "").trim();
+  if (code.length < 4) return { ok: false, msg: "Kode minimal 4 karakter" };
+  const ss = getSS();
+  const sheet = ss.getSheetByName("UnlockCodes");
+  const data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === code) return { ok: false, msg: "Kode sudah ada" };
+  }
+  sheet.appendRow([code, note || "", new Date().toISOString(), ""]);
+  return { ok: true, msg: "Kode dibuat" };
+}
+
+function adminDeleteUnlockCode(token, code) {
+  if (!checkAdminToken_(token)) return { ok: false, msg: "Unauthorized" };
+  code = String(code || "").trim();
+  const ss = getSS();
+  const sheet = ss.getSheetByName("UnlockCodes");
+  const data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === code) {
+      sheet.deleteRow(i + 1);
+      return { ok: true, msg: "Kode dihapus" };
+    }
+  }
+  return { ok: false, msg: "Kode tidak ditemukan" };
+}
+
+function useUnlockCode(code, name) {
+  code = String(code || "").trim();
+  name = String(name || "").trim();
+  if (!code) return { ok: false, msg: "Kode kosong" };
+  const ss = getSS();
+  const sheet = ss.getSheetByName("UnlockCodes");
+  if (!sheet) return { ok: false, msg: "Kode tidak valid" };
+  const data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === code) {
+      var used = String(data[i][3] || "");
+      if (used.indexOf(name) === -1) {
+        used = used ? used + "," + name : name;
+        sheet.getRange(i + 1, 4).setValue(used);
+      }
+      return { ok: true, msg: "Kode diterima" };
+    }
+  }
+  return { ok: false, msg: "Kode tidak valid" };
 }
