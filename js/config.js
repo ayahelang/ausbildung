@@ -3,7 +3,7 @@
    Password admin TIDAK disimpan di sini – hanya di Script Properties.
 */
 const CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
+  GAS_URL: "https://script.google.com/macros/s/AKfycbweP9SdQxw_2NezmSJn_sCTKeg1DLd7VFbytqOvltk900px7XMOPhl4t33K4S_QJEdVUw/exec",
   USE_LOCAL_FALLBACK: true,
   SITE_NAME: "Ausbildung Deutsch Prep",
   SITE_URL: "https://ausbildung.silverhawk.web.id",
