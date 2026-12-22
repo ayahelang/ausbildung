@@ -127,7 +127,7 @@
   
     <div class="card mt-3" id="mockSection">
       <h3 style="margin:0 0 6px">🎯 Simulasi Ujian Penuh (Mock)</h3>
-      <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal lebih banyak dari ujian asli. Target latihan internal: <strong>≥ 90%</strong>. Timer per modul opsional.</p>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal + simulasi modul + <strong>Sprechen</strong>. Target latihan ≥ 90%. Jalan di GitHub Pages; skor tersimpan lokal dan ke Sheet jika GAS aktif.</p>
       <div id="mockExamList" class="mock-grid"></div>
     </div>
 </section>
@@ -168,6 +168,23 @@
     <div class="flex gap-2">
       <button class="btn btn-primary flex-1 hidden" id="btnNextQ">Soal Berikutnya →</button>
       <button class="btn btn-accent flex-1 hidden" id="btnFinishQ">Lihat Hasil</button>
+    </div>
+  </section>
+
+
+  <!-- SPRECHEN PRACTICE -->
+  <section id="sprechen" class="page">
+    <div class="quiz-header">
+      <h3 id="sprechenTitle">Sprechen</h3>
+      <span id="sprechenProgress" style="color:var(--muted);font-size:.9rem">1 / 1</span>
+      <span id="sprechenTimer" class="quiz-timer hidden">⏱ --:--</span>
+    </div>
+    <div class="card" id="sprechenCard">
+      <div id="sprechenBody">Memuat...</div>
+    </div>
+    <div class="flex gap-2" style="margin-top:12px">
+      <button class="btn btn-outline flex-1" id="btnSprechenBack">← Beranda</button>
+      <button class="btn btn-primary flex-1 hidden" id="btnSprechenNext">Lanjut →</button>
     </div>
   </section>
 
