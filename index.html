@@ -72,6 +72,7 @@
       <button class="tab" data-tab="scores">Skor</button>
       <button class="tab" data-tab="add">Tambah</button>
       <button class="tab" data-tab="unlock">Unlock Codes</button>
+      <button class="tab" data-tab="stats">Statistik</button>
     </div>
     <div id="adminUsers" class="card">
       <div id="usersList">Memuat...</div>
@@ -95,6 +96,20 @@
       <button class="btn btn-primary btn-block" id="btnCreateUnlock">Buat Kode Unlock</button>
     </div>
     <button class="btn btn-outline btn-block mt-3" id="btnAdminLogout">Keluar Admin</button>
+
+    <div id="adminStats" class="card hidden">
+      <h3 style="margin-bottom:12px">📈 Statistik Kunjungan & Donasi</h3>
+      <div id="adminStatsContent" style="display:grid;gap:12px">
+        <div class="stat-grid">
+          <div class="stat-card"><div class="stat-num" id="statToday">—</div><div class="stat-label">Hari ini</div></div>
+          <div class="stat-card"><div class="stat-num" id="statYesterday">—</div><div class="stat-label">Kemarin</div></div>
+          <div class="stat-card"><div class="stat-num" id="statTotal">—</div><div class="stat-label">Total kunjungan</div></div>
+          <div class="stat-card"><div class="stat-num" id="statDonate">—</div><div class="stat-label">Buka kartu donasi</div></div>
+        </div>
+        <p style="font-size:.85rem;color:var(--muted);margin:0">Kunjungan dihitung per sesi browser (sekali per hari per perangkat). "Buka kartu donasi" = berapa kali pengguna membuka QRIS/nomor donasi.</p>
+        <button class="btn btn-outline btn-sm" id="btnRefreshStats">Refresh statistik</button>
+      </div>
+    </div>
   </section>
 
   <!-- HOME -->
@@ -190,17 +205,42 @@
       <p style="margin:10px 0;color:var(--muted)">Sertifikat yang relevan: <strong>Goethe-Zertifikat B1/B2</strong>, <strong>telc Deutsch B1/B2</strong>, <strong>ÖSD B1/B2</strong>.</p>
       <p style="margin:10px 0;color:var(--muted);font-size:.9rem">Kurikulum mengacu pada deskripsi kompetensi CEFR & Goethe-Institut serta kebutuhan praktis Ausbildung (B1 minimum visa, B2 sering direkomendasikan).</p>
       <hr style="margin:16px 0;border:none;border-top:1px solid var(--border)" />
+      <div class="donate-box">
+        <h3 style="margin:0 0 8px">☕ Traktir Kopi / Donasi Sukarela</h3>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:.92rem">Kalau aplikasi ini membantu, boleh traktir kopi untuk Teddy Mulyana. Sukarela, tidak wajib.</p>
+        <button class="btn btn-primary btn-block" id="btnOpenDonate" type="button">Lihat QRIS & Nomor Donasi</button>
+      </div>
+      <hr style="margin:16px 0;border:none;border-top:1px solid var(--border)" />
       <p style="font-size:.85rem;color:var(--muted)">Powered by <a href="https://silverhawk.web.id" target="_blank" rel="noopener">Silverhawk Network</a><br/>ausbildung.silverhawk.web.id</p>
     </div>
   </section>
 </div>
 
+<button type="button" id="fabDonate" class="fab-donate" title="Traktir kopi">☕</button>
 <nav class="bottom-nav">
   <button class="nav-item active" data-page="home"><span class="icon">🏠</span>Beranda</button>
   <button class="nav-item" data-page="progress"><span class="icon">📊</span>Progress</button>
   <button class="nav-item" data-page="profile"><span class="icon">👤</span>Profil</button>
   <button class="nav-item" data-page="about"><span class="icon">ℹ️</span>Info</button>
 </nav>
+
+<!-- DONATE MODAL -->
+<div id="donateModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
+  <div class="modal-card donate-modal">
+    <button type="button" class="modal-close" id="btnCloseDonate" aria-label="Tutup">×</button>
+    <h3 id="donateTitle">☕ Traktir Kopi – Teddy Mulyana</h3>
+    <p class="donate-sub">Scan QRIS atau transfer via Dana / GoPay. Terima kasih atas dukungannya!</p>
+    <div class="qris-wrap">
+      <img src="assets/qris-teddy.jpg" alt="QRIS Teddy Mulyana - Elang n Brili Homesh" id="qrisImg" loading="lazy" />
+    </div>
+    <div class="donate-numbers">
+      <div class="donate-row"><span class="donate-label">Dana</span><strong id="danaNum">85159922358</strong><button type="button" class="btn btn-outline btn-sm btn-copy" data-copy="85159922358">Salin</button></div>
+      <div class="donate-row"><span class="donate-label">GoPay</span><strong id="gopayNum">085158822803</strong><button type="button" class="btn btn-outline btn-sm btn-copy" data-copy="085158822803">Salin</button></div>
+    </div>
+    <p class="donate-note">Atas nama: <strong>Teddy Mulyana</strong> · Merchant: Elang n Brili Homesh</p>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 <script src="js/config.js"></script>
 <script src="js/app.js"></script>
