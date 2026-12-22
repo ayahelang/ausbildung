@@ -18,17 +18,17 @@
   {
     "id": "mock-b1",
     "level": "B1",
-    "title": "Mock B1 · Goethe-style modul (bank ≥ asli)",
-    "description": "Simulasi penuh B1 — jumlah item ≥ ujian asli agar siap target 90%+.",
-    "count": 62,
+    "title": "Mock B1 · teks panjang + dialog Hören",
+    "description": "Lesen dengan teks panjang multi-soal, Hören dialog A/B (TTS), 3 tugas Schreiben. Target latihan ≥90%.",
+    "count": 55,
     "passScore": 90
   },
   {
     "id": "mock-b2",
     "level": "B2",
-    "title": "Mock B2 · bank diperbesar",
-    "description": "Simulasi penuh B2 — jumlah item ≥ ujian asli agar siap target 90%+.",
-    "count": 51,
+    "title": "Mock B2 · teks panjang + dialog profesional",
+    "description": "Lesen multi-paragraf, Hören dialog formal A/B, 2 tugas Schreiben panjang. Target latihan ≥90%.",
+    "count": 55,
     "passScore": 90
   }
 ]

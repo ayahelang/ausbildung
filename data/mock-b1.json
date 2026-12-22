@@ -1,26 +1,26 @@
 {
   "id": "mock-b1",
   "level": "B1",
-  "title": "Mock B1 · Goethe-style modul (bank ≥ asli)",
-  "description": "Simulasi penuh B1 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "title": "Mock B1 · teks panjang + dialog Hören",
+  "description": "Lesen dengan teks panjang multi-soal, Hören dialog A/B (TTS), 3 tugas Schreiben. Target latihan ≥90%.",
   "passScore": 90,
   "modules": [
     {
       "name": "Lesen",
       "from": 1,
-      "to": 30,
+      "to": 32,
       "timeMin": 65
     },
     {
       "name": "Hören",
-      "from": 31,
-      "to": 60,
+      "from": 33,
+      "to": 52,
       "timeMin": 40
     },
     {
       "name": "Schreiben",
-      "from": 61,
-      "to": 62,
+      "from": 53,
+      "to": 55,
       "timeMin": 60
     }
   ],
@@ -28,8 +28,34 @@
     {
       "id": 1,
       "type": "rf",
-      "text": "Viele Azubis arbeiten drei Tage im Betrieb und lernen zwei Tage in der Berufsschule. Pünktlichkeit ist sehr wichtig.",
-      "q": "Azubis gehen auch zur Berufsschule.",
+      "text": "Viele junge Menschen aus dem Ausland machen in Deutschland eine duale Ausbildung. Das bedeutet: Sie arbeiten in einem Betrieb und besuchen gleichzeitig die Berufsschule. In der Berufsschule lernen sie Theorie, Gesetze und Fachbegriffe. Im Betrieb üben sie praktische Aufgaben. Pünktlichkeit ist besonders wichtig. Wer zu spät kommt, muss das oft erklären. Außerdem brauchen Azubis ein Bankkonto und eine Krankenversicherung. Am Anfang ist die Sprache manchmal schwierig. Deshalb helfen viele Betriebe mit einfachen Erklärungen und Mentoren.",
+      "q": "Bei der dualen Ausbildung gibt es Betrieb und Berufsschule.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Disebut eksplisit.",
+      "module": "Lesen"
+    },
+    {
+      "id": 2,
+      "type": "rf",
+      "text": "Viele junge Menschen aus dem Ausland machen in Deutschland eine duale Ausbildung. Das bedeutet: Sie arbeiten in einem Betrieb und besuchen gleichzeitig die Berufsschule. In der Berufsschule lernen sie Theorie, Gesetze und Fachbegriffe. Im Betrieb üben sie praktische Aufgaben. Pünktlichkeit ist besonders wichtig. Wer zu spät kommt, muss das oft erklären. Außerdem brauchen Azubis ein Bankkonto und eine Krankenversicherung. Am Anfang ist die Sprache manchmal schwierig. Deshalb helfen viele Betriebe mit einfachen Erklärungen und Mentoren.",
+      "q": "In der Berufsschule macht man nur praktische Aufgaben im Betrieb.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Teori di sekolah, praktik di Betrieb.",
+      "module": "Lesen"
+    },
+    {
+      "id": 3,
+      "type": "rf",
+      "text": "Viele junge Menschen aus dem Ausland machen in Deutschland eine duale Ausbildung. Das bedeutet: Sie arbeiten in einem Betrieb und besuchen gleichzeitig die Berufsschule. In der Berufsschule lernen sie Theorie, Gesetze und Fachbegriffe. Im Betrieb üben sie praktische Aufgaben. Pünktlichkeit ist besonders wichtig. Wer zu spät kommt, muss das oft erklären. Außerdem brauchen Azubis ein Bankkonto und eine Krankenversicherung. Am Anfang ist die Sprache manchmal schwierig. Deshalb helfen viele Betriebe mit einfachen Erklärungen und Mentoren.",
+      "q": "Pünktlichkeit spielt eine große Rolle.",
       "answer": true,
       "options": [
         "Richtig",
@@ -39,10 +65,140 @@
       "module": "Lesen"
     },
     {
-      "id": 2,
+      "id": 4,
       "type": "rf",
-      "text": "Viele Azubis arbeiten drei Tage im Betrieb und lernen zwei Tage in der Berufsschule. Pünktlichkeit ist sehr wichtig.",
-      "q": "Pünktlichkeit ist unwichtig.",
+      "text": "Viele junge Menschen aus dem Ausland machen in Deutschland eine duale Ausbildung. Das bedeutet: Sie arbeiten in einem Betrieb und besuchen gleichzeitig die Berufsschule. In der Berufsschule lernen sie Theorie, Gesetze und Fachbegriffe. Im Betrieb üben sie praktische Aufgaben. Pünktlichkeit ist besonders wichtig. Wer zu spät kommt, muss das oft erklären. Außerdem brauchen Azubis ein Bankkonto und eine Krankenversicherung. Am Anfang ist die Sprache manchmal schwierig. Deshalb helfen viele Betriebe mit einfachen Erklärungen und Mentoren.",
+      "q": "Azubis brauchen keine Krankenversicherung.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Teks menyebut Krankenkasse/asuransi.",
+      "module": "Lesen"
+    },
+    {
+      "id": 5,
+      "type": "rf",
+      "text": "Viele junge Menschen aus dem Ausland machen in Deutschland eine duale Ausbildung. Das bedeutet: Sie arbeiten in einem Betrieb und besuchen gleichzeitig die Berufsschule. In der Berufsschule lernen sie Theorie, Gesetze und Fachbegriffe. Im Betrieb üben sie praktische Aufgaben. Pünktlichkeit ist besonders wichtig. Wer zu spät kommt, muss das oft erklären. Außerdem brauchen Azubis ein Bankkonto und eine Krankenversicherung. Am Anfang ist die Sprache manchmal schwierig. Deshalb helfen viele Betriebe mit einfachen Erklärungen und Mentoren.",
+      "q": "Manche Betriebe unterstützen neue Azubis mit Erklärungen und Mentoren.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "Was lernen Azubis in der Berufsschule laut Text?",
+      "options": [
+        "Nur Sport",
+        "Theorie, Gesetze und Fachbegriffe",
+        "Nur Kochen"
+      ],
+      "answer": 1,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Was ist am Anfang oft schwierig?",
+      "options": [
+        "Die Sprache",
+        "Das Wetter in Indonesien",
+        "Das Kino"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 8,
+      "type": "rf",
+      "text": "Immer mehr Unternehmen diskutieren über Homeoffice. Einerseits sparen Mitarbeiter Zeit und können sich besser konzentrieren. Andererseits fehlt der direkte Austausch im Team. Besonders für Auszubildende kann das ein Problem sein, weil sie am Anfang viel von Kollegen lernen. Ein Kompromiss könnte sein, ein oder zwei Tage pro Woche von zu Hause zu arbeiten, sofern die Aufgaben klar formuliert sind. Wichtig ist auch, dass Ausbilder regelmäßig Feedback geben.",
+      "q": "Homeoffice hat laut Text nur Vorteile.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Ada pro dan kontra.",
+      "module": "Lesen"
+    },
+    {
+      "id": 9,
+      "type": "rf",
+      "text": "Immer mehr Unternehmen diskutieren über Homeoffice. Einerseits sparen Mitarbeiter Zeit und können sich besser konzentrieren. Andererseits fehlt der direkte Austausch im Team. Besonders für Auszubildende kann das ein Problem sein, weil sie am Anfang viel von Kollegen lernen. Ein Kompromiss könnte sein, ein oder zwei Tage pro Woche von zu Hause zu arbeiten, sofern die Aufgaben klar formuliert sind. Wichtig ist auch, dass Ausbilder regelmäßig Feedback geben.",
+      "q": "Für Azubis kann fehlender Austausch problematisch sein.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 10,
+      "type": "rf",
+      "text": "Immer mehr Unternehmen diskutieren über Homeoffice. Einerseits sparen Mitarbeiter Zeit und können sich besser konzentrieren. Andererseits fehlt der direkte Austausch im Team. Besonders für Auszubildende kann das ein Problem sein, weil sie am Anfang viel von Kollegen lernen. Ein Kompromiss könnte sein, ein oder zwei Tage pro Woche von zu Hause zu arbeiten, sofern die Aufgaben klar formuliert sind. Wichtig ist auch, dass Ausbilder regelmäßig Feedback geben.",
+      "q": "Ein möglicher Kompromiss sind ein bis zwei Homeoffice-Tage.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "q": "Was sollte laut Text regelmäßig passieren?",
+      "options": [
+        "Feedback von Ausbildern",
+        "Keine Kommunikation",
+        "Nur Urlaub"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "q": "Warum kann Homeoffice für Azubis schwierig sein?",
+      "options": [
+        "Sie lernen viel von Kollegen",
+        "Es gibt kein Internet in DE",
+        "Azubis dürfen nie arbeiten"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 13,
+      "type": "rf",
+      "text": "Wer sich auf eine Ausbildungsstelle bewirbt, braucht in der Regel einen Lebenslauf und ein Anschreiben. Im Anschreiben erklärt man Motivation und passende Stärken. Es ist besser, konkrete Beispiele zu nennen, zum Beispiel Teamarbeit in der Schule oder ein Praktikum. Im Vorstellungsgespräch stellen Betriebe Fragen zu Stärken, Schwächen und Zielen. Man sollte höflich, pünktlich und ehrlich antworten. Am Ende darf man auch eigene Fragen stellen, etwa zur Betreuung im Betrieb oder zum Ablauf der Berufsschule.",
+      "q": "Zum Bewerben gehören oft Lebenslauf und Anschreiben.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 14,
+      "type": "rf",
+      "text": "Wer sich auf eine Ausbildungsstelle bewirbt, braucht in der Regel einen Lebenslauf und ein Anschreiben. Im Anschreiben erklärt man Motivation und passende Stärken. Es ist besser, konkrete Beispiele zu nennen, zum Beispiel Teamarbeit in der Schule oder ein Praktikum. Im Vorstellungsgespräch stellen Betriebe Fragen zu Stärken, Schwächen und Zielen. Man sollte höflich, pünktlich und ehrlich antworten. Am Ende darf man auch eigene Fragen stellen, etwa zur Betreuung im Betrieb oder zum Ablauf der Berufsschule.",
+      "q": "Im Anschreiben sollte man nur 'Bitte einstellen' schreiben.",
       "answer": false,
       "options": [
         "Richtig",
@@ -52,33 +208,48 @@
       "module": "Lesen"
     },
     {
-      "id": 3,
-      "type": "mc",
-      "q": "Meiner Meinung nach dipakai untuk",
+      "id": 15,
+      "type": "rf",
+      "text": "Wer sich auf eine Ausbildungsstelle bewirbt, braucht in der Regel einen Lebenslauf und ein Anschreiben. Im Anschreiben erklärt man Motivation und passende Stärken. Es ist besser, konkrete Beispiele zu nennen, zum Beispiel Teamarbeit in der Schule oder ein Praktikum. Im Vorstellungsgespräch stellen Betriebe Fragen zu Stärken, Schwächen und Zielen. Man sollte höflich, pünktlich und ehrlich antworten. Am Ende darf man auch eigene Fragen stellen, etwa zur Betreuung im Betrieb oder zum Ablauf der Berufsschule.",
+      "q": "Im Interview darf man auch Fragen stellen.",
+      "answer": true,
       "options": [
-        "opini",
-        "nama bulan"
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "Was ist im Anschreiben hilfreich?",
+      "options": [
+        "Konkrete Beispiele",
+        "Nur Emojis",
+        "Keine Motivation"
       ],
       "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
-      "id": 4,
+      "id": 17,
       "type": "mc",
-      "q": "obwohl menandai",
+      "q": "Welche Haltung wird empfohlen?",
       "options": [
-        "kontras",
-        "harga"
+        "höflich, pünktlich, ehrlich",
+        "zu spät und unhöflich",
+        "nur schweigen"
       ],
       "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
-      "id": 5,
+      "id": 18,
       "type": "mc",
-      "q": "deshalb menandai",
+      "q": "'deshalb' menandai",
       "options": [
         "akibat",
         "warna"
@@ -88,165 +259,9 @@
       "module": "Lesen"
     },
     {
-      "id": 6,
-      "type": "mc",
-      "q": "Relativsatz verb di",
-      "options": [
-        "akhir",
-        "awal selalu"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 7,
-      "type": "mc",
-      "q": "Passiv dasar",
-      "options": [
-        "werden + Partizip II",
-        "haben + infinitiv saja"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 8,
-      "type": "mc",
-      "q": "um ... zu",
-      "options": [
-        "tujuan",
-        "kontras"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 9,
-      "type": "mc",
-      "q": "Bestehensgrenze Goethe B1 modul",
-      "options": [
-        "60",
-        "20"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 10,
-      "type": "mc",
-      "q": "Anschreiben adalah",
-      "options": [
-        "surat lamaran",
-        "tiket"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 11,
-      "type": "mc",
-      "q": "Berufsschule",
-      "options": [
-        "sekolah kejuruan Azubi",
-        "taman bermain"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 12,
-      "type": "mc",
-      "q": "Pünktlichkeit",
-      "options": [
-        "ketepatan waktu",
-        "keterlambatan wajib"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 13,
-      "type": "mc",
-      "q": "zustimmen",
-      "options": [
-        "setuju",
-        "menolak selalu"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 14,
-      "type": "mc",
-      "q": "Nachteil",
-      "options": [
-        "kekurangan",
-        "kelebihan"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 15,
-      "type": "mc",
-      "q": "Kaution",
-      "options": [
-        "jaminan sewa",
-        "nilai musik"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 16,
-      "type": "mc",
-      "q": "Krankenkasse",
-      "options": [
-        "asuransi kesehatan",
-        "stasiun"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 17,
-      "type": "mc",
-      "q": "Lebenslauf",
-      "options": [
-        "CV",
-        "resep"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 18,
-      "type": "mc",
-      "q": "Meiner Meinung nach dipakai untuk · drill",
-      "options": [
-        "opini",
-        "nama bulan"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
       "id": 19,
       "type": "mc",
-      "q": "obwohl menandai · drill",
+      "q": "'obwohl' menandai",
       "options": [
         "kontras",
         "harga"
@@ -258,10 +273,10 @@
     {
       "id": 20,
       "type": "mc",
-      "q": "deshalb menandai · drill",
+      "q": "Passiv dasar memakai",
       "options": [
-        "akibat",
-        "warna"
+        "werden + Partizip II",
+        "nur Adjektiv"
       ],
       "answer": 0,
       "explain": "",
@@ -270,10 +285,10 @@
     {
       "id": 21,
       "type": "mc",
-      "q": "Relativsatz verb di · drill",
+      "q": "'um ... zu' =",
       "options": [
-        "akhir",
-        "awal selalu"
+        "tujuan",
+        "makanan"
       ],
       "answer": 0,
       "explain": "",
@@ -282,10 +297,10 @@
     {
       "id": 22,
       "type": "mc",
-      "q": "Passiv dasar · drill",
+      "q": "Modul Goethe B1 lulus dari",
       "options": [
-        "werden + Partizip II",
-        "haben + infinitiv saja"
+        "60/100",
+        "10/100"
       ],
       "answer": 0,
       "explain": "",
@@ -294,10 +309,10 @@
     {
       "id": 23,
       "type": "mc",
-      "q": "um ... zu · drill",
+      "q": "'zustimmen'",
       "options": [
-        "tujuan",
-        "kontras"
+        "setuju",
+        "selalu menolak"
       ],
       "answer": 0,
       "explain": "",
@@ -306,10 +321,10 @@
     {
       "id": 24,
       "type": "mc",
-      "q": "Bestehensgrenze Goethe B1 modul · drill",
+      "q": "'Kaution'",
       "options": [
-        "60",
-        "20"
+        "jaminan sewa",
+        "tiket bioskop"
       ],
       "answer": 0,
       "explain": "",
@@ -318,10 +333,10 @@
     {
       "id": 25,
       "type": "mc",
-      "q": "Anschreiben adalah · drill",
+      "q": "Relativsatz: verb",
       "options": [
-        "surat lamaran",
-        "tiket"
+        "di akhir",
+        "selalu di awal saja"
       ],
       "answer": 0,
       "explain": "",
@@ -330,10 +345,10 @@
     {
       "id": 26,
       "type": "mc",
-      "q": "Berufsschule · drill",
+      "q": "'Krankenkasse'",
       "options": [
-        "sekolah kejuruan Azubi",
-        "taman bermain"
+        "asuransi kesehatan",
+        "stasiun"
       ],
       "answer": 0,
       "explain": "",
@@ -342,10 +357,10 @@
     {
       "id": 27,
       "type": "mc",
-      "q": "Pünktlichkeit · drill",
+      "q": "'Anschreiben'",
       "options": [
-        "ketepatan waktu",
-        "keterlambatan wajib"
+        "surat lamaran",
+        "jadwal kereta"
       ],
       "answer": 0,
       "explain": "",
@@ -354,19 +369,7 @@
     {
       "id": 28,
       "type": "mc",
-      "q": "zustimmen · drill",
-      "options": [
-        "setuju",
-        "menolak selalu"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Lesen"
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "Nachteil · drill",
+      "q": "'Nachteil'",
       "options": [
         "kekurangan",
         "kelebihan"
@@ -376,12 +379,24 @@
       "module": "Lesen"
     },
     {
+      "id": 29,
+      "type": "mc",
+      "q": "Duales System =",
+      "options": [
+        "Betrieb + Berufsschule",
+        "hanya liburan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
       "id": 30,
       "type": "mc",
-      "q": "Kaution · drill",
+      "q": "'Meinung nach'",
       "options": [
-        "jaminan sewa",
-        "nilai musik"
+        "opini",
+        "angka bank"
       ],
       "answer": 0,
       "explain": "",
@@ -389,446 +404,354 @@
     },
     {
       "id": 31,
-      "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
+      "type": "mc",
+      "q": "'Frist' terkait",
       "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
+        "batas waktu",
+        "cuaca"
       ],
       "answer": 0,
       "explain": "",
-      "module": "Hören"
+      "module": "Lesen"
     },
     {
       "id": 32,
-      "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
+      "type": "mc",
+      "q": "'Lebenslauf'",
       "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
+        "CV",
+        "resep kue"
       ],
       "answer": 0,
       "explain": "",
-      "module": "Hören"
+      "module": "Lesen"
     },
     {
       "id": 33,
       "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
+      "audioText": "A: Hallo, ich möchte mich für die Ausbildung als Mechatroniker bewerben. B: Sehr gut. Haben Sie schon einen Lebenslauf? A: Ja, ich schicke ihn heute per E-Mail.",
+      "q": "Was möchte A machen?",
       "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
+        "Ausbildung als Mechatroniker",
+        "Nur Urlaub buchen",
+        "Das Büro schließen"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 34,
       "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
+      "audioText": "A: Warum lernst du so viel Deutsch? B: Weil ich eine Ausbildung in Deutschland machen will. A: Das klingt sinnvoll.",
+      "q": "Warum lernt B Deutsch?",
       "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
+        "Für eine Ausbildung in Deutschland",
+        "Nur für einen Film",
+        "B lernt kein Deutsch"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 35,
       "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
+      "audioText": "A: Wann beginnt der Unterricht in der Berufsschule? B: Um acht Uhr. Bitte sei pünktlich. A: Alles klar, danke.",
+      "q": "Wann beginnt der Unterricht?",
       "options": [
-        "Ja",
-        "Nein"
+        "Um 8 Uhr",
+        "Um 12 Uhr",
+        "Um 18 Uhr"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 36,
       "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
+      "audioText": "A: Meiner Meinung nach hat Homeoffice Vor- und Nachteile. B: Da stimme ich zu. Besonders Azubis brauchen Kontakt im Betrieb.",
+      "q": "Worüber sind sich A und B einig?",
       "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
+        "Homeoffice hat Vor- und Nachteile / Azubis brauchen Kontakt",
+        "Es gibt kein Homeoffice",
+        "Azubis brauchen nie Kontakt"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 37,
       "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
+      "audioText": "A: Kannst du morgen zur Besprechung kommen? B: Leider nicht. Ich muss zum Arzt. Können wir am Donnerstag sprechen?",
+      "q": "Warum kann B morgen nicht?",
       "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
+        "Arzttermin",
+        "Urlaub in Asien",
+        "Kein Interesse"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 38,
       "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
+      "audioText": "A: Was sind deine Stärken? B: Ich bin zuverlässig und lerne schnell. Außerdem arbeite ich gern im Team.",
+      "q": "Welche Stärke nennt B nicht?",
       "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
+        "Zuverlässigkeit",
+        "Schnell lernen",
+        "Teamfähigkeit",
+        "Ich hasse Teamarbeit"
       ],
-      "answer": 0,
-      "explain": "",
+      "answer": 3,
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 39,
       "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
+      "audioText": "A: Wie lange dauert deine Ausbildung? B: In der Regel drei Jahre. Manchmal ist eine Verkürzung möglich.",
+      "q": "Wie lange dauert die Ausbildung normalerweise?",
       "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
+        "Drei Jahre",
+        "Drei Tage",
+        "Zehn Jahre"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 40,
       "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
+      "audioText": "A: Ich habe den Mietvertrag noch nicht unterschrieben. B: Lies ihn genau. Achte auf die Kaution und die Kündigungsfrist.",
+      "q": "Worauf soll A achten?",
       "options": [
-        "Ja",
-        "Nein"
+        "Kaution und Kündigungsfrist",
+        "Nur die Farbe der Wände",
+        "Den Speiseplan"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 41,
       "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
+      "audioText": "A: Sollen wir das Problem dem Ausbilder melden? B: Ja. Je früher, desto besser. Dann können wir eine Lösung finden.",
+      "q": "Was schlägt B vor?",
       "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
+        "Früh dem Ausbilder melden",
+        "Nichts sagen",
+        "Sofort kündigen ohne Gespräch"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 42,
       "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
+      "audioText": "A: Ich finde Prüfungen stressig. B: Trotzdem solltest du jeden Tag ein bisschen üben. Kleine Schritte helfen.",
+      "q": "Was empfiehlt B?",
       "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
+        "Jeden Tag etwas üben",
+        "Gar nicht lernen",
+        "Nur in der Nacht ohne Pause"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
       "module": "Hören"
     },
     {
       "id": 43,
       "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
+      "audioText": "A: Hallo, ich möchte mich für die Ausbildung als Mechatroniker bewerben. B: Sehr gut. Haben Sie schon einen Lebenslauf? A: Ja, ich schicke ihn heute per E-Mail.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
+        "Ausbildung als Mechatroniker",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 44,
       "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
+      "audioText": "A: Warum lernst du so viel Deutsch? B: Weil ich eine Ausbildung in Deutschland machen will. A: Das klingt sinnvoll.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
+        "Für eine Ausbildung in Deutschland",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 45,
       "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
+      "audioText": "A: Wann beginnt der Unterricht in der Berufsschule? B: Um acht Uhr. Bitte sei pünktlich. A: Alles klar, danke.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ja",
-        "Nein"
+        "Um 8 Uhr",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 46,
       "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
+      "audioText": "A: Meiner Meinung nach hat Homeoffice Vor- und Nachteile. B: Da stimme ich zu. Besonders Azubis brauchen Kontakt im Betrieb.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
+        "Homeoffice hat Vor- und Nachteile / Azubis brauchen Kontakt",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 47,
       "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
+      "audioText": "A: Kannst du morgen zur Besprechung kommen? B: Leider nicht. Ich muss zum Arzt. Können wir am Donnerstag sprechen?",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
+        "Arzttermin",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 48,
       "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
+      "audioText": "A: Was sind deine Stärken? B: Ich bin zuverlässig und lerne schnell. Außerdem arbeite ich gern im Team.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
+        "Ich hasse Teamarbeit",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 49,
       "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
+      "audioText": "A: Wie lange dauert deine Ausbildung? B: In der Regel drei Jahre. Manchmal ist eine Verkürzung möglich.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
+        "Drei Jahre",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 50,
       "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
+      "audioText": "A: Ich habe den Mietvertrag noch nicht unterschrieben. B: Lies ihn genau. Achte auf die Kaution und die Kündigungsfrist.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ja",
-        "Nein"
+        "Kaution und Kündigungsfrist",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 51,
       "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
+      "audioText": "A: Sollen wir das Problem dem Ausbilder melden? B: Ja. Je früher, desto besser. Dann können wir eine Lösung finden.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
+        "Früh dem Ausbilder melden",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 52,
       "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
+      "audioText": "A: Ich finde Prüfungen stressig. B: Trotzdem solltest du jeden Tag ein bisschen üben. Kleine Schritte helfen.",
+      "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
+        "Jeden Tag etwas üben",
+        "Nur das Wetter",
+        "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Ide pokok dialog.",
       "module": "Hören"
     },
     {
       "id": 53,
-      "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
-      "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
+      "type": "schreiben",
+      "q": "Schreiben Teil 1: E-Mail informal (~80 kata). Teman mengundang ke pesta Sabtu; kamu tolak karena ujian B1, usulkan Minggu.",
+      "promptPoints": [
+        "Terima kasih undangan",
+        "Alasan (Prüfung)",
+        "Usul alternatif",
+        "Salam penutup"
       ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
+      "minWords": 70,
+      "modelAnswer": "Hallo Alex, danke für deine Einladung zur Party am Samstag! Leider kann ich nicht kommen, weil ich eine B1-Prüfung habe und noch lernen muss. Hast du am Sonntag Zeit? Dann könnten wir uns in Ruhe treffen. Viele Grüße, Siti",
+      "modelAnswerId": "Halo Alex, terima kasih undangannya! Sabtu saya tidak bisa karena ujian B1. Minggu kamu ada waktu? Salam, Siti",
+      "explain": "Ikuti semua poin; register informal.",
+      "module": "Schreiben"
     },
     {
       "id": 54,
-      "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
-      "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 55,
-      "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
-      "options": [
-        "Ja",
-        "Nein"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 56,
-      "type": "listening",
-      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
-      "q": "Was will die Person machen?",
-      "options": [
-        "Ausbildung Fachinformatiker",
-        "Urlaub nur",
-        "Sofort studieren ohne Praxis"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 57,
-      "type": "listening",
-      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
-      "q": "Was meint die Person?",
-      "options": [
-        "Ada pro dan kontra",
-        "Hanya pro",
-        "Tidak ada opini"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 58,
-      "type": "listening",
-      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
-      "q": "Wann beginnt der Unterricht?",
-      "options": [
-        "8 Uhr",
-        "12 Uhr",
-        "20 Uhr"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 59,
-      "type": "listening",
-      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
-      "q": "Wann wurde die Bewerbung geschickt?",
-      "options": [
-        "gestern",
-        "nächste Woche",
-        "nie"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 60,
-      "type": "listening",
-      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
-      "q": "Geht die Person zur Berufsschule?",
-      "options": [
-        "Ja",
-        "Nein"
-      ],
-      "answer": 0,
-      "explain": "",
-      "module": "Hören"
-    },
-    {
-      "id": 61,
       "type": "schreiben",
-      "q": "Email informal B1: tolak undangan pesta karena ujian, usulkan hari lain (~80 kata ideal).",
+      "q": "Schreiben Teil 2: Forumsbeitrag (~80 kata). Topik: Apakah Azubi boleh 1 hari Homeoffice per Woche?",
       "promptPoints": [
-        "Terima kasih",
-        "Alasan",
-        "Alternatif",
-        "Salam"
+        "Pendapat jelas",
+        "Satu keuntungan",
+        "Satu risiko",
+        "Kesimpulan/kompromi"
       ],
-      "minWords": 60,
-      "modelAnswer": "Hallo Mark, danke für die Einladung! Leider kann ich am Samstag nicht kommen, weil ich eine Prüfung habe. Hättest du am Sonntag Zeit? Viele Grüße, Dewi",
-      "modelAnswerId": "Halo Mark, terima kasih undangannya! Sabtu saya tidak bisa karena ujian. Minggu kamu ada waktu? Salam, Dewi",
+      "minWords": 70,
+      "modelAnswer": "Meiner Meinung nach kann ein Homeoffice-Tag pro Woche sinnvoll sein. Ein Vorteil ist mehr Konzentration bei Theorieaufgaben. Ein Risiko ist weniger Kontakt zu Kollegen. Deshalb sollte der Betrieb klare Aufgaben und regelmäßiges Feedback planen.",
+      "modelAnswerId": "Menurut saya 1 hari home office bisa masuk akal. Plus: lebih fokus. Risiko: kurang kontak. Jadi tugas harus jelas dan ada feedback.",
       "explain": "",
       "module": "Schreiben"
     },
     {
-      "id": 62,
+      "id": 55,
       "type": "schreiben",
-      "q": "Tulis opini forum singkat: pro/kontra HP di Ausbildung.",
+      "q": "Schreiben Teil 3: Email semi-formal singkat ke Ausbilder — minta penjelasan tugas yang belum jelas.",
       "promptPoints": [
-        "Pendapat",
-        "Alasan",
-        "Contoh/kesimpulan"
+        "Sapaan formal/semi",
+        "Sebut tugas",
+        "Minta bantuan",
+        "Terima kasih"
       ],
-      "minWords": 60,
-      "modelAnswer": "Meiner Meinung nach sollte man das Handy während der Arbeit nur wenig privat nutzen, weil es ablenkt. In den Pausen ist es natürlich okay.",
-      "modelAnswerId": "Menurut saya HP pribadi saat kerja sebaiknya minim karena mengalihkan fokus. Di istirahat tentu boleh.",
+      "minWords": 40,
+      "modelAnswer": "Guten Tag Herrn Braun, ich habe eine Frage zur Aufgabe vom Montag. Könnten Sie mir bitte kurz erklären, welchen Schritt ich zuerst machen soll? Vielen Dank und freundliche Grüße, Rina Putri",
+      "modelAnswerId": "Selamat siang Bapak Braun, saya ada pertanyaan tentang tugas Senin. Bisa dijelaskan langkah pertama? Terima kasih, Rina",
       "explain": "",
       "module": "Schreiben"
     }

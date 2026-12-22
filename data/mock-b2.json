@@ -1,85 +1,90 @@
 {
   "id": "mock-b2",
   "level": "B2",
-  "title": "Mock B2 · bank diperbesar",
-  "description": "Simulasi penuh B2 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "title": "Mock B2 · teks panjang + dialog profesional",
+  "description": "Lesen multi-paragraf, Hören dialog formal A/B, 2 tugas Schreiben panjang. Target latihan ≥90%.",
   "passScore": 90,
   "modules": [
     {
       "name": "Lesen",
       "from": 1,
-      "to": 30,
+      "to": 29,
       "timeMin": 65
     },
     {
       "name": "Hören",
-      "from": 31,
-      "to": 50,
+      "from": 30,
+      "to": 53,
       "timeMin": 40
     },
     {
       "name": "Schreiben",
-      "from": 51,
-      "to": 51,
+      "from": 54,
+      "to": 55,
       "timeMin": 75
     }
   ],
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "'Einerseits andererseits' berkaitan dengan",
+      "type": "rf",
+      "text": "Die Digitalisierung verändert die duale Ausbildung grundlegend. Einerseits ermöglichen digitale Lernplattformen flexibles Üben außerhalb der Arbeitszeit. Andererseits entstehen neue Anforderungen an Fachkräfte: Sie müssen nicht nur Maschinen bedienen, sondern auch Daten verstehen und Sicherheitsregeln im Umgang mit vernetzten Systemen einhalten. Betriebe berichten, dass Azubis mit guter Kommunikationsfähigkeit schneller Verantwortung übernehmen. Im Gegensatz zu früheren Jahrzehnten reicht rein handwerkliches Wissen oft nicht mehr aus. Deshalb verbinden moderne Ausbildungspläne Fachtheorie, Praxisprojekte und Soft Skills wie Teamfähigkeit und Problemlösung.",
+      "q": "Digitale Lernplattformen können flexibles Üben ermöglichen.",
+      "answer": true,
       "options": [
-        "dua sisi argumen",
-        "nama bulan"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'Nominalisasi' berkaitan dengan",
+      "type": "rf",
+      "text": "Die Digitalisierung verändert die duale Ausbildung grundlegend. Einerseits ermöglichen digitale Lernplattformen flexibles Üben außerhalb der Arbeitszeit. Andererseits entstehen neue Anforderungen an Fachkräfte: Sie müssen nicht nur Maschinen bedienen, sondern auch Daten verstehen und Sicherheitsregeln im Umgang mit vernetzten Systemen einhalten. Betriebe berichten, dass Azubis mit guter Kommunikationsfähigkeit schneller Verantwortung übernehmen. Im Gegensatz zu früheren Jahrzehnten reicht rein handwerkliches Wissen oft nicht mehr aus. Deshalb verbinden moderne Ausbildungspläne Fachtheorie, Praxisprojekte und Soft Skills wie Teamfähigkeit und Problemlösung.",
+      "q": "Laut Text reicht rein handwerkliches Wissen heute oft nicht mehr.",
+      "answer": true,
       "options": [
-        "gaya formal",
-        "hanya slang"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "type": "rf",
+      "text": "Die Digitalisierung verändert die duale Ausbildung grundlegend. Einerseits ermöglichen digitale Lernplattformen flexibles Üben außerhalb der Arbeitszeit. Andererseits entstehen neue Anforderungen an Fachkräfte: Sie müssen nicht nur Maschinen bedienen, sondern auch Daten verstehen und Sicherheitsregeln im Umgang mit vernetzten Systemen einhalten. Betriebe berichten, dass Azubis mit guter Kommunikationsfähigkeit schneller Verantwortung übernehmen. Im Gegensatz zu früheren Jahrzehnten reicht rein handwerkliches Wissen oft nicht mehr aus. Deshalb verbinden moderne Ausbildungspläne Fachtheorie, Praxisprojekte und Soft Skills wie Teamfähigkeit und Problemlösung.",
+      "q": "Kommunikationsfähigkeit spielt keine Rolle.",
+      "answer": false,
       "options": [
-        "pengandaian lampau",
-        "imperatif saja"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "'Frist' berkaitan dengan",
+      "type": "rf",
+      "text": "Die Digitalisierung verändert die duale Ausbildung grundlegend. Einerseits ermöglichen digitale Lernplattformen flexibles Üben außerhalb der Arbeitszeit. Andererseits entstehen neue Anforderungen an Fachkräfte: Sie müssen nicht nur Maschinen bedienen, sondern auch Daten verstehen und Sicherheitsregeln im Umgang mit vernetzten Systemen einhalten. Betriebe berichten, dass Azubis mit guter Kommunikationsfähigkeit schneller Verantwortung übernehmen. Im Gegensatz zu früheren Jahrzehnten reicht rein handwerkliches Wissen oft nicht mehr aus. Deshalb verbinden moderne Ausbildungspläne Fachtheorie, Praxisprojekte und Soft Skills wie Teamfähigkeit und Problemlösung.",
+      "q": "Sicherheitsregeln bei vernetzten Systemen sind irrelevant.",
+      "answer": false,
       "options": [
-        "deadline",
-        "hobi"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 5,
       "type": "mc",
-      "q": "'Protokoll' berkaitan dengan",
+      "q": "Was verbinden moderne Ausbildungspläne?",
       "options": [
-        "notulen",
-        "masakan"
+        "Fachtheorie, Praxis, Soft Skills",
+        "Nur Urlaub",
+        "Nur Sport"
       ],
       "answer": 0,
       "explain": "",
@@ -88,10 +93,11 @@
     {
       "id": 6,
       "type": "mc",
-      "q": "'Anschreiben B2' berkaitan dengan",
+      "q": "Welcher Ausdruck markiert einen Kontrast im Text?",
       "options": [
-        "motivasi+nilai tambah",
-        "copy CV mentah"
+        "Im Gegensatz zu",
+        "Guten Appetit",
+        "Auf Wiedersehen"
       ],
       "answer": 0,
       "explain": "",
@@ -99,35 +105,38 @@
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "'Passiv mit Modal' berkaitan dengan",
+      "type": "rf",
+      "text": "In formellen E-Mails an Vorgesetzte ist ein klares Anliegen entscheidend. Nach der Anrede sollte man den Grund der Nachricht in ein bis zwei Sätzen nennen. Anschließend folgt die konkrete Bitte, zum Beispiel um eine Fristverlängerung oder um Feedback zu einem Bericht. Nominalisierungen und Passivkonstruktionen wirken distanzierter und professioneller, dürfen aber die Verständlichkeit nicht zerstören. Am Ende stehen ein höflicher Schluss und die Grußformel. Fehler in Namen oder Daten wirken unprofessionell und sollten vermieden werden.",
+      "q": "Das Anliegen sollte früh klar genannt werden.",
+      "answer": true,
       "options": [
-        "muss gemacht werden",
-        "nur Adjektiv"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "'Je mehr desto' berkaitan dengan",
+      "type": "rf",
+      "text": "In formellen E-Mails an Vorgesetzte ist ein klares Anliegen entscheidend. Nach der Anrede sollte man den Grund der Nachricht in ein bis zwei Sätzen nennen. Anschließend folgt die konkrete Bitte, zum Beispiel um eine Fristverlängerung oder um Feedback zu einem Bericht. Nominalisierungen und Passivkonstruktionen wirken distanzierter und professioneller, dürfen aber die Verständlichkeit nicht zerstören. Am Ende stehen ein höflicher Schluss und die Grußformel. Fehler in Namen oder Daten wirken unprofessionell und sollten vermieden werden.",
+      "q": "Namen und Daten sind unwichtig.",
+      "answer": false,
       "options": [
-        "korelasi",
-        "warna"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 9,
       "type": "mc",
-      "q": "'Fachkraft' berkaitan dengan",
+      "q": "Was wirkt oft professioneller im formellen Stil?",
       "options": [
-        "tenaga ahli",
-        "balita"
+        "Nominalisierung und Passiv",
+        "Nur Slang",
+        "Keine Anrede"
       ],
       "answer": 0,
       "explain": "",
@@ -136,10 +145,11 @@
     {
       "id": 10,
       "type": "mc",
-      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "q": "Was sollte am Ende einer formellen Mail stehen?",
       "options": [
-        "60",
-        "10"
+        "Höflicher Schluss und Grußformel",
+        "Nur ein Emoji",
+        "Nichts"
       ],
       "answer": 0,
       "explain": "",
@@ -147,47 +157,51 @@
     },
     {
       "id": 11,
-      "type": "mc",
-      "q": "'Einerseits andererseits' berkaitan dengan",
+      "type": "rf",
+      "text": "Beim Goethe-Zertifikat B2 umfasst das Modul Lesen etwa 30 Aufgaben in 65 Minuten. Das Schreiben verlangt häufig einen Forumsbeitrag von etwa 150 Wörtern sowie eine formelle Nachricht von etwa 100 Wörtern. In der mündlichen Prüfung halten die Teilnehmenden einen kurzen Vortrag und diskutieren anschließend. Wer bestehen will, braucht in jedem Modul mindestens 60 von 100 Punkten. Für die Praxis in der Ausbildung ist jedoch ein höheres Niveau vorteilhaft, weil echte Arbeitskommunikation schnell, präzise und höflich zugleich sein muss.",
+      "q": "B2-Lesen hat etwa 30 Aufgaben.",
+      "answer": true,
       "options": [
-        "dua sisi argumen",
-        "nama bulan"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 12,
-      "type": "mc",
-      "q": "'Nominalisasi' berkaitan dengan",
+      "type": "rf",
+      "text": "Beim Goethe-Zertifikat B2 umfasst das Modul Lesen etwa 30 Aufgaben in 65 Minuten. Das Schreiben verlangt häufig einen Forumsbeitrag von etwa 150 Wörtern sowie eine formelle Nachricht von etwa 100 Wörtern. In der mündlichen Prüfung halten die Teilnehmenden einen kurzen Vortrag und diskutieren anschließend. Wer bestehen will, braucht in jedem Modul mindestens 60 von 100 Punkten. Für die Praxis in der Ausbildung ist jedoch ein höheres Niveau vorteilhaft, weil echte Arbeitskommunikation schnell, präzise und höflich zugleich sein muss.",
+      "q": "Zum Bestehen reichen 20 Punkte pro Modul.",
+      "answer": false,
       "options": [
-        "gaya formal",
-        "hanya slang"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 13,
-      "type": "mc",
-      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "type": "rf",
+      "text": "Beim Goethe-Zertifikat B2 umfasst das Modul Lesen etwa 30 Aufgaben in 65 Minuten. Das Schreiben verlangt häufig einen Forumsbeitrag von etwa 150 Wörtern sowie eine formelle Nachricht von etwa 100 Wörtern. In der mündlichen Prüfung halten die Teilnehmenden einen kurzen Vortrag und diskutieren anschließend. Wer bestehen will, braucht in jedem Modul mindestens 60 von 100 Punkten. Für die Praxis in der Ausbildung ist jedoch ein höheres Niveau vorteilhaft, weil echte Arbeitskommunikation schnell, präzise und höflich zugleich sein muss.",
+      "q": "Die mündliche Prüfung enthält Vortrag und Diskussion.",
+      "answer": true,
       "options": [
-        "pengandaian lampau",
-        "imperatif saja"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 0,
       "explain": "",
       "module": "Lesen"
     },
     {
       "id": 14,
       "type": "mc",
-      "q": "'Frist' berkaitan dengan",
+      "q": "Warum kann ein höheres Niveau als 60% nützlich sein?",
       "options": [
-        "deadline",
-        "hobi"
+        "Arbeitskommunikation ist anspruchsvoll",
+        "Es gibt keine Arbeit",
+        "Sprache ist egal"
       ],
       "answer": 0,
       "explain": "",
@@ -196,10 +210,10 @@
     {
       "id": 15,
       "type": "mc",
-      "q": "'Protokoll' berkaitan dengan",
+      "q": "''Einerseits … andererseits'' berkaitan dengan",
       "options": [
-        "notulen",
-        "masakan"
+        "struktur dua sisi",
+        "hanya angka"
       ],
       "answer": 0,
       "explain": "",
@@ -208,10 +222,10 @@
     {
       "id": 16,
       "type": "mc",
-      "q": "'Anschreiben B2' berkaitan dengan",
+      "q": "''Frist'' berkaitan dengan",
       "options": [
-        "motivasi+nilai tambah",
-        "copy CV mentah"
+        "batas waktu",
+        "jenis musik"
       ],
       "answer": 0,
       "explain": "",
@@ -220,10 +234,10 @@
     {
       "id": 17,
       "type": "mc",
-      "q": "'Passiv mit Modal' berkaitan dengan",
+      "q": "''Protokoll'' berkaitan dengan",
       "options": [
-        "muss gemacht werden",
-        "nur Adjektiv"
+        "notulen",
+        "makan siang"
       ],
       "answer": 0,
       "explain": "",
@@ -232,10 +246,10 @@
     {
       "id": 18,
       "type": "mc",
-      "q": "'Je mehr desto' berkaitan dengan",
+      "q": "'Indirekte Rede formal' berkaitan dengan",
       "options": [
-        "korelasi",
-        "warna"
+        "Konjunktiv I / reported",
+        "hanya present kasual"
       ],
       "answer": 0,
       "explain": "",
@@ -244,10 +258,10 @@
     {
       "id": 19,
       "type": "mc",
-      "q": "'Fachkraft' berkaitan dengan",
+      "q": "''Probezeit'' berkaitan dengan",
       "options": [
-        "tenaga ahli",
-        "balita"
+        "masa percobaan",
+        "liburan wajib"
       ],
       "answer": 0,
       "explain": "",
@@ -256,10 +270,10 @@
     {
       "id": 20,
       "type": "mc",
-      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "q": "''Fachkraft'' berkaitan dengan",
       "options": [
-        "60",
-        "10"
+        "tenaga ahli",
+        "pemula total"
       ],
       "answer": 0,
       "explain": "",
@@ -268,10 +282,10 @@
     {
       "id": 21,
       "type": "mc",
-      "q": "'Einerseits andererseits' berkaitan dengan",
+      "q": "'Passiv + Modal' berkaitan dengan",
       "options": [
-        "dua sisi argumen",
-        "nama bulan"
+        "muss erledigt werden",
+        "nur Adjektiv"
       ],
       "answer": 0,
       "explain": "",
@@ -280,10 +294,10 @@
     {
       "id": 22,
       "type": "mc",
-      "q": "'Nominalisasi' berkaitan dengan",
+      "q": "''darüber hinaus'' berkaitan dengan",
       "options": [
-        "gaya formal",
-        "hanya slang"
+        "selain itu",
+        "sebaliknya saja"
       ],
       "answer": 0,
       "explain": "",
@@ -292,10 +306,10 @@
     {
       "id": 23,
       "type": "mc",
-      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "q": "'Je mehr … desto' berkaitan dengan",
       "options": [
-        "pengandaian lampau",
-        "imperatif saja"
+        "korelasi",
+        "warna cat"
       ],
       "answer": 0,
       "explain": "",
@@ -304,10 +318,10 @@
     {
       "id": 24,
       "type": "mc",
-      "q": "'Frist' berkaitan dengan",
+      "q": "'Anschreiben B2' berkaitan dengan",
       "options": [
-        "deadline",
-        "hobi"
+        "motivasi + nilai tambah",
+        "copy CV mentah"
       ],
       "answer": 0,
       "explain": "",
@@ -316,10 +330,10 @@
     {
       "id": 25,
       "type": "mc",
-      "q": "'Protokoll' berkaitan dengan",
+      "q": "''verantwortlich für'' berkaitan dengan",
       "options": [
-        "notulen",
-        "masakan"
+        "bertanggung jawab atas",
+        "tidak peduli"
       ],
       "answer": 0,
       "explain": "",
@@ -328,10 +342,10 @@
     {
       "id": 26,
       "type": "mc",
-      "q": "'Anschreiben B2' berkaitan dengan",
+      "q": "'Kompromiss' berkaitan dengan",
       "options": [
-        "motivasi+nilai tambah",
-        "copy CV mentah"
+        "kesepakatan tengah",
+        "menolak total tanpa bicara"
       ],
       "answer": 0,
       "explain": "",
@@ -340,10 +354,10 @@
     {
       "id": 27,
       "type": "mc",
-      "q": "'Passiv mit Modal' berkaitan dengan",
+      "q": "'Register tinggi menghindari' berkaitan dengan",
       "options": [
-        "muss gemacht werden",
-        "nur Adjektiv"
+        "slang berlebihan",
+        "semua konektor formal"
       ],
       "answer": 0,
       "explain": "",
@@ -352,10 +366,10 @@
     {
       "id": 28,
       "type": "mc",
-      "q": "'Je mehr desto' berkaitan dengan",
+      "q": "'Hörstrategie B2' berkaitan dengan",
       "options": [
-        "korelasi",
-        "warna"
+        "ide global + detail",
+        "tidur saat audio"
       ],
       "answer": 0,
       "explain": "",
@@ -364,10 +378,10 @@
     {
       "id": 29,
       "type": "mc",
-      "q": "'Fachkraft' berkaitan dengan",
+      "q": "'Textproduktion B2' berkaitan dengan",
       "options": [
-        "tenaga ahli",
-        "balita"
+        "jawab semua bullet points",
+        "abaikan instruksi"
       ],
       "answer": 0,
       "explain": "",
@@ -375,288 +389,370 @@
     },
     {
       "id": 30,
-      "type": "mc",
-      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "type": "listening",
+      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
+      "q": "Bis wann soll der Bericht fertig sein?",
       "options": [
-        "60",
-        "10"
+        "Freitag",
+        "Montag in einem Jahr",
+        "Ohne Termin"
       ],
       "answer": 0,
-      "explain": "",
-      "module": "Lesen"
+      "explain": "Dialog formal — tangkap detail.",
+      "module": "Hören"
     },
     {
       "id": 31,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
+      "q": "Welchen Kompromiss nennt B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Ein bis zwei Tage",
+        "Nie Homeoffice",
+        "Nur Homeoffice ohne Betrieb"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 32,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
+      "q": "Was betont B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Passung, Lernbereitschaft, Verantwortung",
+        "Nur das Gehalt",
+        "Keine Motivation"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 33,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
+      "q": "Was ist Pflicht?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Schutzbrille",
+        "Laut Musik",
+        "Kein Schutz"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 34,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
+      "q": "Was wird erwartet?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Rückmeldung bis morgen",
+        "Keine Antwort",
+        "Antwort in einem Jahr"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 35,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
+      "q": "Unter welcher Bedingung stimmt B zu?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Wenn die Qualität stimmt",
+        "Wenn es schlechter wird",
+        "Nie"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 36,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
+      "q": "Was soll das Anschreiben betonen?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Motivation und Nutzen",
+        "Nur Adresse",
+        "Nur Hobbys ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 37,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
+      "q": "Was ergänzt B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Praxisbeispiele",
+        "Keine Argumente",
+        "Nur Adjektive ohne Inhalt"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 38,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
+      "q": "Bis wann soll der Bericht fertig sein?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Freitag",
+        "Montag in einem Jahr",
+        "Ohne Termin"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 39,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
+      "q": "Welchen Kompromiss nennt B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Ein bis zwei Tage",
+        "Nie Homeoffice",
+        "Nur Homeoffice ohne Betrieb"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 40,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
+      "q": "Was betont B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Passung, Lernbereitschaft, Verantwortung",
+        "Nur das Gehalt",
+        "Keine Motivation"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 41,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
+      "q": "Was ist Pflicht?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Schutzbrille",
+        "Laut Musik",
+        "Kein Schutz"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 42,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
+      "q": "Was wird erwartet?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Rückmeldung bis morgen",
+        "Keine Antwort",
+        "Antwort in einem Jahr"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 43,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
+      "q": "Unter welcher Bedingung stimmt B zu?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Wenn die Qualität stimmt",
+        "Wenn es schlechter wird",
+        "Nie"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 44,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
+      "q": "Was soll das Anschreiben betonen?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Motivation und Nutzen",
+        "Nur Adresse",
+        "Nur Hobbys ohne Bezug"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 45,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
+      "q": "Was ergänzt B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Praxisbeispiele",
+        "Keine Argumente",
+        "Nur Adjektive ohne Inhalt"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 46,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
+      "q": "Bis wann soll der Bericht fertig sein?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Freitag",
+        "Montag in einem Jahr",
+        "Ohne Termin"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 47,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
+      "q": "Welchen Kompromiss nennt B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Ein bis zwei Tage",
+        "Nie Homeoffice",
+        "Nur Homeoffice ohne Betrieb"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 48,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
+      "q": "Was betont B?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Passung, Lernbereitschaft, Verantwortung",
+        "Nur das Gehalt",
+        "Keine Motivation"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 49,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
+      "q": "Was ist Pflicht?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Schutzbrille",
+        "Laut Musik",
+        "Kein Schutz"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 50,
       "type": "listening",
-      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
-      "q": "Was fehlt oft?",
+      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
+      "q": "Was wird erwartet?",
       "options": [
-        "direkter Austausch",
-        "nur Geld"
+        "Rückmeldung bis morgen",
+        "Keine Antwort",
+        "Antwort in einem Jahr"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dialog formal — tangkap detail.",
       "module": "Hören"
     },
     {
       "id": 51,
+      "type": "listening",
+      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
+      "q": "Unter welcher Bedingung stimmt B zu?",
+      "options": [
+        "Wenn die Qualität stimmt",
+        "Wenn es schlechter wird",
+        "Nie"
+      ],
+      "answer": 0,
+      "explain": "Dialog formal — tangkap detail.",
+      "module": "Hören"
+    },
+    {
+      "id": 52,
+      "type": "listening",
+      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
+      "q": "Was soll das Anschreiben betonen?",
+      "options": [
+        "Motivation und Nutzen",
+        "Nur Adresse",
+        "Nur Hobbys ohne Bezug"
+      ],
+      "answer": 0,
+      "explain": "Dialog formal — tangkap detail.",
+      "module": "Hören"
+    },
+    {
+      "id": 53,
+      "type": "listening",
+      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
+      "q": "Was ergänzt B?",
+      "options": [
+        "Praxisbeispiele",
+        "Keine Argumente",
+        "Nur Adjektive ohne Inhalt"
+      ],
+      "answer": 0,
+      "explain": "Dialog formal — tangkap detail.",
+      "module": "Hören"
+    },
+    {
+      "id": 54,
       "type": "schreiben",
-      "q": "Forumsbeitrag B2: opini kewajiban bahasa Jerman di Betrieb + saran.",
+      "q": "B2 Schreiben 1: Forumsbeitrag (~150 kata ideal, min. usahakan 100). Topik: Wajibkah bahasa Jerman di tempat kerja untuk Azubi internasional?",
       "promptPoints": [
         "Pendapat",
+        "Argumen pro/kontra",
+        "Contoh",
+        "Kompromi"
+      ],
+      "minWords": 100,
+      "modelAnswer": "Hallo zusammen, meiner Ansicht nach ist Deutsch am Arbeitsplatz wichtig, weil Sicherheitshinweise klar sein müssen. Einerseits erleichtert eine gemeinsame Sprache die Teamarbeit. Andererseits brauchen neue Azubis Zeit und Unterstützung. Ein Kompromiss könnte sein: Deutsch als Arbeitssprache, ergänzt durch einfache Erklärungen und Mentoring in den ersten Monaten. Viele Grüße!",
+      "modelAnswerId": "Halo, menurut saya bahasa Jerman penting di kerja demi keselamatan. Ada pro-kontra; komprominya mentoring di bulan awal.",
+      "explain": "",
+      "module": "Schreiben"
+    },
+    {
+      "id": 55,
+      "type": "schreiben",
+      "q": "B2 Schreiben 2: Pesan formal (~100 kata) ke atasan — minta perpanjangan tenggat laporan 2 hari + alasan + penawaran solusi.",
+      "promptPoints": [
+        "Anrede formal",
         "Alasan",
-        "Saran"
+        "Permintaan jelas",
+        "Solusi/kompensasi",
+        "Grußformel"
       ],
       "minWords": 80,
-      "modelAnswer": "Hallo zusammen, Deutsch ist am Arbeitsplatz wichtig, weil Sicherheit klar kommuniziert werden muss. Betriebe sollten zusätzlich einfache Erklärungen anbieten. Viele Grüße!",
-      "modelAnswerId": "Halo, Jerman penting di kerja karena keselamatan harus jelas. Perusahaan juga perlu penjelasan sederhana. Salam!",
+      "modelAnswer": "Sehr geehrte Frau Keller, aufgrund unerwarteter Verzögerungen bei den Messdaten bitte ich um eine Verlängerung der Frist um zwei Tage. Parallel priorisiere ich die offenen Punkte und sende Ihnen morgen einen Zwischenstand. Über eine kurze Rückmeldung würde ich mich freuen. Mit freundlichen Grüßen, Ahmad Fauzi",
+      "modelAnswerId": "Yang terhormat Ibu Keller, karena keterlambatan data saya mohon perpanjangan 2 hari. Besok saya kirim status antara. Salam hormat, Ahmad",
       "explain": "",
       "module": "Schreiben"
     }
