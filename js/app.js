@@ -6,6 +6,7 @@
 let currentUser=null, curriculum=null, progress={}, currentSession=null;
 let quizSet=[], quizPos=0, quizAnswers=[], quizType="posttest";
 let mockMeta=null, mockTimer=null, mockTimerLeft=0, isMock=false;
+let sprechenData=null, sprechenPos=0, sprechenScores=[], recStream=null, mediaRecorder=null, recChunks=[];
 let adminToken=null;
 let unlockCodes=[]; // cached for local mode
 let lastTapTime=0, lastTapTarget=null;
@@ -567,15 +568,22 @@ async function renderMocks(){
   try{
     const res=await fetch("data/mocks-index.json"); if(!res.ok) throw 0;
     const list=await res.json();
-    box.innerHTML=list.map(m=>`<div class="mock-card" data-mid="${m.id}">
+    box.innerHTML=list.map(m=>{
+      const isSp = m.mode==="sprechen" || String(m.id).startsWith("sprechen-");
+      const meta = isSp ? `${m.count} tugas lisan` : `${m.count} soal`;
+      return `<div class="mock-card" data-mid="${m.id}" data-mode="${isSp?"sprechen":"written"}">
       <h4>${m.level} · ${m.title}</h4>
-      <p>${m.count} soal · target lulus latihan ≥ ${m.passScore}% · ${m.description}</p>
-    </div>`).join("");
+      <p>${meta} · target ≥ ${m.passScore}% · ${m.description}</p>
+    </div>`;
+    }).join("");
     box.querySelectorAll(".mock-card").forEach(el=>{
-      el.onclick=()=>startMock(el.dataset.mid);
+      el.onclick=()=>{
+        if(el.dataset.mode==="sprechen") startSprechen(el.dataset.mid);
+        else startMock(el.dataset.mid);
+      };
     });
   }catch(e){
-    box.innerHTML="<p style='color:var(--muted)'>Mock belum tersedia.</p>";
+    box.innerHTML="<p style='color:var(--muted)'>Mock belum tersedia (cek file data/ di GitHub Pages).</p>";
   }
 }
 
@@ -621,6 +629,142 @@ function currentMockModule(){
   const n=quizPos+1;
   return mockMeta.modules.find(m=>n>=m.from && n<=m.to) || null;
 }
+
+
+/* ========== SPRECHEN (client-only recording, GAS optional for score) ========== */
+function stopRecordingOnly(){
+  try{ if(mediaRecorder && mediaRecorder.state==="recording") mediaRecorder.stop(); }catch(_){}
+  try{ if(recStream){ recStream.getTracks().forEach(t=>t.stop()); recStream=null; } }catch(_){}
+}
+
+async function startSprechen(id){
+  try{
+    const res=await fetch(`data/${id}.json`); if(!res.ok) throw 0;
+    sprechenData=await res.json();
+    sprechenPos=0; sprechenScores=[];
+    stopRecordingOnly(); clearMockTimer();
+    $("sprechenTitle").textContent=sprechenData.title||"Sprechen";
+    renderSprechenPart();
+    page("sprechen");
+    toast("Sprechen: rekaman opsional di perangkatmu. Skor checklist tersimpan lokal (+ Sheet jika GAS aktif).");
+  }catch(e){ toast("Gagal memuat modul Sprechen"); }
+}
+
+function renderSprechenPart(){
+  stopRecordingOnly(); clearMockTimer();
+  const parts=sprechenData.parts||[];
+  const part=parts[sprechenPos];
+  if(!part){ finishSprechen(); return; }
+  $("sprechenProgress").textContent=`${sprechenPos+1} / ${parts.length}`;
+  $("btnSprechenNext").classList.add("hidden");
+
+  const red=(part.redemittel||[]).map(r=>`<span class="de">${r}</span>`).join("");
+  const checks=(part.checklist||[]).map((c,i)=>`
+    <label><input type="checkbox" class="sp-check" data-i="${i}"/> <span>${c}</span></label>`).join("");
+
+  $("sprechenBody").innerHTML=`
+    <div class="phase-badge">${part.title||("Teil "+(sprechenPos+1))}</div>
+    <div class="sprechen-prompt">
+      <div class="de">${part.prompt||""}</div>
+      ${part.promptId?`<div class="id" style="margin-top:6px">${part.promptId}</div>`:""}
+    </div>
+    <p style="font-weight:600;margin:0 0 4px">Redemittel</p>
+    <div class="redemittel-list">${red}</div>
+    <div class="rec-box">
+      <p style="margin:0 0 8px;font-weight:600">🎤 Rekaman latihan (opsional)</p>
+      <p class="listen-hint" style="margin:0 0 8px">Tidak dikirim ke server. Hanya di browser ini. Boleh dilewati.</p>
+      <div class="listen-controls">
+        <button type="button" class="btn btn-primary btn-sm" id="btnRecStart">Mulai rekam</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnRecStop" disabled>Stop</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnPrepTimer">Timer siap ${part.prepSec||30}d</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnSpeakTimer">Timer bicara ${part.speakSec||60}d</button>
+      </div>
+      <audio id="recPlayback" controls class="hidden"></audio>
+    </div>
+    <p style="font-weight:600;margin:12px 0 4px">Checklist penilaian mandiri</p>
+    <div class="checklist" id="spChecklist">${checks}</div>
+    <button type="button" class="btn btn-accent btn-block" id="btnSpSubmitPart" style="margin-top:12px">Simpan skor bagian ini</button>
+    <p class="offline-note">GitHub Pages + lokal selalu jalan. Google Sheet hanya menerima skor jika Apps Script aktif.</p>
+  `;
+  makeGermanSpeakable($("sprechenBody"));
+
+  const tEl=$("sprechenTimer");
+  const runTimer=(sec)=>{
+    clearMockTimer();
+    mockTimerLeft=sec;
+    if(tEl){ tEl.classList.remove("hidden"); }
+    const tick=()=>{
+      const m=Math.floor(mockTimerLeft/60), s=mockTimerLeft%60;
+      if(tEl) tEl.textContent=`⏱ ${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+      if(mockTimerLeft<=0){ clearMockTimer(); toast("Waktu habis"); return; }
+      mockTimerLeft--;
+    };
+    tick(); mockTimer=setInterval(tick,1000);
+  };
+  $("btnPrepTimer").onclick=()=>runTimer(part.prepSec||30);
+  $("btnSpeakTimer").onclick=()=>runTimer(part.speakSec||60);
+
+  $("btnRecStart").onclick=async()=>{
+    try{
+      recChunks=[];
+      recStream=await navigator.mediaDevices.getUserMedia({audio:true});
+      mediaRecorder=new MediaRecorder(recStream);
+      mediaRecorder.ondataavailable=e=>{ if(e.data.size) recChunks.push(e.data); };
+      mediaRecorder.onstop=()=>{
+        const blob=new Blob(recChunks,{type:"audio/webm"});
+        const url=URL.createObjectURL(blob);
+        const a=$("recPlayback"); if(a){ a.src=url; a.classList.remove("hidden"); }
+        try{ recStream.getTracks().forEach(t=>t.stop()); }catch(_){}
+        recStream=null;
+      };
+      mediaRecorder.start();
+      $("btnRecStart").disabled=true; $("btnRecStop").disabled=false;
+      toast("Rekaman dimulai");
+    }catch(e){
+      toast("Mikrofon tidak tersedia — lanjut pakai checklist saja");
+    }
+  };
+  $("btnRecStop").onclick=()=>{
+    try{ if(mediaRecorder && mediaRecorder.state==="recording") mediaRecorder.stop(); }catch(_){}
+    $("btnRecStart").disabled=false; $("btnRecStop").disabled=true;
+  };
+
+  $("btnSpSubmitPart").onclick=()=>{
+    const boxes=[...document.querySelectorAll(".sp-check")];
+    if(!boxes.length){ toast("Checklist kosong"); return; }
+    const ok=boxes.filter(b=>b.checked).length;
+    const score=Math.round(ok/boxes.length*100);
+    sprechenScores.push({partId:part.id, score, ok, total:boxes.length});
+    toast(`Bagian ini: ${score}% (${ok}/${boxes.length})`);
+    $("btnSprechenNext").classList.remove("hidden");
+    $("btnSpSubmitPart").disabled=true;
+    boxes.forEach(b=>b.disabled=true);
+  };
+}
+
+function finishSprechen(){
+  stopRecordingOnly(); clearMockTimer();
+  const scores=sprechenScores.map(s=>s.score);
+  const score=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):0;
+  const sid=sprechenData && sprechenData.id;
+  if(sid){
+    if(!progress[sid]) progress[sid]={};
+    progress[sid].sprechen=score;
+    progress[sid].lastSprechen=Date.now();
+    if(score>=90) progress[sid].sprechenPassed=true;
+    saveLocal();
+    api("saveProgress",{name:currentUser.name,sessionId:sid,type:"sprechen",score}).catch(()=>{});
+  }
+  const stars=score===100?5:score>=90?4:score>=70?3:score>=50?2:1;
+  $("resultScore").textContent=score;
+  $("resultStars").textContent="⭐".repeat(stars);
+  $("resultMsg").textContent=score>=90?"Sprechen solid — siap ujian lisan!":`Skor Sprechen ${score}% (target 90%). Latihan lagi ya.`;
+  $("resultDetail").textContent=(sprechenScores.map((s,i)=>`Bagian ${i+1}: ${s.score}%`).join(" · "))||"Tidak ada skor";
+  $("btnContinue").textContent="Kembali ke Beranda";
+  $("btnContinue").onclick=()=>{ page("home"); renderLevels(); renderMocks(); };
+  page("result");
+}
+
 
 async function startQuiz(sid,type){
   isMock=false; mockMeta=null; clearMockTimer();
@@ -827,33 +971,46 @@ async function finishQuiz(){
   clearMockTimer();
   const good=quizAnswers.filter(a=>a.ok).length;
   const score=quizAnswers.length?Math.round(good/quizAnswers.length*100):0;
-
   const stars=score===100?5:score>=90?4:score>=70?3:score>=50?2:1;
-  if(!progress[currentSession.id])progress[currentSession.id]={};
-  if(quizType==="pretest")progress[currentSession.id].pretest=score;
-  else{
-    progress[currentSession.id].posttest=score;
-    if(score>=CONFIG.PASS_SCORE)progress[currentSession.id].completed=true;
+  const sid = isMock && mockMeta ? mockMeta.id : (currentSession && currentSession.id);
+  const qtype = isMock ? "mock" : quizType;
+
+  if(sid){
+    if(!progress[sid]) progress[sid]={};
+    if(qtype==="pretest") progress[sid].pretest=score;
+    else if(qtype==="mock"){
+      progress[sid].mock=score;
+      progress[sid].lastMock=Date.now();
+      if(score>=90) progress[sid].mockPassed=true;
+    } else {
+      progress[sid].posttest=score;
+      if(score>=CONFIG.PASS_SCORE) progress[sid].completed=true;
+    }
+    saveLocal();
+    // GAS optional — jangan blokir UI jika Sheet/Apps Script offline
+    api("saveProgress",{name:currentUser.name,sessionId:sid,type:qtype,score}).catch(()=>{});
   }
-  saveLocal();
-  await api("saveProgress",{name:currentUser.name,sessionId:currentSession.id,type:quizType,score});
+
   $("resultScore").textContent=score;$("resultStars").textContent="⭐".repeat(stars);
-  $("resultMsg").textContent=score>=90?`Luar biasa, ${currentUser.fullName||currentUser.name}!`:score>=CONFIG.PASS_SCORE?`Bagus! Siap lanjut.`: `Skor ${score}% (min ${CONFIG.PASS_SCORE}% untuk unlock). Semangat!`;
-  $("resultDetail").textContent=`${good} benar dari ${quizAnswers.length} soal`;
-  const pass=score>=CONFIG.PASS_SCORE;
-  $("btnContinue").textContent=quizType==="pretest"?"Lanjut ke Materi →":pass?"Sesi Selesai ✓":"Ulangi Post-Test";
-  $("btnContinue").onclick=()=>{
-    if(quizType==="pretest")openSession(currentSession.id);
-    else if(pass){const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession.id));if(lv)openLevel(lv.id);else page("home")}
-    else startQuiz(currentSession.id,"posttest");
-  };
-  // show unlock hint if failed
-  if(quizType==="posttest"&&!pass){
-    $("resultDetail").innerHTML+=`<br><br><button class="btn btn-outline btn-sm" id="btnTryUnlock">Punya password unlock dari admin?</button>`;
-    setTimeout(()=>{
-      const b=$("btnTryUnlock");
-      if(b)b.onclick=()=>showUnlockModal(currentSession.id);
-    },50);
+  const target = isMock ? 90 : CONFIG.PASS_SCORE;
+  $("resultMsg").textContent=score>=90?`Luar biasa, ${currentUser.fullName||currentUser.name}!`:score>=target?`Bagus target ${target}%.`:`Skor ${score}% (target latihan ${target}%). Semangat!`;
+  $("resultDetail").textContent=`${good} benar dari ${quizAnswers.length} soal`+(isMock?` · ${mockMeta?mockMeta.title: "Mock"}`:"");
+
+  if(isMock){
+    $("btnContinue").textContent="Kembali ke Beranda";
+    $("btnContinue").onclick=()=>{ isMock=false; mockMeta=null; page("home"); renderLevels(); renderMocks(); };
+  } else {
+    const pass=score>=CONFIG.PASS_SCORE;
+    $("btnContinue").textContent=quizType==="pretest"?"Lanjut ke Materi →":pass?"Sesi Selesai ✓":"Ulangi Post-Test";
+    $("btnContinue").onclick=()=>{
+      if(quizType==="pretest")openSession(currentSession.id);
+      else if(pass){const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession.id));if(lv)openLevel(lv.id);else page("home")}
+      else startQuiz(currentSession.id,"posttest");
+    };
+    if(quizType==="posttest"&&!pass){
+      $("resultDetail").innerHTML+=`<br><br><button class="btn btn-outline btn-sm" id="btnTryUnlock">Punya password unlock dari admin?</button>`;
+      setTimeout(()=>{ const b=$("btnTryUnlock"); if(b)b.onclick=()=>showUnlockModal(currentSession.id); },50);
+    }
   }
   page("result");
 }
@@ -1120,6 +1277,13 @@ async function init(){
     };
   });
   if($("btnRefreshStats")) $("btnRefreshStats").onclick=()=>loadAdminStats();
+  if($("btnSprechenBack")) $("btnSprechenBack").onclick=()=>{ stopRecordingOnly(); clearMockTimer(); page("home"); renderMocks(); };
+  if($("btnSprechenNext")) $("btnSprechenNext").onclick=()=>{
+    sprechenPos++;
+    if(sprechenData && sprechenPos < (sprechenData.parts||[]).length) renderSprechenPart();
+    else finishSprechen();
+  };
+
 
   $("btnCreateUser").onclick=createUser;
   $("btnCreateUnlock").onclick=createUnlockCode;
