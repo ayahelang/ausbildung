@@ -139,13 +139,13 @@
     {
       "id": 13,
       "type": "mc",
-      "q": "'essen'",
+      "q": "Kata kerja 'essen' berarti?",
       "options": [
         "makan",
         "minum"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "'Essen' = makan."
     },
     {
       "id": 14,

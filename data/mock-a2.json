@@ -148,13 +148,13 @@
     {
       "id": 11,
       "type": "mc",
-      "q": "deshalb",
+      "q": "Kata 'deshalb' menunjukkan hubungan apa?",
       "options": [
         "akibat",
         "nama"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "'Deshalb' = karena itu / oleh sebab itu (menunjukkan akibat).",
       "module": "Lesen"
     },
     {
@@ -184,13 +184,13 @@
     {
       "id": 14,
       "type": "mc",
-      "q": "möchten",
+      "q": "Bentuk 'möchten' dipakai untuk menyatakan?",
       "options": [
         "ingin sopan",
         "perintah kasar"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "'Möchten' = ingin / mau (sopan), bentuk Konjunktiv II dari mögen.",
       "module": "Lesen"
     },
     {

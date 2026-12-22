@@ -28,14 +28,14 @@
     {
       "id": 3,
       "type": "mc",
-      "q": "'heute'",
+      "q": "Arti kata 'heute'?",
       "options": [
         "besok",
         "hari ini",
         "kemarin"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "'Heute' = hari ini."
     },
     {
       "id": 4,
@@ -63,14 +63,14 @@
     {
       "id": 6,
       "type": "mc",
-      "q": "'zwölf'",
+      "q": "Angka 'zwölf' berarti?",
       "options": [
         "11",
         "12",
         "20"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "'Zwölf' = dua belas (12)."
     },
     {
       "id": 7,

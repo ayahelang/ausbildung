@@ -426,14 +426,14 @@
       "id": 33,
       "type": "listening",
       "audioText": "Ich bin neunzehn Jahre alt.",
-      "q": "Alter?",
+      "q": "Frage nach dem Alter? (Bagaimana menanyakan umur?)",
       "options": [
         "18",
         "19",
         "20"
       ],
       "answer": 1,
-      "explain": "",
+      "explain": "Umur ditanyakan dengan 'Wie alt bist du?' / 'Wie alt sind Sie?'.",
       "module": "Hören"
     },
     {
