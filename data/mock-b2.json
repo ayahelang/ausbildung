@@ -1,0 +1,664 @@
+{
+  "id": "mock-b2",
+  "level": "B2",
+  "title": "Mock B2 · bank diperbesar",
+  "description": "Simulasi penuh B2 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "passScore": 90,
+  "modules": [
+    {
+      "name": "Lesen",
+      "from": 1,
+      "to": 30,
+      "timeMin": 65
+    },
+    {
+      "name": "Hören",
+      "from": 31,
+      "to": 50,
+      "timeMin": 40
+    },
+    {
+      "name": "Schreiben",
+      "from": 51,
+      "to": 51,
+      "timeMin": 75
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "'Einerseits andererseits' berkaitan dengan",
+      "options": [
+        "dua sisi argumen",
+        "nama bulan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "'Nominalisasi' berkaitan dengan",
+      "options": [
+        "gaya formal",
+        "hanya slang"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "options": [
+        "pengandaian lampau",
+        "imperatif saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "'Frist' berkaitan dengan",
+      "options": [
+        "deadline",
+        "hobi"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "'Protokoll' berkaitan dengan",
+      "options": [
+        "notulen",
+        "masakan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "'Anschreiben B2' berkaitan dengan",
+      "options": [
+        "motivasi+nilai tambah",
+        "copy CV mentah"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "'Passiv mit Modal' berkaitan dengan",
+      "options": [
+        "muss gemacht werden",
+        "nur Adjektiv"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "'Je mehr desto' berkaitan dengan",
+      "options": [
+        "korelasi",
+        "warna"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "'Fachkraft' berkaitan dengan",
+      "options": [
+        "tenaga ahli",
+        "balita"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "options": [
+        "60",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "q": "'Einerseits andererseits' berkaitan dengan",
+      "options": [
+        "dua sisi argumen",
+        "nama bulan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "q": "'Nominalisasi' berkaitan dengan",
+      "options": [
+        "gaya formal",
+        "hanya slang"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "options": [
+        "pengandaian lampau",
+        "imperatif saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "q": "'Frist' berkaitan dengan",
+      "options": [
+        "deadline",
+        "hobi"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "q": "'Protokoll' berkaitan dengan",
+      "options": [
+        "notulen",
+        "masakan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "'Anschreiben B2' berkaitan dengan",
+      "options": [
+        "motivasi+nilai tambah",
+        "copy CV mentah"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "'Passiv mit Modal' berkaitan dengan",
+      "options": [
+        "muss gemacht werden",
+        "nur Adjektiv"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "'Je mehr desto' berkaitan dengan",
+      "options": [
+        "korelasi",
+        "warna"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Fachkraft' berkaitan dengan",
+      "options": [
+        "tenaga ahli",
+        "balita"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "options": [
+        "60",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "'Einerseits andererseits' berkaitan dengan",
+      "options": [
+        "dua sisi argumen",
+        "nama bulan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "'Nominalisasi' berkaitan dengan",
+      "options": [
+        "gaya formal",
+        "hanya slang"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'Konjunktiv II hätte' berkaitan dengan",
+      "options": [
+        "pengandaian lampau",
+        "imperatif saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'Frist' berkaitan dengan",
+      "options": [
+        "deadline",
+        "hobi"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'Protokoll' berkaitan dengan",
+      "options": [
+        "notulen",
+        "masakan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'Anschreiben B2' berkaitan dengan",
+      "options": [
+        "motivasi+nilai tambah",
+        "copy CV mentah"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "'Passiv mit Modal' berkaitan dengan",
+      "options": [
+        "muss gemacht werden",
+        "nur Adjektiv"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'Je mehr desto' berkaitan dengan",
+      "options": [
+        "korelasi",
+        "warna"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'Fachkraft' berkaitan dengan",
+      "options": [
+        "tenaga ahli",
+        "balita"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'Bestehensgrenze B2 modul' berkaitan dengan",
+      "options": [
+        "60",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 31,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 32,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 33,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 34,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 35,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 36,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 37,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 38,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 39,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 40,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 41,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 42,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 43,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 44,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 45,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 46,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 47,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 48,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 49,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 50,
+      "type": "listening",
+      "audioText": "Zwar ist Homeoffice flexibel, aber der direkte Austausch fehlt oft.",
+      "q": "Was fehlt oft?",
+      "options": [
+        "direkter Austausch",
+        "nur Geld"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 51,
+      "type": "schreiben",
+      "q": "Forumsbeitrag B2: opini kewajiban bahasa Jerman di Betrieb + saran.",
+      "promptPoints": [
+        "Pendapat",
+        "Alasan",
+        "Saran"
+      ],
+      "minWords": 80,
+      "modelAnswer": "Hallo zusammen, Deutsch ist am Arbeitsplatz wichtig, weil Sicherheit klar kommuniziert werden muss. Betriebe sollten zusätzlich einfache Erklärungen anbieten. Viele Grüße!",
+      "modelAnswerId": "Halo, Jerman penting di kerja karena keselamatan harus jelas. Perusahaan juga perlu penjelasan sederhana. Salam!",
+      "explain": "",
+      "module": "Schreiben"
+    }
+  ]
+}

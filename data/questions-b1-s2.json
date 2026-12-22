@@ -1,7 +1,7 @@
 {
   "sessionId": "b1-s2",
   "type": "posttest",
-  "title": "Post-Test B1-S2: Beruf & Bewerbung",
+  "title": "Post-Test B1-S2: Beruf & Bewerbung · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -237,6 +237,217 @@
         "muss nur"
       ],
       "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Anschreiben' adalah: · ekstra",
+      "options": [
+        "CV lengkap",
+        "surat lamaran",
+        "kontrak sewa",
+        "tiket kereta"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'um ... zu' menandai: · ekstra",
+      "options": [
+        "kontras",
+        "tujuan",
+        "kepemilikan",
+        "waktu lampau wajib"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Passiv dasar memakai: · ekstra",
+      "options": [
+        "haben + infinitiv",
+        "werden + Partizip II",
+        "sein + adjective saja"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "'Vorstellungsgespräch' = · ekstra",
+      "options": [
+        "rapat tim harian",
+        "wawancara kerja",
+        "ujian tulis",
+        "pesta kantor"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Sifat positif untuk lamaran: · ekstra",
+      "options": [
+        "unzuverlässig",
+        "motiviert",
+        "immer zu spät"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Kalimat tujuan benar: · ekstra",
+      "options": [
+        "Ich lerne, um zu arbeiten in DE.",
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten."
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'Lebenslauf' berisi: · ekstra",
+      "options": [
+        "hanya hobi",
+        "riwayat pendidikan & pengalaman",
+        "resep masakan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Passiv: 'Die E-Mail _____ geschrieben.' · ekstra",
+      "options": [
+        "wird",
+        "haben",
+        "bin",
+        "muss nur"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "'Teamfähigkeit' ≈ · ekstra",
+      "options": [
+        "kemampuan kerja tim",
+        "takut panggung",
+        "kerja sendirian saja"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Pada wawancara, 'Stärken' berarti: · ekstra",
+      "options": [
+        "kelemahan",
+        "kelebihan",
+        "gaji",
+        "alamat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Kalimat tujuan benar: (ulangi pemahaman) · ekstra",
+      "options": [
+        "Ich lerne, um zu arbeiten in DE.",
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten."
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'Lebenslauf' berisi: (ulangi pemahaman) · ekstra",
+      "options": [
+        "hanya hobi",
+        "riwayat pendidikan & pengalaman",
+        "resep masakan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Passiv: 'Die E-Mail _____ geschrieben.' (ulangi pemahaman) · ekstra",
+      "options": [
+        "wird",
+        "haben",
+        "bin",
+        "muss nur"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Anschreiben' adalah: · ekstra",
+      "options": [
+        "CV lengkap",
+        "surat lamaran",
+        "kontrak sewa",
+        "tiket kereta"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'um ... zu' menandai: · ekstra",
+      "options": [
+        "kontras",
+        "tujuan",
+        "kepemilikan",
+        "waktu lampau wajib"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Passiv dasar memakai: · ekstra",
+      "options": [
+        "haben + infinitiv",
+        "werden + Partizip II",
+        "sein + adjective saja"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "'Vorstellungsgespräch' = · ekstra",
+      "options": [
+        "rapat tim harian",
+        "wawancara kerja",
+        "ujian tulis",
+        "pesta kantor"
+      ],
+      "answer": 1,
       "explain": ""
     }
   ]

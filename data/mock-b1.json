@@ -1,0 +1,836 @@
+{
+  "id": "mock-b1",
+  "level": "B1",
+  "title": "Mock B1 · Goethe-style modul (bank ≥ asli)",
+  "description": "Simulasi penuh B1 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "passScore": 90,
+  "modules": [
+    {
+      "name": "Lesen",
+      "from": 1,
+      "to": 30,
+      "timeMin": 65
+    },
+    {
+      "name": "Hören",
+      "from": 31,
+      "to": 60,
+      "timeMin": 40
+    },
+    {
+      "name": "Schreiben",
+      "from": 61,
+      "to": 62,
+      "timeMin": 60
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "rf",
+      "text": "Viele Azubis arbeiten drei Tage im Betrieb und lernen zwei Tage in der Berufsschule. Pünktlichkeit ist sehr wichtig.",
+      "q": "Azubis gehen auch zur Berufsschule.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 2,
+      "type": "rf",
+      "text": "Viele Azubis arbeiten drei Tage im Betrieb und lernen zwei Tage in der Berufsschule. Pünktlichkeit ist sehr wichtig.",
+      "q": "Pünktlichkeit ist unwichtig.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Meiner Meinung nach dipakai untuk",
+      "options": [
+        "opini",
+        "nama bulan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "obwohl menandai",
+      "options": [
+        "kontras",
+        "harga"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "deshalb menandai",
+      "options": [
+        "akibat",
+        "warna"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "Relativsatz verb di",
+      "options": [
+        "akhir",
+        "awal selalu"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Passiv dasar",
+      "options": [
+        "werden + Partizip II",
+        "haben + infinitiv saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "um ... zu",
+      "options": [
+        "tujuan",
+        "kontras"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Bestehensgrenze Goethe B1 modul",
+      "options": [
+        "60",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "Anschreiben adalah",
+      "options": [
+        "surat lamaran",
+        "tiket"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "q": "Berufsschule",
+      "options": [
+        "sekolah kejuruan Azubi",
+        "taman bermain"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "q": "Pünktlichkeit",
+      "options": [
+        "ketepatan waktu",
+        "keterlambatan wajib"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "q": "zustimmen",
+      "options": [
+        "setuju",
+        "menolak selalu"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "q": "Nachteil",
+      "options": [
+        "kekurangan",
+        "kelebihan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "q": "Kaution",
+      "options": [
+        "jaminan sewa",
+        "nilai musik"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "Krankenkasse",
+      "options": [
+        "asuransi kesehatan",
+        "stasiun"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "Lebenslauf",
+      "options": [
+        "CV",
+        "resep"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "Meiner Meinung nach dipakai untuk · drill",
+      "options": [
+        "opini",
+        "nama bulan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "obwohl menandai · drill",
+      "options": [
+        "kontras",
+        "harga"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "deshalb menandai · drill",
+      "options": [
+        "akibat",
+        "warna"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Relativsatz verb di · drill",
+      "options": [
+        "akhir",
+        "awal selalu"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Passiv dasar · drill",
+      "options": [
+        "werden + Partizip II",
+        "haben + infinitiv saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "um ... zu · drill",
+      "options": [
+        "tujuan",
+        "kontras"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Bestehensgrenze Goethe B1 modul · drill",
+      "options": [
+        "60",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Anschreiben adalah · drill",
+      "options": [
+        "surat lamaran",
+        "tiket"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Berufsschule · drill",
+      "options": [
+        "sekolah kejuruan Azubi",
+        "taman bermain"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Pünktlichkeit · drill",
+      "options": [
+        "ketepatan waktu",
+        "keterlambatan wajib"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "zustimmen · drill",
+      "options": [
+        "setuju",
+        "menolak selalu"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Nachteil · drill",
+      "options": [
+        "kekurangan",
+        "kelebihan"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Kaution · drill",
+      "options": [
+        "jaminan sewa",
+        "nilai musik"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 31,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 32,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 33,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 34,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 35,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 36,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 37,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 38,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 39,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 40,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 41,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 42,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 43,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 44,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 45,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 46,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 47,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 48,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 49,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 50,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 51,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 52,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 53,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 54,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 55,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 56,
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktisch lernen will.",
+      "q": "Was will die Person machen?",
+      "options": [
+        "Ausbildung Fachinformatiker",
+        "Urlaub nur",
+        "Sofort studieren ohne Praxis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 57,
+      "type": "listening",
+      "audioText": "Meiner Meinung nach hat Homeoffice Vor- und Nachteile.",
+      "q": "Was meint die Person?",
+      "options": [
+        "Ada pro dan kontra",
+        "Hanya pro",
+        "Tidak ada opini"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 58,
+      "type": "listening",
+      "audioText": "Der Unterricht beginnt um acht Uhr. Bitte seien Sie pünktlich.",
+      "q": "Wann beginnt der Unterricht?",
+      "options": [
+        "8 Uhr",
+        "12 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 59,
+      "type": "listening",
+      "audioText": "Ich habe meine Bewerbung gestern per E-Mail geschickt.",
+      "q": "Wann wurde die Bewerbung geschickt?",
+      "options": [
+        "gestern",
+        "nächste Woche",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 60,
+      "type": "listening",
+      "audioText": "Obwohl es regnet, gehe ich zur Berufsschule.",
+      "q": "Geht die Person zur Berufsschule?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 61,
+      "type": "schreiben",
+      "q": "Email informal B1: tolak undangan pesta karena ujian, usulkan hari lain (~80 kata ideal).",
+      "promptPoints": [
+        "Terima kasih",
+        "Alasan",
+        "Alternatif",
+        "Salam"
+      ],
+      "minWords": 60,
+      "modelAnswer": "Hallo Mark, danke für die Einladung! Leider kann ich am Samstag nicht kommen, weil ich eine Prüfung habe. Hättest du am Sonntag Zeit? Viele Grüße, Dewi",
+      "modelAnswerId": "Halo Mark, terima kasih undangannya! Sabtu saya tidak bisa karena ujian. Minggu kamu ada waktu? Salam, Dewi",
+      "explain": "",
+      "module": "Schreiben"
+    },
+    {
+      "id": 62,
+      "type": "schreiben",
+      "q": "Tulis opini forum singkat: pro/kontra HP di Ausbildung.",
+      "promptPoints": [
+        "Pendapat",
+        "Alasan",
+        "Contoh/kesimpulan"
+      ],
+      "minWords": 60,
+      "modelAnswer": "Meiner Meinung nach sollte man das Handy während der Arbeit nur wenig privat nutzen, weil es ablenkt. In den Pausen ist es natürlich okay.",
+      "modelAnswerId": "Menurut saya HP pribadi saat kerja sebaiknya minim karena mengalihkan fokus. Di istirahat tentu boleh.",
+      "explain": "",
+      "module": "Schreiben"
+    }
+  ]
+}

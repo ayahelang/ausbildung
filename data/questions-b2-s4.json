@@ -1,7 +1,7 @@
 {
   "sessionId": "b2-s4",
   "type": "posttest",
-  "title": "Post-Test B2-S4: Prüfung B2 & Ausbildung-ready",
+  "title": "Post-Test B2-S4: Prüfung B2 & Ausbildung-ready · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -226,6 +226,203 @@
         "tidak ada speaking"
       ],
       "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Goethe B2 Lesen memuat sekitar: · ekstra",
+      "options": [
+        "5 item",
+        "30 item",
+        "100 essay"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Schreiben B2 tipikal: · ekstra",
+      "options": [
+        "1 kata",
+        "Forumsbeitrag + formelle Nachricht",
+        "hanya matching"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Lulus modul B2 umumnya: · ekstra",
+      "options": [
+        "60/100",
+        "10/100",
+        "lulus otomatis"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Saat Hören B2, sebagian rekaman: · ekstra",
+      "options": [
+        "selalu 5x",
+        "bisa hanya 1x — fokus global dulu",
+        "tidak ada audio"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'paraphrasieren' berguna di Sprechen untuk: · ekstra",
+      "options": [
+        "mengulangi ide dengan kata lain / cek pemahaman",
+        "menghapus lawan bicara"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Struktur argumentasi: · ekstra",
+      "options": [
+        "These–Begründung–Beispiel–Schluss",
+        "hanya Schluss"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Azubi siap kerja unggul dalam: · ekstra",
+      "options": [
+        "hanya teori tanpa sikap",
+        "Pünktlichkeit, Team, Kommunikation",
+        ""
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Perbedaan mencolok B2 vs B1: · ekstra",
+      "options": [
+        "argumen & tulisan lebih kompleks",
+        "tidak ada speaking"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "'Fachkraft' = · ekstra",
+      "options": [
+        "tenaga ahli",
+        "pemula total tanpa pelatihan"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Strategi modul lemah: · ekstra",
+      "options": [
+        "abaikan",
+        "latih modul terlemah lebih intensif dulu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Struktur argumentasi: (ulangi pemahaman) · ekstra",
+      "options": [
+        "These–Begründung–Beispiel–Schluss",
+        "hanya Schluss"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Azubi siap kerja unggul dalam: (ulangi pemahaman) · ekstra",
+      "options": [
+        "hanya teori tanpa sikap",
+        "Pünktlichkeit, Team, Kommunikation",
+        ""
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Perbedaan mencolok B2 vs B1: (ulangi pemahaman) · ekstra",
+      "options": [
+        "argumen & tulisan lebih kompleks",
+        "tidak ada speaking"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "Goethe B2 Lesen memuat sekitar: · ekstra",
+      "options": [
+        "5 item",
+        "30 item",
+        "100 essay"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Schreiben B2 tipikal: · ekstra",
+      "options": [
+        "1 kata",
+        "Forumsbeitrag + formelle Nachricht",
+        "hanya matching"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Lulus modul B2 umumnya: · ekstra",
+      "options": [
+        "60/100",
+        "10/100",
+        "lulus otomatis"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Saat Hören B2, sebagian rekaman: · ekstra",
+      "options": [
+        "selalu 5x",
+        "bisa hanya 1x — fokus global dulu",
+        "tidak ada audio"
+      ],
+      "answer": 1,
       "explain": ""
     }
   ]

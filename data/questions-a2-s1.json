@@ -1,7 +1,7 @@
 {
   "sessionId": "a2-s1",
   "type": "posttest",
-  "title": "Post-Test A2-S1: Perfekt & Erlebnisse (campuran)",
+  "title": "Post-Test A2-S1: Perfekt & Erlebnisse (campuran) · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -273,6 +273,201 @@
       ],
       "answer": 1,
       "explain": "Perfekt pertanyaan."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Bentuk Perfekt yang benar: Ich _____ gestern gearbeitet. · ekstra",
+      "options": [
+        "habe",
+        "bin",
+        "wurde",
+        "muss"
+      ],
+      "answer": 0,
+      "explain": "Dengan 'arbeiten' pakai haben + Partizip."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Partizip II dari 'gehen' adalah? · ekstra",
+      "options": [
+        "gegeht",
+        "gegangen",
+        "gegangen haben",
+        "ging"
+      ],
+      "answer": 1,
+      "explain": "gehen → gegangen; biasanya dengan sein."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Kalimat dengan 'weil' yang benar: · ekstra",
+      "options": [
+        "Ich bin müde, weil ich habe viel gearbeitet.",
+        "Ich bin müde, weil ich viel gearbeitet habe.",
+        "Weil ich bin müde, ich habe gearbeitet.",
+        "Ich weil bin müde."
+      ],
+      "answer": 1,
+      "explain": "Verb finita di akhir anak kalimat."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Pilih pasangan yang biasanya memakai 'sein' di Perfekt: · ekstra",
+      "options": [
+        "lernen, machen",
+        "gehen, kommen",
+        "sehen, hören",
+        "kaufen, sagen"
+      ],
+      "answer": 1,
+      "explain": "Gerak/perubahan: sein."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'Ich habe Deutsch gelernt' artinya: · ekstra",
+      "options": [
+        "Saya sedang belajar Jerman",
+        "Saya sudah belajar bahasa Jerman",
+        "Saya akan belajar Jerman",
+        "Saya harus belajar Jerman"
+      ],
+      "answer": 1,
+      "explain": "Perfekt = lampau/selesai."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Sinonim paling dekat dengan 'deshalb': · ekstra",
+      "options": [
+        "weil",
+        "deswegen",
+        "obwohl",
+        "wenn"
+      ],
+      "answer": 1,
+      "explain": "deshalb ≈ deswegen (akibat)."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Ich bin das Buch gelesen.",
+        "Ich habe das Buch gelesen.",
+        "Ich wurde das Buch gelesen.",
+        "Ich muss das Buch gelesen."
+      ],
+      "answer": 1,
+      "explain": "lesen → haben + gelesen."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Bentuk yang tepat: Wir _____ nach Hause gegangen. · ekstra",
+      "options": [
+        "haben",
+        "sind",
+        "werden",
+        "dürfen"
+      ],
+      "answer": 1,
+      "explain": "gehen + sein."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'Erlebnis' berarti: · ekstra",
+      "options": [
+        "Pekerjaan",
+        "Pengalaman",
+        "Perjalanan wajib",
+        "Ujian"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Lengkapi: Ich glaube, _____ er recht hat. · ekstra",
+      "options": [
+        "weil",
+        "dass",
+        "deshalb",
+        "ob"
+      ],
+      "answer": 1,
+      "explain": "dass + Nebensatz."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Manakah yang paling sopan? · ekstra",
+      "options": [
+        "Komm!",
+        "Würdest du mir helfen?",
+        "Hilf!",
+        "Du musst helfen!"
+      ],
+      "answer": 1,
+      "explain": "würde = lebih sopan."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Ich bin krank gewesen' = · ekstra",
+      "options": [
+        "Saya akan sakit",
+        "Saya sedang sakit",
+        "Saya sudah/pernah sakit",
+        "Saya tidak sakit"
+      ],
+      "answer": 2,
+      "explain": "Perfekt dari sein."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Pilih terjemahan: 'Was hast du gemacht?' · ekstra",
+      "options": [
+        "Apa yang sedang kamu lakukan?",
+        "Apa yang sudah kamu lakukan?",
+        "Apa yang akan kamu lakukan?",
+        "Apa yang harus kamu lakukan?"
+      ],
+      "answer": 1,
+      "explain": "Perfekt pertanyaan."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Bentuk Perfekt yang benar: Ich _____ gestern gearbeitet. · ekstra",
+      "options": [
+        "habe",
+        "bin",
+        "wurde",
+        "muss"
+      ],
+      "answer": 0,
+      "explain": "Dengan 'arbeiten' pakai haben + Partizip."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Partizip II dari 'gehen' adalah? · ekstra",
+      "options": [
+        "gegeht",
+        "gegangen",
+        "gegangen haben",
+        "ging"
+      ],
+      "answer": 1,
+      "explain": "gehen → gegangen; biasanya dengan sein."
     }
   ]
 }

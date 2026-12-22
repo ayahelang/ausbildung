@@ -1,307 +1,424 @@
 {
   "sessionId": "a1-s2",
   "type": "posttest",
-  "title": "Post-Test: Angka, Waktu & Keluarga (25 soal)",
+  "title": "Post-Test a1-s2 · Bank besar (target 90%+)",
   "questions": [
     {
       "id": 1,
-      "q": "Saya 18 tahun = ?",
+      "type": "mc",
+      "q": "1–3 Jerman",
       "options": [
-        "Ich habe 18 Jahre",
-        "Ich bin 18 Jahre alt",
-        "Ich bin 18 alt",
-        "Ich komme 18 Jahre"
+        "eins zwei drei",
+        "one two three"
       ],
-      "answer": 1,
-      "explain": "Ich bin + angka + Jahre alt."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "die Eltern = ?",
+      "type": "mc",
+      "q": "'Ich bin 18 Jahre alt'",
       "options": [
-        "Anak-anak",
-        "Orang tua",
-        "Saudara",
-        "Kakek-nenek"
+        "umur 18",
+        "kelas 18"
       ],
-      "answer": 1,
-      "explain": "Orang tua."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "Ich _____ einen Bruder.",
+      "type": "mc",
+      "q": "'heute'",
       "options": [
-        "bin",
-        "habe",
-        "heiße",
-        "komme"
+        "besok",
+        "hari ini",
+        "kemarin"
       ],
       "answer": 1,
-      "explain": "ich habe = saya punya."
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "Mittwoch = ?",
+      "type": "mc",
+      "q": "haben 'er'",
       "options": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis"
+        "habe",
+        "hast",
+        "hat"
       ],
       "answer": 2,
-      "explain": "Rabu."
+      "explain": ""
     },
     {
       "id": 5,
-      "q": "Wie spät ist es? = ?",
+      "type": "mc",
+      "q": "'meine Mutter'",
       "options": [
-        "Berapa umurmu?",
-        "Jam berapa sekarang?",
-        "Kamu dari mana?",
-        "Apa kabar?"
+        "ibu saya",
+        "ibu kamu"
       ],
-      "answer": 1,
-      "explain": "Jam berapa?"
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 6,
-      "q": "Ini ayah saya = ?",
+      "type": "mc",
+      "q": "'zwölf'",
       "options": [
-        "Das ist mein Vater",
-        "Das ist deine Vater",
-        "Das ist ich Vater",
-        "Das ist der mein Vater"
+        "11",
+        "12",
+        "20"
       ],
-      "answer": 0,
-      "explain": "mein Vater."
+      "answer": 1,
+      "explain": ""
     },
     {
       "id": 7,
-      "q": "zwanzig = ?",
+      "type": "mc",
+      "q": "Possessiv 'dein'",
       "options": [
-        "12",
-        "20",
-        "22",
-        "30"
+        "punya saya",
+        "punya kamu"
       ],
       "answer": 1,
-      "explain": "20."
+      "explain": ""
     },
     {
       "id": 8,
-      "q": "Hast du Geschwister? = ?",
+      "type": "mc",
+      "q": "Kalimat benar",
       "options": [
-        "Berapa umurmu?",
-        "Kamu punya saudara?",
-        "Siapa namamu?",
-        "Dari mana?"
+        "Ich habe einen Bruder.",
+        "Ich hat einen Bruder."
       ],
-      "answer": 1,
-      "explain": "Geschwister = saudara."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 9,
-      "q": "heute = ?",
-      "options": [
-        "besok",
-        "kemarin",
-        "hari ini",
-        "minggu depan"
-      ],
-      "answer": 2,
-      "explain": "hari ini."
-    },
-    {
-      "id": 10,
-      "q": "Meine Schwester _____ 20 Jahre alt.",
-      "options": [
-        "habe",
-        "bin",
-        "ist",
-        "sind"
-      ],
-      "answer": 2,
-      "explain": "ist (dia)."
-    },
-    {
-      "id": 11,
-      "q": "der Vater = ?",
-      "options": [
-        "ibu",
-        "ayah",
-        "kakak",
-        "nenek"
-      ],
-      "answer": 1,
-      "explain": "ayah."
-    },
-    {
-      "id": 12,
-      "q": "die Mutter = ?",
-      "options": [
-        "ayah",
-        "ibu",
-        "saudara",
-        "kakek"
-      ],
-      "answer": 1,
-      "explain": "ibu."
-    },
-    {
-      "id": 13,
-      "q": "Samstag = ?",
-      "options": [
-        "Jumat",
-        "Sabtu",
-        "Minggu",
-        "Senin"
-      ],
-      "answer": 1,
-      "explain": "Sabtu."
-    },
-    {
-      "id": 14,
-      "q": "Sonntag = ?",
-      "options": [
-        "Sabtu",
-        "Minggu",
-        "Senin",
-        "Jumat"
-      ],
-      "answer": 1,
-      "explain": "Minggu."
-    },
-    {
-      "id": 15,
-      "q": "null = ?",
-      "options": [
-        "1",
-        "0",
-        "10",
-        "100"
-      ],
-      "answer": 1,
-      "explain": "0."
-    },
-    {
-      "id": 16,
-      "q": "hundert = ?",
+      "type": "mc",
+      "q": "'hundert'",
       "options": [
         "10",
         "100",
-        "1000",
-        "12"
+        "1000"
       ],
       "answer": 1,
-      "explain": "100."
+      "explain": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "'Wie alt bist du?'",
+      "options": [
+        "nama",
+        "umur",
+        "alamat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "q": "'der Vater'",
+      "options": [
+        "ayah",
+        "ibu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "q": "'die Eltern'",
+      "options": [
+        "orang tua",
+        "teman"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "q": "'der Montag'",
+      "options": [
+        "Senin",
+        "Minggu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "q": "haben 'wir'",
+      "options": [
+        "haben",
+        "hat",
+        "hast"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "q": "'Geschwister'",
+      "options": [
+        "saudara kandung",
+        "tetangga"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 16,
+      "type": "rf",
+      "text": "Heute ist Montag. Ich habe zwei Brüder.",
+      "q": "Die Person hat zwei Brüder.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Sesuai teks."
     },
     {
       "id": 17,
-      "q": "Wie alt bist du? = ?",
+      "type": "rf",
+      "text": "Heute ist Montag. Ich habe zwei Brüder.",
+      "q": "Heute ist Sonntag.",
+      "answer": false,
       "options": [
-        "Siapa namamu?",
-        "Berapa umurmu?",
-        "Dari mana?",
-        "Apa kabar?"
+        "Richtig",
+        "Falsch"
       ],
-      "answer": 1,
-      "explain": "Berapa umurmu?"
+      "explain": "Tidak sesuai teks."
     },
     {
       "id": 18,
-      "q": "mein / dein – 'dein' artinya?",
+      "type": "listening",
+      "audioText": "Ich bin zwanzig Jahre alt.",
+      "q": "Wie alt?",
       "options": [
-        "saya",
-        "kamu",
-        "dia",
-        "kami"
+        "18",
+        "20",
+        "30"
       ],
       "answer": 1,
-      "explain": "kepunyaan kamu."
+      "explain": "Dengar kata kunci."
     },
     {
       "id": 19,
-      "q": "Ich habe zwei Schwestern. artinya?",
-      "options": [
-        "Saya punya 2 saudara laki",
-        "Saya punya 2 saudara perempuan",
-        "Saya adalah 2 saudara",
-        "Saya dari 2 saudara"
+      "type": "matching",
+      "q": "Pasangkan:",
+      "left": [
+        "heute",
+        "morgen",
+        "gestern",
+        "die Familie"
       ],
-      "answer": 1,
-      "explain": "dua saudara perempuan."
+      "right": [
+        "kemarin",
+        "keluarga",
+        "hari ini",
+        "besok"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Kosakata."
     },
     {
       "id": 20,
-      "q": "gestern = ?",
-      "options": [
-        "hari ini",
-        "besok",
-        "kemarin",
-        "lusa"
+      "type": "schreiben",
+      "q": "Tulis 3 kalimat: umur, keluarga, hari ini.",
+      "promptPoints": [
+        "Umur",
+        "Keluarga",
+        "Hari"
       ],
-      "answer": 2,
-      "explain": "kemarin."
+      "minWords": 30,
+      "modelAnswer": "Ich bin 17 Jahre alt. Ich habe eine Schwester. Heute ist Freitag.",
+      "modelAnswerId": "Saya 17 tahun. Saya punya saudara perempuan. Hari ini Jumat.",
+      "explain": ""
     },
     {
       "id": 21,
-      "q": "morgen = ?",
+      "type": "mc",
+      "q": "1–3 Jerman · ekstra",
       "options": [
-        "kemarin",
-        "besok",
-        "hari ini",
-        "minggu lalu"
+        "eins zwei drei",
+        "one two three"
       ],
-      "answer": 1,
-      "explain": "besok."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 22,
-      "q": "die Großmutter / Oma = ?",
+      "type": "mc",
+      "q": "'Ich bin 18 Jahre alt' · ekstra",
       "options": [
-        "kakek",
-        "nenek",
-        "ibu",
-        "bibi"
+        "umur 18",
+        "kelas 18"
       ],
-      "answer": 1,
-      "explain": "nenek."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 23,
-      "q": "der Sohn = ?",
+      "type": "mc",
+      "q": "'heute' · ekstra",
       "options": [
-        "anak perempuan",
-        "anak laki-laki",
-        "ayah",
-        "paman"
+        "besok",
+        "hari ini",
+        "kemarin"
       ],
       "answer": 1,
-      "explain": "anak laki-laki."
+      "explain": ""
     },
     {
       "id": 24,
-      "q": "die Tochter = ?",
+      "type": "mc",
+      "q": "haben 'er' · ekstra",
       "options": [
-        "anak laki-laki",
-        "anak perempuan",
-        "ibu",
-        "saudara"
+        "habe",
+        "hast",
+        "hat"
       ],
-      "answer": 1,
-      "explain": "anak perempuan."
+      "answer": 2,
+      "explain": ""
     },
     {
       "id": 25,
-      "q": "Am Wochenende = ?",
+      "type": "mc",
+      "q": "'meine Mutter' · ekstra",
       "options": [
-        "Pada hari kerja",
-        "Pada akhir pekan",
-        "Pada pagi hari",
-        "Pada malam hari"
+        "ibu saya",
+        "ibu kamu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'zwölf' · ekstra",
+      "options": [
+        "11",
+        "12",
+        "20"
       ],
       "answer": 1,
-      "explain": "akhir pekan."
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Possessiv 'dein' · ekstra",
+      "options": [
+        "punya saya",
+        "punya kamu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Kalimat benar · ekstra",
+      "options": [
+        "Ich habe einen Bruder.",
+        "Ich hat einen Bruder."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'hundert' · ekstra",
+      "options": [
+        "10",
+        "100",
+        "1000"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'Wie alt bist du?' · ekstra",
+      "options": [
+        "nama",
+        "umur",
+        "alamat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'der Vater' · ekstra",
+      "options": [
+        "ayah",
+        "ibu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'die Eltern' · ekstra",
+      "options": [
+        "orang tua",
+        "teman"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'der Montag' · ekstra",
+      "options": [
+        "Senin",
+        "Minggu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "haben 'wir' · ekstra",
+      "options": [
+        "haben",
+        "hat",
+        "hast"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "'Geschwister' · ekstra",
+      "options": [
+        "saudara kandung",
+        "tetangga"
+      ],
+      "answer": 0,
+      "explain": ""
     }
   ]
 }

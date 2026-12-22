@@ -1,7 +1,7 @@
 {
   "sessionId": "b2-s2",
   "type": "posttest",
-  "title": "Post-Test B2-S2: Berufssprache",
+  "title": "Post-Test B2-S2: Berufssprache · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -226,6 +226,204 @@
         "bertanggung jawab atas",
         "takut pada",
         "lupa"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Protokoll' dalam rapat: · ekstra",
+      "options": [
+        "notulen",
+        "makan siang",
+        "cuti"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Frist' = · ekstra",
+      "options": [
+        "batas waktu",
+        "jendela",
+        "hobi"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Passiv sempurna sering: · ekstra",
+      "options": [
+        "ist ... worden",
+        "habe ... werden"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "'in Kenntnis setzen' ≈ · ekstra",
+      "options": [
+        "memberitahukan",
+        "menyembunyikan",
+        "menghapus file"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Email formal Anrede umum: · ekstra",
+      "options": [
+        "Hallo Buddy",
+        "Sehr geehrte Damen und Herren",
+        "Hey!"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'Sicherheitsvorschrift' penting di: · ekstra",
+      "options": [
+        "workshop/produksi",
+        "hanya kantin tanpa aturan"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Partizip sebagai atribut contoh: · ekstra",
+      "options": [
+        "die unterschriebenen Dokumente",
+        "die Dokumente unterschreiben gestern nur"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'verantwortlich für' = · ekstra",
+      "options": [
+        "bertanggung jawab atas",
+        "takut pada",
+        "lupa"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Passiv + modal: 'Die Regeln _____ eingehalten werden.' · ekstra",
+      "options": [
+        "müssen",
+        "haben",
+        "seid"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'dringend' = · ekstra",
+      "options": [
+        "mendesak",
+        "pelan",
+        "opsional total"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'Sicherheitsvorschrift' penting di: (ulangi pemahaman) · ekstra",
+      "options": [
+        "workshop/produksi",
+        "hanya kantin tanpa aturan"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Partizip sebagai atribut contoh: (ulangi pemahaman) · ekstra",
+      "options": [
+        "die unterschriebenen Dokumente",
+        "die Dokumente unterschreiben gestern nur"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'verantwortlich für' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "bertanggung jawab atas",
+        "takut pada",
+        "lupa"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Protokoll' dalam rapat: · ekstra",
+      "options": [
+        "notulen",
+        "makan siang",
+        "cuti"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'Frist' = · ekstra",
+      "options": [
+        "batas waktu",
+        "jendela",
+        "hobi"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Passiv sempurna sering: · ekstra",
+      "options": [
+        "ist ... worden",
+        "habe ... werden"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "'in Kenntnis setzen' ≈ · ekstra",
+      "options": [
+        "memberitahukan",
+        "menyembunyikan",
+        "menghapus file"
       ],
       "answer": 0,
       "explain": ""

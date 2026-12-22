@@ -1,7 +1,7 @@
 {
   "sessionId": "a2-s3",
   "type": "posttest",
-  "title": "Post-Test A2-S3: Arbeit & Ausbildung",
+  "title": "Post-Test A2-S3: Arbeit & Ausbildung · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -244,6 +244,224 @@
         "cuaca"
       ],
       "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Azubi' adalah singkatan dari: · ekstra",
+      "options": [
+        "Automobil",
+        "Auszubildende/r",
+        "Arztbesuch",
+        "Aufgabe"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Sistem dual berarti: · ekstra",
+      "options": [
+        "hanya sekolah",
+        "hanya kerja pabrik",
+        "kombinasi Betrieb + Berufsschule",
+        "kuliah universitas"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Futur I: Ich _____ nächstes Jahr nach Deutschland fahren. · ekstra",
+      "options": [
+        "werde",
+        "bin",
+        "habe",
+        "wurde"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Kalimat tujuan yang tepat: · ekstra",
+      "options": [
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "Ich lerne Deutsch, um arbeite in Deutschland.",
+        "Ich lerne, um zu ich arbeite."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'der Betrieb' dalam konteks Ausbildung: · ekstra",
+      "options": [
+        "bus",
+        "perusahaan/tempat kerja",
+        "ujian",
+        "liburan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Nebensatz dengan 'wenn' — verb: · ekstra",
+      "options": [
+        "di awal",
+        "di akhir",
+        "setelah wenn langsung selesai",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'Würden Sie mir helfen?' tingkat kesopanan: · ekstra",
+      "options": [
+        "kasar",
+        "netral kasual",
+        "sopan/formal",
+        "salah grammar"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'die Stelle' bisa berarti: · ekstra",
+      "options": [
+        "kursi saja",
+        "lowongan/posisi kerja",
+        "hanya lantai",
+        "cuaca"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Pilih yang benar: · ekstra",
+      "options": [
+        "Wenn ich Zeit habe, lerne ich.",
+        "Wenn ich habe Zeit, ich lerne.",
+        "Wenn habe ich Zeit, lerne."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'Feierabend' = · ekstra",
+      "options": [
+        "awal kerja",
+        "selesai kerja / waktu pulang",
+        "istirahat siang",
+        "hari libur nasional"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Nebensatz dengan 'wenn' — verb: (ulangi pemahaman) · ekstra",
+      "options": [
+        "di awal",
+        "di akhir",
+        "setelah wenn langsung selesai",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'Würden Sie mir helfen?' tingkat kesopanan: (ulangi pemahaman) · ekstra",
+      "options": [
+        "kasar",
+        "netral kasual",
+        "sopan/formal",
+        "salah grammar"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'die Stelle' bisa berarti: (ulangi pemahaman) · ekstra",
+      "options": [
+        "kursi saja",
+        "lowongan/posisi kerja",
+        "hanya lantai",
+        "cuaca"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Azubi' adalah singkatan dari: · ekstra",
+      "options": [
+        "Automobil",
+        "Auszubildende/r",
+        "Arztbesuch",
+        "Aufgabe"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Sistem dual berarti: · ekstra",
+      "options": [
+        "hanya sekolah",
+        "hanya kerja pabrik",
+        "kombinasi Betrieb + Berufsschule",
+        "kuliah universitas"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Futur I: Ich _____ nächstes Jahr nach Deutschland fahren. · ekstra",
+      "options": [
+        "werde",
+        "bin",
+        "habe",
+        "wurde"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Kalimat tujuan yang tepat: · ekstra",
+      "options": [
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "Ich lerne Deutsch, um arbeite in Deutschland.",
+        "Ich lerne, um zu ich arbeite."
+      ],
+      "answer": 0,
       "explain": ""
     }
   ]

@@ -1,7 +1,7 @@
 {
   "sessionId": "a2-s2",
   "type": "posttest",
-  "title": "Post-Test A2-S2: Gesundheit & Modal",
+  "title": "Post-Test A2-S2: Gesundheit & Modal · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -246,6 +246,227 @@
         "Ich zum Arzt muss."
       ],
       "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Modal yang benar: Du _____ dich ausruhen. · ekstra",
+      "options": [
+        "kannst",
+        "musst",
+        "darfst nur",
+        "seid"
+      ],
+      "answer": 1,
+      "explain": "Harus istirahat → müssen."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Mir tut der Kopf weh' artinya: · ekstra",
+      "options": [
+        "Kepala saya pusing sedikit",
+        "Kepala saya sakit/nyeri",
+        "Saya tidak punya kepala",
+        "Saya sehat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Setelah modal, kata kerja utama berbentuk: · ekstra",
+      "options": [
+        "Partizip",
+        "Präsens konjugasi",
+        "Infinitiv di akhir",
+        "Imperativ"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Formal ke dokter, sapaan: · ekstra",
+      "options": [
+        "du",
+        "ihr",
+        "Sie",
+        "wir"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'Darf ich hier rauchen?' = · ekstra",
+      "options": [
+        "Haruskah saya merokok di sini?",
+        "Bolehkah saya merokok di sini?",
+        "Bisakah saya merokok?",
+        "Saya harus merokok"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Dativ: 'Kannst du _____ helfen?' · ekstra",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "mein"
+      ],
+      "answer": 1,
+      "explain": "helfen + Dativ."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'die Apotheke' = · ekstra",
+      "options": [
+        "rumah sakit",
+        "apotek",
+        "klinik gigi",
+        "asuransi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Ich muss zum Arzt gehen.",
+        "Ich muss zum Arzt gehe.",
+        "Ich muss gehe zum Arzt.",
+        "Ich zum Arzt muss."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "‘Fieber’ berarti: · ekstra",
+      "options": [
+        "batuk",
+        "demam",
+        "alergi",
+        "luka"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Bentuk: Sie _____ gut schwimmen. · ekstra",
+      "options": [
+        "kann",
+        "können",
+        "kannst",
+        "könnt"
+      ],
+      "answer": 1,
+      "explain": "Sie formal/plural → können."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Dativ: 'Kannst du _____ helfen?' (ulangi pemahaman) · ekstra",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "mein"
+      ],
+      "answer": 1,
+      "explain": "helfen + Dativ."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'die Apotheke' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "rumah sakit",
+        "apotek",
+        "klinik gigi",
+        "asuransi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Kalimat benar: (ulangi pemahaman) · ekstra",
+      "options": [
+        "Ich muss zum Arzt gehen.",
+        "Ich muss zum Arzt gehe.",
+        "Ich muss gehe zum Arzt.",
+        "Ich zum Arzt muss."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "Modal yang benar: Du _____ dich ausruhen. · ekstra",
+      "options": [
+        "kannst",
+        "musst",
+        "darfst nur",
+        "seid"
+      ],
+      "answer": 1,
+      "explain": "Harus istirahat → müssen."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'Mir tut der Kopf weh' artinya: · ekstra",
+      "options": [
+        "Kepala saya pusing sedikit",
+        "Kepala saya sakit/nyeri",
+        "Saya tidak punya kepala",
+        "Saya sehat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Setelah modal, kata kerja utama berbentuk: · ekstra",
+      "options": [
+        "Partizip",
+        "Präsens konjugasi",
+        "Infinitiv di akhir",
+        "Imperativ"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Formal ke dokter, sapaan: · ekstra",
+      "options": [
+        "du",
+        "ihr",
+        "Sie",
+        "wir"
+      ],
+      "answer": 2,
       "explain": ""
     }
   ]

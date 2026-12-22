@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mock-a1",
+    "level": "A1",
+    "title": "Mock A1 · Start Deutsch style (bank diperbesar)",
+    "description": "Simulasi penuh A1 — jumlah item ≥ ujian asli agar siap target 90%+.",
+    "count": 43,
+    "passScore": 90
+  },
+  {
+    "id": "mock-a2",
+    "level": "A2",
+    "title": "Mock A2 · bank diperbesar",
+    "description": "Simulasi penuh A2 — jumlah item ≥ ujian asli agar siap target 90%+.",
+    "count": 36,
+    "passScore": 90
+  },
+  {
+    "id": "mock-b1",
+    "level": "B1",
+    "title": "Mock B1 · Goethe-style modul (bank ≥ asli)",
+    "description": "Simulasi penuh B1 — jumlah item ≥ ujian asli agar siap target 90%+.",
+    "count": 62,
+    "passScore": 90
+  },
+  {
+    "id": "mock-b2",
+    "level": "B2",
+    "title": "Mock B2 · bank diperbesar",
+    "description": "Simulasi penuh B2 — jumlah item ≥ ujian asli agar siap target 90%+.",
+    "count": 51,
+    "passScore": 90
+  }
+]

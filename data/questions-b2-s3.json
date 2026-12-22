@@ -1,7 +1,7 @@
 {
   "sessionId": "b2-s3",
   "type": "posttest",
-  "title": "Post-Test B2-S3: Bewerbung & Interview B2",
+  "title": "Post-Test B2-S3: Bewerbung & Interview B2 · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -221,6 +221,200 @@
       "options": [
         "pengangkatan/diterima tetap",
         "tiket bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Anschreiben sebaiknya: · ekstra",
+      "options": [
+        "menyalin seluruh CV",
+        "menjelaskan motivasi & nilai tambah",
+        "hanya satu kata 'Hallo'"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Indirekte Rede formal sering pakai: · ekstra",
+      "options": [
+        "Konjunktiv I / konstruksi reported",
+        "hanya present kasual"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "'Probezeit' = · ekstra",
+      "options": [
+        "masa percobaan",
+        "liburan panjang",
+        "nilai ujian"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "'Eigeninitiative' = · ekstra",
+      "options": [
+        "inisiatif sendiri",
+        "datang terlambat",
+        "menolak tugas selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Passiv+modal: dokumen _____ eingereicht werden. · ekstra",
+      "options": [
+        "müssen",
+        "seid",
+        "habt"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'sich auf eine Stelle bewerben' = · ekstra",
+      "options": [
+        "melamar posisi",
+        "membatalkan kerja selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Jawaban wawancara yang kuat: · ekstra",
+      "options": [
+        "umum tanpa contoh",
+        "konkret + contoh situasi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'Übernahme' setelah Ausbildung: · ekstra",
+      "options": [
+        "pengangkatan/diterima tetap",
+        "tiket bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Register tinggi menghindari: · ekstra",
+      "options": [
+        "slang berlebihan di dokumen resmi",
+        "semua konektor formal"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'auf eine Frage eingehen' = · ekstra",
+      "options": [
+        "menghindari pertanyaan",
+        "menanggapi pertanyaan secara substantif"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'sich auf eine Stelle bewerben' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "melamar posisi",
+        "membatalkan kerja selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Jawaban wawancara yang kuat: (ulangi pemahaman) · ekstra",
+      "options": [
+        "umum tanpa contoh",
+        "konkret + contoh situasi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'Übernahme' setelah Ausbildung: (ulangi pemahaman) · ekstra",
+      "options": [
+        "pengangkatan/diterima tetap",
+        "tiket bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "Anschreiben sebaiknya: · ekstra",
+      "options": [
+        "menyalin seluruh CV",
+        "menjelaskan motivasi & nilai tambah",
+        "hanya satu kata 'Hallo'"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Indirekte Rede formal sering pakai: · ekstra",
+      "options": [
+        "Konjunktiv I / konstruksi reported",
+        "hanya present kasual"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "'Probezeit' = · ekstra",
+      "options": [
+        "masa percobaan",
+        "liburan panjang",
+        "nilai ujian"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "'Eigeninitiative' = · ekstra",
+      "options": [
+        "inisiatif sendiri",
+        "datang terlambat",
+        "menolak tugas selalu"
       ],
       "answer": 0,
       "explain": ""

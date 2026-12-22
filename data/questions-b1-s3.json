@@ -1,7 +1,7 @@
 {
   "sessionId": "b1-s3",
   "type": "posttest",
-  "title": "Post-Test B1-S3: Leben in DE & Berufsschule",
+  "title": "Post-Test B1-S3: Leben in DE & Berufsschule · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -232,6 +232,210 @@
         "hanya olahraga",
         "teori/pengetahuan formal dual system",
         "hanya liburan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Mietvertrag' = · ekstra",
+      "options": [
+        "kontrak sewa",
+        "raport sekolah",
+        "lisensi mengemudi"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Kaution' dalam sewa: · ekstra",
+      "options": [
+        "gaji bulan pertama",
+        "uang jaminan",
+        "tiket bus"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Relativsatz: verb posisinya: · ekstra",
+      "options": [
+        "awal",
+        "akhir anak kalimat",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Di Jerman, asuransi kesehatan: · ekstra",
+      "options": [
+        "opsional total",
+        "umumnya wajib (Krankenkasse)",
+        "hanya untuk turis"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'Pünktlichkeit' sangat penting di: · ekstra",
+      "options": [
+        "hanya pesta",
+        "konteks kerja/sekolah DE",
+        "tidak pernah"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Passiv: 'Hier _____ Deutsch gesprochen.' · ekstra",
+      "options": [
+        "wird",
+        "haben",
+        "bin"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "'seit einem Jahr' = · ekstra",
+      "options": [
+        "satu tahun lalu selesai",
+        "sejak satu tahun (masih berlangsung)",
+        "tahun depan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Berufsschule fokus utama: · ekstra",
+      "options": [
+        "hanya olahraga",
+        "teori/pengetahuan formal dual system",
+        "hanya liburan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Relativpronomen untuk 'der Betrieb': · ekstra",
+      "options": [
+        "die",
+        "das",
+        "der"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'Überweisung' berkaitan dengan: · ekstra",
+      "options": [
+        "transfer bank",
+        "memasak",
+        "cuaca"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "Passiv: 'Hier _____ Deutsch gesprochen.' (ulangi pemahaman) · ekstra",
+      "options": [
+        "wird",
+        "haben",
+        "bin"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "'seit einem Jahr' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "satu tahun lalu selesai",
+        "sejak satu tahun (masih berlangsung)",
+        "tahun depan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Berufsschule fokus utama: (ulangi pemahaman) · ekstra",
+      "options": [
+        "hanya olahraga",
+        "teori/pengetahuan formal dual system",
+        "hanya liburan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Mietvertrag' = · ekstra",
+      "options": [
+        "kontrak sewa",
+        "raport sekolah",
+        "lisensi mengemudi"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'Kaution' dalam sewa: · ekstra",
+      "options": [
+        "gaji bulan pertama",
+        "uang jaminan",
+        "tiket bus"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Relativsatz: verb posisinya: · ekstra",
+      "options": [
+        "awal",
+        "akhir anak kalimat",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Di Jerman, asuransi kesehatan: · ekstra",
+      "options": [
+        "opsional total",
+        "umumnya wajib (Krankenkasse)",
+        "hanya untuk turis"
       ],
       "answer": 1,
       "explain": ""

@@ -1,7 +1,7 @@
 {
   "sessionId": "b2-s1",
   "type": "posttest",
-  "title": "Post-Test B2-S1: Komplexe Argumentation",
+  "title": "Post-Test B2-S1: Komplexe Argumentation · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -227,6 +227,206 @@
         "selain itu",
         "sebaliknya saja",
         "tidak pernah"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Einerseits … andererseits' dipakai untuk: · ekstra",
+      "options": [
+        "hanya daftar belanja",
+        "dua sisi argumen",
+        "menyapa atasan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Im Gegensatz zu' = · ekstra",
+      "options": [
+        "mirip dengan",
+        "berbeda dengan",
+        "karena"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Nominalisasi membuat gaya: · ekstra",
+      "options": [
+        "lebih kasual slang",
+        "lebih formal padat",
+        "salah grammar selalu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Konjunktiv II masa lalu sering: · ekstra",
+      "options": [
+        "hätte / wäre + Partizip",
+        "nur Präsens"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'Je mehr … desto' mengekspresikan: · ekstra",
+      "options": [
+        "proporsi/korelasi",
+        "warna",
+        "alamat"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'zu einem Kompromiss kommen' = · ekstra",
+      "options": [
+        "bertengkar",
+        "mencapai kompromi",
+        "menolak rapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Dalam debat B2, setelah pendapat sebaiknya ada: · ekstra",
+      "options": [
+        "diam saja",
+        "alasan + contoh + respons bantahan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'darüber hinaus' ≈ · ekstra",
+      "options": [
+        "selain itu",
+        "sebaliknya saja",
+        "tidak pernah"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Kalimat: 'Zwar ist es teuer, _____ es lohnt sich.' · ekstra",
+      "options": [
+        "aber",
+        "weil",
+        "ob"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'Auswirkung' = · ekstra",
+      "options": [
+        "dampak",
+        "sarapan",
+        "tiket"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'zu einem Kompromiss kommen' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "bertengkar",
+        "mencapai kompromi",
+        "menolak rapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Dalam debat B2, setelah pendapat sebaiknya ada: (ulangi pemahaman) · ekstra",
+      "options": [
+        "diam saja",
+        "alasan + contoh + respons bantahan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'darüber hinaus' ≈ (ulangi pemahaman) · ekstra",
+      "options": [
+        "selain itu",
+        "sebaliknya saja",
+        "tidak pernah"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Einerseits … andererseits' dipakai untuk: · ekstra",
+      "options": [
+        "hanya daftar belanja",
+        "dua sisi argumen",
+        "menyapa atasan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'Im Gegensatz zu' = · ekstra",
+      "options": [
+        "mirip dengan",
+        "berbeda dengan",
+        "karena"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Nominalisasi membuat gaya: · ekstra",
+      "options": [
+        "lebih kasual slang",
+        "lebih formal padat",
+        "salah grammar selalu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Konjunktiv II masa lalu sering: · ekstra",
+      "options": [
+        "hätte / wäre + Partizip",
+        "nur Präsens"
       ],
       "answer": 0,
       "explain": ""

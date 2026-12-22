@@ -1,7 +1,7 @@
 {
   "sessionId": "b1-s1",
   "type": "posttest",
-  "title": "Post-Test B1-S1: Meinung & Argumentation",
+  "title": "Post-Test B1-S1: Meinung & Argumentation · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -237,6 +237,217 @@
         "tergantung",
         "saya setuju total",
         "tidak peduli"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "'Meiner Meinung nach' dipakai untuk: · ekstra",
+      "options": [
+        "menyapa",
+        "mengungkapkan pendapat",
+        "menanyakan harga",
+        "mengakhiri email saja"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Pasangan kontras yang tepat: · ekstra",
+      "options": [
+        "obwohl / trotzdem",
+        "weil / dass hanya",
+        "und / oder saja"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Obwohl es regnet, gehe ich spazieren.",
+        "Obwohl es regnet, ich gehe spazieren."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "'deshalb' menunjukkan: · ekstra",
+      "options": [
+        "kontras",
+        "akibat",
+        "syarat",
+        "pilihan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Konjunktiv II sering untuk: · ekstra",
+      "options": [
+        "hanya masa lalu wajib",
+        "sopan/pengandaian",
+        "imperatif kasar"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'zustimmen' = · ekstra",
+      "options": [
+        "menentang",
+        "setuju",
+        "menunda",
+        "membayar"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Struktur opini yang baik: · ekstra",
+      "options": [
+        "hanya kesimpulan",
+        "pendapat-alasan-contoh",
+        "hanya contoh tanpa pendapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'Es kommt darauf an' ≈ · ekstra",
+      "options": [
+        "itu mustahil",
+        "tergantung",
+        "saya setuju total",
+        "tidak peduli"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Pilih formal opinion: · ekstra",
+      "options": [
+        "Blöd!",
+        "Meiner Ansicht nach ist das problematisch.",
+        "Nee."
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "'Vorteil' lawannya: · ekstra",
+      "options": [
+        "Ergebnis",
+        "Nachteil",
+        "Anfang",
+        "Beispiel"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'zustimmen' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "menentang",
+        "setuju",
+        "menunda",
+        "membayar"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Struktur opini yang baik: (ulangi pemahaman) · ekstra",
+      "options": [
+        "hanya kesimpulan",
+        "pendapat-alasan-contoh",
+        "hanya contoh tanpa pendapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'Es kommt darauf an' ≈ (ulangi pemahaman) · ekstra",
+      "options": [
+        "itu mustahil",
+        "tergantung",
+        "saya setuju total",
+        "tidak peduli"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "'Meiner Meinung nach' dipakai untuk: · ekstra",
+      "options": [
+        "menyapa",
+        "mengungkapkan pendapat",
+        "menanyakan harga",
+        "mengakhiri email saja"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Pasangan kontras yang tepat: · ekstra",
+      "options": [
+        "obwohl / trotzdem",
+        "weil / dass hanya",
+        "und / oder saja"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Obwohl es regnet, gehe ich spazieren.",
+        "Obwohl es regnet, ich gehe spazieren."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "'deshalb' menunjukkan: · ekstra",
+      "options": [
+        "kontras",
+        "akibat",
+        "syarat",
+        "pilihan"
       ],
       "answer": 1,
       "explain": ""

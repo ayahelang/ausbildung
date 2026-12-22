@@ -1,0 +1,581 @@
+{
+  "id": "mock-a1",
+  "level": "A1",
+  "title": "Mock A1 · Start Deutsch style (bank diperbesar)",
+  "description": "Simulasi penuh A1 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "passScore": 90,
+  "modules": [
+    {
+      "name": "Lesen",
+      "from": 1,
+      "to": 27,
+      "timeMin": 25
+    },
+    {
+      "name": "Hören",
+      "from": 28,
+      "to": 42,
+      "timeMin": 20
+    },
+    {
+      "name": "Schreiben",
+      "from": 43,
+      "to": 43,
+      "timeMin": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Guten Tag adalah sapaan",
+      "options": [
+        "pagi formal saja",
+        "siang formal umum",
+        "hanya email"
+      ],
+      "answer": 1,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Ich heiße …",
+      "options": [
+        "nama saya",
+        "umur saya"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Woher …?",
+      "options": [
+        "asal",
+        "harga"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "sein: er/sie",
+      "options": [
+        "ist",
+        "bist",
+        "sind"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Freut mich",
+      "options": [
+        "senang berkenalan",
+        "selamat tinggal"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "Sie (formal)",
+      "options": [
+        "Anda",
+        "kamu informal"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Gute Nacht",
+      "options": [
+        "selamat tidur",
+        "selamat pagi"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "Ich verstehe nicht",
+      "options": [
+        "tidak mengerti",
+        "sangat paham"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Wie geht es dir?",
+      "options": [
+        "kabar",
+        "alamat"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "Mir geht es gut",
+      "options": [
+        "saya baik",
+        "saya lapar"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 11,
+      "type": "rf",
+      "text": "Frau Becker kommt aus Hamburg. Sie ist Lehrerin und wohnt in Berlin.",
+      "q": "Frau Becker ist Lehrerin.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Sesuai teks.",
+      "module": "Lesen"
+    },
+    {
+      "id": 12,
+      "type": "rf",
+      "text": "Frau Becker kommt aus Hamburg. Sie ist Lehrerin und wohnt in Berlin.",
+      "q": "Frau Becker wohnt in München.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Tidak sesuai teks.",
+      "module": "Lesen"
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "q": "Drill A1 Lesen #1: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "q": "Drill A1 Lesen #2: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "q": "Drill A1 Lesen #3: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "Drill A1 Lesen #4: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "Drill A1 Lesen #5: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "Drill A1 Lesen #6: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Drill A1 Lesen #7: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Drill A1 Lesen #8: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Drill A1 Lesen #9: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Drill A1 Lesen #10: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Drill A1 Lesen #11: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "Drill A1 Lesen #12: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Drill A1 Lesen #13: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Drill A1 Lesen #14: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Drill A1 Lesen #15: 'Guten Tag' ≈",
+      "options": [
+        "selamat siang formal",
+        "selamat tidur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 28,
+      "type": "listening",
+      "audioText": "Ich heiße Sara. Ich komme aus Indonesien.",
+      "q": "Wer spricht?",
+      "options": [
+        "Sara aus Indonesien",
+        "Tom aus DE",
+        "Niemand"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 29,
+      "type": "listening",
+      "audioText": "Guten Abend! Wie geht es Ihnen?",
+      "q": "Ist die Anrede formal?",
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 30,
+      "type": "listening",
+      "audioText": "Der Bahnhof ist links.",
+      "q": "Wo ist der Bahnhof?",
+      "options": [
+        "links",
+        "rechts",
+        "geradeaus nicht genannt als rechts"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 31,
+      "type": "listening",
+      "audioText": "Ich möchte einen Tee bitte.",
+      "q": "Was möchte die Person?",
+      "options": [
+        "Tee",
+        "Kaffee",
+        "Wasser nicht genannt"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 32,
+      "type": "listening",
+      "audioText": "Heute ist Freitag.",
+      "q": "Welcher Tag?",
+      "options": [
+        "Freitag",
+        "Montag",
+        "Sonntag"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 33,
+      "type": "listening",
+      "audioText": "Ich bin neunzehn Jahre alt.",
+      "q": "Alter?",
+      "options": [
+        "18",
+        "19",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 34,
+      "type": "listening",
+      "audioText": "Wir haben Deutschunterricht.",
+      "q": "Was haben sie?",
+      "options": [
+        "Deutschunterricht",
+        "Mathe nur",
+        "Sport nur"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 35,
+      "type": "listening",
+      "audioText": "Entschuldigung, wo ist die Toilette?",
+      "q": "Wonach wird gefragt?",
+      "options": [
+        "Toilette",
+        "Ticket",
+        "Taxi"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 36,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 37,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 38,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 39,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 40,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 41,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 42,
+      "type": "listening",
+      "audioText": "Ich heiße Budi und komme aus Jakarta.",
+      "q": "Woher kommt Budi?",
+      "options": [
+        "Jakarta",
+        "Berlin",
+        "Paris"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 43,
+      "type": "schreiben",
+      "q": "Tulis pesan singkat ~30 kata: batalkan janji temu, minta maaf, usul hari lain.",
+      "promptPoints": [
+        "Maaf",
+        "Alasan singkat",
+        "Usul baru"
+      ],
+      "minWords": 30,
+      "modelAnswer": "Hallo Anna, es tut mir leid. Ich kann morgen nicht kommen, weil ich zum Arzt muss. Können wir am Sonntag treffen? Liebe Grüße, Rina",
+      "modelAnswerId": "Halo Anna, maaf. Besok saya tidak bisa karena ke dokter. Minggu saja? Salam, Rina",
+      "explain": "",
+      "module": "Schreiben"
+    }
+  ]
+}

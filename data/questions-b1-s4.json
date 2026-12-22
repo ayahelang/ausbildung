@@ -1,7 +1,7 @@
 {
   "sessionId": "b1-s4",
   "type": "posttest",
-  "title": "Post-Test B1-S4: Prüfungsvorbereitung B1",
+  "title": "Post-Test B1-S4: Prüfungsvorbereitung B1 · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -232,6 +232,210 @@
         "tebak tanpa baca"
       ],
       "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Goethe B1 lulus tiap modul minimal: · ekstra",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "90"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "Jumlah modul Goethe B1: · ekstra",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Lesen, Hören, Schreiben, Sprechen."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "Sebelum listening, sebaiknya: · ekstra",
+      "options": [
+        "tidur",
+        "membaca pertanyaan dulu",
+        "menulis essay dulu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Schreiben B1 biasanya: · ekstra",
+      "options": [
+        "1 novel",
+        "beberapa teks pendek sesuai poin",
+        "hanya pilihan ganda"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "Sprechen B1 sering: · ekstra",
+      "options": [
+        "sendiri di booth 2 jam",
+        "berpasangan",
+        "hanya rekaman tanpa lawan bicara selalu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'Bestehensgrenze' = · ekstra",
+      "options": [
+        "batas lulus",
+        "nama penguji",
+        "jenis soal listening"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Redemittel berguna untuk: · ekstra",
+      "options": [
+        "hanya grammar drill",
+        "produksi lisan/tulisan lancar",
+        "menghapus kosakata"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "Saat Lesen R/F, strategi: · ekstra",
+      "options": [
+        "baca pernyataan dulu/cari bukti di teks",
+        "tebak tanpa baca"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Skor 59 di satu modul Goethe B1: · ekstra",
+      "options": [
+        "lulus modul itu",
+        "belum lulus modul itu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Podcast membantu terutama: · ekstra",
+      "options": [
+        "Hören",
+        "hanya Schreiben formal wajib tanpa dengar"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'Bestehensgrenze' = (ulangi pemahaman) · ekstra",
+      "options": [
+        "batas lulus",
+        "nama penguji",
+        "jenis soal listening"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Redemittel berguna untuk: (ulangi pemahaman) · ekstra",
+      "options": [
+        "hanya grammar drill",
+        "produksi lisan/tulisan lancar",
+        "menghapus kosakata"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "Saat Lesen R/F, strategi: (ulangi pemahaman) · ekstra",
+      "options": [
+        "baca pernyataan dulu/cari bukti di teks",
+        "tebak tanpa baca"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "Goethe B1 lulus tiap modul minimal: · ekstra",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "90"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "Jumlah modul Goethe B1: · ekstra",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Lesen, Hören, Schreiben, Sprechen."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "Sebelum listening, sebaiknya: · ekstra",
+      "options": [
+        "tidur",
+        "membaca pertanyaan dulu",
+        "menulis essay dulu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Schreiben B1 biasanya: · ekstra",
+      "options": [
+        "1 novel",
+        "beberapa teks pendek sesuai poin",
+        "hanya pilihan ganda"
+      ],
+      "answer": 1,
       "explain": ""
     }
   ]

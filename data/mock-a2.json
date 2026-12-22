@@ -1,0 +1,497 @@
+{
+  "id": "mock-a2",
+  "level": "A2",
+  "title": "Mock A2 · bank diperbesar",
+  "description": "Simulasi penuh A2 — jumlah item ≥ ujian asli agar siap target 90%+.",
+  "passScore": 90,
+  "modules": [
+    {
+      "name": "Lesen",
+      "from": 1,
+      "to": 20,
+      "timeMin": 30
+    },
+    {
+      "name": "Hören",
+      "from": 21,
+      "to": 35,
+      "timeMin": 30
+    },
+    {
+      "name": "Schreiben",
+      "from": 36,
+      "to": 36,
+      "timeMin": 30
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Perfekt: Ich _____ gearbeitet",
+      "options": [
+        "habe",
+        "bin"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "gehen di Perfekt sering dengan",
+      "options": [
+        "sein",
+        "haben"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "weil: verb di",
+      "options": [
+        "akhir",
+        "awal"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "Modal: infinitif di",
+      "options": [
+        "akhir",
+        "sebelum modal"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Azubi artinya",
+      "options": [
+        "peserta Ausbildung",
+        "turis"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "Komparatif billig",
+      "options": [
+        "billiger",
+        "mehr billig"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Wo? kasus umum",
+      "options": [
+        "Dativ",
+        "Akkusativ arah"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "Wohin? kasus",
+      "options": [
+        "Akkusativ",
+        "Dativ tetap"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "sich freuen",
+      "options": [
+        "refleksif",
+        "bukan verba"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "Futur: werden +",
+      "options": [
+        "infinitiv",
+        "partizip saja"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "q": "deshalb",
+      "options": [
+        "akibat",
+        "nama"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "q": "Partizip sehen",
+      "options": [
+        "gesehen",
+        "gesehen salah ejaan umum vs gesehen"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "q": "Berufsschule",
+      "options": [
+        "sekolah kejuruan",
+        "bandara"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "q": "möchten",
+      "options": [
+        "ingin sopan",
+        "perintah kasar"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "q": "umsteigen",
+      "options": [
+        "ganti kendaraan",
+        "naik harga"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 16,
+      "type": "rf",
+      "text": "Anna ist nach Berlin gefahren und hat Freunde getroffen.",
+      "q": "Anna hat Freunde getroffen.",
+      "answer": true,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Sesuai teks.",
+      "module": "Lesen"
+    },
+    {
+      "id": 17,
+      "type": "rf",
+      "text": "Anna ist nach Berlin gefahren und hat Freunde getroffen.",
+      "q": "Anna ist nicht gereist.",
+      "answer": false,
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "explain": "Tidak sesuai teks.",
+      "module": "Lesen"
+    },
+    {
+      "id": 18,
+      "type": "listening",
+      "audioText": "Ich habe gestern Pizza gegessen.",
+      "q": "Was hat die Person gemacht?",
+      "options": [
+        "Pizza gegessen",
+        "Nur geschlafen genannt"
+      ],
+      "answer": 0,
+      "explain": "Dengar kata kunci.",
+      "module": "Lesen"
+    },
+    {
+      "id": 19,
+      "type": "matching",
+      "q": "Pasangkan:",
+      "left": [
+        "gegangen",
+        "gemacht",
+        "gesehen",
+        "gewesen"
+      ],
+      "right": [
+        "melihat",
+        "berada",
+        "pergi",
+        "membuat"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Kosakata.",
+      "module": "Lesen"
+    },
+    {
+      "id": 20,
+      "type": "schreiben",
+      "q": "Ceritakan kemarin dengan Perfekt (3 kalimat).",
+      "promptPoints": [
+        "2 kegiatan",
+        "1 karena weil"
+      ],
+      "minWords": 40,
+      "modelAnswer": "Gestern bin ich in die Stadt gefahren. Ich habe Freunde getroffen. Ich bin früh nach Hause gegangen, weil ich müde war.",
+      "modelAnswerId": "Kemarin saya ke kota, ketemu teman, pulang cepat karena lelah.",
+      "explain": "",
+      "module": "Lesen"
+    },
+    {
+      "id": 21,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 22,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 23,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 24,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 25,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 26,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 27,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 28,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 29,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 30,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 31,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 32,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 33,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 34,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 35,
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum zu Hause?",
+      "options": [
+        "Wetter schlecht",
+        "Party"
+      ],
+      "answer": 0,
+      "explain": "",
+      "module": "Hören"
+    },
+    {
+      "id": 36,
+      "type": "schreiben",
+      "q": "Pesan: sakit, tidak bisa datang, pakai Modal.",
+      "promptPoints": [
+        "Keluhan",
+        "Modal",
+        "Usul"
+      ],
+      "minWords": 40,
+      "modelAnswer": "Hallo, mir geht es nicht gut. Ich muss zu Hause bleiben. Können wir nächste Woche treffen?",
+      "modelAnswerId": "Halo, saya kurang fit. Harus di rumah. Minggu depan?",
+      "explain": "",
+      "module": "Schreiben"
+    }
+  ]
+}

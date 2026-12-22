@@ -1,7 +1,7 @@
 {
   "sessionId": "a2-s4",
   "type": "posttest",
-  "title": "Post-Test A2-S4: Einkaufen, Reisen, Alltag",
+  "title": "Post-Test A2-S4: Einkaufen, Reisen, Alltag · bank besar 35",
   "questions": [
     {
       "id": 1,
@@ -245,6 +245,224 @@
       ],
       "answer": 1,
       "explain": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "q": "Komparatif dari 'billig': · ekstra",
+      "options": [
+        "billiger",
+        "am billigsten",
+        "billigst",
+        "mehr billig"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "q": "'Wo?' biasanya diikuti kasus: · ekstra",
+      "options": [
+        "Nominativ",
+        "Akkusativ",
+        "Dativ",
+        "Genitiv saja"
+      ],
+      "answer": 2,
+      "explain": "Lokasi tetap → Dativ."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "q": "'Wohin?' biasanya: · ekstra",
+      "options": [
+        "Dativ",
+        "Akkusativ",
+        "Genitiv",
+        "tanpa kasus"
+      ],
+      "answer": 1,
+      "explain": "Arah → Akkusativ."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Ich gehe in die Schule.",
+        "Ich gehe in der Schule.",
+        "Ich bin in die Schule."
+      ],
+      "answer": 0,
+      "explain": "Gerak ke sekolah → Akk."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "q": "'sich freuen auf' ≈ · ekstra",
+      "options": [
+        "takut pada",
+        "menantikan",
+        "membenci",
+        "membayar"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "q": "'umsteigen' di transportasi: · ekstra",
+      "options": [
+        "naik harga",
+        "ganti kendaraan",
+        "turun permanen",
+        "membeli mobil"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "q": "Superlativ 'gut': · ekstra",
+      "options": [
+        "guter",
+        "am besten",
+        "mehr gut",
+        "gutst"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "q": "'Verspätung' berarti: · ekstra",
+      "options": [
+        "diskon",
+        "keterlambatan",
+        "tiket pulang-pergi",
+        "kursi kosong"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "q": "Refleksif: subjek dan objek: · ekstra",
+      "options": [
+        "berbeda orang",
+        "sama",
+        "selalu orang ketiga",
+        "tidak ada objek"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "q": "Bandingkan: A lebih mahal daripada B: · ekstra",
+      "options": [
+        "A ist teurer als B.",
+        "A ist teuer als B.",
+        "A ist am teurer B."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "q": "'umsteigen' di transportasi: (ulangi pemahaman) · ekstra",
+      "options": [
+        "naik harga",
+        "ganti kendaraan",
+        "turun permanen",
+        "membeli mobil"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "q": "Superlativ 'gut': (ulangi pemahaman) · ekstra",
+      "options": [
+        "guter",
+        "am besten",
+        "mehr gut",
+        "gutst"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "q": "'Verspätung' berarti: (ulangi pemahaman) · ekstra",
+      "options": [
+        "diskon",
+        "keterlambatan",
+        "tiket pulang-pergi",
+        "kursi kosong"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "q": "Komparatif dari 'billig': · ekstra",
+      "options": [
+        "billiger",
+        "am billigsten",
+        "billigst",
+        "mehr billig"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "q": "'Wo?' biasanya diikuti kasus: · ekstra",
+      "options": [
+        "Nominativ",
+        "Akkusativ",
+        "Dativ",
+        "Genitiv saja"
+      ],
+      "answer": 2,
+      "explain": "Lokasi tetap → Dativ."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "q": "'Wohin?' biasanya: · ekstra",
+      "options": [
+        "Dativ",
+        "Akkusativ",
+        "Genitiv",
+        "tanpa kasus"
+      ],
+      "answer": 1,
+      "explain": "Arah → Akkusativ."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "q": "Kalimat benar: · ekstra",
+      "options": [
+        "Ich gehe in die Schule.",
+        "Ich gehe in der Schule.",
+        "Ich bin in die Schule."
+      ],
+      "answer": 0,
+      "explain": "Gerak ke sekolah → Akk."
     }
   ]
 }
