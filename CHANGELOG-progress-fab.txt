@@ -1,0 +1,46 @@
+Update paket: Progress Mock/Sprechen + FAB drag + Feedback animasi/suara + TTS opsi
+================================================================================
+Tanggal: 23 Des 2026
+
+File yang berubah (hanya ini yang perlu di-upload):
+- js/app.js
+- css/style.css
+- index.html
+- data/questions-b2-s4.json   (opsi kosong diperbaiki)
+- data/mock-a1.json           (soal terlalu singkat diperjelas)
+- data/mock-a2.json           (soal terlalu singkat diperjelas)
+- data/questions-a1-s2.json   (soal terlalu singkat diperjelas)
+- data/questions-a1-s3.json   (soal terlalu singkat diperjelas)
+
+Fitur baru / perbaikan:
+
+1) Halaman Progress
+   - Kartu skor Mock A1–B2 + Sprechen A1–B2
+   - Badge ≥90% ✅
+   - Ringkasan jumlah yang lulus target
+   - Histori di Profil ikut menampilkan mock/Sprechen
+
+2) Tombol ☕ Traktir Kopi bisa digeser (posisi tersimpan)
+
+3) Feedback jawaban (mirip ayahelang/tes)
+   - Suara benar (nada naik) / salah (nada turun) via Web Audio
+   - Confetti + bubble "Hebat sekali!" saat benar
+   - Bubble "Semangat!" saat salah
+   - Animasi pop (benar) / shake (salah) pada opsi
+
+4) TTS di soal & opsi jawaban
+   - Teks soal: klik kata = kata, double-klik = kalimat
+   - Opsi jawaban (hindari bentrok dengan memilih jawaban):
+       · 1× tap/klik  = jawab (setelah jeda singkat ~320ms)
+       · 2× tap/klik  = bunyikan kata yang disentuh
+       · 3× tap/klik  = bunyikan seluruh opsi/kalimat
+
+5) Perbaikan bank soal
+   - Opsi kosong di B2-S4 diganti distractor valid
+   - Beberapa pertanyaan terlalu singkat dibuat lebih jelas
+
+Cara pasang:
+1. Extract ZIP ini
+2. Timpa file di repo GitHub Pages kamu (path sama)
+3. Commit & push
+4. Hard refresh (Ctrl+Shift+R)
