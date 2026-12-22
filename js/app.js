@@ -10,6 +10,12 @@ let sprechenData=null, sprechenPos=0, sprechenScores=[], recStream=null, mediaRe
 let adminToken=null;
 let unlockCodes=[]; // cached for local mode
 let lastTapTime=0, lastTapTarget=null;
+let soundOn=true;
+let audioCtx=null;
+let optionClickTimer=null;
+let optionClickCount=0;
+let optionClickIdx=-1;
+let optionClickBtn=null;
 
 const $=id=>document.getElementById(id);
 const $$=sel=>document.querySelectorAll(sel);
@@ -183,7 +189,11 @@ function wrapGermanText(node){
 }
 function makeGermanSpeakable(el){
   if(!el) return;
-  el.querySelectorAll(".de, .vocab-item .de, .grammar-block .de, .ex, .dialogue-bubble .de").forEach(node=>{
+  // If element itself is the text container (e.g. #questionText / .feedback)
+  if(el.classList && (el.classList.contains("question-text") || el.id==="questionText" || el.classList.contains("feedback") || el.classList.contains("de"))){
+    wrapGermanText(el);
+  }
+  el.querySelectorAll(".de, .vocab-item .de, .grammar-block .de, .ex, .dialogue-bubble .de, .question-text").forEach(node=>{
     wrapGermanText(node);
   });
 }
@@ -766,6 +776,91 @@ function finishSprechen(){
 }
 
 
+
+/* ========== SOUND + FEEDBACK ANIMATION (style from ayahelang/tes) ========== */
+function tone(kind){
+  if(!soundOn) return;
+  try{
+    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+    if(audioCtx.state==="suspended") audioCtx.resume();
+    let seq, peak, gap, dur;
+    if(kind==="yes"){ seq=[523,659,784]; peak=0.28; gap=0.11; dur=0.22; }
+    else if(kind==="win"){ seq=[523,659,784,1046]; peak=0.32; gap=0.13; dur=0.25; }
+    else if(kind==="no"){ seq=[392,330]; peak=0.22; gap=0.14; dur=0.2; }
+    else { seq=[440,554]; peak=0.2; gap=0.12; dur=0.18; }
+    seq.forEach((f,i)=>{
+      const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+      const t=audioCtx.currentTime + i*gap;
+      o.frequency.value=f;
+      o.type = kind==="no" ? "triangle" : "sine";
+      g.gain.setValueAtTime(0.001,t);
+      g.gain.exponentialRampToValueAtTime(peak, t+0.03);
+      g.gain.exponentialRampToValueAtTime(0.001, t+dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(t); o.stop(t+dur+0.02);
+    });
+  }catch(e){}
+}
+
+function spawnConfettiPieces(box, icons, count){
+  if(!box) return;
+  box.innerHTML="";
+  if(box._clearTimer){ clearTimeout(box._clearTimer); box._clearTimer=null; }
+  let longest=0;
+  for(let i=0;i<count;i++){
+    const s=document.createElement("span");
+    s.className="piece";
+    s.textContent=icons[Math.random()*icons.length|0];
+    s.style.left=(Math.random()*100)+"%";
+    const size=12+Math.random()*24;
+    s.style.fontSize=size+"px";
+    const base=1.4+(size-12)/24*3.2;
+    const duration=Math.max(1.1, base*(0.65+Math.random()*0.75));
+    const delay=Math.random()*1.15;
+    s.style.animationDuration=duration+"s";
+    s.style.animationDelay=delay+"s";
+    const drift=(Math.random()*140-70)|0;
+    const spin=((Math.random()>0.5?1:-1)*(240+Math.random()*480))|0;
+    s.style.setProperty("--drift", drift+"px");
+    s.style.setProperty("--spin", spin+"deg");
+    longest=Math.max(longest, (duration+delay)*1000);
+    box.appendChild(s);
+  }
+  box._clearTimer=setTimeout(()=>{ box.innerHTML=""; box._clearTimer=null; }, longest+120);
+}
+
+function miniConfetti(isWin){
+  const box=$("confetti");
+  const icons=isWin
+    ? ["🎉","⭐","✨","🌟","💚","🏆","🎈"]
+    : ["💪","🌱","✨","💚","🌟","🙌"];
+  spawnConfettiPieces(box, icons, isWin?36:18);
+}
+
+function showReactOverlay(emoji, textMsg, kind){
+  let el=$("reactOverlay");
+  if(!el) return;
+  el.innerHTML=`<div class="react-bubble ${kind}"><span class="react-emoji">${emoji}</span><span class="react-text">${textMsg}</span></div>`;
+  el.classList.add("show");
+  setTimeout(()=>el.classList.remove("show"), 1800);
+}
+
+function playCelebration(){
+  miniConfetti(true);
+  showReactOverlay("🎉","Hebat sekali!","correct");
+  setTimeout(()=>tone("win"), 180);
+}
+
+function playEncouragement(){
+  showReactOverlay("💪","Semangat! Coba lagi ya","encourage");
+}
+
+function feedbackAnswer(ok){
+  tone(ok?"yes":"no");
+  if(ok) playCelebration();
+  else playEncouragement();
+}
+
 async function startQuiz(sid,type){
   isMock=false; mockMeta=null; clearMockTimer();
   quizType=type;quizPos=0;quizAnswers=[];
@@ -807,6 +902,8 @@ function renderQuestion(){
   const extra=$("questionExtra"); if(extra) extra.innerHTML="";
   const opts=$("options"); opts.innerHTML="";
   $("questionText").textContent=q.q||"";
+  // German di soal bisa di-TTS (klik kata / double = kalimat)
+  makeGermanSpeakable($("questionText"));
   if(extra && isMock){
     const mod=currentMockModule();
     if(mod){ const b=document.createElement("div"); b.className="module-banner"; b.textContent="Modul: "+mod.name+(mod.timeMin?` · timer ${mod.timeMin} mnt`:""); extra.appendChild(b); }
@@ -936,6 +1033,7 @@ function renderQuestion(){
         makeGermanSpeakable(fb);
         if($("schreibInput")) $("schreibInput").disabled=true;
         btn.disabled=true;
+        feedbackAnswer(ok);
         showNavAfterAnswer();
       };
     },0);
@@ -949,10 +1047,98 @@ function renderQuestion(){
 
 function renderMcOptions(q, opts){
   opts.innerHTML="";
+  // reset multi-click state
+  if(optionClickTimer){ clearTimeout(optionClickTimer); optionClickTimer=null; }
+  optionClickCount=0; optionClickIdx=-1; optionClickBtn=null;
+
   (q.options||[]).forEach((opt,i)=>{
-    const btn=document.createElement("button");btn.className="option";
-    btn.textContent=String.fromCharCode(65+i)+". "+opt;
-    btn.onclick=()=>selectOption(i,btn);opts.appendChild(btn);
+    const btn=document.createElement("button");
+    btn.className="option";
+    btn.type="button";
+    btn.dataset.i=String(i);
+    btn.dataset.fullOpt=String(opt);
+
+    // Label + German text as speakable words
+    const label=document.createElement("span");
+    label.className="opt-label";
+    label.textContent=String.fromCharCode(65+i)+". ";
+    btn.appendChild(label);
+
+    const body=document.createElement("span");
+    body.className="opt-body tts-sentence";
+    body.dataset.fullText=String(opt);
+    // wrap words for per-word TTS
+    const parts=String(opt).split(/(\s+)/);
+    parts.forEach(part=>{
+      if(/^\s+$/.test(part) || !part){ body.appendChild(document.createTextNode(part||"")); return; }
+      const m=part.match(/^([^A-Za-zÄÖÜäöüß]*)(.*?)([^A-Za-zÄÖÜäöüß]*)$/);
+      if(m && m[2]){
+        if(m[1]) body.appendChild(document.createTextNode(m[1]));
+        const sp=document.createElement("span");
+        sp.className="tts-word";
+        sp.textContent=m[2];
+        body.appendChild(sp);
+        if(m[3]) body.appendChild(document.createTextNode(m[3]));
+      } else {
+        const sp=document.createElement("span");
+        sp.className="tts-word";
+        sp.textContent=part;
+        body.appendChild(sp);
+      }
+    });
+    btn.appendChild(body);
+
+    // Multi-tap logic: 1=answer, 2=word TTS, 3=sentence TTS
+    btn.addEventListener("click", (e)=>{
+      if(btn.classList.contains("correct")||btn.classList.contains("wrong")||btn.style.pointerEvents==="none") return;
+      e.preventDefault();
+      e.stopPropagation();
+
+      const wordEl = e.target.closest(".tts-word");
+      const now = Date.now();
+
+      // same option continuing a multi-click sequence?
+      if(optionClickIdx===i && optionClickBtn===btn && (now - (btn._lastClickAt||0)) < 420){
+        optionClickCount++;
+      } else {
+        if(optionClickTimer){ clearTimeout(optionClickTimer); optionClickTimer=null; }
+        optionClickCount=1;
+        optionClickIdx=i;
+        optionClickBtn=btn;
+      }
+      btn._lastClickAt = now;
+      btn._lastWordEl = wordEl;
+
+      if(optionClickTimer) clearTimeout(optionClickTimer);
+      optionClickTimer = setTimeout(()=>{
+        const count = optionClickCount;
+        const wEl = btn._lastWordEl;
+        optionClickTimer=null;
+        optionClickCount=0;
+        optionClickIdx=-1;
+
+        if(count >= 3){
+          // triple → full option / sentence
+          const full = btn.dataset.fullOpt || body.dataset.fullText || "";
+          clearHighlights(btn);
+          body.classList.add("tts-active");
+          speak(full, true);
+          setTimeout(()=>body.classList.remove("tts-active"), 1200);
+        } else if(count === 2){
+          // double → the specific word (or whole option if no word target)
+          const w = wEl ? wEl.textContent : (btn.dataset.fullOpt||"");
+          clearHighlights(btn);
+          if(wEl) wEl.classList.add("tts-active");
+          speak(w, false);
+          setTimeout(()=>{ if(wEl) wEl.classList.remove("tts-active"); }, 800);
+        } else {
+          // single → jawab
+          selectOption(i, btn);
+        }
+      }, 320);
+    });
+
+    opts.appendChild(btn);
   });
 }
 
@@ -960,10 +1146,24 @@ function selectOption(idx,btn){
   if(btn.classList.contains("correct")||btn.classList.contains("wrong"))return;
   const q=quizSet[quizPos], correct=idx===q.answer;
   quizAnswers.push({q,choice:idx,ok:correct});
-  $$("#options .option").forEach((b,i)=>{b.style.pointerEvents="none";if(i===q.answer)b.classList.add("correct");else if(i===idx&&!correct)b.classList.add("wrong")});
+  $$("#options .option").forEach((b,i)=>{
+    b.style.pointerEvents="none";
+    if(i===q.answer) b.classList.add("correct");
+    else if(i===idx && !correct) b.classList.add("wrong");
+  });
   btn.classList.add("selected");
-  const fb=$("feedback");fb.className="feedback show "+(correct?"correct":"wrong");
+  if(correct) btn.classList.add("pop-correct");
+  else btn.classList.add("shake-wrong");
+
+  const fb=$("feedback");
+  fb.className="feedback show "+(correct?"correct":"wrong");
   fb.innerHTML=(correct?"✅ Benar! ":"❌ Belum tepat. ")+(q.explain||"");
+  // make explain German speakable if any
+  makeGermanSpeakable(fb);
+
+  // suara + animasi (mirip ayahelang/tes)
+  feedbackAnswer(correct);
+
   showNavAfterAnswer();
 }
 function nextQuestion(){quizPos++;renderQuestion()}
@@ -1026,7 +1226,63 @@ function renderProgress(){
         <span>${s.titleId}</span><span>${p.completed?"✅ "+(p.posttest??"")+"%":p.pretest!=null?"Pre: "+p.pretest+"%":p.read?"📖 dibaca":"—"}</span></div>`});
     html+=`</div>`;
   });
-  $("progressSummary").textContent=`${done} / ${total} sesi selesai`;$("progressContent").innerHTML=html;
+
+  // --- Mock & Sprechen scores (visible without opening Sheet) ---
+  const mockIds = ["mock-a1","mock-a2","mock-b1","mock-b2"];
+  const sprechenIds = ["sprechen-a1","sprechen-a2","sprechen-b1","sprechen-b2"];
+  const labels = {
+    "mock-a1":"Mock A1","mock-a2":"Mock A2","mock-b1":"Mock B1","mock-b2":"Mock B2",
+    "sprechen-a1":"Sprechen A1","sprechen-a2":"Sprechen A2","sprechen-b1":"Sprechen B1","sprechen-b2":"Sprechen B2"
+  };
+
+  let mockHtml = "";
+  let mockPassCount = 0, mockTotalDone = 0;
+  mockIds.forEach(id=>{
+    const p = progress[id]||{};
+    if(p.mock!=null){
+      mockTotalDone++;
+      const passed = p.mock>=90 || p.mockPassed;
+      if(passed) mockPassCount++;
+      const badge = passed ? `<span class="badge-pass">≥90% ✅</span>` : `<span class="badge-fail">${p.mock}%</span>`;
+      mockHtml += `<div class="progress-row">
+        <span>${labels[id]||id}</span>
+        <span>${badge} <strong>${p.mock}%</strong></span>
+      </div>`;
+    }
+  });
+
+  let spHtml = "";
+  let spPassCount = 0, spTotalDone = 0;
+  sprechenIds.forEach(id=>{
+    const p = progress[id]||{};
+    if(p.sprechen!=null){
+      spTotalDone++;
+      const passed = p.sprechen>=90 || p.sprechenPassed;
+      if(passed) spPassCount++;
+      const badge = passed ? `<span class="badge-pass">≥90% ✅</span>` : `<span class="badge-fail">${p.sprechen}%</span>`;
+      spHtml += `<div class="progress-row">
+        <span>${labels[id]||id}</span>
+        <span>${badge} <strong>${p.sprechen}%</strong></span>
+      </div>`;
+    }
+  });
+
+  html += `<div class="card mock-progress-card">
+    <h3>🎯 Simulasi Mock Exam</h3>
+    <p class="muted-sm">Target latihan ≥ 90%. Skor tersimpan di perangkatmu (dan Sheet jika GAS aktif).</p>
+    ${mockHtml || "<p class='empty-note'>Belum ada skor mock. Kerjakan simulasi di beranda.</p>"}
+    ${mockTotalDone ? `<p class="pass-summary">${mockPassCount}/${mockTotalDone} mock ≥90%</p>` : ""}
+  </div>`;
+
+  html += `<div class="card sprechen-progress-card">
+    <h3>🗣️ Sprechen (Latihan Lisan)</h3>
+    <p class="muted-sm">Checklist skor per modul. Target ≥ 90%.</p>
+    ${spHtml || "<p class='empty-note'>Belum ada skor Sprechen. Coba modul lisan di beranda.</p>"}
+    ${spTotalDone ? `<p class="pass-summary">${spPassCount}/${spTotalDone} Sprechen ≥90%</p>` : ""}
+  </div>`;
+
+  $("progressSummary").textContent=`${done} / ${total} sesi selesai · Mock ≥90%: ${mockPassCount} · Sprechen ≥90%: ${spPassCount}`;
+  $("progressContent").innerHTML=html;
 }
 
 function renderProfile(){
@@ -1047,6 +1303,22 @@ function renderProfile(){
         </div>`;
       }
     });
+  });
+  // also append mock & sprechen history
+  const extra = [
+    ["mock-a1","Mock A1","mock"],["mock-a2","Mock A2","mock"],["mock-b1","Mock B1","mock"],["mock-b2","Mock B2","mock"],
+    ["sprechen-a1","Sprechen A1","sprechen"],["sprechen-a2","Sprechen A2","sprechen"],
+    ["sprechen-b1","Sprechen B1","sprechen"],["sprechen-b2","Sprechen B2","sprechen"]
+  ];
+  extra.forEach(([id,label,key])=>{
+    const p=progress[id]||{};
+    if(p[key]!=null){
+      const score=p[key];
+      const mark = score>=90 ? " ✅" : "";
+      hist+=`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:.9rem">
+        <span>${label}</span><span>${score}%${mark}</span>
+      </div>`;
+    }
   });
   $("profileHistory").innerHTML=hist||"<p style='color:var(--muted)'>Belum ada histori skor.</p>";
 }
@@ -1314,6 +1586,9 @@ async function init(){
   // password visibility toggles
   initPasswordToggles();
 
+  // draggable traktir kopi button
+  initDraggableFab();
+
   // bottom nav
   $$(".nav-item").forEach(n=>n.onclick=()=>{
     const p=n.dataset.page;
@@ -1322,6 +1597,92 @@ async function init(){
     else if(p==="about")page("about");
     else if(p==="home"){renderLevels();page("home")}
   });
+}
+
+/* ========== DRAGGABLE FAB (Traktir Kopi) ========== */
+function initDraggableFab(){
+  const fab = $("fabDonate");
+  if(!fab || fab.dataset.dragReady) return;
+  fab.dataset.dragReady = "1";
+
+  // restore saved position
+  try{
+    const saved = JSON.parse(localStorage.getItem("adp_fab_pos")||"null");
+    if(saved && typeof saved.x==="number" && typeof saved.y==="number"){
+      fab.style.left = saved.x + "px";
+      fab.style.top  = saved.y + "px";
+      fab.style.right = "auto";
+      fab.style.bottom = "auto";
+    }
+  }catch(_){}
+
+  let dragging = false, moved = false, startX=0, startY=0, origX=0, origY=0;
+
+  const getPoint = (e)=>{
+    if(e.touches && e.touches[0]) return {x:e.touches[0].clientX, y:e.touches[0].clientY};
+    return {x:e.clientX, y:e.clientY};
+  };
+
+  const onStart = (e)=>{
+    // ignore if clicking while modal open etc.
+    const p = getPoint(e);
+    dragging = true; moved = false;
+    startX = p.x; startY = p.y;
+    const rect = fab.getBoundingClientRect();
+    origX = rect.left; origY = rect.top;
+    fab.classList.add("dragging");
+    fab.style.transition = "none";
+    // prevent page scroll on touch
+    if(e.cancelable) e.preventDefault();
+  };
+
+  const onMove = (e)=>{
+    if(!dragging) return;
+    const p = getPoint(e);
+    const dx = p.x - startX, dy = p.y - startY;
+    if(Math.abs(dx)>4 || Math.abs(dy)>4) moved = true;
+    let nx = origX + dx, ny = origY + dy;
+    // clamp inside viewport
+    const maxX = window.innerWidth - fab.offsetWidth;
+    const maxY = window.innerHeight - fab.offsetHeight;
+    nx = Math.max(0, Math.min(maxX, nx));
+    ny = Math.max(0, Math.min(maxY, ny));
+    fab.style.left = nx + "px";
+    fab.style.top  = ny + "px";
+    fab.style.right = "auto";
+    fab.style.bottom = "auto";
+    if(e.cancelable) e.preventDefault();
+  };
+
+  const onEnd = ()=>{
+    if(!dragging) return;
+    dragging = false;
+    fab.classList.remove("dragging");
+    fab.style.transition = "";
+    // save position
+    const rect = fab.getBoundingClientRect();
+    try{ localStorage.setItem("adp_fab_pos", JSON.stringify({x:rect.left, y:rect.top})); }catch(_){}
+    // if user actually dragged, suppress the click that would open modal
+    if(moved){
+      fab.dataset.suppressClick = "1";
+      setTimeout(()=>{ delete fab.dataset.suppressClick; }, 80);
+    }
+  };
+
+  fab.addEventListener("mousedown", onStart);
+  fab.addEventListener("touchstart", onStart, {passive:false});
+  window.addEventListener("mousemove", onMove, {passive:false});
+  window.addEventListener("touchmove", onMove, {passive:false});
+  window.addEventListener("mouseup", onEnd);
+  window.addEventListener("touchend", onEnd);
+
+  // wrap original click so drag doesn't open modal
+  const origClick = fab.onclick;
+  fab.onclick = (e)=>{
+    if(fab.dataset.suppressClick){ e.preventDefault(); e.stopPropagation(); return; }
+    if(typeof origClick === "function") origClick.call(fab, e);
+    else openDonateModal();
+  };
 }
 
 function initPasswordToggles(){
