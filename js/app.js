@@ -221,7 +221,22 @@ function localApi(action,data){
 
   if(action==="register"){
     const exists = Object.keys(users).some(k=>k.toLowerCase()===String(data.name||"").toLowerCase());
-    if(exists)return{ok:false,msg:"Nama sudah dipakai"};
+    if(exists)
+  if(action==="trackVisit"){
+    const s=getLocalStats(); s.visits=s.visits||{}; const d=data.date||todayKey();
+    s.visits[d]=(s.visits[d]||0)+1; s.totalVisits=(s.totalVisits||0)+1; saveLocalStats(s);
+    return {ok:true};
+  }
+  if(action==="trackDonateOpen"){
+    const s=getLocalStats(); s.donateOpens=(s.donateOpens||0)+1; saveLocalStats(s);
+    return {ok:true};
+  }
+  if(action==="adminGetStats"){
+    if(!adminToken)return{ok:false,msg:"Unauthorized"};
+    const s=getLocalStats();
+    return {ok:true, today:(s.visits||{})[todayKey()]||0, yesterday:(s.visits||{})[yesterdayKey()]||0, total:s.totalVisits||0, donateOpens:s.donateOpens||0};
+  }
+return{ok:false,msg:"Nama sudah dipakai"};
     users[data.name]={name:data.name,fullName:data.fullName||data.name,pass:data.pass,created:Date.now()};
     localStorage.setItem("adp_users",JSON.stringify(users));
     return{ok:true,user:{name:data.name,fullName:data.fullName||data.name}};
@@ -452,14 +467,19 @@ function renderLesson(lesson){
   (lesson.sections||[]).forEach(sec=>{
     if(sec.type==="intro")html+=`<div class="lesson-section card"><p>${sec.contentId||""}</p>${sec.contentDe?`<p class="de" style="margin-top:8px;font-style:italic;color:var(--muted)">${sec.contentDe}</p>`:""}</div>`;
     if(sec.type==="vocab"){html+=`<div class="lesson-section"><h3>${sec.title}</h3><div class="vocab-grid">`;
-      (sec.items||[]).forEach(v=>{html+=`<div class="vocab-item"><div class="de">${v.de}</div><div class="id">${v.id}</div>${v.example?`<div class="ex de">${v.example}</div>`:""}</div>`});
+      (sec.items||[]).forEach(v=>{
+        const exId = v.exampleId ? `<div class="ex-id">${v.exampleId}</div>` : "";
+        html+=`<div class="vocab-item"><div class="de">${v.de||""}</div><div class="id">${v.id||""}</div>${v.example?`<div class="ex de">${v.example}</div>${exId}`:""}</div>`;
+      });
       html+=`</div></div>`}
     if(sec.type==="grammar"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
       (sec.blocks||[]).forEach((b,bi)=>{
         const detailId = "gdetail-"+Math.random().toString(36).slice(2,9);
+        const explId = b.explanationId ? `<p class="grammar-summary-id">${b.explanationId}</p>` : "";
         html+=`<div class="grammar-block">
           <h4>${b.title}</h4>
-          <p class="grammar-summary">${b.explanation||""}</p>
+          <p class="grammar-summary de">${b.explanation||""}</p>
+          ${explId}
           <button type="button" class="btn-collapse" data-target="${detailId}">▼ Detail & contoh lengkap</button>
           <div id="${detailId}" class="grammar-detail hidden">
             <p style="font-size:.9rem;color:var(--muted);margin-bottom:8px">Yang bisa dipelajari dari poin ini:</p>
@@ -470,15 +490,23 @@ function renderLesson(lesson){
             </ul>`;
         if(b.examples && b.examples.length){
           html+=`<p style="font-weight:600;margin-bottom:4px">Contoh:</p><ul style="padding-left:18px">`;
-          b.examples.forEach(ex=>html+=`<li class="de" style="margin-bottom:4px">${ex}</li>`);
+          b.examples.forEach((ex,ei)=>{
+            const tr = (b.examplesId && b.examplesId[ei]) ? `<div class="example-id">${b.examplesId[ei]}</div>` : "";
+            if(typeof ex === "object" && ex.de){
+              html+=`<li style="margin-bottom:6px"><span class="de">${ex.de}</span>${ex.id?`<div class="example-id">${ex.id}</div>`:""}</li>`;
+            } else {
+              html+=`<li style="margin-bottom:6px"><span class="de">${ex}</span>${tr}</li>`;
+            }
+          });
           html+=`</ul>`;
         }
         if(b.notes){html+=`<p style="margin-top:8px;font-size:.85rem;color:var(--muted)">${b.notes}</p>`}
+        if(b.notesId){html+=`<p style="margin-top:4px;font-size:.85rem;color:var(--muted)">${b.notesId}</p>`}
         html+=`</div></div>`;
       });
       html+=`</div>`}
     if(sec.type==="dialogue"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
-      (sec.lines||[]).forEach(l=>{html+=`<div class="dialogue-line"><div class="dialogue-speaker">${l.speaker}</div><div class="dialogue-bubble"><div class="de">${l.de}</div><div class="id">${l.id}</div></div></div>`});
+      (sec.lines||[]).forEach(l=>{html+=`<div class="dialogue-line"><div class="dialogue-speaker">${l.speaker}</div><div class="dialogue-bubble"><div class="de">${l.de}</div><div class="id">${l.id||""}</div></div></div>`});
       html+=`</div>`}
     if(sec.type==="tips"){html+=`<div class="lesson-section card"><h3>${sec.title}</h3><ul style="padding-left:18px">`;
       (sec.items||[]).forEach(t=>html+=`<li style="margin-bottom:6px">${t}</li>`);html+=`</ul></div>`}
@@ -733,6 +761,69 @@ async function createUnlockCode(){
 }
 
 /* ========== INIT ========== */
+
+/* ========== VISITS & DONATION STATS ========== */
+function todayKey(){
+  const d=new Date();
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function yesterdayKey(){
+  const d=new Date(); d.setDate(d.getDate()-1);
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function getLocalStats(){
+  try{ return JSON.parse(localStorage.getItem("adp_stats")||"{}"); }catch(e){ return {}; }
+}
+function saveLocalStats(s){ localStorage.setItem("adp_stats", JSON.stringify(s)); }
+function trackVisitOncePerDay(){
+  const key="adp_visit_"+todayKey();
+  if(localStorage.getItem(key)) return; // already counted today on this device
+  localStorage.setItem(key,"1");
+  const s=getLocalStats();
+  s.visits = s.visits || {};
+  s.visits[todayKey()] = (s.visits[todayKey()]||0)+1;
+  s.totalVisits = (s.totalVisits||0)+1;
+  saveLocalStats(s);
+  // fire-and-forget to GAS
+  api("trackVisit",{date:todayKey()}).catch(()=>{});
+}
+function trackDonateOpen(){
+  const s=getLocalStats();
+  s.donateOpens = (s.donateOpens||0)+1;
+  saveLocalStats(s);
+  api("trackDonateOpen",{date:todayKey()}).catch(()=>{});
+}
+function openDonateModal(){
+  const m=$("donateModal"); if(!m) return;
+  m.classList.remove("hidden");
+  trackDonateOpen();
+}
+function closeDonateModal(){
+  const m=$("donateModal"); if(m) m.classList.add("hidden");
+}
+async function loadAdminStats(){
+  const res=await api("adminGetStats",{adminToken});
+  const local=getLocalStats();
+  let today=0, yest=0, total=0, donate=0;
+  if(res && res.ok){
+    today = res.today||0;
+    yest = res.yesterday||0;
+    total = res.total||0;
+    donate = res.donateOpens||0;
+  } else {
+    // local fallback
+    today = (local.visits||{})[todayKey()]||0;
+    yest = (local.visits||{})[yesterdayKey()]||0;
+    total = local.totalVisits||0;
+    donate = local.donateOpens||0;
+  }
+  if($("statToday")) $("statToday").textContent = today;
+  if($("statYesterday")) $("statYesterday").textContent = yest;
+  if($("statTotal")) $("statTotal").textContent = total;
+  if($("statDonate")) $("statDonate").textContent = donate;
+}
+
+
 async function init(){
   initTTS();
   try{
@@ -758,7 +849,24 @@ async function init(){
   $("linkAdminLogin").onclick=e=>{e.preventDefault();page("adminAuth")};
   $("backFromAdminAuth").onclick=e=>{e.preventDefault();page("auth")};
   $("adminLoginBtn").onclick=doAdminLogin;
+  
   $("btnAdminLogout").onclick=()=>{adminToken=null;page("auth")};
+  // Donate UI
+  const openD = ()=>openDonateModal();
+  if($("btnOpenDonate")) $("btnOpenDonate").onclick=openD;
+  if($("fabDonate")) $("fabDonate").onclick=openD;
+  if($("btnCloseDonate")) $("btnCloseDonate").onclick=closeDonateModal;
+  const dm=$("donateModal");
+  if(dm) dm.addEventListener("click",e=>{ if(e.target===dm) closeDonateModal(); });
+  document.querySelectorAll(".btn-copy").forEach(b=>{
+    b.onclick=async()=>{
+      const v=b.dataset.copy||"";
+      try{ await navigator.clipboard.writeText(v); toast("Disalin: "+v); }
+      catch(_){ toast("Salin manual: "+v); }
+    };
+  });
+  if($("btnRefreshStats")) $("btnRefreshStats").onclick=()=>loadAdminStats();
+
   $("btnCreateUser").onclick=createUser;
   $("btnCreateUnlock").onclick=createUnlockCode;
   $("btnBackLevel").onclick=()=>page("home");
@@ -776,12 +884,13 @@ async function init(){
   $$(".tab").forEach(t=>t.onclick=()=>{
     $$(".tab").forEach(x=>x.classList.remove("active"));
     t.classList.add("active");
-    ["users","scores","add","unlock"].forEach(id=>{
+    ["users","scores","add","unlock","stats"].forEach(id=>{
       const el=$("admin"+id.charAt(0).toUpperCase()+id.slice(1));
       if(el)el.classList.toggle("hidden",t.dataset.tab!==id);
     });
     if(t.dataset.tab==="scores")loadAdminScores();
     if(t.dataset.tab==="unlock")loadAdminUnlockCodes();
+    if(t.dataset.tab==="stats")loadAdminStats();
   });
 
   // password visibility toggles
