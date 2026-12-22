@@ -167,3 +167,126 @@ kbd {
   margin: 4px 0 2px;
   font-size: 0.95rem;
 }
+
+/* ===== Donate & Stats (rev Dec 2026) ===== */
+.fab-donate {
+  position: fixed;
+  right: 16px;
+  bottom: 84px;
+  z-index: 40;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #f59e0b, #ea580c);
+  color: #fff;
+  font-size: 1.4rem;
+  box-shadow: 0 8px 20px rgba(234, 88, 12, 0.35);
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s;
+}
+.fab-donate:hover { transform: scale(1.06); box-shadow: 0 10px 24px rgba(234, 88, 12, 0.45); }
+.donate-box {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+  padding: 16px;
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.modal-overlay.hidden { display: none !important; }
+.modal-card {
+  background: #fff;
+  border-radius: 16px;
+  max-width: 420px;
+  width: 100%;
+  max-height: 92vh;
+  overflow: auto;
+  padding: 20px 18px 18px;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: #f1f5f9;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+.donate-sub { color: var(--muted); font-size: .9rem; margin: 4px 0 12px; }
+.qris-wrap {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+.qris-wrap img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+.donate-numbers { display: flex; flex-direction: column; gap: 8px; }
+.donate-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+}
+.donate-label {
+  min-width: 56px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.donate-note { font-size: .8rem; color: var(--muted); margin-top: 12px; text-align: center; }
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.stat-card {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 12px;
+  text-align: center;
+}
+.stat-num { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+.stat-label { font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.vocab-item .ex-id {
+  font-size: .82rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.grammar-summary-id {
+  font-size: .88rem;
+  color: var(--muted);
+  margin: 2px 0 6px;
+}
+.example-id {
+  font-size: .85rem;
+  color: #64748b;
+  font-style: italic;
+}
