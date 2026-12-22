@@ -75,6 +75,15 @@ function doPost(e) {
       case "dbStatus":
         result = dbStatus(data.adminToken);
         break;
+      case "trackVisit":
+        result = trackVisit(data.date);
+        break;
+      case "trackDonateOpen":
+        result = trackDonateOpen(data.date);
+        break;
+      case "adminGetStats":
+        result = adminGetStats(data.adminToken);
+        break;
       default:
         result = { ok: false, msg: "Unknown action: " + action };
     }
@@ -151,7 +160,8 @@ function ensureSheets_(ss) {
     Progress: ["name", "sessionId", "type", "score", "timestamp"],
     Scores: ["name", "sessionId", "score", "type", "date"],
     Config: ["key", "value"],
-    UnlockCodes: ["code", "note", "created", "usedBy"]
+    UnlockCodes: ["code", "note", "created", "usedBy"],
+    Stats: ["date", "visits", "donateOpens"]
   };
   const existing = ss.getSheets().map(s => s.getName());
   Object.keys(needed).forEach(name => {
@@ -532,4 +542,73 @@ function useUnlockCode(code, name) {
     }
   }
   return { ok: false, msg: "Kode tidak valid" };
+}
+
+
+/* ========== VISIT / DONATION STATS ========== */
+function trackVisit(dateStr) {
+  const ss = getSS();
+  const sh = ss.getSheetByName("Stats");
+  if (!sh) return { ok: false, msg: "Stats sheet missing" };
+  const d = dateStr || Utilities.formatDate(new Date(), "Asia/Jakarta", "yyyy-MM-dd");
+  const data = sh.getDataRange().getValues();
+  // header: date | visits | donateOpens
+  if (data.length < 1) {
+    sh.appendRow(["date", "visits", "donateOpens"]);
+  }
+  let found = -1;
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === d) { found = i + 1; break; }
+  }
+  if (found > 0) {
+    const cur = Number(sh.getRange(found, 2).getValue()) || 0;
+    sh.getRange(found, 2).setValue(cur + 1);
+  } else {
+    sh.appendRow([d, 1, 0]);
+  }
+  return { ok: true };
+}
+
+function trackDonateOpen(dateStr) {
+  const ss = getSS();
+  const sh = ss.getSheetByName("Stats");
+  if (!sh) return { ok: false, msg: "Stats sheet missing" };
+  const d = dateStr || Utilities.formatDate(new Date(), "Asia/Jakarta", "yyyy-MM-dd");
+  const data = sh.getDataRange().getValues();
+  if (data.length < 1) {
+    sh.appendRow(["date", "visits", "donateOpens"]);
+  }
+  let found = -1;
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === d) { found = i + 1; break; }
+  }
+  if (found > 0) {
+    const cur = Number(sh.getRange(found, 3).getValue()) || 0;
+    sh.getRange(found, 3).setValue(cur + 1);
+  } else {
+    sh.appendRow([d, 0, 1]);
+  }
+  return { ok: true };
+}
+
+function adminGetStats(adminToken) {
+  if (!checkAdminToken_(adminToken)) return { ok: false, msg: "Unauthorized" };
+  const ss = getSS();
+  const sh = ss.getSheetByName("Stats");
+  if (!sh) return { ok: true, today: 0, yesterday: 0, total: 0, donateOpens: 0 };
+  const data = sh.getDataRange().getValues();
+  const today = Utilities.formatDate(new Date(), "Asia/Jakarta", "yyyy-MM-dd");
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  const yesterday = Utilities.formatDate(y, "Asia/Jakarta", "yyyy-MM-dd");
+  let t = 0, ys = 0, total = 0, donate = 0;
+  for (let i = 1; i < data.length; i++) {
+    const d = String(data[i][0]);
+    const v = Number(data[i][1]) || 0;
+    const don = Number(data[i][2]) || 0;
+    total += v;
+    donate += don;
+    if (d === today) t = v;
+    if (d === yesterday) ys = v;
+  }
+  return { ok: true, today: t, yesterday: ys, total: total, donateOpens: donate };
 }
