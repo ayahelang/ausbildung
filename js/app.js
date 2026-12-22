@@ -44,6 +44,31 @@ function speak(text,isSentence=false){
   if(ttsVoice)u.voice=ttsVoice;
   speechSynthesis.speak(u);
 }
+
+/** Play dialogue-style listening text: segments starting with A:/B: spoken in sequence */
+function speakDialogue(text){
+  const raw = String(text||"").trim();
+  if(!raw) return;
+  // Split on A: / B: markers while keeping them
+  const parts = raw.split(/(?=\b[AB]:\s*)/).map(s=>s.trim()).filter(Boolean);
+  if(parts.length<=1){ speak(raw, true); return; }
+  try{ speechSynthesis.cancel(); }catch(_){}
+  let i=0;
+  const playNext=()=>{
+    if(i>=parts.length) return;
+    const seg = parts[i++].replace(/^[AB]:\s*/," ").trim();
+    const label = parts[i-1].match(/^([AB]):/);
+    const u = new SpeechSynthesisUtterance((label? label[1]+". ":"")+seg);
+    u.lang = CONFIG.TTS_LANG||"de-DE";
+    u.rate = (CONFIG.TTS_RATE||0.92) * (label && label[1]==="B" ? 0.96 : 1);
+    u.pitch = (CONFIG.TTS_PITCH||1) * (label && label[1]==="B" ? 1.08 : 0.95);
+    if(typeof ttsVoice!=="undefined" && ttsVoice) u.voice = ttsVoice;
+    u.onend = ()=> setTimeout(playNext, 350);
+    speechSynthesis.speak(u);
+  };
+  playNext();
+}
+
 function clearHighlights(root){
   if(!root) root=document;
   root.querySelectorAll(".tts-word.tts-active, .tts-sentence.tts-active").forEach(el=>{
@@ -654,13 +679,13 @@ function renderQuestion(){
   if(type==="listening"){
     badge("Hören · Listening (TTS)");
     const box=document.createElement("div"); box.className="listen-box";
-    box.innerHTML=`<div class="listen-hint">Teks audio disembunyikan. Dengarkan TTS, lalu jawab. Anda boleh putar ulang.</div>
+    box.innerHTML=`<div class="listen-hint">Teks disembunyikan. Jika dialog (A/B), TTS membacakan bergantian. Boleh putar ulang.</div>
       <div class="listen-controls">
         <button type="button" class="btn btn-primary btn-sm" id="btnPlayListen">🔊 Putar audio</button>
         <button type="button" class="btn btn-outline btn-sm" id="btnReplayListen">Ulangi</button>
       </div>`;
     extra.appendChild(box);
-    const play=()=>speak(q.audioText||q.text||"", true);
+    const play=()=>speakDialogue(q.audioText||q.text||"");
     setTimeout(()=>{
       const a=$("btnPlayListen"), b=$("btnReplayListen");
       if(a) a.onclick=play; if(b) b.onclick=play;
