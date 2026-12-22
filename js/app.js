@@ -546,19 +546,166 @@ async function startQuiz(sid,type){
   if(!quizSet.length)return toast("Soal kosong");
   renderQuestion();page("quiz");
 }
+function qType(q){ return (q && q.type) ? q.type : "mc"; }
+
+function showNavAfterAnswer(){
+  if(quizPos<quizSet.length-1)$("btnNextQ").classList.remove("hidden");
+  else $("btnFinishQ").classList.remove("hidden");
+}
+
 function renderQuestion(){
   const q=quizSet[quizPos];
+  const type=qType(q);
   $("quizProgress").textContent=`${quizPos+1} / ${quizSet.length}`;
-  $("questionText").textContent=q.q;
-  const opts=$("options");opts.innerHTML="";
-  q.options.forEach((opt,i)=>{
+  $("feedback").className="feedback";$("feedback").textContent="";
+  $("btnNextQ").classList.add("hidden");$("btnFinishQ").classList.add("hidden");
+  const extra=$("questionExtra"); if(extra) extra.innerHTML="";
+  const opts=$("options"); opts.innerHTML="";
+  $("questionText").textContent=q.q||"";
+
+  const badge=(label)=>{
+    if(!extra) return;
+    const b=document.createElement("div");
+    b.className="q-type-badge"; b.textContent=label;
+    extra.appendChild(b);
+  };
+
+  if(type==="listening"){
+    badge("Hören · Listening (TTS)");
+    const box=document.createElement("div"); box.className="listen-box";
+    box.innerHTML=`<div class="listen-hint">Teks audio disembunyikan. Dengarkan TTS, lalu jawab. Anda boleh putar ulang.</div>
+      <div class="listen-controls">
+        <button type="button" class="btn btn-primary btn-sm" id="btnPlayListen">🔊 Putar audio</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnReplayListen">Ulangi</button>
+      </div>`;
+    extra.appendChild(box);
+    const play=()=>speak(q.audioText||q.text||"", true);
+    setTimeout(()=>{
+      const a=$("btnPlayListen"), b=$("btnReplayListen");
+      if(a) a.onclick=play; if(b) b.onclick=play;
+    },0);
+    renderMcOptions(q, opts);
+    return;
+  }
+
+  if(type==="rf"){
+    badge("Lesen · Richtig / Falsch");
+    if(q.text){
+      const box=document.createElement("div"); box.className="rf-text";
+      box.innerHTML=`<div class="de">${q.text}</div>`+(q.textId?`<div class="id" style="margin-top:6px">${q.textId}</div>`:"");
+      extra.appendChild(box);
+      makeGermanSpeakable(box);
+    }
+    // normalize answer: true/false or 0/1
+    const options = q.options && q.options.length ? q.options : ["Richtig", "Falsch"];
+    const answerIdx = (typeof q.answer==="boolean") ? (q.answer?0:1) : q.answer;
+    const q2=Object.assign({}, q, {options, answer:answerIdx});
+    renderMcOptions(q2, opts);
+    return;
+  }
+
+  if(type==="matching"){
+    badge("Zuordnung · Matching");
+    const left = q.left || (q.pairs||[]).map(p=>p.left);
+    const right = q.right || (q.pairs||[]).map(p=>p.right);
+    // correct map: index in left -> index in right
+    let key = q.answer;
+    if(!key && q.pairs){
+      key = q.pairs.map(p=> right.indexOf(p.right));
+    }
+    const box=document.createElement("div"); box.className="match-box";
+    let html="";
+    left.forEach((L,i)=>{
+      html+=`<div class="match-row">
+        <div class="match-left de">${L}</div>
+        <span>→</span>
+        <select data-mi="${i}"><option value="">— pilih —</option>`+
+        right.map((R,ri)=>`<option value="${ri}">${R}</option>`).join("")+
+        `</select></div>`;
+    });
+    html+=`<button type="button" class="btn btn-primary btn-block" id="btnCheckMatch" style="margin-top:8px">Periksa jawaban</button>`;
+    box.innerHTML=html;
+    extra.appendChild(box);
+    makeGermanSpeakable(box);
+    $("questionText").textContent=q.q||"Pasangkan kolom kiri dengan yang tepat di kanan.";
+    setTimeout(()=>{
+      const btn=$("btnCheckMatch");
+      if(!btn) return;
+      btn.onclick=()=>{
+        const sels=box.querySelectorAll("select");
+        let ok=true; const choices=[];
+        sels.forEach((sel,i)=>{
+          const v=sel.value===""? -1 : Number(sel.value);
+          choices.push(v);
+          const correct=Array.isArray(key)? key[i] : key;
+          if(v!==correct) ok=false;
+          sel.style.borderColor = v===correct ? "#16a34a" : "#dc2626";
+          sel.disabled=true;
+        });
+        quizAnswers.push({q, choice:choices, ok});
+        const fb=$("feedback");
+        fb.className="feedback show "+(ok?"correct":"wrong");
+        fb.innerHTML=(ok?"✅ Semua pasangan benar! ":"❌ Ada yang belum tepat. ")+(q.explain||"");
+        btn.disabled=true;
+        showNavAfterAnswer();
+      };
+    },0);
+    return;
+  }
+
+  if(type==="schreiben"){
+    badge("Schreiben · Menulis singkat");
+    const box=document.createElement("div"); box.className="schreib-box";
+    const points=(q.promptPoints||[]).map(p=>`<li>${p}</li>`).join("");
+    box.innerHTML=`${points?`<p style="margin:0 0 6px;font-weight:600">Poin yang harus ada:</p><ul style="margin:0 0 10px;padding-left:18px">${points}</ul>`:""}
+      <textarea id="schreibInput" placeholder="Tulis jawabanmu dalam bahasa Jerman di sini..."></textarea>
+      <p class="listen-hint" style="margin-top:6px">Minimal sekitar ${q.minWords||40} kata. Setelah kirim, bandingkan dengan contoh jawaban.</p>
+      <button type="button" class="btn btn-primary btn-block" id="btnSubmitSchreib" style="margin-top:8px">Kirim & lihat contoh</button>`;
+    extra.appendChild(box);
+    $("questionText").textContent=q.q||"Tulis teks singkat sesuai instruksi.";
+    setTimeout(()=>{
+      const btn=$("btnSubmitSchreib");
+      if(!btn) return;
+      btn.onclick=()=>{
+        const val=($("schreibInput")?.value||"").trim();
+        const words=val? val.split(/\s+/).filter(Boolean).length : 0;
+        const min=q.minWords||40;
+        const ok=words>=Math.max(15, Math.floor(min*0.5)); // half threshold = attempted
+        quizAnswers.push({q, choice:val, ok, words});
+        const fb=$("feedback");
+        fb.className="feedback show "+(ok?"correct":"wrong");
+        let msg = ok
+          ? `✅ Terima kasih! (${words} kata). Bandingkan dengan contoh di bawah.`
+          : `❌ Terlalu pendek (${words} kata). Coba kembangkan lagi — contoh jawaban tetap ditampilkan.`;
+        msg += (q.explain? " "+q.explain : "");
+        if(q.modelAnswer){
+          msg += `<div class="model-answer"><strong>Contoh jawaban:</strong><div class="de" style="margin-top:4px">${q.modelAnswer}</div>`+
+            (q.modelAnswerId?`<div class="id" style="margin-top:4px">${q.modelAnswerId}</div>`:"")+`</div>`;
+        }
+        fb.innerHTML=msg;
+        makeGermanSpeakable(fb);
+        if($("schreibInput")) $("schreibInput").disabled=true;
+        btn.disabled=true;
+        showNavAfterAnswer();
+      };
+    },0);
+    return;
+  }
+
+  // default MC
+  badge(type==="mc"?"Multiple Choice":"Soal");
+  renderMcOptions(q, opts);
+}
+
+function renderMcOptions(q, opts){
+  opts.innerHTML="";
+  (q.options||[]).forEach((opt,i)=>{
     const btn=document.createElement("button");btn.className="option";
     btn.textContent=String.fromCharCode(65+i)+". "+opt;
     btn.onclick=()=>selectOption(i,btn);opts.appendChild(btn);
   });
-  $("feedback").className="feedback";$("feedback").textContent="";
-  $("btnNextQ").classList.add("hidden");$("btnFinishQ").classList.add("hidden");
 }
+
 function selectOption(idx,btn){
   if(btn.classList.contains("correct")||btn.classList.contains("wrong"))return;
   const q=quizSet[quizPos], correct=idx===q.answer;
@@ -567,8 +714,7 @@ function selectOption(idx,btn){
   btn.classList.add("selected");
   const fb=$("feedback");fb.className="feedback show "+(correct?"correct":"wrong");
   fb.innerHTML=(correct?"✅ Benar! ":"❌ Belum tepat. ")+(q.explain||"");
-  if(quizPos<quizSet.length-1)$("btnNextQ").classList.remove("hidden");
-  else $("btnFinishQ").classList.remove("hidden");
+  showNavAfterAnswer();
 }
 function nextQuestion(){quizPos++;renderQuestion()}
 async function finishQuiz(){
