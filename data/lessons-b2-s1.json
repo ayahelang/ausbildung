@@ -1,6 +1,6 @@
 {
   "id": "b2-s1",
-  "title": "Sesi b2-s1",
+  "title": "Komplexe Meinung & Diskussion",
   "sections": [
     {
       "type": "intro",
@@ -11,11 +11,31 @@
       "type": "vocab",
       "title": "Wichtige Wörter / Kata Penting",
       "items": [
-        {"de": "die Ausbildung", "id": "pelatihan kejuruan / magang", "example": "Ich mache eine Ausbildung als Fachinformatiker."},
-        {"de": "der Betrieb", "id": "perusahaan / tempat kerja", "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."},
-        {"de": "die Berufsschule", "id": "sekolah kejuruan", "example": "Zweimal in der Woche gehe ich zur Berufsschule."},
-        {"de": "der Ausbilder", "id": "pembimbing / trainer", "example": "Mein Ausbilder erklärt mir alles genau."},
-        {"de": "die Prüfung", "id": "ujian", "example": "Am Ende der Ausbildung gibt es eine Prüfung."}
+        {
+          "de": "die Ausbildung",
+          "id": "pelatihan kejuruan / magang",
+          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+        },
+        {
+          "de": "der Betrieb",
+          "id": "perusahaan / tempat kerja",
+          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+        },
+        {
+          "de": "die Berufsschule",
+          "id": "sekolah kejuruan",
+          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+        },
+        {
+          "de": "der Ausbilder",
+          "id": "pembimbing / trainer",
+          "example": "Mein Ausbilder erklärt mir alles genau."
+        },
+        {
+          "de": "die Prüfung",
+          "id": "ujian",
+          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+        }
       ]
     },
     {
@@ -37,9 +57,21 @@
       "type": "dialogue",
       "title": "Dialog Beispiel",
       "lines": [
-        {"speaker": "Ausbilder", "de": "Guten Morgen! Wie war dein Wochenende?", "id": "Selamat pagi! Bagaimana akhir pekanmu?"},
-        {"speaker": "Azubi", "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.", "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."},
-        {"speaker": "Ausbilder", "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.", "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."}
+        {
+          "speaker": "Ausbilder",
+          "de": "Guten Morgen! Wie war dein Wochenende?",
+          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+        },
+        {
+          "speaker": "Azubi",
+          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
+          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+        },
+        {
+          "speaker": "Ausbilder",
+          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
+          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+        }
       ]
     },
     {
@@ -52,5 +84,6 @@
         "Catat kosakata baru dan praktikkan dengan lantang."
       ]
     }
-  ]
+  ],
+  "titleId": "Pendapat Kompleks & Diskusi"
 }

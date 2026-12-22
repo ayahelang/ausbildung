@@ -17,32 +17,38 @@
         {
           "de": "Hallo / Guten Tag",
           "id": "Halo informal / formal",
-          "example": "Guten Tag! Ich heiße Budi."
+          "example": "Guten Tag! Ich heiße Budi.",
+          "exampleId": "Selamat siang! Nama saya Budi."
         },
         {
           "de": "Guten Morgen / Abend / Nacht",
           "id": "Pagi / Sore-malam / Selamat tidur",
-          "example": "Guten Morgen!"
+          "example": "Guten Morgen!",
+          "exampleId": "Selamat pagi!"
         },
         {
           "de": "Ich heiße ... / Ich bin ...",
           "id": "Nama saya ... / Saya adalah ...",
-          "example": "Ich heiße Siti."
+          "example": "Ich heiße Siti.",
+          "exampleId": "Nama saya Siti."
         },
         {
           "de": "Woher kommst du?",
           "id": "Dari mana kamu?",
-          "example": "Ich komme aus Indonesien."
+          "example": "Ich komme aus Indonesien.",
+          "exampleId": "Saya berasal dari Indonesia."
         },
         {
           "de": "Wie geht es dir?",
           "id": "Apa kabar?",
-          "example": "Gut, danke!"
+          "example": "Gut, danke!",
+          "exampleId": "Baik, terima kasih!"
         },
         {
           "de": "Freut mich / Ich verstehe nicht",
           "id": "Senang berkenalan / Saya tidak mengerti",
-          "example": "Freut mich!"
+          "example": "Freut mich!",
+          "exampleId": "Senang berkenalan!"
         }
       ]
     },
@@ -56,6 +62,11 @@
           "examples": [
             "Ich bin Student.",
             "Du bist aus Jakarta."
+          ],
+          "explanationId": "Konjugasi kata kerja \"sein\" (adalah/berada) dalam bentuk sekarang.",
+          "examplesId": [
+            "Saya adalah siswa.",
+            "Kamu dari Jakarta."
           ]
         },
         {
@@ -64,6 +75,11 @@
           "examples": [
             "Wie heißt du?",
             "Woher kommst du?"
+          ],
+          "explanationId": "Kata tanya W: Bagaimana? Di mana? Dari mana? Apa? Siapa?",
+          "examplesId": [
+            "Siapa namamu?",
+            "Dari mana kamu berasal?"
           ]
         }
       ]

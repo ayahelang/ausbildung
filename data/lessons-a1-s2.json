@@ -17,27 +17,32 @@
         {
           "de": "null–zehn, zwanzig, hundert",
           "id": "0–10, 20, 100",
-          "example": "Ich bin 18 Jahre alt."
+          "example": "Ich bin 18 Jahre alt.",
+          "exampleId": "Saya berumur 18 tahun."
         },
         {
           "de": "heute / morgen / gestern",
           "id": "hari ini / besok / kemarin",
-          "example": "Heute ist Montag."
+          "example": "Heute ist Montag.",
+          "exampleId": "Hari ini hari Senin."
         },
         {
           "de": "Montag–Sonntag",
           "id": "Senin–Minggu",
-          "example": "Am Samstag habe ich frei."
+          "example": "Am Samstag habe ich frei.",
+          "exampleId": "Contoh: Am Samstag habe ich frei."
         },
         {
           "de": "die Familie, Vater, Mutter, Eltern",
           "id": "keluarga, ayah, ibu, orang tua",
-          "example": "Das ist meine Familie."
+          "example": "Das ist meine Familie.",
+          "exampleId": "Contoh: Das ist meine Familie."
         },
         {
           "de": "Bruder / Schwester / Geschwister",
           "id": "saudara laki/perempuan",
-          "example": "Hast du Geschwister?"
+          "example": "Hast du Geschwister?",
+          "exampleId": "Contoh: Hast du Geschwister?"
         }
       ]
     },
@@ -50,6 +55,10 @@
           "explanation": "ich habe, du hast, er hat, wir haben...",
           "examples": [
             "Ich habe einen Bruder."
+          ],
+          "explanationId": "Konjugasi \"haben\" (mempunyai): ich habe, du hast, er/sie hat, ...",
+          "examplesId": [
+            "Saya punya saudara laki-laki."
           ]
         },
         {
@@ -58,14 +67,16 @@
           "examples": [
             "Das ist mein Vater.",
             "Ist das deine Schwester?"
-          ]
+          ],
+          "explanationId": "Kata ganti kepunyaan: mein (saya), dein (kamu), sein/ihr (dia)."
         },
         {
           "title": "Umur",
           "explanation": "Ich bin X Jahre alt.",
           "examples": [
             "Ich bin 17 Jahre alt."
-          ]
+          ],
+          "explanationId": "Pola umur: Ich bin X Jahre alt. = Saya berumur X tahun."
         }
       ]
     },
