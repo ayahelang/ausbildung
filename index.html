@@ -124,7 +124,13 @@
       <p style="font-size:.9rem;color:var(--muted);margin-bottom:12px">Visa Ausbildung umumnya butuh <strong>B1</strong>. Bidang perawatan & banyak perusahaan lebih suka <strong>B2</strong>.</p>
       <button class="btn btn-outline" id="btnShare">📤 Bagikan ke WhatsApp</button>
     </div>
-  </section>
+  
+    <div class="card mt-3" id="mockSection">
+      <h3 style="margin:0 0 6px">🎯 Simulasi Ujian Penuh (Mock)</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal lebih banyak dari ujian asli. Target latihan internal: <strong>≥ 90%</strong>. Timer per modul opsional.</p>
+      <div id="mockExamList" class="mock-grid"></div>
+    </div>
+</section>
 
   <!-- LEVEL -->
   <section id="level" class="page">
@@ -151,6 +157,7 @@
     <div class="quiz-header">
       <h3 id="quizTitle">Tes</h3>
       <span id="quizProgress" style="color:var(--muted);font-size:.9rem">1 / 25</span>
+      <span id="quizTimer" class="quiz-timer hidden">⏱ --:--</span>
     </div>
     <div class="card">
       <div id="questionExtra" class="question-extra"></div>
