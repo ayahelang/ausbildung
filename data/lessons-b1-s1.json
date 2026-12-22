@@ -6,28 +6,49 @@
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 8",
-      "contentId": "Menyatakan pendapat, pro-kontra, frasa ujian Schreiben & Sprechen.",
-      "contentDe": "Meinung äußern."
+      "title": "Sesi",
+      "contentId": "Mengungkapkan pendapat, pro-kontra, email & forum; obwohl/trotzdem, deshalb, Konjunktiv II dasar.",
+      "contentDe": "Meinungen äußern und begründen."
     },
     {
       "type": "vocab",
-      "title": "📚 Redemittel",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "Meiner Meinung nach / Ich finde, dass",
-          "id": "Menurut saya / Saya rasa bahwa",
-          "example": "Meiner Meinung nach ist Deutsch wichtig."
+          "de": "meiner Meinung nach / ich finde, dass",
+          "id": "menurut saya / saya rasa bahwa",
+          "example": "Meiner Meinung nach ist das sinnvoll.",
+          "exampleId": "Menurut saya itu masuk akal."
         },
         {
-          "de": "Einerseits ... andererseits ...",
-          "id": "Di satu sisi ... di sisi lain",
-          "example": "Einerseits schwer, andererseits interessant."
+          "de": "der Vorteil / der Nachteil",
+          "id": "kelebihan / kekurangan",
+          "example": "Ein Vorteil ist die Praxis.",
+          "exampleId": "Salah satu kelebihan adalah praktiknya."
         },
         {
-          "de": "Vorteil / Nachteil / deshalb / trotzdem / obwohl",
-          "id": "Keuntungan / kerugian / oleh karena itu / meskipun",
-          "example": "Deshalb lerne ich jeden Tag."
+          "de": "zustimmen / widersprechen",
+          "id": "setuju / menentang",
+          "example": "Da stimme ich zu.",
+          "exampleId": "Saya setuju."
+        },
+        {
+          "de": "obwohl / trotzdem",
+          "id": "meskipun / meskipun demikian",
+          "example": "Obwohl es regnet, gehe ich.",
+          "exampleId": "Meskipun hujan, saya pergi."
+        },
+        {
+          "de": "deshalb / deswegen",
+          "id": "karena itu",
+          "example": "Es ist spät, deshalb gehe ich.",
+          "exampleId": "Sudah larut, karena itu saya pergi."
+        },
+        {
+          "de": "ich würde sagen / es kommt darauf an",
+          "id": "saya bilang / tergantung",
+          "example": "Es kommt auf die Situation an.",
+          "exampleId": "Tergantung situasinya."
         }
       ]
     },
@@ -37,18 +58,66 @@
       "blocks": [
         {
           "title": "obwohl / trotzdem",
-          "explanation": "obwohl + verb akhir; trotzdem adverb",
+          "explanation": "Gegensatz",
+          "explanationId": "obwohl + Nebensatz (verb akhir); trotzdem di kalimat utama.",
           "examples": [
             "Obwohl ich müde bin, lerne ich.",
-            "Trotzdem lerne ich."
+            "Ich bin müde. Trotzdem lerne ich."
+          ],
+          "examplesId": [
+            "Meskipun lelah, saya belajar.",
+            "Saya lelah. Meskipun begitu saya belajar."
           ]
         },
         {
-          "title": "würde",
-          "explanation": "Kesopanan",
+          "title": "deshalb",
+          "explanation": "Folge",
+          "explanationId": "Menunjukkan akibat.",
           "examples": [
-            "Ich würde gerne eine Ausbildung machen."
+            "Ich will Azubi werden, deshalb lerne ich Deutsch."
+          ],
+          "examplesId": [
+            "Saya ingin jadi Azubi, karena itu saya belajar bahasa Jerman."
           ]
+        },
+        {
+          "title": "Konjunktiv II (höflich/irreal)",
+          "explanation": "würde / wäre / hätte",
+          "explanationId": "Sopan atau pengandaian.",
+          "examples": [
+            "Ich würde das anders machen.",
+            "Wenn ich Zeit hätte, würde ich kommen."
+          ],
+          "examplesId": [
+            "Saya akan melakukannya berbeda.",
+            "Jika saya punya waktu, saya akan datang."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Was hältst du von sozialen Medien?",
+          "id": "Bagaimana pendapatmu tentang media sosial?"
+        },
+        {
+          "speaker": "B",
+          "de": "Meiner Meinung nach haben sie Vor- und Nachteile.",
+          "id": "Menurut saya ada kelebihan dan kekurangan."
+        },
+        {
+          "speaker": "A",
+          "de": "Welche Vorteile meinst du?",
+          "id": "Kelebihan apa yang kamu maksud?"
+        },
+        {
+          "speaker": "B",
+          "de": "Man kann schnell Informationen finden. Trotzdem sollte man vorsichtig sein.",
+          "id": "Orang bisa cepat menemukan info. Meski begitu harus hati-hati."
         }
       ]
     },
@@ -56,8 +125,9 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Hafalkan 7 frasa pendapat.",
-        "Latihan: pendapat + 2 alasan + contoh."
+        "Struktur opini: pendapat → alasan → contoh → kesimpulan.",
+        "Hafalkan Redemittel: meiner Meinung nach, ich finde, dass...",
+        "Latihan: tulis 80 kata pro/kontra HP di sekolah."
       ]
     }
   ]

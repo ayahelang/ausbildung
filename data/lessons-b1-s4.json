@@ -1,89 +1,130 @@
 {
-  "id": "b1-s4",
+  "sessionId": "b1-s4",
   "title": "Prüfungsvorbereitung B1",
+  "titleId": "Persiapan Ujian B1",
+  "level": "B1",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Format Goethe/telc B1, strategi 4 keterampilan, Redemittel produktif, review struktur B1.",
+      "contentDe": "B1-Prüfung: Lesen, Hören, Schreiben, Sprechen."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "das Modul / die Bestehensgrenze",
+          "id": "modul / batas lulus",
+          "example": "Man braucht 60 Punkte pro Modul.",
+          "exampleId": "Perlu 60 poin per modul."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "die Textproduktion / die Notiz",
+          "id": "produksi teks / catatan",
+          "example": "Beim Schreiben sind Notizen hilfreich.",
+          "exampleId": "Saat menulis, catatan membantu."
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "die Strategie / die Zeitplanung",
+          "id": "strategi / manajemen waktu",
+          "example": "Plane die Zeit pro Aufgabe.",
+          "exampleId": "Rencanakan waktu per tugas."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "das Redemittel",
+          "id": "ungkapan siap pakai",
+          "example": "Lerne feste Redemittel für Meinungen.",
+          "exampleId": "Hafalkan ungkapan tetap untuk opini."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "richtig oder falsch / Zuordnung",
+          "id": "benar atau salah / mencocokkan",
+          "example": "Lies zuerst die Aussagen.",
+          "exampleId": "Baca dulu pernyataannya."
+        },
+        {
+          "de": "die mündliche Prüfung",
+          "id": "ujian lisan",
+          "example": "In der mündlichen Prüfung arbeitet man zu zweit.",
+          "exampleId": "Di ujian lisan biasanya berpasangan."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Review: Nebensätze",
+          "explanation": "Verb-Endstellung",
+          "explanationId": "Karena, bahwa, jika, meskipun – verb di akhir.",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Ich lerne, damit ich die Prüfung bestehe."
+          ],
+          "examplesId": [
+            "Saya belajar agar lulus ujian."
+          ]
+        },
+        {
+          "title": "Textproduktion B1",
+          "explanation": "Aufbau: Einleitung – Punkte – Schluss",
+          "explanationId": "Ikuti poin tugas; salam pembuka/penutup sesuai register.",
+          "examples": [
+            "Hallo Anna, vielen Dank für deine Nachricht..."
+          ],
+          "examplesId": [
+            "Halo Anna, terima kasih atas pesanmu..."
+          ]
+        },
+        {
+          "title": "Hörstrategie",
+          "explanation": "Zuerst Fragen lesen",
+          "explanationId": "Baca soal dulu, tangkap kata kunci, jangan panik jika tidak semua jelas.",
+          "examples": [
+            "Konzentriere dich auf Namen, Zahlen, Zeiten."
+          ],
+          "examplesId": [
+            "Fokus pada nama, angka, waktu."
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Wie bereitest du dich auf die B1-Prüfung vor?",
+          "id": "Bagaimana kamu mempersiapkan ujian B1?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Ich übe jeden Tag Lesen und Schreiben. Außerdem höre ich Podcasts.",
+          "id": "Saya latihan baca dan tulis setiap hari. Selain itu dengar podcast."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Und Sprechen?",
+          "id": "Kalau speaking?"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich lerne Redemittel und spreche mit einem Partner.",
+          "id": "Saya hafalkan ungkapan dan berbicara dengan partner."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Goethe B1: 4 modul, lulus 60/100 tiap modul.",
+        "Latihan timer: Lesen 65', Schreiben 60'.",
+        "Kumpulkan bank Redemittel: pendapat, setuju, menawar waktu, meminta klarifikasi."
       ]
     }
-  ],
-  "titleId": "Persiapan Ujian B1"
+  ]
 }

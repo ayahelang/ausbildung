@@ -1,30 +1,229 @@
 {
-  "title": "Post-Test b2-s3",
+  "sessionId": "b2-s3",
+  "type": "posttest",
+  "title": "Post-Test B2-S3: Bewerbung & Interview B2",
   "questions": [
-    {"q": "Was bedeutet 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan / magang", "Ujian akhir", "Kontrak kerja"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan / program magang formal di Jerman."},
-    {"q": "Welches Wort bedeutet 'pembimbing'?", "options": ["der Azubi", "der Ausbilder", "die Prüfung", "der Betrieb"], "answer": 1, "explain": "Ausbilder = pembimbing / trainer di tempat kerja."},
-    {"q": "Zweimal in der Woche gehe ich zur ...", "options": ["Universität", "Berufsschule", "Bibliothek", "Kantine"], "answer": 1, "explain": "Berufsschule adalah sekolah kejuruan yang diikuti Azubi."},
-    {"q": "Welche Struktur ist korrekt?", "options": ["Obwohl er müde ist, er arbeitet weiter.", "Obwohl er müde ist, arbeitet er weiter.", "Obwohl er ist müde, arbeitet weiter.", "Obwohl müde er ist, arbeitet er."], "answer": 1, "explain": "Setelah obwohl, subjek + verb terbalik di main clause."},
-    {"q": "Was ist 'der Betrieb'?", "options": ["Ujian", "Perusahaan / tempat kerja", "Gaji", "Liburan"], "answer": 1, "explain": "Betrieb = perusahaan atau tempat kerja."},
-    {"q": "Ich mache eine Ausbildung ... Fachinformatiker.", "options": ["als", "von", "mit", "zu"], "answer": 0, "explain": "als + jabatan."},
-    {"q": "Am Ende der Ausbildung gibt es eine ...", "options": ["Party", "Prüfung", "Reise", "Pause"], "answer": 1, "explain": "Prüfung = ujian akhir."},
-    {"q": "Welche Konjunktion zeigt Gegensatz?", "options": ["weil", "obwohl", "dass", "damit"], "answer": 1, "explain": "obwohl = meskipun."},
-    {"q": "Es ist wichtig, ... man pünktlich kommt.", "options": ["weil", "dass", "obwohl", "wenn"], "answer": 1, "explain": "dass + Nebensatz."},
-    {"q": "Was bedeutet 'pünktlich'?", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu (sangat penting di Jerman)."},
-    {"q": "Mein Ausbilder erklärt mir alles ...", "options": ["genau", "schnell", "nie", "falsch"], "answer": 0, "explain": "genau = secara detail / tepat."},
-    {"q": "Welche Form ist Konjunktiv II?", "options": ["ich gehe", "ich ginge", "ich bin gegangen", "ich werde gehen"], "answer": 1, "explain": "ginge = Konjunktiv II dari gehen."},
-    {"q": "Damit ich die Prüfung bestehe, ...", "options": ["lerne ich jeden Tag", "ich lerne jeden Tag", "jeden Tag lerne", "lerne jeden Tag ich"], "answer": 0, "explain": "Main clause setelah damit: verb di posisi 2."},
-    {"q": "Was ist 'der Azubi'?", "options": ["Pembimbing", "Peserta Ausbildung", "Guru", "Bos"], "answer": 1, "explain": "Azubi = Auszubildende/r = peserta pelatihan."},
-    {"q": "In unserem Betrieb arbeiten 50 ...", "options": ["Mitarbeiter", "Schüler", "Touristen", "Gäste"], "answer": 0, "explain": "Mitarbeiter = karyawan."},
-    {"q": "Welche Präposition passt? Ich gehe ... Berufsschule.", "options": ["zu der", "zur", "nach", "in dem"], "answer": 1, "explain": "zur = zu der."},
-    {"q": "Passiv: Das Problem ... gelöst.", "options": ["wird", "ist", "hat", "wurde werden"], "answer": 0, "explain": "wird + Partizip II = Passiv Präsens."},
-    {"q": "Was bedeutet 'die Sicherheitsregeln'?", "options": ["Aturan keselamatan", "Aturan gaji", "Aturan liburan", "Aturan makan"], "answer": 0, "explain": "Sicherheitsregeln = aturan keselamatan kerja."},
-    {"q": "Ich habe viel ... (belajar).", "options": ["gelernt", "gelerne", "lernen", "gelernte"], "answer": 0, "explain": "Perfekt: haben + gelernt."},
-    {"q": "Welche Aussage ist richtig für Ausbildung?", "options": ["Hanya teori di sekolah", "Kerja di perusahaan + sekolah kejuruan", "Hanya kerja di rumah", "Hanya ujian tanpa praktik"], "answer": 1, "explain": "Ausbildung = dual system: praktik di Betrieb + teori di Berufsschule."},
-    {"q": "Redemittel: 'Meiner Meinung nach ...'", "options": ["Menurut pendapat saya", "Menurut guru", "Menurut buku", "Menurut cuaca"], "answer": 0, "explain": "Meiner Meinung nach = menurut pendapat saya."},
-    {"q": "Was ist 'das Anschreiben'?", "options": ["CV", "Surat lamaran", "Kontrak", "Ijazah"], "answer": 1, "explain": "Anschreiben = surat lamaran / cover letter."},
-    {"q": "Konjunktiv II untuk sopan: Könnten Sie mir bitte helfen?", "options": ["True", "False"], "answer": 0, "explain": "Konjunktiv II sering dipakai untuk permintaan sopan."},
-    {"q": "Was bedeutet 'die Gehaltsverhandlung'?", "options": ["Negosiasi gaji", "Negosiasi liburan", "Negosiasi jam kerja", "Negosiasi kontrak"], "answer": 0, "explain": "Gehaltsverhandlung = negosiasi gaji."},
-    {"q": "Ziel der Ausbildung ist ...", "options": ["Hanya sertifikat sekolah", "Kualifikasi profesional yang diakui", "Hanya bahasa Jerman", "Hanya pengalaman liburan"], "answer": 1, "explain": "Tujuan utama: kualifikasi profesional yang diakui di Jerman."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Anschreiben sebaiknya:",
+      "options": [
+        "menyalin seluruh CV",
+        "menjelaskan motivasi & nilai tambah",
+        "hanya satu kata 'Hallo'"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Indirekte Rede formal sering pakai:",
+      "options": [
+        "Konjunktiv I / konstruksi reported",
+        "hanya present kasual"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "'Probezeit' =",
+      "options": [
+        "masa percobaan",
+        "liburan panjang",
+        "nilai ujian"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "'Eigeninitiative' =",
+      "options": [
+        "inisiatif sendiri",
+        "datang terlambat",
+        "menolak tugas selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Passiv+modal: dokumen _____ eingereicht werden.",
+      "options": [
+        "müssen",
+        "seid",
+        "habt"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "'sich auf eine Stelle bewerben' =",
+      "options": [
+        "melamar posisi",
+        "membatalkan kerja selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Jawaban wawancara yang kuat:",
+      "options": [
+        "umum tanpa contoh",
+        "konkret + contoh situasi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "'Übernahme' setelah Ausbildung:",
+      "options": [
+        "pengangkatan/diterima tetap",
+        "tiket bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Register tinggi menghindari:",
+      "options": [
+        "slang berlebihan di dokumen resmi",
+        "semua konektor formal"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "'auf eine Frage eingehen' =",
+      "options": [
+        "menghindari pertanyaan",
+        "menanggapi pertanyaan secara substantif"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 11,
+      "type": "rf",
+      "text": "In dem Anschreiben sollte man Motivation und passende Qualifikationen klar formulieren. Im Interview sind konkrete Beispiele aus Praxis oder Schule überzeugend.",
+      "q": "Konkrete Beispiele sind im Interview hilfreich.",
+      "answer": true,
+      "explain": "Sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "rf",
+      "text": "In dem Anschreiben sollte man Motivation und passende Qualifikationen klar formulieren. Im Interview sind konkrete Beispiele aus Praxis oder Schule überzeugend.",
+      "q": "Ein Anschreiben soll nur das Wort 'Bitte' enthalten.",
+      "answer": false,
+      "explain": "Tidak sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "listening",
+      "audioText": "Er sagte, er habe in einem Teamprojekt Konflikte geklärt und einen neuen Plan erstellt.",
+      "q": "Was hat er berichtet?",
+      "options": [
+        "Menyelesaikan konflik & membuat rencana baru",
+        "Tidak pernah kerja tim",
+        "Menghapus proyek"
+      ],
+      "answer": 0,
+      "explain": "Dengarkan kata kunci."
+    },
+    {
+      "id": 14,
+      "type": "matching",
+      "q": "Pasangkan istilah dengan artinya:",
+      "left": [
+        "das Anschreiben",
+        "die Probezeit",
+        "die Kompetenz",
+        "die Motivation"
+      ],
+      "right": [
+        "kompetensi",
+        "motivasi",
+        "surat lamaran",
+        "masa percobaan"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Cocokkan kosakata sesi ini."
+    },
+    {
+      "id": 15,
+      "type": "schreiben",
+      "q": "Jawab secara tertulis: 'Warum sollten wir gerade Sie einstellen?' (B2, 80–120 kata ideal).",
+      "promptPoints": [
+        "Kesesuaian kualifikasi",
+        "Sikap/soft skill",
+        "Manfaat bagi Betrieb"
+      ],
+      "minWords": 40,
+      "modelAnswer": "Sie sollten mich einstellen, weil meine Qualifikationen zur Stelle passen und ich schnell lerne. In Projekten übernehme ich Verantwortung und arbeite lösungsorientiert im Team. Dadurch kann ich dem Betrieb schon während der Ausbildung konkreten Nutzen bringen.",
+      "modelAnswerId": "Anda sebaiknya menerima saya karena kualifikasi saya cocok dan saya cepat belajar. Dalam proyek saya mengambil tanggung jawab dan berorientasi solusi dalam tim. Dengan begitu saya bisa memberi manfaat konkret bagi perusahaan selama Ausbildung.",
+      "explain": "Bandingkan struktur & kosakata."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "'sich auf eine Stelle bewerben' = (ulangi pemahaman)",
+      "options": [
+        "melamar posisi",
+        "membatalkan kerja selalu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "Jawaban wawancara yang kuat: (ulangi pemahaman)",
+      "options": [
+        "umum tanpa contoh",
+        "konkret + contoh situasi"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "'Übernahme' setelah Ausbildung: (ulangi pemahaman)",
+      "options": [
+        "pengangkatan/diterima tetap",
+        "tiket bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

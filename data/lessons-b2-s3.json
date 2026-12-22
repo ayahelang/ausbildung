@@ -1,89 +1,134 @@
 {
-  "id": "b2-s3",
-  "title": "Bewerbung & Vorstellungsgespräch B2",
+  "sessionId": "b2-s3",
+  "title": "Bewerbung & Interview B2",
+  "titleId": "Lamaran & Wawancara Tingkat B2",
+  "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Anschreiben profesional, wawancara mendalam, soft skills; indirekte Rede, Passiv + Modal, register tinggi.",
+      "contentDe": "Professionelle Bewerbung und Interview."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "das Anschreiben / die Motivation",
+          "id": "surat lamaran / motivasi",
+          "example": "In meinem Anschreiben erläutere ich meine Motivation.",
+          "exampleId": "Di surat lamaran saya menjelaskan motivasi."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "die Qualifikation / die Kompetenz",
+          "id": "kualifikasi / kompetensi",
+          "example": "Meine Qualifikationen passen zur Stelle.",
+          "exampleId": "Kualifikasi saya cocok dengan posisi ini."
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "Konfliktfähigkeit / Eigeninitiative",
+          "id": "kemampuan kelola konflik / inisiatif",
+          "example": "Eigeninitiative wird im Betrieb geschätzt.",
+          "exampleId": "Inisiatif dihargai di perusahaan."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "sich auf eine Stelle bewerben",
+          "id": "melamar suatu posisi",
+          "example": "Ich bewerbe mich auf die Stelle als ...",
+          "exampleId": "Saya melamar posisi sebagai ..."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "die Probezeit / die Übernahme",
+          "id": "masa percobaan / pengangkatan",
+          "example": "Nach der Probezeit ist eine Übernahme möglich.",
+          "exampleId": "Setelah masa percobaan, pengangkatan memungkinkan."
+        },
+        {
+          "de": "auf eine Frage eingehen",
+          "id": "menanggapi suatu pertanyaan",
+          "example": "Darauf möchte ich genauer eingehen.",
+          "exampleId": "Saya ingin menanggapi itu lebih rinci."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Indirekte Rede",
+          "explanation": "Konjunktiv I / würde",
+          "explanationId": "Melaporkan ucapan orang lain secara formal.",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Er sagte, er habe genug Erfahrung.",
+            "Sie meinte, sie würde sich freuen."
+          ],
+          "examplesId": [
+            "Dia bilang dia punya cukup pengalaman.",
+            "Dia bilang dia akan senang."
+          ]
+        },
+        {
+          "title": "Passiv mit Modalverben",
+          "explanation": "muss / kann / sollte ... werden",
+          "explanationId": "",
+          "examples": [
+            "Die Unterlagen müssen eingereicht werden.",
+            "Das Problem sollte schnell gelöst werden."
+          ],
+          "examplesId": [
+            "Dokumen harus diserahkan.",
+            "Masalah itu sebaiknya cepat diselesaikan."
+          ]
+        },
+        {
+          "title": "Höheres Register",
+          "explanation": "Nominalstil, Distanz",
+          "explanationId": "Hindari terlalu kolokuial di dokumen resmi.",
+          "examples": [
+            "Eine zeitnahe Rückmeldung wäre wünschenswert."
+          ],
+          "examplesId": [
+            "Tanggapan segera akan sangat diapresiasi."
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Warum sollten wir gerade Sie einstellen?",
+          "id": "Mengapa kami harus menerima Anda?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Weil ich sowohl fachlich als auch persönlich gut passe und schnell lerne.",
+          "id": "Karena saya cocok secara teknis maupun personal dan cepat belajar."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Beschreiben Sie eine schwierige Situation im Team.",
+          "id": "Ceritakan situasi sulit dalam tim."
+        },
+        {
+          "speaker": "B",
+          "de": "In einem Projekt gab es einen Konflikt. Wir haben die Erwartungen geklärt und einen Plan erstellt.",
+          "id": "Dalam sebuah proyek ada konflik. Kami klarifikasi ekspektasi dan membuat rencana."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Anschreiben ≠ ulang CV; fokus motivasi + nilai tambah.",
+        "Wawancara: jawab konkret dengan contoh.",
+        "Siapkan pertanyaan cerdas tentang duales System / Betreuung."
       ]
     }
-  ],
-  "titleId": "Lamaran & Wawancara Tingkat B2"
+  ]
 }

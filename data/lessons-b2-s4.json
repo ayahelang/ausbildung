@@ -1,89 +1,130 @@
 {
-  "id": "b2-s4",
-  "title": "Prüfungsvorbereitung B2 & Ausbildung Ready",
+  "sessionId": "b2-s4",
+  "title": "Prüfungsvorbereitung B2 & Ausbildung-ready",
+  "titleId": "Persiapan Ujian B2 & Siap Ausbildung",
+  "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Format Goethe/telc B2, strategi modul, simulasi situasi Ausbildung, Redemittel B2.",
+      "contentDe": "B2-Prüfung und reale Ausbildungssituationen."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "die schriftliche Prüfung / die mündliche Prüfung",
+          "id": "ujian tulis / ujian lisan",
+          "example": "Die schriftliche Prüfung dauert länger als bei B1.",
+          "exampleId": "Ujian tulis lebih lama daripada B1."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "der Forumsbeitrag / die formelle Nachricht",
+          "id": "kiriman forum / pesan formal",
+          "example": "Beim B2-Schreiben gibt es oft einen Forumsbeitrag.",
+          "exampleId": "Di menulis B2 sering ada kiriman forum."
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "die Argumentationsstruktur",
+          "id": "struktur argumentasi",
+          "example": "These – Begründung – Beispiel – Schluss.",
+          "exampleId": "Tesis – alasan – contoh – kesimpulan."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "nachfragen / paraphrasieren",
+          "id": "bertanya ulang / memparafrase",
+          "example": "Wenn ich Sie richtig verstehe, meinen Sie ...",
+          "exampleId": "Jika saya memahami Anda benar, maksud Anda ..."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "die Fachkraft / die Übernahmequote",
+          "id": "tenaga ahli / rasio pengangkatan",
+          "example": "Ziel ist die Arbeit als Fachkraft.",
+          "exampleId": "Tujuannya bekerja sebagai tenaga ahli."
+        },
+        {
+          "de": "sich integrieren / Verantwortung übernehmen",
+          "id": "berintegrasi / mengambil tanggung jawab",
+          "example": "Im Betrieb sollte man aktiv Verantwortung übernehmen.",
+          "exampleId": "Di perusahaan sebaiknya aktif mengambil tanggung jawab."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Review B2 Schreiben",
+          "explanation": "Forum ~150 Wörter + formelle Nachricht ~100",
+          "explanationId": "Jawab semua bullet points; register sesuai jenis teks.",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Hallo zusammen, ich möchte meine Meinung zu ... äußern."
+          ],
+          "examplesId": [
+            "Halo semuanya, saya ingin menyampaikan pendapat tentang ..."
+          ]
+        },
+        {
+          "title": "Hörstrategien B2",
+          "explanation": "Einmal gehörte Teile priorisieren",
+          "explanationId": "Beberapa bagian hanya diputar sekali – tangkap ide global dulu.",
+          "examples": [
+            "Achte auf Meinungen und Standpunkte der Sprecher."
+          ],
+          "examplesId": [
+            "Perhatikan pendapat dan sudut pandang pembicara."
+          ]
+        },
+        {
+          "title": "Sprechen B2",
+          "explanation": "Kurzvortrag + Diskussion",
+          "explanationId": "Struktur presentasi singkat + diskusi berpasangan.",
+          "examples": [
+            "Zuerst möchte ich auf ... eingehen. Anschließend ..."
+          ],
+          "examplesId": [
+            "Pertama saya ingin membahas ... Kemudian ..."
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Was ist der größte Unterschied zwischen B1 und B2?",
+          "id": "Apa perbedaan terbesar antara B1 dan B2?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Bei B2 muss man komplexer argumentieren und formeller schreiben.",
+          "id": "Di B2 harus berargumentasi lebih kompleks dan menulis lebih formal."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Wie bereitest du dich auf die Ausbildung vor?",
+          "id": "Bagaimana kamu siap untuk Ausbildung?"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich lerne Fachvokabular, übe formelle E-Mails und trainiere Pünktlichkeit sowie Teamarbeit.",
+          "id": "Saya pelajari kosakata bidang, latihan email formal, serta ketepatan waktu dan kerja tim."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Goethe B2: Lesen 30 item, Hören 30 item, Schreiben 2 teks, Sprechen berpasangan.",
+        "Simulasikan 1 hari Azubi: email ke Ausbilder + laporan singkat.",
+        "Kriteria lulus modul 60/100 – fokus modul terlemah dulu."
       ]
     }
-  ],
-  "titleId": "Persiapan Ujian B2 & Siap Ausbildung"
+  ]
 }

@@ -1,307 +1,278 @@
 {
   "sessionId": "a2-s1",
   "type": "posttest",
-  "title": "Post-Test: Perfekt / Bentuk Lampau (25 soal)",
+  "title": "Post-Test A2-S1: Perfekt & Erlebnisse (campuran)",
   "questions": [
     {
       "id": 1,
-      "q": "Struktur Perfekt?",
+      "type": "mc",
+      "q": "Bentuk Perfekt yang benar: Ich _____ gestern gearbeitet.",
       "options": [
-        "Partizip + haben",
-        "haben/sein + Partizip II di akhir",
-        "hanya Partizip",
-        "sein + verb biasa"
+        "habe",
+        "bin",
+        "wurde",
+        "muss"
       ],
-      "answer": 1,
-      "explain": "haben/sein + Partizip II akhir."
+      "answer": 0,
+      "explain": "Dengan 'arbeiten' pakai haben + Partizip."
     },
     {
       "id": 2,
-      "q": "Ich _____ nach Hause gegangen.",
+      "type": "mc",
+      "q": "Partizip II dari 'gehen' adalah?",
       "options": [
-        "habe",
-        "bin",
-        "ist",
-        "hat"
+        "gegeht",
+        "gegangen",
+        "gegangen haben",
+        "ging"
       ],
       "answer": 1,
-      "explain": "gehen → sein."
+      "explain": "gehen → gegangen; biasanya dengan sein."
     },
     {
       "id": 3,
-      "q": "Ich _____ Pizza gegessen.",
+      "type": "rf",
+      "text": "Anna ist am Samstag nach München gefahren. Dort hat sie Freunde getroffen und eine Ausstellung gesehen.",
+      "q": "Anna ist mit dem Zug nach München gefahren.",
+      "answer": false,
+      "explain": "Teks tidak menyebut kereta/transportasi.",
       "options": [
-        "bin",
-        "habe",
-        "ist",
-        "seid"
-      ],
-      "answer": 1,
-      "explain": "essen → haben."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 4,
-      "q": "Gestern habe ich gearbeitet = ?",
+      "type": "rf",
+      "text": "Anna ist am Samstag nach München gefahren. Dort hat sie Freunde getroffen und eine Ausstellung gesehen.",
+      "q": "Anna hat in München eine Ausstellung gesehen.",
+      "answer": true,
+      "explain": "Disebutkan secara eksplisit.",
       "options": [
-        "Besok saya kerja",
-        "Kemarin saya bekerja",
-        "Saya sedang kerja",
-        "Saya tidak kerja"
-      ],
-      "answer": 1,
-      "explain": "Gestern = kemarin."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 5,
-      "q": "Partizip II machen = ?",
+      "type": "listening",
+      "audioText": "Ich habe am Wochenende meine Großeltern besucht. Wir haben zusammen Kuchen gegessen und viel gelacht.",
+      "q": "Was hat die Person am Wochenende gemacht?",
       "options": [
-        "gemacht",
-        "gemachen",
-        "machte",
-        "macht"
+        "Großeltern besucht",
+        "Nur gearbeitet",
+        "Ist ins Kino gegangen",
+        "Ist umgezogen"
       ],
       "answer": 0,
-      "explain": "gemacht."
+      "explain": "Teks: Großeltern besucht."
     },
     {
       "id": 6,
-      "q": "Verb gerak biasanya pakai?",
+      "type": "listening",
+      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
+      "q": "Warum sind sie zu Hause geblieben?",
       "options": [
-        "haben",
-        "sein",
-        "werden",
-        "können"
+        "Weil sie krank waren",
+        "Weil das Wetter schlecht war",
+        "Weil sie keine Zeit hatten",
+        "Weil der Bus zu spät war"
       ],
       "answer": 1,
-      "explain": "sein."
+      "explain": "Alasan: cuaca buruk."
     },
     {
       "id": 7,
-      "q": "Ich bin müde, _____ ich gearbeitet habe.",
-      "options": [
-        "dass",
-        "weil",
-        "ob",
-        "wenn"
+      "type": "matching",
+      "q": "Pasangkan kata kerja dengan Partizip II yang tepat:",
+      "left": [
+        "sehen",
+        "essen",
+        "kommen",
+        "machen"
       ],
-      "answer": 1,
-      "explain": "weil = karena."
+      "right": [
+        "gegessen",
+        "gekommen",
+        "gemacht",
+        "gesehen"
+      ],
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "explain": "Hafalkan Partizip tidak beraturan yang sering muncul."
     },
     {
       "id": 8,
-      "q": "schon dalam 'Hast du schon gegessen?' = ?",
+      "type": "mc",
+      "q": "Kalimat dengan 'weil' yang benar:",
       "options": [
-        "belum",
-        "sudah",
-        "nanti",
-        "selalu"
+        "Ich bin müde, weil ich habe viel gearbeitet.",
+        "Ich bin müde, weil ich viel gearbeitet habe.",
+        "Weil ich bin müde, ich habe gearbeitet.",
+        "Ich weil bin müde."
       ],
       "answer": 1,
-      "explain": "sudah."
+      "explain": "Verb finita di akhir anak kalimat."
     },
     {
       "id": 9,
-      "q": "Dia perempuan sudah ke Berlin:",
+      "type": "mc",
+      "q": "Pilih pasangan yang biasanya memakai 'sein' di Perfekt:",
       "options": [
-        "Sie hat nach Berlin gegangen",
-        "Sie ist nach Berlin gegangen",
-        "Sie bin ...",
-        "Sie haben ..."
+        "lernen, machen",
+        "gehen, kommen",
+        "sehen, hören",
+        "kaufen, sagen"
       ],
       "answer": 1,
-      "explain": "ist ... gegangen."
+      "explain": "Gerak/perubahan: sein."
     },
     {
       "id": 10,
-      "q": "Was hast du gestern gemacht? = ?",
+      "type": "mc",
+      "q": "'Ich habe Deutsch gelernt' artinya:",
       "options": [
-        "Kamu ngapain sekarang?",
-        "Kamu ngapain kemarin?",
-        "Kamu mau ngapain?",
-        "Dari mana?"
+        "Saya sedang belajar Jerman",
+        "Saya sudah belajar bahasa Jerman",
+        "Saya akan belajar Jerman",
+        "Saya harus belajar Jerman"
       ],
       "answer": 1,
-      "explain": "kemarin."
+      "explain": "Perfekt = lampau/selesai."
     },
     {
       "id": 11,
-      "q": "gegangen dari verb?",
+      "type": "mc",
+      "q": "Sinonim paling dekat dengan 'deshalb':",
       "options": [
-        "machen",
-        "gehen",
-        "essen",
-        "sehen"
+        "weil",
+        "deswegen",
+        "obwohl",
+        "wenn"
       ],
       "answer": 1,
-      "explain": "gehen."
+      "explain": "deshalb ≈ deswegen (akibat)."
     },
     {
       "id": 12,
-      "q": "gewesen dari verb?",
+      "type": "mc",
+      "q": "Kalimat benar:",
       "options": [
-        "haben",
-        "sein",
-        "werden",
-        "können"
+        "Ich bin das Buch gelesen.",
+        "Ich habe das Buch gelesen.",
+        "Ich wurde das Buch gelesen.",
+        "Ich muss das Buch gelesen."
       ],
       "answer": 1,
-      "explain": "sein."
+      "explain": "lesen → haben + gelesen."
     },
     {
       "id": 13,
-      "q": "gegessen dari?",
+      "type": "rf",
+      "text": "Tom hat gesagt, dass er krank gewesen ist. Deshalb ist er nicht zur Arbeit gekommen.",
+      "q": "Tom ist zur Arbeit gekommen.",
+      "answer": false,
+      "explain": "Dia tidak datang karena sakit.",
       "options": [
-        "trinken",
-        "essen",
-        "gehen",
-        "sehen"
-      ],
-      "answer": 1,
-      "explain": "essen."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 14,
-      "q": "noch nicht = ?",
+      "type": "mc",
+      "q": "Bentuk yang tepat: Wir _____ nach Hause gegangen.",
       "options": [
-        "sudah",
-        "belum",
-        "selalu",
-        "tidak pernah"
+        "haben",
+        "sind",
+        "werden",
+        "dürfen"
       ],
       "answer": 1,
-      "explain": "belum."
+      "explain": "gehen + sein."
     },
     {
       "id": 15,
-      "q": "letzte Woche = ?",
-      "options": [
-        "minggu depan",
-        "minggu lalu",
-        "hari ini",
-        "kemarin"
+      "type": "schreiben",
+      "q": "Ceritakan akhir pekanmu dalam bahasa Jerman (Perfekt).",
+      "promptPoints": [
+        "Minimal 2 kegiatan lampau",
+        "Pakai Perfekt (haben/sein)",
+        "Satu alasan dengan weil"
       ],
-      "answer": 1,
-      "explain": "minggu lalu."
+      "minWords": 40,
+      "modelAnswer": "Am Wochenende bin ich in die Stadt gefahren. Ich habe Freunde getroffen und wir haben zusammen gegessen. Ich bin früh nach Hause gegangen, weil ich müde war.",
+      "modelAnswerId": "Di akhir pekan saya pergi ke kota. Saya bertemu teman dan kami makan bersama. Saya pulang lebih awal karena lelah.",
+      "explain": "Fokus pada Partizip yang benar dan posisi verb di anak kalimat weil."
     },
     {
       "id": 16,
-      "q": "Ich bin in Bali gewesen = ?",
+      "type": "mc",
+      "q": "'Erlebnis' berarti:",
       "options": [
-        "Saya akan ke Bali",
-        "Saya pernah/sudah di Bali",
-        "Saya dari Bali",
-        "Saya tidak ke Bali"
+        "Pekerjaan",
+        "Pengalaman",
+        "Perjalanan wajib",
+        "Ujian"
       ],
       "answer": 1,
-      "explain": "pernah di Bali."
+      "explain": ""
     },
     {
       "id": 17,
-      "q": "fahren (kendaraan) Perfekt pakai?",
+      "type": "mc",
+      "q": "Lengkapi: Ich glaube, _____ er recht hat.",
       "options": [
-        "haben",
-        "sein",
-        "werden",
-        "müssen"
+        "weil",
+        "dass",
+        "deshalb",
+        "ob"
       ],
       "answer": 1,
-      "explain": "sein (gerak)."
+      "explain": "dass + Nebensatz."
     },
     {
       "id": 18,
-      "q": "gelesen Partizip dari?",
+      "type": "mc",
+      "q": "Manakah yang paling sopan?",
       "options": [
-        "schreiben",
-        "lesen",
-        "sprechen",
-        "hören"
+        "Komm!",
+        "Würdest du mir helfen?",
+        "Hilf!",
+        "Du musst helfen!"
       ],
       "answer": 1,
-      "explain": "lesen."
+      "explain": "würde = lebih sopan."
     },
     {
       "id": 19,
-      "q": "gesehen dari?",
+      "type": "mc",
+      "q": "'Ich bin krank gewesen' =",
       "options": [
-        "hören",
-        "sehen",
-        "gehen",
-        "machen"
+        "Saya akan sakit",
+        "Saya sedang sakit",
+        "Saya sudah/pernah sakit",
+        "Saya tidak sakit"
       ],
-      "answer": 1,
-      "explain": "sehen."
+      "answer": 2,
+      "explain": "Perfekt dari sein."
     },
     {
       "id": 20,
-      "q": "Wir haben Pizza _____ .",
+      "type": "mc",
+      "q": "Pilih terjemahan: 'Was hast du gemacht?'",
       "options": [
-        "essen",
-        "gegessen",
-        "aß",
-        "isst"
+        "Apa yang sedang kamu lakukan?",
+        "Apa yang sudah kamu lakukan?",
+        "Apa yang akan kamu lakukan?",
+        "Apa yang harus kamu lakukan?"
       ],
       "answer": 1,
-      "explain": "gegessen."
-    },
-    {
-      "id": 21,
-      "q": "Er ist mit dem Bus _____ .",
-      "options": [
-        "gekommen",
-        "kommen",
-        "kam",
-        "kommt"
-      ],
-      "answer": 0,
-      "explain": "gekommen."
-    },
-    {
-      "id": 22,
-      "q": "Früher = ?",
-      "options": [
-        "nanti",
-        "dulu",
-        "sekarang",
-        "besok"
-      ],
-      "answer": 1,
-      "explain": "dulu."
-    },
-    {
-      "id": 23,
-      "q": "Partizip II reguler biasanya berawalan?",
-      "options": [
-        "ver-",
-        "ge-",
-        "be-",
-        "er-"
-      ],
-      "answer": 1,
-      "explain": "ge- ... -t/-en."
-    },
-    {
-      "id": 24,
-      "q": "dass dalam anak kalimat: verb di?",
-      "options": [
-        "awal",
-        "tengah",
-        "akhir",
-        "hilang"
-      ],
-      "answer": 2,
-      "explain": "akhir."
-    },
-    {
-      "id": 25,
-      "q": "Ich habe Zeit gehabt = ?",
-      "options": [
-        "Saya punya waktu (sekarang)",
-        "Saya sudah punya waktu",
-        "Saya tidak punya waktu",
-        "Saya akan punya waktu"
-      ],
-      "answer": 1,
-      "explain": "sudah punya waktu."
+      "explain": "Perfekt pertanyaan."
     }
   ]
 }

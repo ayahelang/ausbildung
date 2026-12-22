@@ -1,127 +1,72 @@
 {
   "sessionId": "a2-s2",
   "type": "pretest",
-  "title": "Pre-Test: Review Perfekt",
+  "title": "Pre-Test A2-S2",
   "questions": [
     {
       "id": 1,
-      "q": "Ich bin nach Hause _____ .",
+      "type": "mc",
+      "q": "Modalverben contohnya:",
       "options": [
-        "gegangen",
-        "gemacht",
-        "gegessen",
-        "gesehen"
+        "sein, haben",
+        "können, müssen, dürfen",
+        "der, die, das",
+        "und, oder"
       ],
-      "answer": 0,
-      "explain": "gegangen."
+      "answer": 1,
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "Perfekt = haben/sein + ?",
+      "type": "mc",
+      "q": "'weh tun' berkaitan dengan:",
       "options": [
-        "Infinitiv",
-        "Partizip II akhir",
-        "Präteritum",
-        "Imperativ"
+        "harga",
+        "nyeri/sakit",
+        "cuaca",
+        "transportasi"
       ],
       "answer": 1,
-      "explain": "Partizip II."
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "Gestern habe ich _____ .",
+      "type": "mc",
+      "q": "Dativ dari 'ich' adalah:",
       "options": [
-        "gearbeitet",
-        "arbeiten",
-        "arbeite",
-        "bin gearbeitet"
+        "mich",
+        "mir",
+        "mein",
+        "michs"
       ],
-      "answer": 0,
-      "explain": "gearbeitet."
+      "answer": 1,
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "Verb gerak → ?",
+      "type": "mc",
+      "q": "Ke apotek =",
       "options": [
-        "haben",
-        "sein",
-        "werden",
-        "können"
+        "zum Bahnhof",
+        "zur Apotheke",
+        "zur Schule",
+        "zum Film"
       ],
       "answer": 1,
-      "explain": "sein."
+      "explain": ""
     },
     {
       "id": 5,
-      "q": "Was hast du gestern gemacht? = ?",
+      "type": "mc",
+      "q": "Infinitif setelah modal diletakkan:",
       "options": [
-        "sekarang",
-        "kemarin",
-        "besok",
-        "nanti"
+        "di awal",
+        "di akhir",
+        "sebelum modal",
+        "dihapus"
       ],
       "answer": 1,
-      "explain": "kemarin."
-    },
-    {
-      "id": 6,
-      "q": "schon = ?",
-      "options": [
-        "belum",
-        "sudah",
-        "nanti",
-        "tidak"
-      ],
-      "answer": 1,
-      "explain": "sudah."
-    },
-    {
-      "id": 7,
-      "q": "weil → verb di?",
-      "options": [
-        "awal",
-        "akhir anak kalimat",
-        "hilang",
-        "tengah"
-      ],
-      "answer": 1,
-      "explain": "akhir."
-    },
-    {
-      "id": 8,
-      "q": "gewesen dari?",
-      "options": [
-        "haben",
-        "sein",
-        "machen",
-        "gehen"
-      ],
-      "answer": 1,
-      "explain": "sein."
-    },
-    {
-      "id": 9,
-      "q": "Ich habe Pizza _____ .",
-      "options": [
-        "essen",
-        "gegessen",
-        "aß",
-        "isst"
-      ],
-      "answer": 1,
-      "explain": "gegessen."
-    },
-    {
-      "id": 10,
-      "q": "noch nicht = ?",
-      "options": [
-        "sudah",
-        "belum",
-        "selalu",
-        "pernah"
-      ],
-      "answer": 1,
-      "explain": "belum."
+      "explain": ""
     }
   ]
 }

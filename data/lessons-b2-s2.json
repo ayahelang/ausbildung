@@ -1,89 +1,134 @@
 {
-  "id": "b2-s2",
-  "title": "Berufssprache & Fachkommunikation",
+  "sessionId": "b2-s2",
+  "title": "Berufssprache & professionelle Kommunikation",
+  "titleId": "Bahasa Kerja & Komunikasi Profesional",
+  "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Rapat, laporan, email formal, instruksi keselamatan; Passiv semua kala, partisip, kosakata kerja.",
+      "contentDe": "Besprechungen, Berichte, formelle E-Mails."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "die Besprechung / das Protokoll",
+          "id": "rapat / notulen",
+          "example": "Bitte lesen Sie das Protokoll.",
+          "exampleId": "Tolong baca notulen."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "die Frist / dringend",
+          "id": "batas waktu / mendesak",
+          "example": "Die Frist endet am Freitag.",
+          "exampleId": "Batas waktunya hari Jumat."
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "die Sicherheitsvorschrift",
+          "id": "aturan keselamatan",
+          "example": "Schutzbrille ist Pflicht.",
+          "exampleId": "Kacamata pelindung wajib."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "in Kenntnis setzen / rückmelden",
+          "id": "memberitahu / memberi feedback",
+          "example": "Bitte melden Sie sich bis morgen zurück.",
+          "exampleId": "Mohon konfirmasi sampai besok."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "der Bericht / zusammenfassen",
+          "id": "laporan / merangkum",
+          "example": "Zusammenfassend lässt sich sagen, dass ...",
+          "exampleId": "Sebagai ringkasan dapat dikatakan bahwa ..."
+        },
+        {
+          "de": "verantwortlich sein für",
+          "id": "bertanggung jawab atas",
+          "example": "Ich bin für die Qualitätssicherung verantwortlich.",
+          "exampleId": "Saya bertanggung jawab atas jaminan mutu."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Passiv alle Zeiten",
+          "explanation": "wird / wurde / ist ... worden / wird ... werden",
+          "explanationId": "",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Der Auftrag wurde erledigt.",
+            "Die Regeln müssen eingehalten werden."
+          ],
+          "examplesId": [
+            "Pesanan itu telah diselesaikan.",
+            "Aturan harus dipatuhi."
+          ]
+        },
+        {
+          "title": "Partizipialkonstruktionen",
+          "explanation": "Partizip I / II als Attribut",
+          "explanationId": "Gaya ringkas tertulis.",
+          "examples": [
+            "die zu erledigenden Aufgaben",
+            "die unterschriebenen Dokumente"
+          ],
+          "examplesId": [
+            "tugas yang harus diselesaikan",
+            "dokumen yang sudah ditandatangani"
+          ]
+        },
+        {
+          "title": "Formelle E-Mail",
+          "explanation": "Anrede – Anliegen – Handlungsbitte – Gruß",
+          "explanationId": "",
+          "examples": [
+            "Sehr geehrte Damen und Herren, hiermit möchte ich ..."
+          ],
+          "examplesId": [
+            "Yang terhormat, dengan ini saya ingin ..."
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Können Sie den aktuellen Stand kurz zusammenfassen?",
+          "id": "Bisakah Anda merangkum status terkini secara singkat?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt.",
+          "id": "Langkah pertama sudah selesai. Laporan akan selesai paling lambat Jumat."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Wer ist dafür verantwortlich?",
+          "id": "Siapa yang bertanggung jawab?"
+        },
+        {
+          "speaker": "B",
+          "de": "Dafür ist Frau Keller verantwortlich. Bei Fragen setzen Sie uns bitte in Kenntnis.",
+          "id": "Yang bertanggung jawab Ibu Keller. Jika ada pertanyaan, mohon beritahu kami."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Email formal: jangan campuran du/Sie.",
+        "Di workshop: prioritaskan kata kunci keselamatan.",
+        "Latihan: tulis email penundaan deadline secara profesional."
       ]
     }
-  ],
-  "titleId": "Bahasa Kerja & Komunikasi Profesional"
+  ]
 }

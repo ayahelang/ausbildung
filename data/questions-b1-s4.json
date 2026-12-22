@@ -1,30 +1,238 @@
 {
-  "title": "Post-Test b1-s4",
+  "sessionId": "b1-s4",
+  "type": "posttest",
+  "title": "Post-Test B1-S4: Prüfungsvorbereitung B1",
   "questions": [
-    {"q": "Was bedeutet 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan / magang", "Ujian akhir", "Kontrak kerja"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan / program magang formal di Jerman."},
-    {"q": "Welches Wort bedeutet 'pembimbing'?", "options": ["der Azubi", "der Ausbilder", "die Prüfung", "der Betrieb"], "answer": 1, "explain": "Ausbilder = pembimbing / trainer di tempat kerja."},
-    {"q": "Zweimal in der Woche gehe ich zur ...", "options": ["Universität", "Berufsschule", "Bibliothek", "Kantine"], "answer": 1, "explain": "Berufsschule adalah sekolah kejuruan yang diikuti Azubi."},
-    {"q": "Welche Struktur ist korrekt?", "options": ["Obwohl er müde ist, er arbeitet weiter.", "Obwohl er müde ist, arbeitet er weiter.", "Obwohl er ist müde, arbeitet weiter.", "Obwohl müde er ist, arbeitet er."], "answer": 1, "explain": "Setelah obwohl, subjek + verb terbalik di main clause."},
-    {"q": "Was ist 'der Betrieb'?", "options": ["Ujian", "Perusahaan / tempat kerja", "Gaji", "Liburan"], "answer": 1, "explain": "Betrieb = perusahaan atau tempat kerja."},
-    {"q": "Ich mache eine Ausbildung ... Fachinformatiker.", "options": ["als", "von", "mit", "zu"], "answer": 0, "explain": "als + jabatan."},
-    {"q": "Am Ende der Ausbildung gibt es eine ...", "options": ["Party", "Prüfung", "Reise", "Pause"], "answer": 1, "explain": "Prüfung = ujian akhir."},
-    {"q": "Welche Konjunktion zeigt Gegensatz?", "options": ["weil", "obwohl", "dass", "damit"], "answer": 1, "explain": "obwohl = meskipun."},
-    {"q": "Es ist wichtig, ... man pünktlich kommt.", "options": ["weil", "dass", "obwohl", "wenn"], "answer": 1, "explain": "dass + Nebensatz."},
-    {"q": "Was bedeutet 'pünktlich'?", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu (sangat penting di Jerman)."},
-    {"q": "Mein Ausbilder erklärt mir alles ...", "options": ["genau", "schnell", "nie", "falsch"], "answer": 0, "explain": "genau = secara detail / tepat."},
-    {"q": "Welche Form ist Konjunktiv II?", "options": ["ich gehe", "ich ginge", "ich bin gegangen", "ich werde gehen"], "answer": 1, "explain": "ginge = Konjunktiv II dari gehen."},
-    {"q": "Damit ich die Prüfung bestehe, ...", "options": ["lerne ich jeden Tag", "ich lerne jeden Tag", "jeden Tag lerne", "lerne jeden Tag ich"], "answer": 0, "explain": "Main clause setelah damit: verb di posisi 2."},
-    {"q": "Was ist 'der Azubi'?", "options": ["Pembimbing", "Peserta Ausbildung", "Guru", "Bos"], "answer": 1, "explain": "Azubi = Auszubildende/r = peserta pelatihan."},
-    {"q": "In unserem Betrieb arbeiten 50 ...", "options": ["Mitarbeiter", "Schüler", "Touristen", "Gäste"], "answer": 0, "explain": "Mitarbeiter = karyawan."},
-    {"q": "Welche Präposition passt? Ich gehe ... Berufsschule.", "options": ["zu der", "zur", "nach", "in dem"], "answer": 1, "explain": "zur = zu der."},
-    {"q": "Passiv: Das Problem ... gelöst.", "options": ["wird", "ist", "hat", "wurde werden"], "answer": 0, "explain": "wird + Partizip II = Passiv Präsens."},
-    {"q": "Was bedeutet 'die Sicherheitsregeln'?", "options": ["Aturan keselamatan", "Aturan gaji", "Aturan liburan", "Aturan makan"], "answer": 0, "explain": "Sicherheitsregeln = aturan keselamatan kerja."},
-    {"q": "Ich habe viel ... (belajar).", "options": ["gelernt", "gelerne", "lernen", "gelernte"], "answer": 0, "explain": "Perfekt: haben + gelernt."},
-    {"q": "Welche Aussage ist richtig für Ausbildung?", "options": ["Hanya teori di sekolah", "Kerja di perusahaan + sekolah kejuruan", "Hanya kerja di rumah", "Hanya ujian tanpa praktik"], "answer": 1, "explain": "Ausbildung = dual system: praktik di Betrieb + teori di Berufsschule."},
-    {"q": "Redemittel: 'Meiner Meinung nach ...'", "options": ["Menurut pendapat saya", "Menurut guru", "Menurut buku", "Menurut cuaca"], "answer": 0, "explain": "Meiner Meinung nach = menurut pendapat saya."},
-    {"q": "Was ist 'das Anschreiben'?", "options": ["CV", "Surat lamaran", "Kontrak", "Ijazah"], "answer": 1, "explain": "Anschreiben = surat lamaran / cover letter."},
-    {"q": "Konjunktiv II untuk sopan: Könnten Sie mir bitte helfen?", "options": ["True", "False"], "answer": 0, "explain": "Konjunktiv II sering dipakai untuk permintaan sopan."},
-    {"q": "Was bedeutet 'die Gehaltsverhandlung'?", "options": ["Negosiasi gaji", "Negosiasi liburan", "Negosiasi jam kerja", "Negosiasi kontrak"], "answer": 0, "explain": "Gehaltsverhandlung = negosiasi gaji."},
-    {"q": "Ziel der Ausbildung ist ...", "options": ["Hanya sertifikat sekolah", "Kualifikasi profesional yang diakui", "Hanya bahasa Jerman", "Hanya pengalaman liburan"], "answer": 1, "explain": "Tujuan utama: kualifikasi profesional yang diakui di Jerman."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Goethe B1 lulus tiap modul minimal:",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "90"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Jumlah modul Goethe B1:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Lesen, Hören, Schreiben, Sprechen."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Sebelum listening, sebaiknya:",
+      "options": [
+        "tidur",
+        "membaca pertanyaan dulu",
+        "menulis essay dulu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "Schreiben B1 biasanya:",
+      "options": [
+        "1 novel",
+        "beberapa teks pendek sesuai poin",
+        "hanya pilihan ganda"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Sprechen B1 sering:",
+      "options": [
+        "sendiri di booth 2 jam",
+        "berpasangan",
+        "hanya rekaman tanpa lawan bicara selalu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "'Bestehensgrenze' =",
+      "options": [
+        "batas lulus",
+        "nama penguji",
+        "jenis soal listening"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Redemittel berguna untuk:",
+      "options": [
+        "hanya grammar drill",
+        "produksi lisan/tulisan lancar",
+        "menghapus kosakata"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "Saat Lesen R/F, strategi:",
+      "options": [
+        "baca pernyataan dulu/cari bukti di teks",
+        "tebak tanpa baca"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Skor 59 di satu modul Goethe B1:",
+      "options": [
+        "lulus modul itu",
+        "belum lulus modul itu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "Podcast membantu terutama:",
+      "options": [
+        "Hören",
+        "hanya Schreiben formal wajib tanpa dengar"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 11,
+      "type": "rf",
+      "text": "Beim Goethe-Zertifikat B1 muss man in jedem Modul mindestens 60 von 100 Punkten erreichen. Die Module können getrennt wiederholt werden.",
+      "q": "Man kann einzelne Module wiederholen.",
+      "answer": true,
+      "explain": "Sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "rf",
+      "text": "Beim Goethe-Zertifikat B1 muss man in jedem Modul mindestens 60 von 100 Punkten erreichen. Die Module können getrennt wiederholt werden.",
+      "q": "Man braucht nur 40 Punkte pro Modul.",
+      "answer": false,
+      "explain": "Tidak sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "listening",
+      "audioText": "Plane für das Lesen etwa 65 Minuten und lies zuerst die Aufgaben.",
+      "q": "Wie lange ist das Lesen ungefähr geplant?",
+      "options": [
+        "65 Minuten",
+        "5 Minuten",
+        "3 Stunden",
+        "Ohne Zeit"
+      ],
+      "answer": 0,
+      "explain": "Dengarkan kata kunci."
+    },
+    {
+      "id": 14,
+      "type": "matching",
+      "q": "Pasangkan istilah dengan artinya:",
+      "left": [
+        "das Modul",
+        "die Strategie",
+        "das Redemittel",
+        "die Textproduktion"
+      ],
+      "right": [
+        "ungkapan siap pakai",
+        "produksi teks",
+        "modul",
+        "strategi"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Cocokkan kosakata sesi ini."
+    },
+    {
+      "id": 15,
+      "type": "schreiben",
+      "q": "Tulis email informal B1 (~80 kata): tolak undangan karena ujian, usulkan hari lain.",
+      "promptPoints": [
+        "Ucapkan terima kasih",
+        "Alasan",
+        "Usul alternatif",
+        "Penutup"
+      ],
+      "minWords": 40,
+      "modelAnswer": "Hallo Paul, danke für deine Einladung! Leider kann ich am Samstag nicht kommen, weil ich eine Prüfung habe. Kannst du vielleicht am Sonntag? Viele Grüße, Ana",
+      "modelAnswerId": "Halo Paul, terima kasih undangannya! Sayangnya Sabtu saya tidak bisa karena ada ujian. Bisakah hari Minggu? Salam, Ana",
+      "explain": "Bandingkan struktur & kosakata."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "'Bestehensgrenze' = (ulangi pemahaman)",
+      "options": [
+        "batas lulus",
+        "nama penguji",
+        "jenis soal listening"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "Redemittel berguna untuk: (ulangi pemahaman)",
+      "options": [
+        "hanya grammar drill",
+        "produksi lisan/tulisan lancar",
+        "menghapus kosakata"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "Saat Lesen R/F, strategi: (ulangi pemahaman)",
+      "options": [
+        "baca pernyataan dulu/cari bukti di teks",
+        "tebak tanpa baca"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

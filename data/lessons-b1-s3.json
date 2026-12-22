@@ -1,89 +1,136 @@
 {
-  "id": "b1-s3",
-  "title": "Alltag in Deutschland & Berufsschule",
+  "sessionId": "b1-s3",
+  "title": "Leben in DE & Berufsschule",
+  "titleId": "Kehidupan di Jerman & Berufsschule",
+  "level": "B1",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Kehidupan sehari-hari di Jerman, Berufsschule, bank/asuransi/kontrak; Relativsätze, Passiv Präsens, preposisi waktu.",
+      "contentDe": "Alltag in Deutschland, Verträge, Berufsschule."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "der Mietvertrag / die Kaution",
+          "id": "kontrak sewa / uang jaminan",
+          "example": "Unterschreiben Sie den Mietvertrag.",
+          "exampleId": "Tandatangani kontrak sewa."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "das Konto / die Überweisung",
+          "id": "rekening / transfer",
+          "example": "Ich eröffne ein Konto.",
+          "exampleId": "Saya membuka rekening."
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "die Versicherung / die Krankenkasse",
+          "id": "asuransi / asuransi kesehatan",
+          "example": "In Deutschland braucht man eine Krankenkasse.",
+          "exampleId": "Di Jerman perlu asuransi kesehatan."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "die Berufsschule / der Unterricht",
+          "id": "sekolah kejuruan / pelajaran",
+          "example": "Der Unterricht beginnt um 8 Uhr.",
+          "exampleId": "Pelajaran mulai pukul 8."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "die Regel / pünktlich",
+          "id": "aturan / tepat waktu",
+          "example": "Pünktlichkeit ist sehr wichtig.",
+          "exampleId": "Ketepatan waktu sangat penting."
+        },
+        {
+          "de": "der Nachbar / die Wohnung",
+          "id": "tetangga / apartemen",
+          "example": "Mein Nachbar ist freundlich.",
+          "exampleId": "Tetangga saya ramah."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Relativsätze",
+          "explanation": "der/die/das als Relativpronomen",
+          "explanationId": "Anak kalimat penjelas; kata kerja di akhir.",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Das ist der Betrieb, in dem ich arbeite.",
+            "Die Frau, die mir geholfen hat, ist Lehrerin."
+          ],
+          "examplesId": [
+            "Itu perusahaan tempat saya bekerja.",
+            "Wanita yang membantu saya adalah guru."
+          ]
+        },
+        {
+          "title": "Passiv Präsens",
+          "explanation": "wird / werden + Partizip II",
+          "explanationId": "",
+          "examples": [
+            "Hier wird Deutsch gesprochen.",
+            "Die Aufgaben werden besprochen."
+          ],
+          "examplesId": [
+            "Di sini bahasa Jerman digunakan.",
+            "Tugas-tugas dibahas."
+          ]
+        },
+        {
+          "title": "Temporalpräpositionen",
+          "explanation": "seit, vor, nach, bei, während",
+          "explanationId": "",
+          "examples": [
+            "Seit einem Jahr lerne ich Deutsch.",
+            "Nach der Arbeit gehe ich nach Hause."
+          ],
+          "examplesId": [
+            "Sejak setahun saya belajar bahasa Jerman.",
+            "Setelah kerja saya pulang."
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Wie ist das Leben in Deutschland für Azubis?",
+          "id": "Bagaimana kehidupan di Jerman bagi Azubi?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Man muss pünktlich sein. Außerdem braucht man ein Konto und eine Versicherung.",
+          "id": "Harus tepat waktu. Selain itu perlu rekening dan asuransi."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Und die Berufsschule?",
+          "id": "Kalau Berufsschule-nya?"
+        },
+        {
+          "speaker": "B",
+          "de": "Dort lernt man Theorie. Der Unterricht ist an zwei Tagen pro Woche.",
+          "id": "Di sana belajar teori. Pelajaran dua hari per minggu."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Pahami dokumen: Mietvertrag, Gehaltsabrechnung, Krankenkasse.",
+        "Budaya: Pünktlichkeit, Siezen di konteks formal.",
+        "Latih menjelaskan duales System dalam 5 kalimat."
       ]
     }
-  ],
-  "titleId": "Kehidupan di Jerman & Berufsschule"
+  ]
 }

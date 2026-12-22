@@ -1,307 +1,250 @@
 {
   "sessionId": "a2-s3",
   "type": "posttest",
-  "title": "Post-Test: Arbeit & Ausbildung (25 soal)",
+  "title": "Post-Test A2-S3: Arbeit & Ausbildung",
   "questions": [
     {
       "id": 1,
-      "q": "die Ausbildung = ?",
+      "type": "mc",
+      "q": "'Azubi' adalah singkatan dari:",
       "options": [
-        "universitas",
-        "pelatihan vokasi dual",
-        "kerja tetap",
-        "liburan"
+        "Automobil",
+        "Auszubildende/r",
+        "Arztbesuch",
+        "Aufgabe"
       ],
       "answer": 1,
-      "explain": "dual training."
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "Azubi kependekan?",
+      "type": "mc",
+      "q": "Sistem dual berarti:",
       "options": [
-        "Auszubildender",
-        "Arbeiter",
-        "Angestellter",
-        "Ausländer"
+        "hanya sekolah",
+        "hanya kerja pabrik",
+        "kombinasi Betrieb + Berufsschule",
+        "kuliah universitas"
       ],
-      "answer": 0,
-      "explain": "peserta Ausbildung."
+      "answer": 2,
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "Ich lerne Deutsch, _____ ich Ausbildung machen will.",
+      "type": "mc",
+      "q": "Futur I: Ich _____ nächstes Jahr nach Deutschland fahren.",
       "options": [
-        "dass",
-        "weil",
-        "ob",
-        "wenn"
+        "werde",
+        "bin",
+        "habe",
+        "wurde"
       ],
-      "answer": 1,
-      "explain": "weil."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "Saya ingin ikut Ausbildung = ?",
+      "type": "mc",
+      "q": "Kalimat tujuan yang tepat:",
       "options": [
-        "Ich bin Ausbildung",
-        "Ich möchte eine Ausbildung machen",
-        "Ich habe Ausbildung",
-        "Ich komme Ausbildung"
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "Ich lerne Deutsch, um arbeite in Deutschland.",
+        "Ich lerne, um zu ich arbeite."
       ],
-      "answer": 1,
-      "explain": "möchte ... machen."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 5,
-      "q": "der Betrieb = ?",
+      "type": "mc",
+      "q": "'der Betrieb' dalam konteks Ausbildung:",
       "options": [
-        "sekolah",
+        "bus",
         "perusahaan/tempat kerja",
-        "RS",
-        "stasiun"
-      ],
-      "answer": 1,
-      "explain": "perusahaan."
-    },
-    {
-      "id": 6,
-      "q": "Lebih sopan: Kannst du helfen?",
-      "options": [
-        "Musst du",
-        "Könnten Sie helfen?",
-        "Willst du",
-        "Darfst du"
-      ],
-      "answer": 1,
-      "explain": "Könnten Sie."
-    },
-    {
-      "id": 7,
-      "q": "die Bewerbung = ?",
-      "options": [
-        "wawancara",
-        "lamaran",
-        "gaji",
-        "kontrak"
-      ],
-      "answer": 1,
-      "explain": "lamaran."
-    },
-    {
-      "id": 8,
-      "q": "Nächstes Jahr _____ ich nach DE gehen.",
-      "options": [
-        "bin",
-        "habe",
-        "werde",
-        "kann"
-      ],
-      "answer": 2,
-      "explain": "werde (Futur)."
-    },
-    {
-      "id": 9,
-      "q": "Ich habe am Sonntag frei = ?",
-      "options": [
-        "kerja Minggu",
-        "libur Minggu",
-        "sakit Minggu",
-        "belajar Minggu"
-      ],
-      "answer": 1,
-      "explain": "libur."
-    },
-    {
-      "id": 10,
-      "q": "weil penting karena?",
-      "options": [
-        "hitung",
-        "beri alasan (ujian & percakapan)",
-        "sapa",
-        "pesan makanan"
-      ],
-      "answer": 1,
-      "explain": "alasan."
-    },
-    {
-      "id": 11,
-      "q": "der Beruf = ?",
-      "options": [
-        "hobi",
-        "profesi/pekerjaan",
-        "sekolah",
+        "ujian",
         "liburan"
       ],
       "answer": 1,
-      "explain": "profesi."
+      "explain": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "Nebensatz dengan 'wenn' — verb:",
+      "options": [
+        "di awal",
+        "di akhir",
+        "setelah wenn langsung selesai",
+        "bebas"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "'Würden Sie mir helfen?' tingkat kesopanan:",
+      "options": [
+        "kasar",
+        "netral kasual",
+        "sopan/formal",
+        "salah grammar"
+      ],
+      "answer": 2,
+      "explain": ""
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "'die Stelle' bisa berarti:",
+      "options": [
+        "kursi saja",
+        "lowongan/posisi kerja",
+        "hanya lantai",
+        "cuaca"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Pilih yang benar:",
+      "options": [
+        "Wenn ich Zeit habe, lerne ich.",
+        "Wenn ich habe Zeit, ich lerne.",
+        "Wenn habe ich Zeit, lerne."
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "'Feierabend' =",
+      "options": [
+        "awal kerja",
+        "selesai kerja / waktu pulang",
+        "istirahat siang",
+        "hari libur nasional"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 11,
+      "type": "rf",
+      "text": "Lina macht eine Ausbildung als Mechatronikerin. Drei Tage arbeitet sie im Betrieb, zwei Tage geht sie zur Berufsschule.",
+      "q": "Lina geht auch zur Berufsschule.",
+      "answer": true,
+      "explain": "Sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 12,
-      "q": "der Chef = ?",
+      "type": "rf",
+      "text": "Lina macht eine Ausbildung als Mechatronikerin. Drei Tage arbeitet sie im Betrieb, zwei Tage geht sie zur Berufsschule.",
+      "q": "Lina studiert an einer Universität.",
+      "answer": false,
+      "explain": "Tidak sesuai teks.",
       "options": [
-        "rekan",
-        "bos",
-        "siswa",
-        "dokter"
-      ],
-      "answer": 1,
-      "explain": "bos."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 13,
-      "q": "der Kollege = ?",
+      "type": "listening",
+      "audioText": "Ich möchte eine Ausbildung in Deutschland machen, weil ich praktisch lernen und Geld verdienen will.",
+      "q": "Warum will die Person eine Ausbildung machen?",
       "options": [
-        "bos",
-        "rekan kerja",
-        "pelanggan",
-        "guru"
+        "Hanya untuk liburan",
+        "Belajar praktis dan mendapat penghasilan",
+        "Karena tidak suka sekolah",
+        "Untuk menjadi dokter segera"
       ],
       "answer": 1,
-      "explain": "rekan kerja."
+      "explain": "Dengarkan kata kunci."
     },
     {
       "id": 14,
-      "q": "die Schicht = ?",
-      "options": [
-        "gaji",
-        "shift/giliran kerja",
-        "libur",
-        "kontrak"
+      "type": "matching",
+      "q": "Pasangkan istilah dengan artinya:",
+      "left": [
+        "die Ausbildung",
+        "die Berufsschule",
+        "sich bewerben",
+        "das Gehalt"
       ],
-      "answer": 1,
-      "explain": "shift."
+      "right": [
+        "melamar",
+        "gaji",
+        "pelatihan kejuruan",
+        "sekolah kejuruan"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Cocokkan kosakata sesi ini."
     },
     {
       "id": 15,
-      "q": "die Ausbildungsvergütung = ?",
-      "options": [
-        "uang kuliah",
-        "tunjangan/gaji Azubi",
-        "denda",
-        "pajak"
+      "type": "schreiben",
+      "q": "Jelaskan dalam bahasa Jerman mengapa kamu ingin Ausbildung (3–4 kalimat, pakai weil/um ... zu).",
+      "promptPoints": [
+        "Motivasi",
+        "Sebut bidang",
+        "Tujuan masa depan"
       ],
-      "answer": 1,
-      "explain": "gaji Azubi."
+      "minWords": 40,
+      "modelAnswer": "Ich möchte eine Ausbildung als Fachinformatiker machen, weil ich praktische Erfahrung sammeln will. Ich lerne Deutsch, um in Deutschland zu arbeiten. Später möchte ich als Fachkraft tätig sein.",
+      "modelAnswerId": "Saya ingin Ausbildung sebagai teknisi informatika karena ingin pengalaman praktis. Saya belajar Jerman untuk bekerja di Jerman. Nanti saya ingin bekerja sebagai tenaga ahli.",
+      "explain": "Bandingkan struktur & kosakata."
     },
     {
       "id": 16,
-      "q": "sich bewerben = ?",
+      "type": "mc",
+      "q": "Nebensatz dengan 'wenn' — verb: (ulangi pemahaman)",
       "options": [
-        "bekerja",
-        "melamar",
-        "resign",
-        "libur"
+        "di awal",
+        "di akhir",
+        "setelah wenn langsung selesai",
+        "bebas"
       ],
       "answer": 1,
-      "explain": "melamar."
+      "explain": ""
     },
     {
       "id": 17,
-      "q": "der Lebenslauf = ?",
+      "type": "mc",
+      "q": "'Würden Sie mir helfen?' tingkat kesopanan: (ulangi pemahaman)",
       "options": [
-        "wawancara",
-        "CV",
-        "surat lamaran",
-        "kontrak"
+        "kasar",
+        "netral kasual",
+        "sopan/formal",
+        "salah grammar"
       ],
-      "answer": 1,
-      "explain": "CV."
+      "answer": 2,
+      "explain": ""
     },
     {
       "id": 18,
-      "q": "das Vorstellungsgespräch = ?",
+      "type": "mc",
+      "q": "'die Stelle' bisa berarti: (ulangi pemahaman)",
       "options": [
-        "CV",
-        "wawancara",
-        "gaji",
-        "libur"
+        "kursi saja",
+        "lowongan/posisi kerja",
+        "hanya lantai",
+        "cuaca"
       ],
       "answer": 1,
-      "explain": "wawancara."
-    },
-    {
-      "id": 19,
-      "q": "wenn = ?",
-      "options": [
-        "karena",
-        "jika/waktu",
-        "meskipun",
-        "atau"
-      ],
-      "answer": 1,
-      "explain": "jika/ketika."
-    },
-    {
-      "id": 20,
-      "q": "dass → verb di?",
-      "options": [
-        "awal",
-        "akhir",
-        "tengah",
-        "hilang"
-      ],
-      "answer": 1,
-      "explain": "akhir anak kalimat."
-    },
-    {
-      "id": 21,
-      "q": "würde dipakai untuk?",
-      "options": [
-        "perintah kasar",
-        "kesopanan/hipotetis",
-        "angka",
-        "waktu"
-      ],
-      "answer": 1,
-      "explain": "sopan."
-    },
-    {
-      "id": 22,
-      "q": "In der Zukunft = ?",
-      "options": [
-        "dulu",
-        "di masa depan",
-        "sekarang",
-        "kemarin"
-      ],
-      "answer": 1,
-      "explain": "masa depan."
-    },
-    {
-      "id": 23,
-      "q": "nächstes Jahr = ?",
-      "options": [
-        "tahun lalu",
-        "tahun depan",
-        "bulan ini",
-        "minggu lalu"
-      ],
-      "answer": 1,
-      "explain": "tahun depan."
-    },
-    {
-      "id": 24,
-      "q": "Ich möchte als ... arbeiten = ?",
-      "options": [
-        "Saya sudah kerja sebagai",
-        "Saya ingin bekerja sebagai",
-        "Saya tidak mau",
-        "Saya dari"
-      ],
-      "answer": 1,
-      "explain": "ingin bekerja sebagai."
-    },
-    {
-      "id": 25,
-      "q": "Teamfähigkeit penting di?",
-      "options": [
-        "hanya sekolah",
-        "dunia kerja & Ausbildung",
-        "hanya liburan",
-        "tidak penting"
-      ],
-      "answer": 1,
-      "explain": "kerja & Ausbildung."
+      "explain": ""
     }
   ]
 }

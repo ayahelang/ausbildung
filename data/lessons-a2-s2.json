@@ -1,47 +1,116 @@
 {
   "sessionId": "a2-s2",
-  "title": "Gesundheit & Modalverben",
-  "titleId": "Kesehatan & Modal",
+  "title": "Gesundheit & Alltag",
+  "titleId": "Kesehatan & Kehidupan Sehari-hari",
   "level": "A2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 6",
-      "contentId": "Tubuh, sakit, dokter, dan modal verbs (können, müssen, sollen, wollen, dürfen).",
-      "contentDe": "Gesundheit und Modalverben."
+      "title": "Sesi",
+      "contentId": "Kosakata tubuh & kesehatan, ke dokter, perasaan, plus Modalverben (können, müssen, dürfen, sollen, wollen) dan pengenalan Dativ.",
+      "contentDe": "Körper, Arzt, Gefühle und Modalverben."
     },
     {
       "type": "vocab",
       "title": "📚 Kosakata",
       "items": [
         {
-          "de": "Kopf, Bauch, Rücken, krank, gesund, müde",
-          "id": "kepala, perut, punggung, sakit, sehat, lelah",
-          "example": "Mein Kopf tut weh."
+          "de": "der Kopf / der Bauch / der Rücken",
+          "id": "kepala / perut / punggung",
+          "example": "Mein Kopf tut weh.",
+          "exampleId": "Kepala saya sakit."
         },
         {
-          "de": "Arzt, Krankenhaus, Tablette, Rezept",
-          "id": "dokter, RS, tablet, resep",
-          "example": "Ich muss zum Arzt."
+          "de": "die Erkältung / das Fieber",
+          "id": "pilek / demam",
+          "example": "Ich habe Fieber.",
+          "exampleId": "Saya demam."
         },
         {
-          "de": "können, müssen, sollen, wollen, dürfen",
-          "id": "bisa, harus, seharusnya, ingin, boleh",
-          "example": "Ich kann Deutsch sprechen."
+          "de": "der Arzt / die Ärztin / die Apotheke",
+          "id": "dokter (pria/wanita) / apotek",
+          "example": "Ich muss zum Arzt.",
+          "exampleId": "Saya harus ke dokter."
+        },
+        {
+          "de": "weh tun / krank / gesund",
+          "id": "sakit (nyeri) / sakit / sehat",
+          "example": "Mir tut der Rücken weh.",
+          "exampleId": "Punggung saya nyeri."
+        },
+        {
+          "de": "können / müssen / dürfen",
+          "id": "bisa / harus / boleh",
+          "example": "Du musst dich ausruhen.",
+          "exampleId": "Kamu harus istirahat."
+        },
+        {
+          "de": "das Rezept / die Tablette",
+          "id": "resep / tablet",
+          "example": "Hier ist Ihr Rezept.",
+          "exampleId": "Ini resep Anda."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "🧩 Modalverben",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Posisi",
-          "explanation": "Modal posisi 2, infinitif di akhir",
+          "title": "Modalverben",
+          "explanation": "Modalverb + Infinitiv am Ende",
+          "explanationId": "Modal di posisi finita; infinitif utama di akhir.",
           "examples": [
-            "Ich muss zum Arzt gehen.",
-            "Darf ich fragen?"
+            "Ich kann gut schwimmen.",
+            "Sie muss heute arbeiten.",
+            "Darf ich hier parken?"
+          ],
+          "examplesId": [
+            "Saya bisa berenang dengan baik.",
+            "Dia harus bekerja hari ini.",
+            "Bolehkah saya parkir di sini?"
           ]
+        },
+        {
+          "title": "Dativ intro",
+          "explanation": "Wem? – mir, dir, ihm, ihr, uns...",
+          "explanationId": "Dativ untuk objek tidak langsung / setelah sebagian preposisi.",
+          "examples": [
+            "Mir ist kalt.",
+            "Kannst du mir helfen?",
+            "Ich gebe dem Arzt die Karte."
+          ],
+          "examplesId": [
+            "Saya kedinginan.",
+            "Bisakah kamu membantu saya?",
+            "Saya memberi kartu kepada dokter."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Hallo, ich möchte einen Termin. Mir tut der Hals weh.",
+          "id": "Halo, saya ingin janji temu. Tenggorokan saya sakit."
+        },
+        {
+          "speaker": "B",
+          "de": "Seit wann haben Sie die Beschwerden?",
+          "id": "Sejak kapan Anda merasa keluhan ini?"
+        },
+        {
+          "speaker": "A",
+          "de": "Seit zwei Tagen. Ich habe auch Fieber.",
+          "id": "Sudah dua hari. Saya juga demam."
+        },
+        {
+          "speaker": "B",
+          "de": "Gut, kommen Sie bitte um 15 Uhr.",
+          "id": "Baik, silakan datang pukul 15."
         }
       ]
     },
@@ -49,8 +118,9 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Modal sangat sering di ujian & kerja.",
-        "Latih: Ich muss/kann/will/darf/soll + infinitif."
+        "Hafalkan: mir tut ... weh.",
+        "Modalverben: urutan = modal (konjugasi) + ... + infinitif.",
+        "Di apotek/dokter gunakan Sie (formal)."
       ]
     }
   ]

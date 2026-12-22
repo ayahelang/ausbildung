@@ -1,30 +1,235 @@
 {
-  "title": "Post-Test b2-s1",
+  "sessionId": "b2-s1",
+  "type": "posttest",
+  "title": "Post-Test B2-S1: Komplexe Argumentation",
   "questions": [
-    {"q": "Was bedeutet 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan / magang", "Ujian akhir", "Kontrak kerja"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan / program magang formal di Jerman."},
-    {"q": "Welches Wort bedeutet 'pembimbing'?", "options": ["der Azubi", "der Ausbilder", "die Prüfung", "der Betrieb"], "answer": 1, "explain": "Ausbilder = pembimbing / trainer di tempat kerja."},
-    {"q": "Zweimal in der Woche gehe ich zur ...", "options": ["Universität", "Berufsschule", "Bibliothek", "Kantine"], "answer": 1, "explain": "Berufsschule adalah sekolah kejuruan yang diikuti Azubi."},
-    {"q": "Welche Struktur ist korrekt?", "options": ["Obwohl er müde ist, er arbeitet weiter.", "Obwohl er müde ist, arbeitet er weiter.", "Obwohl er ist müde, arbeitet weiter.", "Obwohl müde er ist, arbeitet er."], "answer": 1, "explain": "Setelah obwohl, subjek + verb terbalik di main clause."},
-    {"q": "Was ist 'der Betrieb'?", "options": ["Ujian", "Perusahaan / tempat kerja", "Gaji", "Liburan"], "answer": 1, "explain": "Betrieb = perusahaan atau tempat kerja."},
-    {"q": "Ich mache eine Ausbildung ... Fachinformatiker.", "options": ["als", "von", "mit", "zu"], "answer": 0, "explain": "als + jabatan."},
-    {"q": "Am Ende der Ausbildung gibt es eine ...", "options": ["Party", "Prüfung", "Reise", "Pause"], "answer": 1, "explain": "Prüfung = ujian akhir."},
-    {"q": "Welche Konjunktion zeigt Gegensatz?", "options": ["weil", "obwohl", "dass", "damit"], "answer": 1, "explain": "obwohl = meskipun."},
-    {"q": "Es ist wichtig, ... man pünktlich kommt.", "options": ["weil", "dass", "obwohl", "wenn"], "answer": 1, "explain": "dass + Nebensatz."},
-    {"q": "Was bedeutet 'pünktlich'?", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu (sangat penting di Jerman)."},
-    {"q": "Mein Ausbilder erklärt mir alles ...", "options": ["genau", "schnell", "nie", "falsch"], "answer": 0, "explain": "genau = secara detail / tepat."},
-    {"q": "Welche Form ist Konjunktiv II?", "options": ["ich gehe", "ich ginge", "ich bin gegangen", "ich werde gehen"], "answer": 1, "explain": "ginge = Konjunktiv II dari gehen."},
-    {"q": "Damit ich die Prüfung bestehe, ...", "options": ["lerne ich jeden Tag", "ich lerne jeden Tag", "jeden Tag lerne", "lerne jeden Tag ich"], "answer": 0, "explain": "Main clause setelah damit: verb di posisi 2."},
-    {"q": "Was ist 'der Azubi'?", "options": ["Pembimbing", "Peserta Ausbildung", "Guru", "Bos"], "answer": 1, "explain": "Azubi = Auszubildende/r = peserta pelatihan."},
-    {"q": "In unserem Betrieb arbeiten 50 ...", "options": ["Mitarbeiter", "Schüler", "Touristen", "Gäste"], "answer": 0, "explain": "Mitarbeiter = karyawan."},
-    {"q": "Welche Präposition passt? Ich gehe ... Berufsschule.", "options": ["zu der", "zur", "nach", "in dem"], "answer": 1, "explain": "zur = zu der."},
-    {"q": "Passiv: Das Problem ... gelöst.", "options": ["wird", "ist", "hat", "wurde werden"], "answer": 0, "explain": "wird + Partizip II = Passiv Präsens."},
-    {"q": "Was bedeutet 'die Sicherheitsregeln'?", "options": ["Aturan keselamatan", "Aturan gaji", "Aturan liburan", "Aturan makan"], "answer": 0, "explain": "Sicherheitsregeln = aturan keselamatan kerja."},
-    {"q": "Ich habe viel ... (belajar).", "options": ["gelernt", "gelerne", "lernen", "gelernte"], "answer": 0, "explain": "Perfekt: haben + gelernt."},
-    {"q": "Welche Aussage ist richtig für Ausbildung?", "options": ["Hanya teori di sekolah", "Kerja di perusahaan + sekolah kejuruan", "Hanya kerja di rumah", "Hanya ujian tanpa praktik"], "answer": 1, "explain": "Ausbildung = dual system: praktik di Betrieb + teori di Berufsschule."},
-    {"q": "Redemittel: 'Meiner Meinung nach ...'", "options": ["Menurut pendapat saya", "Menurut guru", "Menurut buku", "Menurut cuaca"], "answer": 0, "explain": "Meiner Meinung nach = menurut pendapat saya."},
-    {"q": "Was ist 'das Anschreiben'?", "options": ["CV", "Surat lamaran", "Kontrak", "Ijazah"], "answer": 1, "explain": "Anschreiben = surat lamaran / cover letter."},
-    {"q": "Konjunktiv II untuk sopan: Könnten Sie mir bitte helfen?", "options": ["True", "False"], "answer": 0, "explain": "Konjunktiv II sering dipakai untuk permintaan sopan."},
-    {"q": "Was bedeutet 'die Gehaltsverhandlung'?", "options": ["Negosiasi gaji", "Negosiasi liburan", "Negosiasi jam kerja", "Negosiasi kontrak"], "answer": 0, "explain": "Gehaltsverhandlung = negosiasi gaji."},
-    {"q": "Ziel der Ausbildung ist ...", "options": ["Hanya sertifikat sekolah", "Kualifikasi profesional yang diakui", "Hanya bahasa Jerman", "Hanya pengalaman liburan"], "answer": 1, "explain": "Tujuan utama: kualifikasi profesional yang diakui di Jerman."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "'Einerseits … andererseits' dipakai untuk:",
+      "options": [
+        "hanya daftar belanja",
+        "dua sisi argumen",
+        "menyapa atasan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "'Im Gegensatz zu' =",
+      "options": [
+        "mirip dengan",
+        "berbeda dengan",
+        "karena"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Nominalisasi membuat gaya:",
+      "options": [
+        "lebih kasual slang",
+        "lebih formal padat",
+        "salah grammar selalu"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "Konjunktiv II masa lalu sering:",
+      "options": [
+        "hätte / wäre + Partizip",
+        "nur Präsens"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "'Je mehr … desto' mengekspresikan:",
+      "options": [
+        "proporsi/korelasi",
+        "warna",
+        "alamat"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "q": "'zu einem Kompromiss kommen' =",
+      "options": [
+        "bertengkar",
+        "mencapai kompromi",
+        "menolak rapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "q": "Dalam debat B2, setelah pendapat sebaiknya ada:",
+      "options": [
+        "diam saja",
+        "alasan + contoh + respons bantahan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "q": "'darüber hinaus' ≈",
+      "options": [
+        "selain itu",
+        "sebaliknya saja",
+        "tidak pernah"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "q": "Kalimat: 'Zwar ist es teuer, _____ es lohnt sich.'",
+      "options": [
+        "aber",
+        "weil",
+        "ob"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "q": "'Auswirkung' =",
+      "options": [
+        "dampak",
+        "sarapan",
+        "tiket"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 11,
+      "type": "rf",
+      "text": "Homeoffice kann die Produktivität steigern. Andererseits erschwert es die Einarbeitung neuer Azubis, weil der direkte Austausch fehlt.",
+      "q": "Der direkte Austausch kann bei Homeoffice fehlen.",
+      "answer": true,
+      "explain": "Sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "rf",
+      "text": "Homeoffice kann die Produktivität steigern. Andererseits erschwert es die Einarbeitung neuer Azubis, weil der direkte Austausch fehlt.",
+      "q": "Homeoffice hat keinerlei Nachteile laut Text.",
+      "answer": false,
+      "explain": "Tidak sesuai teks.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "listening",
+      "audioText": "An deiner Stelle würde ich die Vor- und Nachteile klar gegenüberstellen und dann einen Kompromiss vorschlagen.",
+      "q": "Was wird empfohlen?",
+      "options": [
+        "Langsung menolak tanpa alasan",
+        "Bandingkan pro-kontra lalu usulkan kompromi",
+        "Menghapus topik"
+      ],
+      "answer": 1,
+      "explain": "Dengarkan kata kunci."
+    },
+    {
+      "id": 14,
+      "type": "matching",
+      "q": "Pasangkan istilah dengan artinya:",
+      "left": [
+        "einerseits",
+        "der Kompromiss",
+        "die Herausforderung",
+        "im Gegensatz zu"
+      ],
+      "right": [
+        "tantangan",
+        "berbeda dengan",
+        "di satu sisi",
+        "kompromi"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Cocokkan kosakata sesi ini."
+    },
+    {
+      "id": 15,
+      "type": "schreiben",
+      "q": "Tulis argumen B2 (~120–150 kata ideal; minimal usahakan 80): pro/kontra media sosial di tempat kerja.",
+      "promptPoints": [
+        "Tesis",
+        "Pro & kontra",
+        "Kompromi/kesimpulan"
+      ],
+      "minWords": 40,
+      "modelAnswer": "Soziale Medien am Arbeitsplatz haben Vor- und Nachteile. Einerseits ermöglichen sie schnelle Kommunikation. Andererseits lenken sie stark ab. Ein Kompromiss könnte sein, private Nutzung auf Pausen zu beschränken.",
+      "modelAnswerId": "Media sosial di tempat kerja punya plus-minus. Di satu sisi komunikasi cepat. Di sisi lain sangat mengalihkan. Komprominya: batasi pemakaian pribadi di waktu istirahat.",
+      "explain": "Bandingkan struktur & kosakata."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "q": "'zu einem Kompromiss kommen' = (ulangi pemahaman)",
+      "options": [
+        "bertengkar",
+        "mencapai kompromi",
+        "menolak rapat"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "q": "Dalam debat B2, setelah pendapat sebaiknya ada: (ulangi pemahaman)",
+      "options": [
+        "diam saja",
+        "alasan + contoh + respons bantahan"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "q": "'darüber hinaus' ≈ (ulangi pemahaman)",
+      "options": [
+        "selain itu",
+        "sebaliknya saja",
+        "tidak pernah"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

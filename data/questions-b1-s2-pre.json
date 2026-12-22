@@ -1,127 +1,67 @@
 {
   "sessionId": "b1-s2",
   "type": "pretest",
-  "title": "Pre-Test: Review Meinung",
+  "title": "Pre-Test B1-S2",
   "questions": [
     {
       "id": 1,
-      "q": "Meiner Meinung nach = ?",
+      "type": "mc",
+      "q": "Dokumen lamaran inti:",
       "options": [
-        "Menurut saya",
-        "Tidak setuju",
-        "Harus",
-        "Bisa"
+        "Anschreiben + Lebenslauf",
+        "hanya foto",
+        "hanya nomor HP"
       ],
       "answer": 0,
-      "explain": "Menurut saya."
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "deshalb = ?",
+      "type": "mc",
+      "q": "Passiv fokus pada:",
       "options": [
-        "meskipun",
-        "oleh karena itu",
-        "jika",
-        "atau"
+        "pelaku saja",
+        "tindakan/hasil",
+        "warna"
       ],
       "answer": 1,
-      "explain": "oleh karena itu."
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "obwohl membuka?",
+      "type": "mc",
+      "q": "'um ... zu' butuh:",
       "options": [
-        "kalimat utama",
-        "anak kalimat verb akhir",
-        "pertanyaan",
-        "perintah"
+        "subjek berbeda wajib",
+        "subjek sama + infinitiv",
+        "hanya modal"
       ],
       "answer": 1,
-      "explain": "anak kalimat."
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "Ich würde gerne lebih?",
+      "type": "mc",
+      "q": "'motiviert' =",
       "options": [
-        "kasar",
-        "sopan",
-        "salah",
-        "informal"
+        "termotivasi",
+        "marah",
+        "lelah"
       ],
-      "answer": 1,
-      "explain": "sopan."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 5,
-      "q": "Vorteil = ?",
+      "type": "mc",
+      "q": "Wawancara kerja =",
       "options": [
-        "kerugian",
-        "keuntungan",
-        "pendapat",
-        "masalah"
-      ],
-      "answer": 1,
-      "explain": "keuntungan."
-    },
-    {
-      "id": 6,
-      "q": "Nachteil = ?",
-      "options": [
-        "keuntungan",
-        "kerugian",
-        "contoh",
-        "waktu"
-      ],
-      "answer": 1,
-      "explain": "kerugian."
-    },
-    {
-      "id": 7,
-      "q": "trotzdem = ?",
-      "options": [
-        "karena",
-        "meskipun begitu",
-        "jika",
-        "atau"
-      ],
-      "answer": 1,
-      "explain": "meskipun begitu."
-    },
-    {
-      "id": 8,
-      "q": "Ich finde, dass = ?",
-      "options": [
-        "Saya rasa bahwa",
-        "Saya harus",
-        "Saya bisa",
-        "Saya dari"
+        "Vorstellungsgespräch",
+        "Fahrkarte",
+        "Wetterbericht"
       ],
       "answer": 0,
-      "explain": "Saya rasa bahwa."
-    },
-    {
-      "id": 9,
-      "q": "Einerseits ... andererseits = ?",
-      "options": [
-        "satu sisi ... sisi lain",
-        "hanya satu alasan",
-        "perintah",
-        "sapaan"
-      ],
-      "answer": 0,
-      "explain": "pro-kontra."
-    },
-    {
-      "id": 10,
-      "q": "Argumentasi B1 butuh?",
-      "options": [
-        "hanya pendapat",
-        "pendapat + alasan",
-        "hanya sapa",
-        "hanya angka"
-      ],
-      "answer": 1,
-      "explain": "+ alasan."
+      "explain": ""
     }
   ]
 }

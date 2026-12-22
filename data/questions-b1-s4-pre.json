@@ -1,10 +1,63 @@
 {
-  "title": "Pre-Test b1-s4",
+  "sessionId": "b1-s4",
+  "type": "pretest",
+  "title": "Pre-Test B1-S4",
   "questions": [
-    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
-    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
-    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
-    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
-    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Goethe B1 bersifat:",
+      "options": [
+        "satu skor gabungan wajib tanpa modul",
+        "modular"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Ambang lulus umum modul:",
+      "options": [
+        "60%",
+        "20%",
+        "100%"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Keterampilan diuji:",
+      "options": [
+        "hanya grammar multiple choice",
+        "Lesen Hören Schreiben Sprechen"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "'Redemittel' membantu:",
+      "options": [
+        "speaking/writing",
+        "hanya matematika"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Timer penting karena:",
+      "options": [
+        "ujian berbatas waktu",
+        "tidak ada waktu di ujian"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

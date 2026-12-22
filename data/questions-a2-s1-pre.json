@@ -1,127 +1,70 @@
 {
   "sessionId": "a2-s1",
   "type": "pretest",
-  "title": "Pre-Test: Review Wohnen & Orte",
+  "title": "Pre-Test A2-S1",
   "questions": [
     {
       "id": 1,
-      "q": "Wo ist der Bahnhof? = ?",
+      "type": "mc",
+      "q": "Perfekt biasanya dibentuk dengan:",
       "options": [
-        "Apa stasiun?",
-        "Di mana stasiun?",
-        "Kapan buka?",
-        "Siapa di stasiun?"
+        "nur Präsens",
+        "haben/sein + Partizip II",
+        "nur Präteritum",
+        "Modalverben saja"
       ],
       "answer": 1,
-      "explain": "Di mana."
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "Es gibt = ?",
+      "type": "mc",
+      "q": "'gegangen' adalah Partizip dari:",
       "options": [
-        "Saya punya",
-        "Ada ...",
-        "Saya pergi",
-        "Bagus"
+        "geben",
+        "gehen",
+        "gewinnen",
+        "gefallen"
       ],
       "answer": 1,
-      "explain": "Ada."
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "geradeaus = ?",
+      "type": "mc",
+      "q": "Anak kalimat 'weil' menempatkan verb:",
       "options": [
-        "kiri",
-        "kanan",
-        "lurus",
-        "belok"
+        "di awal",
+        "di tengah",
+        "di akhir",
+        "bebas"
       ],
       "answer": 2,
-      "explain": "lurus."
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "das Haus artikel?",
+      "type": "mc",
+      "q": "Mana yang memakai sein?",
       "options": [
-        "der",
-        "die",
-        "das",
-        "den"
+        "Ich _____ gearbeitet.",
+        "Ich _____ gekommen."
       ],
-      "answer": 2,
-      "explain": "das."
+      "answer": 1,
+      "explain": "Datang = gerak → sein."
     },
     {
       "id": 5,
-      "q": "in der Nähe = ?",
+      "type": "mc",
+      "q": "'deshalb' menandai:",
       "options": [
-        "jauh",
-        "dekat",
-        "besar",
-        "kecil"
+        "alasan",
+        "akibat",
+        "lawan",
+        "waktu"
       ],
       "answer": 1,
-      "explain": "dekat."
-    },
-    {
-      "id": 6,
-      "q": "die Küche = ?",
-      "options": [
-        "kamar",
-        "dapur",
-        "toilet",
-        "taman"
-      ],
-      "answer": 1,
-      "explain": "dapur."
-    },
-    {
-      "id": 7,
-      "q": "links = ?",
-      "options": [
-        "kanan",
-        "kiri",
-        "lurus",
-        "atas"
-      ],
-      "answer": 1,
-      "explain": "kiri."
-    },
-    {
-      "id": 8,
-      "q": "rechts = ?",
-      "options": [
-        "kiri",
-        "kanan",
-        "lurus",
-        "bawah"
-      ],
-      "answer": 1,
-      "explain": "kanan."
-    },
-    {
-      "id": 9,
-      "q": "wohnen = ?",
-      "options": [
-        "kerja",
-        "tinggal",
-        "makan",
-        "tidur"
-      ],
-      "answer": 1,
-      "explain": "tinggal."
-    },
-    {
-      "id": 10,
-      "q": "neben = ?",
-      "options": [
-        "di antara",
-        "di samping",
-        "di depan",
-        "di belakang"
-      ],
-      "answer": 1,
-      "explain": "di samping."
+      "explain": ""
     }
   ]
 }

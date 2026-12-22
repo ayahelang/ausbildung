@@ -1,62 +1,125 @@
 {
   "sessionId": "a2-s1",
-  "title": "Vergangenheit",
-  "titleId": "Bentuk Lampau (Perfekt)",
+  "title": "Vergangenheit & Erlebnisse",
+  "titleId": "Bentuk Lampau & Pengalaman",
   "level": "A2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 5",
-      "contentId": "Menceritakan masa lalu dengan Perfekt – kunci percakapan sehari-hari.",
-      "contentDe": "Das Perfekt."
+      "title": "Sesi",
+      "contentId": "Belajar menceritakan masa lalu dengan Perfekt: liburan, pengalaman kerja singkat, dan alasan (weil/dass).",
+      "contentDe": "Vergangenheit mit Perfekt erzählen."
     },
     {
       "type": "vocab",
-      "title": "📚 Partizip II sering",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "gemacht, gegangen, gewesen, gehabt",
-          "id": "sudah buat/pergi/ada/punya",
-          "example": "Ich habe gearbeitet."
+          "de": "gemacht / gearbeitet / gelernt",
+          "id": "sudah membuat / bekerja / belajar",
+          "example": "Ich habe gestern gearbeitet.",
+          "exampleId": "Kemarin saya sudah bekerja."
         },
         {
-          "de": "gegessen, getrunken, gesehen, gekommen",
-          "id": "makan/minum/lihat/datang",
-          "example": "Wir haben Pizza gegessen."
+          "de": "gegangen / gekommen / gewesen",
+          "id": "pergi / datang / berada (Partizip)",
+          "example": "Ich bin nach Hause gegangen.",
+          "exampleId": "Saya sudah pulang ke rumah."
         },
         {
-          "de": "gestern, letzte Woche, schon, noch nicht",
-          "id": "kemarin, minggu lalu, sudah, belum",
-          "example": "Hast du schon gegessen?"
+          "de": "gegessen / getrunken / gesehen",
+          "id": "makan / minum / melihat",
+          "example": "Wir haben Pizza gegessen.",
+          "exampleId": "Kami sudah makan pizza."
+        },
+        {
+          "de": "die Reise / der Urlaub",
+          "id": "perjalanan / liburan",
+          "example": "Der Urlaub war super.",
+          "exampleId": "Liburannya sangat bagus."
+        },
+        {
+          "de": "das Erlebnis",
+          "id": "pengalaman",
+          "example": "Das war ein schönes Erlebnis.",
+          "exampleId": "Itu pengalaman yang indah."
+        },
+        {
+          "de": "deshalb / weil / dass",
+          "id": "karena itu / karena / bahwa",
+          "example": "Ich bin müde, weil ich viel gearbeitet habe.",
+          "exampleId": "Saya lelah karena banyak bekerja."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "🧩 Perfekt",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur",
-          "explanation": "haben/sein + Partizip II di akhir",
+          "title": "Perfekt mit haben",
+          "explanation": "haben + Partizip II am Ende",
+          "explanationId": "Struktur: subjek + haben (konjugasi) + ... + Partizip II di akhir.",
           "examples": [
-            "Ich habe gearbeitet.",
-            "Ich bin gegangen."
+            "Ich habe Deutsch gelernt.",
+            "Hast du den Film gesehen?"
+          ],
+          "examplesId": [
+            "Saya sudah belajar bahasa Jerman.",
+            "Apakah kamu sudah menonton film itu?"
           ]
         },
         {
-          "title": "sein vs haben",
-          "explanation": "Gerak/perpindahan → sein; lainnya → haben",
+          "title": "Perfekt mit sein",
+          "explanation": "sein + Partizip II (Bewegung / Veränderung)",
+          "explanationId": "Pakai sein untuk gerak/perubahan keadaan: gehen, kommen, fahren, werden, sein.",
           "examples": [
-            "gegangen, gefahren → sein",
-            "gemacht, gelesen → haben"
+            "Ich bin nach Berlin gefahren.",
+            "Sie ist krank gewesen."
+          ],
+          "examplesId": [
+            "Saya sudah pergi ke Berlin.",
+            "Dia sudah sakit."
           ]
         },
         {
           "title": "weil / dass",
-          "explanation": "Verb di akhir anak kalimat",
+          "explanation": "Nebensatz: Verb am Ende",
+          "explanationId": "Anak kalimat dengan weil/dass: kata kerja di akhir.",
           "examples": [
-            "..., weil ich gearbeitet habe."
+            "Ich bleibe zu Hause, weil ich müde bin.",
+            "Ich glaube, dass er recht hat."
+          ],
+          "examplesId": [
+            "Saya tinggal di rumah karena saya lelah.",
+            "Saya percaya bahwa dia benar."
           ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Was hast du am Wochenende gemacht?",
+          "id": "Apa yang kamu lakukan di akhir pekan?"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich bin mit Freunden ins Kino gegangen. Und du?",
+          "id": "Saya pergi ke bioskop dengan teman. Kalau kamu?"
+        },
+        {
+          "speaker": "A",
+          "de": "Ich habe zu Hause gelernt, weil ich eine Prüfung habe.",
+          "id": "Saya belajar di rumah karena ada ujian."
+        },
+        {
+          "speaker": "B",
+          "de": "Das verstehe ich. Viel Erfolg!",
+          "id": "Saya mengerti. Semoga sukses!"
         }
       ]
     },
@@ -64,8 +127,9 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Hafalkan 20 Partizip II paling sering.",
-        "Latih: Gestern habe ich ..."
+        "Hafalkan Partizip tidak beraturan yang sering: gewesen, gegangen, gekommen, gegessen, getrunken, gesehen.",
+        "Tanya balik: Und du? / Was ist mit dir?",
+        "Latih 3 kalimat Perfekt tentang kemarin setiap hari."
       ]
     }
   ]

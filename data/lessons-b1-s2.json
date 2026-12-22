@@ -1,28 +1,54 @@
 {
   "sessionId": "b1-s2",
   "title": "Beruf & Bewerbung",
-  "titleId": "Profesi & Melamar",
+  "titleId": "Profesi & Melamar Kerja",
   "level": "B1",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 9",
-      "contentId": "Lamaran, CV, wawancara – langsung relevan cari tempat Ausbildung.",
-      "contentDe": "Bewerbung und Interview."
+      "title": "Sesi",
+      "contentId": "CV, wawancara, deskripsi kerja; um ... zu, Passiv intro, Adjektivendungen dasar.",
+      "contentDe": "Bewerbung, Lebenslauf, Vorstellungsgespräch."
     },
     {
       "type": "vocab",
       "title": "📚 Kosakata",
       "items": [
         {
-          "de": "Bewerbung, Lebenslauf, Anschreiben, Vorstellungsgespräch",
-          "id": "lamaran, CV, surat, wawancara",
-          "example": "Ich bewerbe mich um eine Stelle."
+          "de": "die Bewerbung / das Anschreiben",
+          "id": "lamaran / surat lamaran",
+          "example": "Ich schicke meine Bewerbung per E-Mail.",
+          "exampleId": "Saya kirim lamaran lewat email."
         },
         {
-          "de": "zuverlässig, motiviert, teamfähig, lernbereit, pünktlich",
-          "id": "andal, termotivasi, kerja tim, siap belajar, tepat waktu",
-          "example": "Ich bin zuverlässig und motiviert."
+          "de": "der Lebenslauf / die Erfahrung",
+          "id": "riwayat hidup / pengalaman",
+          "example": "Im Lebenslauf stehen meine Erfahrungen.",
+          "exampleId": "Di CV ada pengalaman saya."
+        },
+        {
+          "de": "die Stärke / die Schwäche",
+          "id": "kelebihan / kelemahan",
+          "example": "Meine Stärke ist Teamfähigkeit.",
+          "exampleId": "Kelebihan saya kemampuan kerja tim."
+        },
+        {
+          "de": "zuverlässig / motiviert / belastbar",
+          "id": "dapat diandalkan / termotivasi / tahan tekanan",
+          "example": "Ich bin zuverlässig und motiviert.",
+          "exampleId": "Saya dapat diandalkan dan termotivasi."
+        },
+        {
+          "de": "das Vorstellungsgespräch",
+          "id": "wawancara kerja",
+          "example": "Das Vorstellungsgespräch ist am Montag.",
+          "exampleId": "Wawancara hari Senin."
+        },
+        {
+          "de": "die Aufgabe / die Verantwortung",
+          "id": "tugas / tanggung jawab",
+          "example": "Zu meinen Aufgaben gehört ...",
+          "exampleId": "Termasuk tugas saya adalah ..."
         }
       ]
     },
@@ -32,17 +58,68 @@
       "blocks": [
         {
           "title": "um ... zu",
-          "explanation": "Tujuan",
+          "explanation": "Zweck",
+          "explanationId": "Untuk ... (tujuan), subjek sama.",
           "examples": [
-            "Ich lerne Deutsch, um eine Ausbildung zu machen."
+            "Ich lerne Deutsch, um in Deutschland zu arbeiten."
+          ],
+          "examplesId": [
+            "Saya belajar bahasa Jerman untuk bekerja di Jerman."
           ]
         },
         {
           "title": "Passiv intro",
           "explanation": "werden + Partizip II",
+          "explanationId": "Fokus pada proses/hasil, bukan pelaku.",
           "examples": [
-            "Die Stelle wird ausgeschrieben."
+            "Die E-Mail wird geschrieben.",
+            "Deutsch wird in der Berufsschule gelernt."
+          ],
+          "examplesId": [
+            "Email itu ditulis.",
+            "Bahasa Jerman dipelajari di Berufsschule."
           ]
+        },
+        {
+          "title": "Adjektivendungen (Überblick)",
+          "explanation": "Artikel + Adjektiv + Nomen",
+          "explanationId": "Akhiran sifat bergantung artikel & kasus – latih pola sering dipakai.",
+          "examples": [
+            "ein neuer Job",
+            "die wichtige Prüfung",
+            "mit einem netten Kollegen"
+          ],
+          "examplesId": [
+            "sebuah pekerjaan baru",
+            "ujian yang penting",
+            "dengan seorang rekan yang baik"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Erzählen Sie bitte von Ihren Stärken.",
+          "id": "Ceritakan kelebihan Anda."
+        },
+        {
+          "speaker": "B",
+          "de": "Ich bin zuverlässig und lerne schnell. Außerdem arbeite ich gern im Team.",
+          "id": "Saya dapat diandalkan dan cepat belajar. Selain itu saya suka kerja tim."
+        },
+        {
+          "speaker": "A",
+          "de": "Warum möchten Sie diese Ausbildung machen?",
+          "id": "Mengapa Anda ingin Ausbildung ini?"
+        },
+        {
+          "speaker": "B",
+          "de": "Weil ich praktisches Wissen suchte, um später als Fachkraft zu arbeiten.",
+          "id": "Karena saya mencari pengetahuan praktis agar nanti bekerja sebagai tenaga ahli."
         }
       ]
     },
@@ -50,9 +127,9 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Siapkan jawaban: Mengapa Ausbildung di Jerman?",
-        "Latih bicara 2 menit tentang dirimu.",
-        "Selalu Sie di wawancara."
+        "Siapkan jawaban STAR singkat untuk wawancara.",
+        "Anschreiben: Anrede, motivasi, kualifikasi, penutup sopan.",
+        "Latih 1 menit memperkenalkan diri secara formal."
       ]
     }
   ]

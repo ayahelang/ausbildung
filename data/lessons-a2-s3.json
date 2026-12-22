@@ -1,33 +1,54 @@
 {
   "sessionId": "a2-s3",
-  "title": "Arbeit & Ausbildung",
-  "titleId": "Kerja & Ausbildung",
+  "title": "Arbeit & Ausbildung Intro",
+  "titleId": "Kerja & Pengenalan Ausbildung",
   "level": "A2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi 7",
-      "contentId": "Kosakata Arbeit, Ausbildung, Azubi, Betrieb + rencana masa depan.",
-      "contentDe": "Beruf und Ausbildung."
+      "title": "Sesi",
+      "contentId": "Kosakata pekerjaan dan Ausbildung, jadwal kerja, serta kalimat majemuk (Nebensätze), Futur I, dan würde.",
+      "contentDe": "Beruf, Ausbildung, Zeitplan, Nebensätze."
     },
     {
       "type": "vocab",
       "title": "📚 Kosakata",
       "items": [
         {
-          "de": "Arbeit, Beruf, Ausbildung, Azubi, Betrieb",
-          "id": "kerja, profesi, pelatihan, peserta, perusahaan",
-          "example": "Ich mache eine Ausbildung."
+          "de": "die Ausbildung / der Auszubildende (Azubi)",
+          "id": "pelatihan kejuruan / peserta Ausbildung",
+          "example": "Ich mache eine Ausbildung als Fachinformatiker.",
+          "exampleId": "Saya mengikuti Ausbildung sebagai teknisi informatika."
         },
         {
-          "de": "Bewerbung, Lebenslauf, Vorstellungsgespräch",
-          "id": "lamaran, CV, wawancara",
-          "example": "Ich schreibe eine Bewerbung."
+          "de": "der Betrieb / die Berufsschule",
+          "id": "perusahaan / sekolah kejuruan",
+          "example": "Drei Tage Betrieb, zwei Tage Berufsschule.",
+          "exampleId": "Tiga hari di perusahaan, dua hari di Berufsschule."
         },
         {
-          "de": "Ich möchte ... / nächstes Jahr / in der Zukunft",
-          "id": "Saya ingin / tahun depan / masa depan",
-          "example": "Nächstes Jahr gehe ich nach Deutschland."
+          "de": "die Arbeitszeit / der Feierabend",
+          "id": "jam kerja / selesai kerja",
+          "example": "Mein Feierabend ist um 16 Uhr.",
+          "exampleId": "Saya selesai kerja pukul 16."
+        },
+        {
+          "de": "die Schicht / die Pause",
+          "id": "shift / istirahat",
+          "example": "Wir haben 30 Minuten Pause.",
+          "exampleId": "Kami punya istirahat 30 menit."
+        },
+        {
+          "de": "sich bewerben / der Lebenslauf",
+          "id": "melamar / CV",
+          "example": "Ich möchte mich bewerben.",
+          "exampleId": "Saya ingin melamar."
+        },
+        {
+          "de": "die Stelle / das Gehalt",
+          "id": "lowongan/posisi / gaji",
+          "example": "Die Stelle ist interessant.",
+          "exampleId": "Posisinya menarik."
         }
       ]
     },
@@ -36,19 +57,67 @@
       "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "weil, wenn, dass",
-          "explanation": "Verb di akhir",
+          "title": "Nebensätze (weil, wenn, dass)",
+          "explanation": "Konjunktion + Verb am Ende",
+          "explanationId": "Dalam anak kalimat, kata kerja finita di akhir.",
           "examples": [
-            "..., weil ich eine Ausbildung machen will."
+            "Wenn ich Zeit habe, lerne ich Deutsch.",
+            "Ich weiß, dass die Ausbildung drei Jahre dauert."
+          ],
+          "examplesId": [
+            "Kalau saya punya waktu, saya belajar bahasa Jerman.",
+            "Saya tahu bahwa Ausbildung berlangsung tiga tahun."
           ]
         },
         {
-          "title": "würde / könnten",
-          "explanation": "Lebih sopan",
+          "title": "Futur I",
+          "explanation": "werden + Infinitiv",
+          "explanationId": "Akan ... : ich werde, du wirst, er wird + infinitif.",
           "examples": [
-            "Ich würde gerne ...",
-            "Könnten Sie ...?"
+            "Ich werde nächstes Jahr nach Deutschland fahren."
+          ],
+          "examplesId": [
+            "Tahun depan saya akan pergi ke Jerman."
           ]
+        },
+        {
+          "title": "würde",
+          "explanation": "Höfliche Form / hypothetisch",
+          "explanationId": "Bentuk sopan atau pengandaian ringan.",
+          "examples": [
+            "Ich würde gern eine Ausbildung machen.",
+            "Würden Sie mir helfen?"
+          ],
+          "examplesId": [
+            "Saya ingin sekali mengikuti Ausbildung.",
+            "Maukah Anda membantu saya?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "💬 Dialog",
+      "lines": [
+        {
+          "speaker": "A",
+          "de": "Warum willst du eine Ausbildung in Deutschland machen?",
+          "id": "Mengapa kamu ingin Ausbildung di Jerman?"
+        },
+        {
+          "speaker": "B",
+          "de": "Weil ich praktis lernen möchte und Geld verdiene.",
+          "id": "Karena saya ingin belajar praktik dan mendapat penghasilan."
+        },
+        {
+          "speaker": "A",
+          "de": "Welche Ausbildung interessiert dich?",
+          "id": "Ausbildung apa yang menarik bagimu?"
+        },
+        {
+          "speaker": "B",
+          "de": "Fachinformatiker oder Mechatroniker. Ich werde mich bald bewerben.",
+          "id": "Teknisi informatika atau mekatronika. Saya akan segera melamar."
         }
       ]
     },
@@ -56,8 +125,9 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Hafalkan: Ausbildung, Azubi, Betrieb, Bewerbung.",
-        "Latih jelaskan tujuanmu dalam 3 kalimat."
+        "Sistem dual: Betrieb + Berufsschule.",
+        "Latih menjawab 'Warum Ausbildung in Deutschland?' dengan karena (weil).",
+        "Siapkan 5 kalimat tentang profesi impianmu."
       ]
     }
   ]

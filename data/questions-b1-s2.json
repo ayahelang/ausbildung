@@ -1,307 +1,243 @@
 {
   "sessionId": "b1-s2",
   "type": "posttest",
-  "title": "Post-Test: Beruf & Bewerbung (25 soal)",
+  "title": "Post-Test B1-S2: Beruf & Bewerbung",
   "questions": [
     {
       "id": 1,
-      "q": "die Bewerbung = ?",
+      "type": "mc",
+      "q": "'Anschreiben' adalah:",
       "options": [
-        "wawancara",
-        "lamaran",
-        "gaji",
-        "kontrak"
+        "CV lengkap",
+        "surat lamaran",
+        "kontrak sewa",
+        "tiket kereta"
       ],
       "answer": 1,
-      "explain": "lamaran."
+      "explain": ""
     },
     {
       "id": 2,
-      "q": "das Vorstellungsgespräch = ?",
+      "type": "mc",
+      "q": "'um ... zu' menandai:",
       "options": [
-        "CV",
-        "wawancara",
-        "surat",
-        "kontrak"
+        "kontras",
+        "tujuan",
+        "kepemilikan",
+        "waktu lampau wajib"
       ],
       "answer": 1,
-      "explain": "wawancara."
+      "explain": ""
     },
     {
       "id": 3,
-      "q": "Ich lerne Deutsch, _____ eine Ausbildung zu machen.",
+      "type": "mc",
+      "q": "Passiv dasar memakai:",
       "options": [
-        "weil",
-        "um",
-        "dass",
-        "obwohl"
+        "haben + infinitiv",
+        "werden + Partizip II",
+        "sein + adjective saja"
       ],
       "answer": 1,
-      "explain": "um ... zu."
+      "explain": ""
     },
     {
       "id": 4,
-      "q": "Sifat bagus di wawancara?",
+      "type": "mc",
+      "q": "'Vorstellungsgespräch' =",
       "options": [
-        "faul",
-        "zuverlässig und motiviert",
-        "unpünktlich",
-        "ungehorsam"
+        "rapat tim harian",
+        "wawancara kerja",
+        "ujian tulis",
+        "pesta kantor"
       ],
       "answer": 1,
-      "explain": "andal & termotivasi."
+      "explain": ""
     },
     {
       "id": 5,
-      "q": "der Lebenslauf = ?",
+      "type": "mc",
+      "q": "Sifat positif untuk lamaran:",
       "options": [
-        "surat",
-        "CV",
-        "wawancara",
-        "sertifikat"
+        "unzuverlässig",
+        "motiviert",
+        "immer zu spät"
       ],
       "answer": 1,
-      "explain": "CV."
+      "explain": ""
     },
     {
       "id": 6,
-      "q": "Melamar tempat Ausbildung = ?",
+      "type": "mc",
+      "q": "Kalimat tujuan benar:",
       "options": [
-        "Ich bin Ausbildung",
-        "Ich bewerbe mich um eine Ausbildungsstelle",
-        "Ich habe Ausbildung",
-        "Ich komme"
+        "Ich lerne, um zu arbeiten in DE.",
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten."
       ],
       "answer": 1,
-      "explain": "bewerbe mich um."
+      "explain": ""
     },
     {
       "id": 7,
-      "q": "Wawancara formal pakai?",
+      "type": "mc",
+      "q": "'Lebenslauf' berisi:",
       "options": [
-        "du",
-        "Sie",
-        "ihr",
-        "euch"
+        "hanya hobi",
+        "riwayat pendidikan & pengalaman",
+        "resep masakan"
       ],
       "answer": 1,
-      "explain": "Sie."
+      "explain": ""
     },
     {
       "id": 8,
-      "q": "teamfähig = ?",
+      "type": "mc",
+      "q": "Passiv: 'Die E-Mail _____ geschrieben.'",
       "options": [
-        "kerja sendiri",
-        "mampu kerja tim",
-        "tidak suka orang",
-        "malas"
+        "wird",
+        "haben",
+        "bin",
+        "muss nur"
       ],
-      "answer": 1,
-      "explain": "kerja tim."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 9,
-      "q": "Passiv sederhana = ?",
+      "type": "mc",
+      "q": "'Teamfähigkeit' ≈",
       "options": [
-        "haben+Partizip",
-        "werden+Partizip II",
-        "sein+inf",
-        "können+Partizip"
+        "kemampuan kerja tim",
+        "takut panggung",
+        "kerja sendirian saja"
       ],
-      "answer": 1,
-      "explain": "werden + Partizip II."
+      "answer": 0,
+      "explain": ""
     },
     {
       "id": 10,
-      "q": "Tutup jawaban wawancara bagus?",
+      "type": "mc",
+      "q": "Pada wawancara, 'Stärken' berarti:",
       "options": [
-        "Tschüss",
-        "Ich bin lernbereit und motiviert",
-        "Ich habe Hunger",
-        "Was kostet?"
+        "kelemahan",
+        "kelebihan",
+        "gaji",
+        "alamat"
       ],
       "answer": 1,
-      "explain": "siap belajar & termotivasi."
+      "explain": ""
     },
     {
       "id": 11,
-      "q": "das Anschreiben = ?",
+      "type": "rf",
+      "text": "In seiner Bewerbung schreibt Amir, dass er zuverlässig ist und gern im Team arbeitet. Er möchte die Ausbildung machen, um praktische Erfahrung zu sammeln.",
+      "q": "Amir möchte praktische Erfahrung sammeln.",
+      "answer": true,
+      "explain": "Sesuai teks.",
       "options": [
-        "CV",
-        "surat lamaran",
-        "wawancara",
-        "kontrak"
-      ],
-      "answer": 1,
-      "explain": "surat lamaran."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 12,
-      "q": "die Stelle = ?",
+      "type": "rf",
+      "text": "In seiner Bewerbung schreibt Amir, dass er zuverlässig ist und gern im Team arbeitet. Er möchte die Ausbildung machen, um praktische Erfahrung zu sammeln.",
+      "q": "Amir schreibt, dass er unzuverlässig ist.",
+      "answer": false,
+      "explain": "Tidak sesuai teks.",
       "options": [
-        "kursi",
-        "posisi/lowongan",
-        "gaji",
-        "libur"
-      ],
-      "answer": 1,
-      "explain": "posisi."
+        "Richtig",
+        "Falsch"
+      ]
     },
     {
       "id": 13,
-      "q": "die Erfahrung = ?",
+      "type": "listening",
+      "audioText": "Meine Stärken sind Zuverlässigkeit und schnelles Lernen. Außerdem arbeite ich gern im Team.",
+      "q": "Welche Stärke wird genannt?",
       "options": [
-        "pendidikan",
-        "pengalaman",
-        "gaji",
-        "umur"
+        "Zuverlässigkeit",
+        "Angst vor Teams",
+        "Keine Motivation",
+        "Zu spät kommen"
       ],
-      "answer": 1,
-      "explain": "pengalaman."
+      "answer": 0,
+      "explain": "Dengarkan kata kunci."
     },
     {
       "id": 14,
-      "q": "die Stärke = ?",
-      "options": [
-        "kelemahan",
-        "kekuatan",
-        "gaji",
-        "alamat"
+      "type": "matching",
+      "q": "Pasangkan istilah dengan artinya:",
+      "left": [
+        "die Bewerbung",
+        "die Stärke",
+        "zuverlässig",
+        "die Aufgabe"
       ],
-      "answer": 1,
-      "explain": "kekuatan."
+      "right": [
+        "dapat diandalkan",
+        "tugas",
+        "lamaran",
+        "kelebihan"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explain": "Cocokkan kosakata sesi ini."
     },
     {
       "id": 15,
-      "q": "zuverlässig = ?",
-      "options": [
-        "malas",
-        "dapat diandalkan",
-        "marah",
-        "lambat"
+      "type": "schreiben",
+      "q": "Tulis paragraf singkat: perkenalkan diri untuk wawancara Ausbildung (formal).",
+      "promptPoints": [
+        "Nama & tujuan",
+        "Satu kekuatan",
+        "Mengapa Ausbildung ini"
       ],
-      "answer": 1,
-      "explain": "andal."
+      "minWords": 40,
+      "modelAnswer": "Mein Name ist Siti. Ich bewerbe mich um eine Ausbildungsstelle als Fachinformatikerin. Ich bin zuverlässig und lerne schnell. Ich möchte diese Ausbildung machen, um Theorie und Praxis zu verbinden.",
+      "modelAnswerId": "Nama saya Siti. Saya melamar posisi Ausbildung sebagai teknisi informatika. Saya dapat diandalkan dan cepat belajar. Saya ingin Ausbildung ini untuk menghubungkan teori dan praktik.",
+      "explain": "Bandingkan struktur & kosakata."
     },
     {
       "id": 16,
-      "q": "motiviert = ?",
+      "type": "mc",
+      "q": "Kalimat tujuan benar: (ulangi pemahaman)",
       "options": [
-        "bosan",
-        "termotivasi",
-        "lelah",
-        "sakit"
+        "Ich lerne, um zu arbeiten in DE.",
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten."
       ],
       "answer": 1,
-      "explain": "termotivasi."
+      "explain": ""
     },
     {
       "id": 17,
-      "q": "lernbereit = ?",
+      "type": "mc",
+      "q": "'Lebenslauf' berisi: (ulangi pemahaman)",
       "options": [
-        "tidak mau belajar",
-        "siap/mau belajar",
-        "sudah pintar",
-        "malas"
+        "hanya hobi",
+        "riwayat pendidikan & pengalaman",
+        "resep masakan"
       ],
       "answer": 1,
-      "explain": "siap belajar."
+      "explain": ""
     },
     {
       "id": 18,
-      "q": "pünktlich = ?",
+      "type": "mc",
+      "q": "Passiv: 'Die E-Mail _____ geschrieben.' (ulangi pemahaman)",
       "options": [
-        "terlambat",
-        "tepat waktu",
-        "malas",
-        "cepat marah"
-      ],
-      "answer": 1,
-      "explain": "tepat waktu."
-    },
-    {
-      "id": 19,
-      "q": "Die Stelle wird online ausgeschrieben = contoh?",
-      "options": [
-        "Aktif",
-        "Passiv",
-        "Futur saja",
-        "Modal"
-      ],
-      "answer": 1,
-      "explain": "Passiv."
-    },
-    {
-      "id": 20,
-      "q": "Warum bewerben Sie sich bei uns? = ?",
-      "options": [
-        "Siapa nama?",
-        "Mengapa Anda melamar ke kami?",
-        "Berapa gaji?",
-        "Dari mana?"
-      ],
-      "answer": 1,
-      "explain": "alasan melamar."
-    },
-    {
-      "id": 21,
-      "q": "um ... zu contoh benar?",
-      "options": [
-        "Ich lerne, um zu bestehen",
-        "Ich lerne um bestehen",
-        "Ich um lerne zu",
-        "Um ich lerne"
+        "wird",
+        "haben",
+        "bin",
+        "muss nur"
       ],
       "answer": 0,
-      "explain": "um + zu + infinitif."
-    },
-    {
-      "id": 22,
-      "q": "Im Betrieb = ?",
-      "options": [
-        "di sekolah",
-        "di perusahaan",
-        "di rumah",
-        "di kafe"
-      ],
-      "answer": 1,
-      "explain": "di perusahaan."
-    },
-    {
-      "id": 23,
-      "q": "die Kenntnisse = ?",
-      "options": [
-        "teman",
-        "pengetahuan/kemampuan",
-        "gaji",
-        "alamat"
-      ],
-      "answer": 1,
-      "explain": "pengetahuan."
-    },
-    {
-      "id": 24,
-      "q": "Formal sapaan surat:",
-      "options": [
-        "Hallo",
-        "Sehr geehrte Damen und Herren",
-        "Hey",
-        "Tschüss"
-      ],
-      "answer": 1,
-      "explain": "Sangat hormat."
-    },
-    {
-      "id": 25,
-      "q": "Persiapan wawancara: latih?",
-      "options": [
-        "tidak perlu bicara",
-        "cerita diri 1–2 menit tanpa teks",
-        "hanya hafal angka",
-        "hanya tulis CV"
-      ],
-      "answer": 1,
-      "explain": "praktik lisan."
+      "explain": ""
     }
   ]
 }

@@ -1,89 +1,136 @@
 {
-  "id": "a2-s4",
+  "sessionId": "a2-s4",
   "title": "Einkaufen, Reisen & Alltag vertiefen",
+  "titleId": "Belanja, Perjalanan & Vertiefung A2",
+  "level": "A2",
   "sections": [
     {
       "type": "intro",
-      "contentId": "Materi lengkap untuk sesi ini sedang dipersiapkan sesuai kurikulum Goethe/CEFR. Fokus pada keterampilan komunikasi yang dibutuhkan di Ausbildung.",
-      "contentDe": "Das vollständige Material für diese Lektion wird gerade nach dem Goethe/CEFR-Curriculum vorbereitet. Schwerpunkt liegt auf Kommunikationsfähigkeiten für die Ausbildung."
+      "title": "Sesi",
+      "contentId": "Belanja lanjutan, transportasi, hobi, cuaca; komparatif/superlatif; preposisi tempat + Akk/Dat; refleksif intro.",
+      "contentDe": "Einkaufen, Verkehr, Hobbys, Wetter – A2 vertiefen."
     },
     {
       "type": "vocab",
-      "title": "Wichtige Wörter / Kata Penting",
+      "title": "📚 Kosakata",
       "items": [
         {
-          "de": "die Ausbildung",
-          "id": "pelatihan kejuruan / magang",
-          "example": "Ich mache eine Ausbildung als Fachinformatiker."
+          "de": "billiger / teurer / besser",
+          "id": "lebih murah / mahal / baik",
+          "example": "Dieses Handy ist billiger.",
+          "exampleId": "HP ini lebih murah."
         },
         {
-          "de": "der Betrieb",
-          "id": "perusahaan / tempat kerja",
-          "example": "In unserem Betrieb arbeiten 50 Mitarbeiter."
+          "de": "die Fahrkarte / umsteigen",
+          "id": "tiket perjalanan / ganti kendaraan",
+          "example": "Wo muss ich umsteigen?",
+          "exampleId": "Di mana saya harus ganti kendaraan?"
         },
         {
-          "de": "die Berufsschule",
-          "id": "sekolah kejuruan",
-          "example": "Zweimal in der Woche gehe ich zur Berufsschule."
+          "de": "der Bahnhof / der Gleis / die Verspätung",
+          "id": "stasiun / jalur / keterlambatan",
+          "example": "Der Zug hat 10 Minuten Verspätung.",
+          "exampleId": "Kereta terlambat 10 menit."
         },
         {
-          "de": "der Ausbilder",
-          "id": "pembimbing / trainer",
-          "example": "Mein Ausbilder erklärt mir alles genau."
+          "de": "sich freuen / sich waschen / sich ausruhen",
+          "id": "senang / mencuci diri / istirahat",
+          "example": "Ich freue mich auf das Wochenende.",
+          "exampleId": "Saya menantikan akhir pekan."
         },
         {
-          "de": "die Prüfung",
-          "id": "ujian",
-          "example": "Am Ende der Ausbildung gibt es eine Prüfung."
+          "de": "sonnig / regnerisch / bewölkt",
+          "id": "cerah / hujan / berawan",
+          "example": "Heute ist es sonnig.",
+          "exampleId": "Hari ini cerah."
+        },
+        {
+          "de": "das Hobby / in der Freizeit",
+          "id": "hobi / di waktu luang",
+          "example": "In der Freizeit spiele ich Fußball.",
+          "exampleId": "Di waktu luang saya main bola."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "Grammatik Fokus",
+      "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Struktur penting",
-          "explanation": "Pada level ini kamu akan banyak memakai kalimat kompleks, konjungsi, dan register formal.",
+          "title": "Komparativ / Superlativ",
+          "explanation": "-er / am ... -sten",
+          "explanationId": "lebih ... / paling ...",
           "examples": [
-            "Obwohl die Arbeit anstrengend ist, lerne ich viel.",
-            "Damit ich die Prüfung bestehe, lerne ich jeden Tag.",
-            "Es ist wichtig, dass man pünktlich kommt."
+            "Berlin ist größer als meine Stadt.",
+            "Das ist am besten."
+          ],
+          "examplesId": [
+            "Berlin lebih besar daripada kota saya.",
+            "Itu yang paling baik."
+          ]
+        },
+        {
+          "title": "Präpositionen Dat/Akk",
+          "explanation": "Wo? → Dativ · Wohin? → Akkusativ",
+          "explanationId": "Lokasi tetap vs arah gerak.",
+          "examples": [
+            "Ich bin in der Schule (Dat).",
+            "Ich gehe in die Schule (Akk)."
+          ],
+          "examplesId": [
+            "Saya ada di sekolah.",
+            "Saya pergi ke sekolah."
+          ]
+        },
+        {
+          "title": "Reflexivverben intro",
+          "explanation": "sich + Verb",
+          "explanationId": "Kata kerja refleksif: objek = subjek.",
+          "examples": [
+            "Ich freue mich.",
+            "Setzt euch bitte!"
+          ],
+          "examplesId": [
+            "Saya senang.",
+            "Silakan duduk!"
           ]
         }
       ]
     },
     {
       "type": "dialogue",
-      "title": "Dialog Beispiel",
+      "title": "💬 Dialog",
       "lines": [
         {
-          "speaker": "Ausbilder",
-          "de": "Guten Morgen! Wie war dein Wochenende?",
-          "id": "Selamat pagi! Bagaimana akhir pekanmu?"
+          "speaker": "A",
+          "de": "Entschuldigung, wie komme ich zum Museum?",
+          "id": "Permisi, bagaimana ke museum?"
         },
         {
-          "speaker": "Azubi",
-          "de": "Guten Morgen! Es war gut, danke. Ich habe viel gelernt.",
-          "id": "Selamat pagi! Bagus, terima kasih. Saya banyak belajar."
+          "speaker": "B",
+          "de": "Nehmen Sie die U-Bahn Linie 2 und steigen Sie am Marktplatz um.",
+          "id": "Naik U-Bahn jalur 2 dan ganti di Marktplatz."
         },
         {
-          "speaker": "Ausbilder",
-          "de": "Sehr gut. Heute besprechen wir die Sicherheitsregeln.",
-          "id": "Sangat bagus. Hari ini kita bahas aturan keselamatan."
+          "speaker": "A",
+          "de": "Ist das der kürzeste Weg?",
+          "id": "Apakah itu jalan terpendek?"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, das ist am schnellsten.",
+          "id": "Ya, itu yang paling cepat."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "Tips Belajar",
+      "title": "💡 Tips",
       "items": [
-        "Klik kata Jerman untuk dengar pengucapan per kata.",
-        "Ctrl-klik atau double-click / double-tap kalimat untuk dengar seluruh kalimat.",
-        "Ulangi post-test sampai minimal 90% agar sesi berikutnya terbuka.",
-        "Catat kosakata baru dan praktikkan dengan lantang."
+        "Latih dialog di kasir dan di stasiun.",
+        "Bedakan Wo? (di mana – Dat) vs Wohin? (ke mana – Akk).",
+        "Bandingkan 3 produk dengan billiger/teurer/besser."
       ]
     }
-  ],
-  "titleId": "Belanja, Perjalanan & Vertiefung A2"
+  ]
 }

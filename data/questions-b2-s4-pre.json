@@ -1,10 +1,62 @@
 {
-  "title": "Pre-Test b2-s4",
+  "sessionId": "b2-s4",
+  "type": "pretest",
+  "title": "Pre-Test B2-S4",
   "questions": [
-    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
-    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
-    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
-    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
-    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "B2 Schreiben sering memuat:",
+      "options": [
+        "forum + pesan formal",
+        "hanya 1 angka"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Ambang lulus modul:",
+      "options": [
+        "60",
+        "15"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Sprechen B2 mencakup:",
+      "options": [
+        "kurzvortrag/diskusi",
+        "hanya menyanyi"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "'Fachkraft' target setelah Ausbildung:",
+      "options": [
+        "tenaga ahli",
+        "turis"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Paraphrase berguna untuk:",
+      "options": [
+        "klarifikasi",
+        "menghindari belajar"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

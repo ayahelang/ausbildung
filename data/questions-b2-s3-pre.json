@@ -1,10 +1,62 @@
 {
-  "title": "Pre-Test b2-s3",
+  "sessionId": "b2-s3",
+  "type": "pretest",
+  "title": "Pre-Test B2-S3",
   "questions": [
-    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
-    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
-    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
-    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
-    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Anschreiben ≠",
+      "options": [
+        "motivasi letter",
+        "copy-paste CV tanpa nilai tambah"
+      ],
+      "answer": 1,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "'Probezeit' =",
+      "options": [
+        "masa percobaan",
+        "ujian Goethe"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Reported speech formal terkait:",
+      "options": [
+        "indirekte Rede",
+        "hanya emoji"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "Soft skill contoh:",
+      "options": [
+        "Teamfähigkeit",
+        "ukuran sepatu"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "'Übernahme' konteks Azubi:",
+      "options": [
+        "diangkat setelah pelatihan",
+        "naik bus"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

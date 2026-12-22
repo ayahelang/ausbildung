@@ -1,10 +1,62 @@
 {
-  "title": "Pre-Test b2-s2",
+  "sessionId": "b2-s2",
+  "type": "pretest",
+  "title": "Pre-Test B2-S2",
   "questions": [
-    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
-    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
-    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
-    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
-    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "'Frist' berkaitan dengan:",
+      "options": [
+        "deadline",
+        "cuaca"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Passiv menekankan:",
+      "options": [
+        "proses/hasil",
+        "nama hewan"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "Register email ke atasan:",
+      "options": [
+        "formal",
+        "slang berat"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "'Protokoll' =",
+      "options": [
+        "notulen",
+        "paspor"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Keselamatan kerja:",
+      "options": [
+        "Sicherheitsvorschriften",
+        "Musikwunsch"
+      ],
+      "answer": 0,
+      "explain": ""
+    }
   ]
 }

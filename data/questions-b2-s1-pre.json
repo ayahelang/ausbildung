@@ -1,10 +1,63 @@
 {
-  "title": "Pre-Test b2-s1",
+  "sessionId": "b2-s1",
+  "type": "pretest",
+  "title": "Pre-Test B2-S1",
   "questions": [
-    {"q": "Was ist 'die Ausbildung'?", "options": ["Liburan", "Pelatihan kejuruan", "Ujian", "Gaji"], "answer": 1, "explain": "Ausbildung = pelatihan kejuruan."},
-    {"q": "Wer ist der 'Ausbilder'?", "options": ["Peserta", "Pembimbing", "Guru sekolah umum", "Teman"], "answer": 1, "explain": "Ausbilder = pembimbing di tempat kerja."},
-    {"q": "Berufsschule ist ...", "options": ["Universitas", "Sekolah kejuruan untuk Azubi", "Taman kanak-kanak", "Kantor"], "answer": 1, "explain": "Berufsschule = sekolah kejuruan."},
-    {"q": "Pünktlich berarti ...", "options": ["Lambat", "Tepat waktu", "Santai", "Sibuk"], "answer": 1, "explain": "pünktlich = tepat waktu."},
-    {"q": "Obwohl berarti ...", "options": ["Karena", "Meskipun", "Supaya", "Ketika"], "answer": 1, "explain": "obwohl = meskipun."}
+    {
+      "id": 1,
+      "type": "mc",
+      "q": "Connector dua sisi:",
+      "options": [
+        "einerseits … andererseits",
+        "nur und"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "q": "Gaya formal tulisan cenderung:",
+      "options": [
+        "nominalisasi",
+        "hanya emoji"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "q": "'Kompromiss' =",
+      "options": [
+        "kompromi",
+        "ujian lisan",
+        "stasiun"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "q": "Konjunktiv II untuk:",
+      "options": [
+        "pengandaian/saran",
+        "hanya perintah kasar"
+      ],
+      "answer": 0,
+      "explain": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "q": "Debat baik mencakup:",
+      "options": [
+        "hanya tesis tanpa alasan",
+        "tesis+alasan+contoh"
+      ],
+      "answer": 1,
+      "explain": ""
+    }
   ]
 }
