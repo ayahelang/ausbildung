@@ -5,6 +5,7 @@
 "use strict";
 let currentUser=null, curriculum=null, progress={}, currentSession=null;
 let quizSet=[], quizPos=0, quizAnswers=[], quizType="posttest";
+let mockMeta=null, mockTimer=null, mockTimerLeft=0, isMock=false;
 let adminToken=null;
 let unlockCodes=[]; // cached for local mode
 let lastTapTime=0, lastTapTarget=null;
@@ -368,7 +369,7 @@ function enterApp(){
     : currentUser.name;
   $("userNameDisplay").textContent = displayName;
   $("avatarLetter").textContent = displayName.charAt(0).toUpperCase();
-  page("home");renderLevels();
+  page("home");renderLevels();renderMocks();
 }
 function logout(){
   currentUser=null;progress={};adminToken=null;
@@ -535,7 +536,69 @@ function renderSimpleLesson(){
 }
 
 /* ========== QUIZ ========== */
+
+async function renderMocks(){
+  const box=$("mockExamList"); if(!box) return;
+  try{
+    const res=await fetch("data/mocks-index.json"); if(!res.ok) throw 0;
+    const list=await res.json();
+    box.innerHTML=list.map(m=>`<div class="mock-card" data-mid="${m.id}">
+      <h4>${m.level} · ${m.title}</h4>
+      <p>${m.count} soal · target lulus latihan ≥ ${m.passScore}% · ${m.description}</p>
+    </div>`).join("");
+    box.querySelectorAll(".mock-card").forEach(el=>{
+      el.onclick=()=>startMock(el.dataset.mid);
+    });
+  }catch(e){
+    box.innerHTML="<p style='color:var(--muted)'>Mock belum tersedia.</p>";
+  }
+}
+
+function clearMockTimer(){
+  if(mockTimer){ clearInterval(mockTimer); mockTimer=null; }
+  const t=$("quizTimer"); if(t){ t.classList.add("hidden"); t.textContent="⏱ --:--"; }
+}
+
+function startModuleTimer(min){
+  clearMockTimer();
+  if(!min) return;
+  mockTimerLeft=min*60;
+  const t=$("quizTimer"); if(!t) return;
+  t.classList.remove("hidden");
+  const tick=()=>{
+    const m=Math.floor(mockTimerLeft/60), s=mockTimerLeft%60;
+    t.textContent=`⏱ ${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+    if(mockTimerLeft<=0){ clearMockTimer(); toast("Waktu modul habis — lanjutkan sisa soal atau selesai."); return; }
+    mockTimerLeft--;
+  };
+  tick();
+  mockTimer=setInterval(tick,1000);
+}
+
+async function startMock(mockId){
+  try{
+    const res=await fetch(`data/${mockId}.json`); if(!res.ok) throw 0;
+    const data=await res.json();
+    mockMeta=data; isMock=true; quizType="mock";
+    quizSet=data.questions||[]; quizPos=0; quizAnswers=[];
+    $("quizTitle").textContent=data.title||"Mock Exam";
+    // start timer for first module
+    const mod=(data.modules||[])[0];
+    if(mod&&mod.timeMin) startModuleTimer(mod.timeMin);
+    else clearMockTimer();
+    renderQuestion(); page("quiz");
+    toast("Mode simulasi: target latihan ≥ 90%");
+  }catch(e){ toast("Gagal memuat mock"); }
+}
+
+function currentMockModule(){
+  if(!mockMeta||!mockMeta.modules) return null;
+  const n=quizPos+1;
+  return mockMeta.modules.find(m=>n>=m.from && n<=m.to) || null;
+}
+
 async function startQuiz(sid,type){
+  isMock=false; mockMeta=null; clearMockTimer();
   quizType=type;quizPos=0;quizAnswers=[];
   const file=type==="pretest"?`data/questions-${sid}-pre.json`:`data/questions-${sid}.json`;
   try{
@@ -557,11 +620,29 @@ function renderQuestion(){
   const q=quizSet[quizPos];
   const type=qType(q);
   $("quizProgress").textContent=`${quizPos+1} / ${quizSet.length}`;
+  // module banner + timer switch for mock
+  if(isMock && mockMeta){
+    const mod=currentMockModule();
+    const extra0=$("questionExtra");
+    // timer when entering new module
+    if(mod && mod.timeMin){
+      const key="mod-"+mod.name+"-"+mod.from;
+      if(renderQuestion._modKey!==key){ renderQuestion._modKey=key; startModuleTimer(mod.timeMin); }
+    }
+  } else {
+    renderQuestion._modKey=null;
+  }
+
   $("feedback").className="feedback";$("feedback").textContent="";
   $("btnNextQ").classList.add("hidden");$("btnFinishQ").classList.add("hidden");
   const extra=$("questionExtra"); if(extra) extra.innerHTML="";
   const opts=$("options"); opts.innerHTML="";
   $("questionText").textContent=q.q||"";
+  if(extra && isMock){
+    const mod=currentMockModule();
+    if(mod){ const b=document.createElement("div"); b.className="module-banner"; b.textContent="Modul: "+mod.name+(mod.timeMin?` · timer ${mod.timeMin} mnt`:""); extra.appendChild(b); }
+  }
+
 
   const badge=(label)=>{
     if(!extra) return;
@@ -718,8 +799,10 @@ function selectOption(idx,btn){
 }
 function nextQuestion(){quizPos++;renderQuestion()}
 async function finishQuiz(){
+  clearMockTimer();
   const good=quizAnswers.filter(a=>a.ok).length;
-  const score=Math.round(good/quizAnswers.length*100);
+  const score=quizAnswers.length?Math.round(good/quizAnswers.length*100):0;
+
   const stars=score===100?5:score>=90?4:score>=70?3:score>=50?2:1;
   if(!progress[currentSession.id])progress[currentSession.id]={};
   if(quizType==="pretest")progress[currentSession.id].pretest=score;
