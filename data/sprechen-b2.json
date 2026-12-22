@@ -1,0 +1,56 @@
+{
+  "id": "sprechen-b2",
+  "level": "B2",
+  "title": "Sprechen B2 · Latihan lisan + checklist",
+  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "passScore": 90,
+  "mode": "sprechen",
+  "parts": [
+    {
+      "id": "b2-t1",
+      "title": "Teil 1 · Kurzvortrag",
+      "prepSec": 120,
+      "speakSec": 180,
+      "prompt": "Halten Sie einen Kurzvortrag (ca. 3 Min.): 'Digitale Kompetenzen in der dualen Ausbildung – Chancen und Risiken'.",
+      "promptId": "Pidato singkat ~3 menit: kompetensi digital di Ausbildung dual – peluang & risiko.",
+      "redemittel": [
+        "Im Folgenden möchte ich auf ... eingehen.",
+        "Ein zentraler Punkt ist ...",
+        "Darüber hinaus ...",
+        "Im Gegensatz dazu ...",
+        "Zusammenfassend lässt sich sagen ..."
+      ],
+      "checklist": [
+        "Struktur formal (pembuka–poin–penutup)",
+        "Minimal 2 peluang + 2 risiko",
+        "Contoh konkret",
+        "Konektor kompleks terpakai",
+        "Register B2",
+        "Tempo stabil, tidak terlalu pendek"
+      ]
+    },
+    {
+      "id": "b2-t2",
+      "title": "Teil 2 · Diskussion / Entscheidung",
+      "prepSec": 60,
+      "speakSec": 180,
+      "prompt": "Diskutieren und entscheiden Sie: Welche Maßnahme sollte ein Betrieb zuerst umsetzen – mehr Mentoring, mehr Sprachkurse oder mehr digitale Lernmodule? Begründen Sie.",
+      "promptId": "Diskusi & putuskan: prioritas perusahaan — mentoring, kursus bahasa, atau modul digital? Beri alasan.",
+      "redemittel": [
+        "Priorität hätte ich ...",
+        "Das Argument überzeugt mich, weil ...",
+        "Wenn man die Kosten bedenkt ...",
+        "Ein praktikabler Kompromiss wäre ...",
+        "Wir sollten uns darauf einigen, dass ..."
+      ],
+      "checklist": [
+        "Ada posisi jelas",
+        "Ada pembandingan opsi",
+        "Alasan berbasis manfaat/biaya/risiko",
+        "Mencapai keputusan atau kompromi",
+        "Bahasa diskusi profesional",
+        "Tidak mengulang tanpa pengembangan"
+      ]
+    }
+  ]
+}

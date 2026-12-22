@@ -1,0 +1,76 @@
+{
+  "id": "sprechen-a1",
+  "level": "A1",
+  "title": "Sprechen A1 · Latihan lisan + checklist",
+  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "passScore": 90,
+  "mode": "sprechen",
+  "parts": [
+    {
+      "id": "a1-t1",
+      "title": "Teil 1 · Sich vorstellen",
+      "prepSec": 30,
+      "speakSec": 60,
+      "prompt": "Stellen Sie sich vor: Name, Herkunft, Wohnort, Sprachen, Hobbys.",
+      "promptId": "Perkenalkan diri: nama, asal, tempat tinggal, bahasa, hobi.",
+      "redemittel": [
+        "Guten Tag, ich heiße ...",
+        "Ich komme aus ...",
+        "Ich wohne in ...",
+        "Ich spreche ...",
+        "In meiner Freizeit ..."
+      ],
+      "checklist": [
+        "Menyebut nama",
+        "Menyebut asal/kota",
+        "Minimal 4 kalimat",
+        "Pelafalan cukup jelas",
+        "Pakai salam pembuka/penutup singkat"
+      ]
+    },
+    {
+      "id": "a1-t2",
+      "title": "Teil 2 · Fragen stellen",
+      "prepSec": 30,
+      "speakSec": 90,
+      "prompt": "Fragen Sie Ihren Partner nach Name, Herkunft, Beruf/Schule und Hobbys. Antworten Sie auch auf Fragen.",
+      "promptId": "Tanya partner: nama, asal, sekolah/kerja, hobi. Jawab juga pertanyaan.",
+      "redemittel": [
+        "Wie heißt du?",
+        "Woher kommst du?",
+        "Was machst du?",
+        "Was sind deine Hobbys?",
+        "Und du?"
+      ],
+      "checklist": [
+        "Minimal 3 pertanyaan",
+        "Ada jawaban singkat",
+        "Pakai W-Fragen",
+        "Interaksi dua arah (bukan monolog saja)",
+        "Sopan / jelas"
+      ]
+    },
+    {
+      "id": "a1-t3",
+      "title": "Teil 3 · Bitten formulieren",
+      "prepSec": 20,
+      "speakSec": 60,
+      "prompt": "Formulieren Sie eine höfliche Bitte (z. B. um Hilfe, um Information) und reagieren Sie auf eine Bitte.",
+      "promptId": "Buat permintaan sopan (minta bantuan/info) dan tanggapi permintaan.",
+      "redemittel": [
+        "Können Sie mir bitte helfen?",
+        "Entschuldigung, wo ist ...?",
+        "Ja, natürlich.",
+        "Einen Moment bitte.",
+        "Vielen Dank!"
+      ],
+      "checklist": [
+        "Ada permintaan sopan (bitte)",
+        "Ada respons",
+        "Kosakata A1 cukup",
+        "Ucapan terdengar",
+        "Tidak hanya satu kata"
+      ]
+    }
+  ]
+}

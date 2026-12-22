@@ -1,0 +1,74 @@
+{
+  "id": "sprechen-a2",
+  "level": "A2",
+  "title": "Sprechen A2 · Latihan lisan + checklist",
+  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "passScore": 90,
+  "mode": "sprechen",
+  "parts": [
+    {
+      "id": "a2-t1",
+      "title": "Teil 1 · Über Erlebnisse sprechen",
+      "prepSec": 45,
+      "speakSec": 90,
+      "prompt": "Erzählen Sie von Ihrem letzten Wochenende. Nutzen Sie das Perfekt.",
+      "promptId": "Ceritakan akhir pekan terakhir. Pakai Perfekt.",
+      "redemittel": [
+        "Am Wochenende habe ich ...",
+        "Ich bin ... gegangen.",
+        "Danach haben wir ...",
+        "Es war schön / anstrengend, weil ..."
+      ],
+      "checklist": [
+        "Pakai Perfekt (haben/sein + Partizip)",
+        "Minimal 5 kalimat",
+        "Sebut waktu (am Samstag/Sonntag)",
+        "Ada alasan dengan weil (opsional tapi bagus)",
+        "Alur cerita jelas"
+      ]
+    },
+    {
+      "id": "a2-t2",
+      "title": "Teil 2 · Pläne machen",
+      "prepSec": 45,
+      "speakSec": 120,
+      "prompt": "Planen Sie mit einem Partner einen Ausflug (Ort, Zeit, Transport, Kosten).",
+      "promptId": "Rencanakan tamasya dengan partner (tempat, waktu, transport, biaya).",
+      "redemittel": [
+        "Sollen wir ...?",
+        "Wie wäre es mit ...?",
+        "Wann treffen wir uns?",
+        "Wie kommen wir dorthin?",
+        "Das ist eine gute Idee."
+      ],
+      "checklist": [
+        "Ada usulan tempat",
+        "Ada waktu pertemuan",
+        "Ada transportasi",
+        "Ada kesepakatan/kompromi",
+        "Bahasa sopan & cukup lancar"
+      ]
+    },
+    {
+      "id": "a2-t3",
+      "title": "Teil 3 · Meinung kurz äußern",
+      "prepSec": 30,
+      "speakSec": 60,
+      "prompt": "Was ist besser: Stadt oder Dorf? Geben Sie Gründe.",
+      "promptId": "Mana lebih baik: kota atau desa? Beri alasan.",
+      "redemittel": [
+        "Meiner Meinung nach ...",
+        "Ein Vorteil ist ...",
+        "Allerdings ...",
+        "Deshalb finde ich ..."
+      ],
+      "checklist": [
+        "Pendapat jelas",
+        "Minimal 2 alasan",
+        "Pakai konektor (deshalb/aber)",
+        "Kosakata A2",
+        "Penutup singkat"
+      ]
+    }
+  ]
+}

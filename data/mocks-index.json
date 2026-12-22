@@ -30,5 +30,41 @@
     "description": "Lesen multi-paragraf, Hören dialog formal A/B, 2 tugas Schreiben panjang. Target latihan ≥90%.",
     "count": 55,
     "passScore": 90
+  },
+  {
+    "id": "sprechen-a1",
+    "level": "A1",
+    "title": "Sprechen A1 · Latihan lisan + checklist",
+    "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+    "count": 3,
+    "passScore": 90,
+    "mode": "sprechen"
+  },
+  {
+    "id": "sprechen-a2",
+    "level": "A2",
+    "title": "Sprechen A2 · Latihan lisan + checklist",
+    "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+    "count": 3,
+    "passScore": 90,
+    "mode": "sprechen"
+  },
+  {
+    "id": "sprechen-b1",
+    "level": "B1",
+    "title": "Sprechen B1 · Latihan lisan + checklist",
+    "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+    "count": 3,
+    "passScore": 90,
+    "mode": "sprechen"
+  },
+  {
+    "id": "sprechen-b2",
+    "level": "B2",
+    "title": "Sprechen B2 · Latihan lisan + checklist",
+    "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+    "count": 2,
+    "passScore": 90,
+    "mode": "sprechen"
   }
 ]

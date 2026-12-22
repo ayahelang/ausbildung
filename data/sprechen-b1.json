@@ -1,0 +1,78 @@
+{
+  "id": "sprechen-b1",
+  "level": "B1",
+  "title": "Sprechen B1 · Latihan lisan + checklist",
+  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "passScore": 90,
+  "mode": "sprechen",
+  "parts": [
+    {
+      "id": "b1-t1",
+      "title": "Teil 1 · Gemeinsam etwas planen",
+      "prepSec": 60,
+      "speakSec": 180,
+      "prompt": "Planen Sie ein Willkommensfest für neue Azubis. Diskutieren Sie Ort, Programm, Budget und Aufgabenverteilung.",
+      "promptId": "Rencanakan acara sambutan Azubi baru: tempat, program, budget, pembagian tugas.",
+      "redemittel": [
+        "Ich schlage vor, dass ...",
+        "Wie wäre es, wenn wir ...?",
+        "Einverstanden. / Das sehe ich anders.",
+        "Wer übernimmt ...?",
+        "Zusammenfassend können wir sagen ..."
+      ],
+      "checklist": [
+        "Membahas minimal 3 aspek (tempat/program/biaya/tugas)",
+        "Ada usulan + reaksi",
+        "Ada kompromi atau keputusan",
+        "Pakai konjungsi/konektor B1",
+        "Register cocok (bukan terlalu kasual berlebihan)",
+        "Berbicara cukup lama (bukan 2 kalimat)"
+      ]
+    },
+    {
+      "id": "b1-t2",
+      "title": "Teil 2 · Präsentation kurz",
+      "prepSec": 90,
+      "speakSec": 120,
+      "prompt": "Präsentieren Sie Vor- und Nachteile von sozialen Medien am Ausbildungsplatz. Geben Sie am Ende Ihre Meinung.",
+      "promptId": "Presentasikan pro-kontra media sosial di tempat Ausbildung. Akhiri dengan pendapat Anda.",
+      "redemittel": [
+        "Zuerst möchte ich über ... sprechen.",
+        "Ein Vorteil / Nachteil ist ...",
+        "Zum Beispiel ...",
+        "Meiner Meinung nach ...",
+        "Abschließend möchte ich sagen ..."
+      ],
+      "checklist": [
+        "Struktur jelas (awal–isi–akhir)",
+        "Ada pro dan kontra",
+        "Ada contoh",
+        "Pendapat pribadi di akhir",
+        "Redemittel presentasi terpakai",
+        "Pelafalan & tempo cukup baik"
+      ]
+    },
+    {
+      "id": "b1-t3",
+      "title": "Teil 3 · Diskussion",
+      "prepSec": 45,
+      "speakSec": 150,
+      "prompt": "Diskutieren Sie: Sollten Azubis ein Recht auf einen Homeoffice-Tag pro Woche haben?",
+      "promptId": "Diskusi: Haruskah Azubi berhak 1 hari home office per minggu?",
+      "redemittel": [
+        "Einerseits ... andererseits ...",
+        "Da stimme ich zu / Das sehe ich anders.",
+        "Es kommt darauf an, ob ...",
+        "Ein Kompromiss könnte sein ..."
+      ],
+      "checklist": [
+        "Argumen dari dua sisi",
+        "Reaksi terhadap argumen lain",
+        "Usulan kompromi",
+        "Bahasa B1 (bukan hanya A2 pendek)",
+        "Kesimpulan singkat",
+        "Sopan dalam perbedaan pendapat"
+      ]
+    }
+  ]
+}
