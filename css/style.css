@@ -182,10 +182,60 @@ kbd {
   color: #fff;
   font-size: 1.4rem;
   box-shadow: 0 8px 20px rgba(234, 88, 12, 0.35);
-  cursor: pointer;
+  cursor: grab;
   transition: transform .15s, box-shadow .15s;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 .fab-donate:hover { transform: scale(1.06); box-shadow: 0 10px 24px rgba(234, 88, 12, 0.45); }
+.fab-donate.dragging {
+  cursor: grabbing;
+  transform: scale(1.1);
+  box-shadow: 0 12px 28px rgba(234, 88, 12, 0.55);
+  opacity: 0.95;
+}
+
+/* Progress page – mock & sprechen cards */
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: .9rem;
+}
+.progress-row:last-child { border-bottom: none; }
+.badge-pass {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  font-size: .72rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 99px;
+  margin-right: 6px;
+}
+.badge-fail {
+  display: inline-block;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: .72rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 99px;
+  margin-right: 6px;
+}
+.muted-sm { margin: 0 0 10px; color: var(--muted); font-size: .85rem; }
+.empty-note { color: var(--muted); font-size: .88rem; margin: 4px 0; }
+.pass-summary {
+  margin: 10px 0 0;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--success, #16a34a);
+}
+.mock-progress-card h3,
+.sprechen-progress-card h3 { margin: 0 0 4px; }
 .donate-box {
   background: linear-gradient(135deg, #fff7ed, #ffedd5);
   border: 1px solid #fed7aa;
@@ -415,3 +465,129 @@ kbd {
   color: var(--muted);
   margin-top: 8px;
 }
+
+
+
+/* ===== Quiz feedback animation + confetti (from ayahelang/tes style) ===== */
+#confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  overflow: hidden;
+}
+.piece {
+  position: absolute;
+  top: -40px;
+  will-change: transform, opacity;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes fall {
+  0% { transform: translate3d(0,0,0) rotate(0deg); opacity: 0; }
+  8% { opacity: 1; }
+  55% { opacity: 1; }
+  78% { opacity: 0.85; }
+  90% { opacity: 0.35; }
+  100% { transform: translate3d(var(--drift,0px), 112vh, 0) rotate(var(--spin,360deg)); opacity: 0; }
+}
+
+.react-overlay {
+  position: fixed;
+  left: 0; right: 0;
+  top: 18%;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 95;
+  opacity: 0;
+  transition: opacity .2s;
+}
+.react-overlay.show { opacity: 1; }
+.react-bubble {
+  padding: 12px 18px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0,0,0,.18);
+  animation: popIn .4s cubic-bezier(.2,1.4,.4,1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 90vw;
+  background: #fff;
+}
+.react-bubble.correct {
+  border: 2px solid #28a745;
+  background: linear-gradient(180deg, #e8f8ef, #fff);
+}
+.react-bubble.encourage {
+  border: 2px solid #f0b429;
+  background: linear-gradient(180deg, #fff8e1, #fff);
+}
+.react-emoji {
+  font-size: 28px;
+  line-height: 1;
+  animation: bounceEmoji .55s ease;
+}
+.react-text {
+  font-weight: 800;
+  font-size: 15px;
+  color: #0f172a;
+}
+@keyframes popIn {
+  from { transform: translateY(-12px) scale(.9); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes bounceEmoji {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-8px); }
+  70% { transform: translateY(-3px); }
+}
+
+.option.pop-correct {
+  animation: popCorrect .45s ease;
+}
+.option.shake-wrong {
+  animation: shakeWrong .45s ease;
+}
+@keyframes popCorrect {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.option .opt-label { font-weight: 700; margin-right: 2px; color: var(--muted); }
+.option .opt-body { display: inline; }
+.option .tts-word {
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background .15s, color .15s;
+}
+.option .tts-word:hover { background: #e0f2fe; color: #0369a1; }
+.option .tts-word.tts-active,
+.option .tts-sentence.tts-active {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.tts-hint-quiz {
+  margin: 6px 0 0;
+  font-size: .75rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.question-text .tts-word {
+  cursor: pointer;
+  border-radius: 3px;
+}
+.question-text .tts-word:hover { background: #e0f2fe; }
+.question-text .tts-word.tts-active { background: #bbf7d0; }
