@@ -261,7 +261,7 @@ async function api(action,data={}){
     if(isAuth || CONFIG.USE_LOCAL_FALLBACK === false){
       const msg = e.name==="AbortError"
         ? "Koneksi ke server terlalu lama. Coba lagi."
-        : "Tidak bisa terhubung ke database. Coba lagi atau hubungi admin (GAS perlu di-redeploy).";
+        : "Tidak bisa terhubung ke database. Coba lagi atau hubungi admin.";
       return {ok:false, msg};
     }
     // Non-auth actions may still use local fallback
@@ -610,7 +610,7 @@ async function renderMocks(){
       };
     });
   }catch(e){
-    box.innerHTML="<p style='color:var(--muted)'>Mock belum tersedia (cek file data/ di GitHub Pages).</p>";
+    box.innerHTML="<p style='color:var(--muted)'>Mock belum tersedia. Coba muat ulang halaman atau hubungi admin.</p>";
   }
 }
 
@@ -673,7 +673,7 @@ async function startSprechen(id){
     $("sprechenTitle").textContent=sprechenData.title||"Sprechen";
     renderSprechenPart();
     page("sprechen");
-    toast("Sprechen: rekaman opsional di perangkatmu. Skor checklist tersimpan lokal (+ Sheet jika GAS aktif).");
+    toast("Sprechen: rekaman opsional di perangkatmu. Skor checklist tersimpan otomatis.");
   }catch(e){ toast("Gagal memuat modul Sprechen"); }
 }
 
@@ -711,7 +711,7 @@ function renderSprechenPart(){
     <p style="font-weight:600;margin:12px 0 4px">Checklist penilaian mandiri</p>
     <div class="checklist" id="spChecklist">${checks}</div>
     <button type="button" class="btn btn-accent btn-block" id="btnSpSubmitPart" style="margin-top:12px">Simpan skor bagian ini</button>
-    <p class="offline-note">GitHub Pages + lokal selalu jalan. Google Sheet hanya menerima skor jika Apps Script aktif.</p>
+    <p class="offline-note">Latihan berjalan offline di perangkatmu. Skor ikut tersimpan ke database jika koneksi aktif.</p>
   `;
   makeGermanSpeakable($("sprechenBody"));
 
@@ -919,9 +919,15 @@ function renderQuestion(){
   $("btnNextQ").classList.add("hidden");$("btnFinishQ").classList.add("hidden");
   const extra=$("questionExtra"); if(extra) extra.innerHTML="";
   const opts=$("options"); opts.innerHTML="";
-  $("questionText").textContent=q.q||"";
-  // German di soal bisa di-TTS (klik kata / double = kalimat)
-  makeGermanSpeakable($("questionText"));
+  const qEl=$("questionText");
+  // Reset TTS state so re-render wraps again
+  if(qEl){
+    qEl.removeAttribute("data-tts-ready");
+    qEl.classList.remove("tts-sentence");
+    qEl.textContent=q.q||"";
+    // Bungkus kata (termasuk umlaut ä ö ü ß) untuk TTS per-kata / per-kalimat
+    wrapGermanText(qEl);
+  }
   if(extra && isMock){
     const mod=currentMockModule();
     if(mod){ const b=document.createElement("div"); b.className="module-banner"; b.textContent="Modul: "+mod.name+(mod.timeMin?` · timer ${mod.timeMin} mnt`:""); extra.appendChild(b); }
@@ -1287,7 +1293,7 @@ function renderProgress(){
 
   html += `<div class="card mock-progress-card">
     <h3>🎯 Simulasi Mock Exam</h3>
-    <p class="muted-sm">Target latihan ≥ 90%. Skor tersimpan di perangkatmu (dan Sheet jika GAS aktif).</p>
+    <p class="muted-sm">Target latihan ≥ 90%. Skor tersimpan di perangkatmu dan database.</p>
     ${mockHtml || "<p class='empty-note'>Belum ada skor mock. Kerjakan simulasi di beranda.</p>"}
     ${mockTotalDone ? `<p class="pass-summary">${mockPassCount}/${mockTotalDone} mock ≥90%</p>` : ""}
   </div>`;
@@ -1383,8 +1389,8 @@ async function loadDbStatus(){
   }
   statusEl.innerHTML=`📊 Database terhubung<br>
     <strong>${res.userCount}</strong> peserta · <strong>${res.progressRows}</strong> progress · <strong>${res.scoreRows}</strong> skor<br>
-    <span style="font-size:.75rem;opacity:.8">Sheet: ${res.spreadsheetName} (${res.spreadsheetId.slice(0,8)}...)</span>
-    ${res.userCount===0?'<br><span style="color:#b45309">Belum ada user. Jika data lama hilang, cek Google Drive untuk file spreadsheet "Ausbildung_Deutsch_Prep_DB" yang lain.</span>':''}`;
+    <span style="font-size:.75rem;opacity:.8">Database: ${res.spreadsheetName || "aktif"}</span>
+    ${res.userCount===0?'<br><span style="color:#b45309">Belum ada user di database. Hubungi admin jika data seharusnya sudah ada.</span>':''}`;
 }
 
 async function loadAdminUsers(){
@@ -1428,7 +1434,7 @@ async function createUser(){
 async function loadAdminScores(){
   const res=await api("adminGetScores",{adminToken});
   const box=$("scoresList");
-  if(!res.ok||!res.scores||!res.scores.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada skor (perlu GAS aktif) atau masih kosong.</p>";return}
+  if(!res.ok||!res.scores||!res.scores.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada skor di database atau masih kosong.</p>";return}
   box.innerHTML=`<table class="admin-table"><thead><tr><th>Nama</th><th>Sesi</th><th>Skor</th><th>Tipe</th></tr></thead><tbody>`+
     res.scores.map(s=>`<tr><td>${s.name}</td><td>${s.sessionId}</td><td>${s.score}%</td><td>${s.type}</td></tr>`).join("")+`</tbody></table>`;
 }
@@ -1497,10 +1503,16 @@ function trackDonateOpen(){
 function openDonateModal(){
   const m=$("donateModal"); if(!m) return;
   m.classList.remove("hidden");
+  m.style.display = "flex";
+  // kunci scroll body saat modal terbuka
+  document.body.style.overflow = "hidden";
   trackDonateOpen();
 }
 function closeDonateModal(){
-  const m=$("donateModal"); if(m) m.classList.add("hidden");
+  const m=$("donateModal"); if(!m) return;
+  m.classList.add("hidden");
+  m.style.display = "";
+  document.body.style.overflow = "";
 }
 async function loadAdminStats(){
   const res=await api("adminGetStats",{adminToken});
@@ -1557,6 +1569,7 @@ async function init(){
   if($("btnOpenDonate")) $("btnOpenDonate").onclick=openD;
   if($("fabDonate")) $("fabDonate").onclick=openD;
   if($("btnCloseDonate")) $("btnCloseDonate").onclick=closeDonateModal;
+  if($("btnCloseDonate2")) $("btnCloseDonate2").onclick=closeDonateModal;
   const dm=$("donateModal");
   if(dm) dm.addEventListener("click",e=>{ if(e.target===dm) closeDonateModal(); });
   document.querySelectorAll(".btn-copy").forEach(b=>{
@@ -1635,14 +1648,15 @@ function initDraggableFab(){
   }catch(_){}
 
   let dragging = false, moved = false, startX=0, startY=0, origX=0, origY=0;
+  let pointerId = null;
 
   const getPoint = (e)=>{
     if(e.touches && e.touches[0]) return {x:e.touches[0].clientX, y:e.touches[0].clientY};
+    if(e.changedTouches && e.changedTouches[0]) return {x:e.changedTouches[0].clientX, y:e.changedTouches[0].clientY};
     return {x:e.clientX, y:e.clientY};
   };
 
   const onStart = (e)=>{
-    // ignore if clicking while modal open etc.
     const p = getPoint(e);
     dragging = true; moved = false;
     startX = p.x; startY = p.y;
@@ -1650,17 +1664,17 @@ function initDraggableFab(){
     origX = rect.left; origY = rect.top;
     fab.classList.add("dragging");
     fab.style.transition = "none";
-    // prevent page scroll on touch
-    if(e.cancelable) e.preventDefault();
+    // Jangan preventDefault di start — biar tap masih bisa jadi click di beberapa browser.
+    // Scroll dicegah hanya saat benar-benar drag (onMove).
   };
 
   const onMove = (e)=>{
     if(!dragging) return;
     const p = getPoint(e);
     const dx = p.x - startX, dy = p.y - startY;
-    if(Math.abs(dx)>4 || Math.abs(dy)>4) moved = true;
+    if(Math.abs(dx)>8 || Math.abs(dy)>8) moved = true;
+    if(!moved) return;
     let nx = origX + dx, ny = origY + dy;
-    // clamp inside viewport
     const maxX = window.innerWidth - fab.offsetWidth;
     const maxY = window.innerHeight - fab.offsetHeight;
     nx = Math.max(0, Math.min(maxX, nx));
@@ -1672,35 +1686,35 @@ function initDraggableFab(){
     if(e.cancelable) e.preventDefault();
   };
 
-  const onEnd = ()=>{
+  const onEnd = (e)=>{
     if(!dragging) return;
     dragging = false;
     fab.classList.remove("dragging");
     fab.style.transition = "";
-    // save position
     const rect = fab.getBoundingClientRect();
     try{ localStorage.setItem("adp_fab_pos", JSON.stringify({x:rect.left, y:rect.top})); }catch(_){}
-    // if user actually dragged, suppress the click that would open modal
-    if(moved){
+
+    // Tap murni (tidak digeser) → buka modal di sini (andalkan, jangan menunggu click)
+    if(!moved){
+      // cegah double-open dari event click susulan
       fab.dataset.suppressClick = "1";
-      setTimeout(()=>{ delete fab.dataset.suppressClick; }, 80);
+      setTimeout(()=>{ delete fab.dataset.suppressClick; }, 400);
+      openDonateModal();
     }
   };
 
   fab.addEventListener("mousedown", onStart);
-  fab.addEventListener("touchstart", onStart, {passive:false});
+  fab.addEventListener("touchstart", onStart, {passive:true});
   window.addEventListener("mousemove", onMove, {passive:false});
   window.addEventListener("touchmove", onMove, {passive:false});
   window.addEventListener("mouseup", onEnd);
   window.addEventListener("touchend", onEnd);
 
-  // wrap original click so drag doesn't open modal
-  const origClick = fab.onclick;
-  fab.onclick = (e)=>{
+  fab.addEventListener("click", (e)=>{
     if(fab.dataset.suppressClick){ e.preventDefault(); e.stopPropagation(); return; }
-    if(typeof origClick === "function") origClick.call(fab, e);
-    else openDonateModal();
-  };
+    // fallback desktop jika onEnd tidak terpanggil
+    openDonateModal();
+  });
 }
 
 function initPasswordToggles(){
