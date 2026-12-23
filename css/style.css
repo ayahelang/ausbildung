@@ -1,4 +1,4 @@
-:root{--primary:#1e3a5f;--primary-light:#2d5a87;--accent:#e11d48;--success:#16a34a;--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#64748b;--border:#e2e8f0;--radius:16px;--shadow:0 4px 20px rgba(15,23,42,.08);--font:Inter,system-ui,sans-serif}
+:root{--primary:#1e3a5f;--primary-light:#2d5a87;--accent:#e11d48;--success:#16a34a;--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#64748b;--border:#e2e8f0;--radius:16px;--shadow:0 4px 20px rgba(15,23,42,.08);--font:Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji"}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
@@ -173,7 +173,7 @@ kbd {
   position: fixed;
   right: 16px;
   bottom: 84px;
-  z-index: 40;
+  z-index: 120;
   width: 52px;
   height: 52px;
   border-radius: 50%;
@@ -246,52 +246,75 @@ kbd {
   position: fixed;
   inset: 0;
   background: rgba(15, 23, 42, 0.55);
-  z-index: 100;
+  z-index: 200;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  padding: 12px;
 }
 .modal-overlay.hidden { display: none !important; }
 .modal-card {
   background: #fff;
   border-radius: 16px;
-  max-width: 420px;
+  max-width: 360px;
   width: 100%;
-  max-height: 92vh;
+  max-height: 80vh;
   overflow: auto;
-  padding: 20px 18px 18px;
+  padding: 16px 14px 14px;
   position: relative;
   box-shadow: 0 20px 50px rgba(0,0,0,.25);
 }
+.modal-card.donate-modal h3 {
+  font-size: 1.05rem;
+  margin: 0 28px 4px 0;
+  line-height: 1.3;
+}
 .modal-close {
   position: absolute;
-  top: 10px;
-  right: 12px;
+  top: 8px;
+  right: 8px;
   border: none;
-  background: #f1f5f9;
-  width: 32px;
-  height: 32px;
+  background: #fee2e2;
+  color: #991b1b;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   cursor: pointer;
   line-height: 1;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
 }
-.donate-sub { color: var(--muted); font-size: .9rem; margin: 4px 0 12px; }
+.modal-close:hover { background: #fecaca; }
+.donate-sub { color: var(--muted); font-size: .85rem; margin: 4px 0 10px; }
 .qris-wrap {
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 8px;
+  padding: 6px;
   text-align: center;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 .qris-wrap img {
-  max-width: 100%;
+  max-width: 180px;
+  max-height: 180px;
+  width: auto;
   height: auto;
+  object-fit: contain;
   border-radius: 8px;
   display: block;
   margin: 0 auto;
+}
+.donate-modal .btn-block { margin-top: 4px; }
+.donate-note { font-size: .75rem !important; }
+
+/* Pastikan karakter khusus Jerman (ä ö ü ß Ä Ö Ü) tampil normal */
+body, .question-text, .option, .de, .tts-word, .lesson-section, input, textarea {
+  font-feature-settings: "kern";
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 .donate-numbers { display: flex; flex-direction: column; gap: 8px; }
 .donate-row {
