@@ -640,7 +640,7 @@ async function startMock(mockId){
     const res=await fetch(`data/${mockId}.json`); if(!res.ok) throw 0;
     const data=await res.json();
     mockMeta=data; isMock=true; quizType="mock";
-    quizSet=data.questions||[]; quizPos=0; quizAnswers=[];
+    quizSet=prepareQuizSet(data.questions||[]); quizPos=0; quizAnswers=[];
     $("quizTitle").textContent=data.title||"Mock Exam";
     // start timer for first module
     const mod=(data.modules||[])[0];
@@ -879,13 +879,76 @@ function feedbackAnswer(ok){
   else playEncouragement();
 }
 
+
+/** Acak opsi MC; kunci jawaban ikut pindah. Dipakai tiap mulai tes / mock. */
+function shuffleArray(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    const t=a[i]; a[i]=a[j]; a[j]=t;
+  }
+  return a;
+}
+function shuffleQuestionOptions(q){
+  if(!q || !Array.isArray(q.options) || q.options.length < 2) return q;
+  // clone supaya bank asli di memory tidak "lengket" antar attempt (kita clone set di prepare)
+  const opts = q.options.map(o => o);
+  let ans = q.answer;
+  if(typeof ans === "boolean") ans = ans ? 0 : 1;
+  if(typeof ans !== "number" || ans < 0 || ans >= opts.length) return q;
+  const pairs = opts.map((opt,i)=>({opt, correct: i===ans}));
+  const shuffled = shuffleArray(pairs);
+  q.options = shuffled.map(p=>p.opt);
+  q.answer = shuffled.findIndex(p=>p.correct);
+  return q;
+}
+/** Clone + acak semua soal MC/listening/rf di set (setiap attempt baru) */
+function prepareQuizSet(questions){
+  return (questions||[]).map(raw=>{
+    const q = JSON.parse(JSON.stringify(raw)); // deep clone
+    const t = (q.type||"mc");
+    if(t==="mc" || t==="listening" || !q.type){
+      shuffleQuestionOptions(q);
+    } else if(t==="rf"){
+      // pastikan options ada lalu acak (Richtig/Falsch juga bisa bertukar posisi)
+      if(!q.options || !q.options.length) q.options = ["Richtig","Falsch"];
+      if(typeof q.answer==="boolean") q.answer = q.answer ? 0 : 1;
+      shuffleQuestionOptions(q);
+    } else if(t==="matching"){
+      // acak kolom kanan saja agar pasangan tidak dihafal posisi
+      const right = q.right || (q.pairs||[]).map(p=>p.right);
+      if(right && right.length>1){
+        // bangun kunci dari pairs jika perlu
+        let key = q.answer;
+        if(!key && q.pairs){
+          key = q.pairs.map(p=> right.indexOf(p.right));
+        }
+        if(Array.isArray(key)){
+          const pairsR = right.map((txt,i)=>({txt, orig:i}));
+          const sh = shuffleArray(pairsR);
+          q.right = sh.map(p=>p.txt);
+          // remap answer: left i -> new index of same original right
+          const origToNew = {};
+          sh.forEach((p,ni)=>{ origToNew[p.orig]=ni; });
+          q.answer = key.map(oi => origToNew[oi]);
+        } else {
+          q.right = shuffleArray(right);
+        }
+      }
+    }
+    return q;
+  });
+}
+
 async function startQuiz(sid,type){
   isMock=false; mockMeta=null; clearMockTimer();
   quizType=type;quizPos=0;quizAnswers=[];
   const file=type==="pretest"?`data/questions-${sid}-pre.json`:`data/questions-${sid}.json`;
   try{
     const res=await fetch(file);if(!res.ok)throw 0;
-    const data=await res.json();quizSet=data.questions||[];
+    const data=await res.json();
+    // Acak opsi tiap attempt — siswa hafal isi jawaban, bukan posisi A/B/C/D
+    quizSet=prepareQuizSet(data.questions||[]);
     $("quizTitle").textContent=data.title||(type==="pretest"?"Pre-Test":"Post-Test");
   }catch(e){toast("Soal belum tersedia");return}
   if(!quizSet.length)return toast("Soal kosong");
@@ -967,9 +1030,10 @@ function renderQuestion(){
       extra.appendChild(box);
       makeGermanSpeakable(box);
     }
-    // normalize answer: true/false or 0/1
-    const options = q.options && q.options.length ? q.options : ["Richtig", "Falsch"];
-    const answerIdx = (typeof q.answer==="boolean") ? (q.answer?0:1) : q.answer;
+    // options & answer sudah diacak di prepareQuizSet; fallback jika belum
+    let options = q.options && q.options.length ? q.options.slice() : ["Richtig", "Falsch"];
+    let answerIdx = (typeof q.answer==="boolean") ? (q.answer?0:1) : q.answer;
+    if(typeof answerIdx!=="number") answerIdx = 0;
     const q2=Object.assign({}, q, {options, answer:answerIdx});
     renderMcOptions(q2, opts);
     return;
