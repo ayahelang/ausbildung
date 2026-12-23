@@ -1,46 +1,30 @@
-Update paket: Progress Mock/Sprechen + FAB drag + Feedback animasi/suara + TTS opsi
-================================================================================
+Update paket (rev volume TTS + feedback)
+========================================
 Tanggal: 23 Des 2026
 
-File yang berubah (hanya ini yang perlu di-upload):
+File yang berubah:
 - js/app.js
+- js/config.js          ← TTS_VOLUME + (GAS_URL tetap)
 - css/style.css
 - index.html
-- data/questions-b2-s4.json   (opsi kosong diperbaiki)
-- data/mock-a1.json           (soal terlalu singkat diperjelas)
-- data/mock-a2.json           (soal terlalu singkat diperjelas)
-- data/questions-a1-s2.json   (soal terlalu singkat diperjelas)
-- data/questions-a1-s3.json   (soal terlalu singkat diperjelas)
+- data/questions-b2-s4.json
+- data/mock-a1.json
+- data/mock-a2.json
+- data/questions-a1-s2.json
+- data/questions-a1-s3.json
 
-Fitur baru / perbaikan:
+Perbaikan audio TTS:
+- volume utterance dipaksa ke maksimum (CONFIG.TTS_VOLUME = 1.0)
+- pilih suara de-DE prioritas Google/Microsoft (biasanya lebih kencang & jelas)
+- speechSynthesis.resume() jika paused
+- nada benar/salah (Web Audio) dinaikkan ~2–3× dari sebelumnya
 
-1) Halaman Progress
-   - Kartu skor Mock A1–B2 + Sprechen A1–B2
-   - Badge ≥90% ✅
-   - Ringkasan jumlah yang lulus target
-   - Histori di Profil ikut menampilkan mock/Sprechen
+Catatan penting:
+- Web Speech API TIDAK bisa melebihi volume sistem HP.
+  Kalau di 100% masih terasa pelan, itu batasan browser/OS (sering di Chrome Android).
+  Coba: Chrome vs Samsung Internet / Firefox, atau matikan mode hemat baterai / Do Not Disturb yang membatasi media.
 
-2) Tombol ☕ Traktir Kopi bisa digeser (posisi tersimpan)
-
-3) Feedback jawaban (mirip ayahelang/tes)
-   - Suara benar (nada naik) / salah (nada turun) via Web Audio
-   - Confetti + bubble "Hebat sekali!" saat benar
-   - Bubble "Semangat!" saat salah
-   - Animasi pop (benar) / shake (salah) pada opsi
-
-4) TTS di soal & opsi jawaban
-   - Teks soal: klik kata = kata, double-klik = kalimat
-   - Opsi jawaban (hindari bentrok dengan memilih jawaban):
-       · 1× tap/klik  = jawab (setelah jeda singkat ~320ms)
-       · 2× tap/klik  = bunyikan kata yang disentuh
-       · 3× tap/klik  = bunyikan seluruh opsi/kalimat
-
-5) Perbaikan bank soal
-   - Opsi kosong di B2-S4 diganti distractor valid
-   - Beberapa pertanyaan terlalu singkat dibuat lebih jelas
-
-Cara pasang:
-1. Extract ZIP ini
-2. Timpa file di repo GitHub Pages kamu (path sama)
-3. Commit & push
-4. Hard refresh (Ctrl+Shift+R)
+Apps Script:
+- TIDAK perlu update / redeploy untuk paket ini.
+- Semua perubahan hanya frontend (HTML/CSS/JS + beberapa JSON soal).
+- saveProgress mock/Sprechen sudah didukung API yang ada.
