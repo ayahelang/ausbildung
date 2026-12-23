@@ -34,20 +34,35 @@ let ttsVoice=null;
 function initTTS(){
   if(!window.speechSynthesis)return;
   const load=()=>{
-    const voices=speechSynthesis.getVoices();
-    ttsVoice=voices.find(v=>v.lang.startsWith("de")&&(v.name.includes("Google")||v.name.includes("Microsoft")||v.name.includes("Anna")||v.name.includes("Helena")||v.name.includes("de-DE")))||
-             voices.find(v=>v.lang.startsWith("de"))||null;
+    const voices=speechSynthesis.getVoices()||[];
+    // Prioritas suara yang biasanya lebih kencang/jelas di HP
+    const prefer = (v)=> {
+      const n=(v.name||"").toLowerCase();
+      const lang=(v.lang||"").toLowerCase();
+      if(!lang.startsWith("de")) return 0;
+      if(n.includes("google")) return 100;
+      if(n.includes("microsoft") || n.includes("helena") || n.includes("katja") || n.includes("stefan")) return 90;
+      if(n.includes("anna") || n.includes("de-de")) return 80;
+      if(n.includes("enhanced") || n.includes("premium") || n.includes("neural")) return 85;
+      return 50;
+    };
+    const ranked = voices.filter(v=>(v.lang||"").toLowerCase().startsWith("de")).sort((a,b)=>prefer(b)-prefer(a));
+    ttsVoice = ranked[0] || voices.find(v=>(v.lang||"").toLowerCase().startsWith("de")) || null;
   };
   load();
   if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=load;
 }
 function speak(text,isSentence=false){
   if(!window.speechSynthesis||!text)return;
-  speechSynthesis.cancel();
+  try{ speechSynthesis.cancel(); }catch(_){}
+  // Beberapa browser mobile menahan TTS sampai resume
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
   const u=new SpeechSynthesisUtterance(String(text).trim());
   u.lang=CONFIG.TTS_LANG||"de-DE";
-  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.85;
+  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.88;
   u.pitch=CONFIG.TTS_PITCH||1;
+  // Volume API max = 1. Paksa maksimal + prefer suara Google/Microsoft yang biasanya lebih kencang & jelas
+  u.volume = Math.min(1, Math.max(0.85, Number(CONFIG.TTS_VOLUME!=null?CONFIG.TTS_VOLUME:1)));
   if(ttsVoice)u.voice=ttsVoice;
   speechSynthesis.speak(u);
 }
@@ -60,6 +75,7 @@ function speakDialogue(text){
   const parts = raw.split(/(?=\b[AB]:\s*)/).map(s=>s.trim()).filter(Boolean);
   if(parts.length<=1){ speak(raw, true); return; }
   try{ speechSynthesis.cancel(); }catch(_){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
   let i=0;
   const playNext=()=>{
     if(i>=parts.length) return;
@@ -69,6 +85,7 @@ function speakDialogue(text){
     u.lang = CONFIG.TTS_LANG||"de-DE";
     u.rate = (CONFIG.TTS_RATE||0.92) * (label && label[1]==="B" ? 0.96 : 1);
     u.pitch = (CONFIG.TTS_PITCH||1) * (label && label[1]==="B" ? 1.08 : 0.95);
+    u.volume = Math.min(1, Math.max(0.85, Number(CONFIG.TTS_VOLUME!=null?CONFIG.TTS_VOLUME:1)));
     if(typeof ttsVoice!=="undefined" && ttsVoice) u.voice = ttsVoice;
     u.onend = ()=> setTimeout(playNext, 350);
     speechSynthesis.speak(u);
@@ -784,10 +801,11 @@ function tone(kind){
     audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
     if(audioCtx.state==="suspended") audioCtx.resume();
     let seq, peak, gap, dur;
-    if(kind==="yes"){ seq=[523,659,784]; peak=0.28; gap=0.11; dur=0.22; }
-    else if(kind==="win"){ seq=[523,659,784,1046]; peak=0.32; gap=0.13; dur=0.25; }
-    else if(kind==="no"){ seq=[392,330]; peak=0.22; gap=0.14; dur=0.2; }
-    else { seq=[440,554]; peak=0.2; gap=0.12; dur=0.18; }
+    // Peak lebih kencang (masih aman, tidak clipping parah di kebanyakan HP)
+    if(kind==="yes"){ seq=[523,659,784]; peak=0.72; gap=0.11; dur=0.24; }
+    else if(kind==="win"){ seq=[523,659,784,1046]; peak=0.8; gap=0.13; dur=0.28; }
+    else if(kind==="no"){ seq=[392,330]; peak=0.6; gap=0.14; dur=0.22; }
+    else { seq=[440,554]; peak=0.55; gap=0.12; dur=0.2; }
     seq.forEach((f,i)=>{
       const o=audioCtx.createOscillator(), g=audioCtx.createGain();
       const t=audioCtx.currentTime + i*gap;

@@ -12,5 +12,6 @@ const CONFIG = {
   PASS_SCORE: 90,          // minimal 90% untuk unlock sesi berikutnya
   TTS_LANG: "de-DE",
   TTS_RATE: 0.92,
-  TTS_PITCH: 1.0
+  TTS_PITCH: 1.0,
+  TTS_VOLUME: 1.0   // 0–1, Web Speech API max = 1 (tidak bisa di atas 100% OS)
 };
