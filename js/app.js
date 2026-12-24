@@ -707,9 +707,11 @@ async function renderMocks(){
     box.innerHTML=list.map(m=>{
       const isSp = m.mode==="sprechen" || String(m.id).startsWith("sprechen-");
       const meta = isSp ? `${m.count} tugas lisan` : `${m.count} soal`;
+      const prereq = m.prereq ? `<p style="font-size:.8rem;color:#0369a1;margin-top:6px">📚 Prasyarat: ${m.prereq}</p>` : "";
       return `<div class="mock-card" data-mid="${m.id}" data-mode="${isSp?"sprechen":"written"}">
       <h4>${m.level} · ${m.title}</h4>
       <p>${meta} · target ≥ ${m.passScore}% · ${m.description}</p>
+      ${prereq}
     </div>`;
     }).join("");
     box.querySelectorAll(".mock-card").forEach(el=>{
