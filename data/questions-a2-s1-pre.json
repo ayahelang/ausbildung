@@ -1,70 +1,127 @@
 {
   "sessionId": "a2-s1",
   "type": "pretest",
-  "title": "Pre-Test A2-S1",
+  "title": "Pre-Test: Review Wohnen & Orte",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Perfekt biasanya dibentuk dengan:",
+      "q": "Wo ist der Bahnhof? = ?",
       "options": [
-        "nur Präsens",
-        "haben/sein + Partizip II",
-        "nur Präteritum",
-        "Modalverben saja"
+        "Apa stasiun?",
+        "Di mana stasiun?",
+        "Kapan buka?",
+        "Siapa di stasiun?"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Di mana. ✓ Jawaban benar: Di mana stasiun?."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'gegangen' adalah Partizip dari:",
+      "q": "Es gibt = ?",
       "options": [
-        "geben",
-        "gehen",
-        "gewinnen",
-        "gefallen"
+        "Saya punya",
+        "Ada ...",
+        "Saya pergi",
+        "Bagus"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Ada. ✓ Jawaban benar: Ada ..."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "Anak kalimat 'weil' menempatkan verb:",
+      "q": "geradeaus = ?",
       "options": [
-        "di awal",
-        "di tengah",
-        "di akhir",
-        "bebas"
+        "kiri",
+        "kanan",
+        "lurus",
+        "belok"
       ],
       "answer": 2,
-      "explain": ""
+      "explain": "lurus. ✓ Jawaban benar: lurus."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Mana yang memakai sein?",
+      "q": "das Haus artikel?",
       "options": [
-        "Ich _____ gearbeitet.",
-        "Ich _____ gekommen."
+        "der",
+        "die",
+        "das",
+        "den"
       ],
-      "answer": 1,
-      "explain": "Datang = gerak → sein."
+      "answer": 2,
+      "explain": "das. ✓ Jawaban benar: «das». ✗ «der» (bukan jawaban tepat di sini). ✗ «die» (bukan jawaban tepat di sini). ✗ «den» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'deshalb' menandai:",
+      "q": "in der Nähe = ?",
       "options": [
-        "alasan",
-        "akibat",
-        "lawan",
-        "waktu"
+        "jauh",
+        "dekat",
+        "besar",
+        "kecil"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "dekat. ✓ Jawaban benar: dekat."
+    },
+    {
+      "id": 6,
+      "q": "die Küche = ?",
+      "options": [
+        "kamar",
+        "dapur",
+        "toilet",
+        "taman"
+      ],
+      "answer": 1,
+      "explain": "dapur. ✓ Jawaban benar: dapur."
+    },
+    {
+      "id": 7,
+      "q": "links = ?",
+      "options": [
+        "kanan",
+        "kiri",
+        "lurus",
+        "atas"
+      ],
+      "answer": 1,
+      "explain": "kiri. ✓ Jawaban benar: kiri."
+    },
+    {
+      "id": 8,
+      "q": "rechts = ?",
+      "options": [
+        "kiri",
+        "kanan",
+        "lurus",
+        "bawah"
+      ],
+      "answer": 1,
+      "explain": "kanan. ✓ Jawaban benar: kanan."
+    },
+    {
+      "id": 9,
+      "q": "wohnen = ?",
+      "options": [
+        "kerja",
+        "tinggal",
+        "makan",
+        "tidur"
+      ],
+      "answer": 1,
+      "explain": "tinggal. ✓ Jawaban benar: tinggal."
+    },
+    {
+      "id": 10,
+      "q": "neben = ?",
+      "options": [
+        "di antara",
+        "di samping",
+        "di depan",
+        "di belakang"
+      ],
+      "answer": 1,
+      "explain": "di samping. ✓ Jawaban benar: di samping."
     }
   ]
 }

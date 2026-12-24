@@ -13,7 +13,7 @@
         "Ich komme 17"
       ],
       "answer": 1,
-      "explain": "Jahre alt."
+      "explain": "Jahre alt. ✓ Jawaban benar: «Ich bin 17 Jahre alt». ✗ «Ich habe 17 Jahre» (bukan jawaban tepat di sini). ✗ «Ich bin 17» (bukan jawaban tepat di sini). ✗ «Ich komme 17» (bukan jawaban tepat di sini)."
     },
     {
       "id": 2,
@@ -25,7 +25,7 @@
         "Dari mana?"
       ],
       "answer": 1,
-      "explain": "saudara."
+      "explain": "saudara. ✓ Jawaban benar: Kamu punya saudara?."
     },
     {
       "id": 3,
@@ -37,7 +37,7 @@
         "nenek"
       ],
       "answer": 1,
-      "explain": "ibu."
+      "explain": "ibu. ✓ Jawaban benar: ibu."
     },
     {
       "id": 4,
@@ -49,7 +49,7 @@
         "heiße"
       ],
       "answer": 1,
-      "explain": "habe."
+      "explain": "habe. ✓ «habe» = punya. ✗ «bin» (bukan jawaban tepat di sini). ✗ «ist» (bukan jawaban tepat di sini). ✗ «heiße» = bernama (Ich heiße = nama saya)."
     },
     {
       "id": 5,
@@ -61,7 +61,7 @@
         "Jumat"
       ],
       "answer": 2,
-      "explain": "Rabu."
+      "explain": "Rabu. ✓ Jawaban benar: Rabu."
     },
     {
       "id": 6,
@@ -73,7 +73,7 @@
         "22"
       ],
       "answer": 1,
-      "explain": "20."
+      "explain": "20. ✓ Jawaban benar: 20."
     },
     {
       "id": 7,
@@ -85,7 +85,7 @@
         "lusa"
       ],
       "answer": 2,
-      "explain": "hari ini."
+      "explain": "hari ini. ✓ Jawaban benar: hari ini."
     },
     {
       "id": 8,
@@ -97,7 +97,7 @@
         "ayah kami"
       ],
       "answer": 1,
-      "explain": "ayah saya."
+      "explain": "ayah saya. ✓ Jawaban benar: ayah saya."
     },
     {
       "id": 9,
@@ -109,7 +109,7 @@
         "Apa kabar?"
       ],
       "answer": 1,
-      "explain": "umur."
+      "explain": "umur. ✓ Jawaban benar: Berapa umur?."
     },
     {
       "id": 10,
@@ -121,7 +121,7 @@
         "teman"
       ],
       "answer": 1,
-      "explain": "orang tua."
+      "explain": "orang tua. ✓ Jawaban benar: orang tua."
     }
   ]
 }

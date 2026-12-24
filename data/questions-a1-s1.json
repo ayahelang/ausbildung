@@ -1,455 +1,307 @@
 {
   "sessionId": "a1-s1",
   "type": "posttest",
-  "title": "Post-Test a1-s1 · Bank besar (target 90%+)",
+  "title": "Post-Test: Hallo & Vorstellung (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Sapaan formal siang?",
+      "q": "Bagaimana mengucapkan 'Halo' formal di siang hari?",
       "options": [
         "Hallo",
         "Guten Tag",
-        "Tschüss",
-        "Gute Nacht"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 2,
-      "type": "mc",
-      "q": "Ich _____ Siti.",
-      "options": [
-        "heiße",
-        "heißen",
-        "heißt",
-        "bin heiße"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 3,
-      "type": "mc",
-      "q": "Arti 'Woher kommst du?'",
-      "options": [
-        "Siapa namamu?",
-        "Dari mana kamu?",
-        "Apa kabar?",
-        "Berapa umur?"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 4,
-      "type": "mc",
-      "q": "Jawaban 'Wie geht es dir?'",
-      "options": [
-        "Ich heiße Budi",
-        "Mir geht es gut",
-        "Ich komme aus...",
-        "Guten Morgen"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 5,
-      "type": "mc",
-      "q": "'Freut mich' ≈",
-      "options": [
-        "Selamat tinggal",
-        "Senang berkenalan",
-        "Tidak mengerti",
-        "Ulangi"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 6,
-      "type": "mc",
-      "q": "du-Form von sein?",
-      "options": [
-        "bin",
-        "bist",
-        "ist",
-        "sind"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 7,
-      "type": "mc",
-      "q": "'Ich verstehe nicht'",
-      "options": [
-        "Saya mengerti",
-        "Saya tidak mengerti",
-        "Saya lapar",
-        "Saya siap"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 8,
-      "type": "mc",
-      "q": "W-Frage nama",
-      "options": [
-        "Wo?",
-        "Wie heißt du?",
-        "Wann?",
-        "Wie viel?"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 9,
-      "type": "mc",
-      "q": "Formal 'Anda'",
-      "options": [
-        "du",
-        "ihr",
-        "Sie",
-        "wir"
-      ],
-      "answer": 2,
-      "explain": ""
-    },
-    {
-      "id": 10,
-      "type": "mc",
-      "q": "'Guten Abend' untuk",
-      "options": [
-        "pagi",
-        "siang awal",
-        "sore/malam",
-        "hanya tengah malam"
-      ],
-      "answer": 2,
-      "explain": ""
-    },
-    {
-      "id": 11,
-      "type": "mc",
-      "q": "Negasi saat tidak paham",
-      "options": [
-        "Ich verstehe nicht.",
-        "Ich heiße nicht."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 12,
-      "type": "mc",
-      "q": "'aus Indonesien' dengan",
-      "options": [
-        "Ich komme",
-        "Ich heiße",
-        "Ich bin Jahre"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 13,
-      "type": "mc",
-      "q": "Pilih benar",
-      "options": [
-        "Ich bin Student.",
-        "Ich bist Student."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 14,
-      "type": "mc",
-      "q": "Respon 'Freut mich'",
-      "options": [
-        "Gleichfalls!",
-        "Ich bin 20."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 15,
-      "type": "mc",
-      "q": "W-Frage asal",
-      "options": [
-        "Woher?",
-        "Wie alt?"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 16,
-      "type": "rf",
-      "text": "Guten Tag! Ich heiße Tomas. Ich komme aus Österreich.",
-      "q": "Tomas kommt aus Österreich.",
-      "answer": true,
-      "options": [
-        "Richtig",
-        "Falsch"
-      ],
-      "explain": "Sesuai teks."
-    },
-    {
-      "id": 17,
-      "type": "rf",
-      "text": "Guten Tag! Ich heiße Tomas. Ich komme aus Österreich.",
-      "q": "Tomas heißt Peter.",
-      "answer": false,
-      "options": [
-        "Richtig",
-        "Falsch"
-      ],
-      "explain": "Tidak sesuai teks."
-    },
-    {
-      "id": 18,
-      "type": "listening",
-      "audioText": "Guten Morgen! Ich heiße Anna. Freut mich!",
-      "q": "Wie heißt die Person?",
-      "options": [
-        "Anna",
-        "Tom",
-        "Budi",
-        "Siti"
-      ],
-      "answer": 0,
-      "explain": "Dengar kata kunci."
-    },
-    {
-      "id": 19,
-      "type": "matching",
-      "q": "Pasangkan:",
-      "left": [
-        "Guten Morgen",
-        "Guten Abend",
         "Gute Nacht",
         "Tschüss"
       ],
-      "right": [
-        "Selamat tidur",
-        "Dadah",
-        "Selamat pagi",
-        "Selamat sore/malam"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Kosakata."
-    },
-    {
-      "id": 20,
-      "type": "schreiben",
-      "q": "Tulis perkenalan singkat (nama, asal, salam).",
-      "promptPoints": [
-        "Nama",
-        "Asal",
-        "Salam"
-      ],
-      "minWords": 25,
-      "modelAnswer": "Guten Tag! Ich heiße Rina. Ich komme aus Indonesien. Freut mich!",
-      "modelAnswerId": "Selamat siang! Nama saya Rina. Saya dari Indonesia. Senang berkenalan!",
-      "explain": ""
-    },
-    {
-      "id": 21,
-      "type": "mc",
-      "q": "Sapaan formal siang? · ekstra",
-      "options": [
-        "Hallo",
-        "Guten Tag",
-        "Tschüss",
-        "Gute Nacht"
-      ],
       "answer": 1,
-      "explain": ""
+      "explain": "Guten Tag = sapaan formal siang hari. ✓ «Guten Tag» = selamat siang (formal). ✗ «Hallo» = halo (informal). ✗ «Gute Nacht» = selamat tidur. ✗ «Tschüss» = dadah (informal)."
     },
     {
-      "id": 22,
-      "type": "mc",
-      "q": "Ich _____ Siti. · ekstra",
+      "id": 2,
+      "q": "Lengkapi: Ich _____ Anna.",
       "options": [
         "heiße",
-        "heißen",
-        "heißt",
-        "bin heiße"
+        "bin komm",
+        "komme",
+        "habe"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "Ich heiße = Nama saya. ✓ «heiße» = bernama (Ich heiße = nama saya). ✗ «bin komm» = (salah). ✗ «komme» = datang / berasal. ✗ «habe» = punya."
     },
     {
-      "id": 23,
-      "type": "mc",
-      "q": "Arti 'Woher kommst du?' · ekstra",
+      "id": 3,
+      "q": "Apa arti 'Woher kommst du?'",
       "options": [
         "Siapa namamu?",
-        "Dari mana kamu?",
-        "Apa kabar?",
-        "Berapa umur?"
+        "Dari mana kamu berasal?",
+        "Berapa umurmu?",
+        "Apa pekerjaanmu?"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Woher = dari mana. ✓ Jawaban benar: Dari mana kamu berasal?."
     },
     {
-      "id": 24,
-      "type": "mc",
-      "q": "Jawaban 'Wie geht es dir?' · ekstra",
+      "id": 4,
+      "q": "Jawaban untuk 'Wie geht es dir?'",
       "options": [
         "Ich heiße Budi",
-        "Mir geht es gut",
-        "Ich komme aus...",
+        "Mir geht es gut, danke",
+        "Ich komme aus Indonesien",
         "Guten Morgen"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Mir geht es gut = Saya baik-baik saja. ✓ «Mir geht es gut, danke» = saya baik-baik saja, terima kasih. ✗ «Ich heiße Budi» = nama saya Budi. ✗ «Ich komme aus Indonesien» = saya berasal dari Indonesia. ✗ «Guten Morgen» = selamat pagi."
+    },
+    {
+      "id": 5,
+      "q": "Pilih kalimat benar:",
+      "options": [
+        "Ich bin aus Indonesien.",
+        "Ich komme aus Indonesien.",
+        "Keduanya benar",
+        "Tidak ada yang benar"
+      ],
+      "answer": 2,
+      "explain": "Keduanya dipakai. ✓ Jawaban benar: Keduanya benar. ✗ «Ich bin aus Indonesien.» = saya dari Indonesia. ✗ «Ich komme aus Indonesien.» = saya berasal dari Indonesia."
+    },
+    {
+      "id": 6,
+      "q": "Guten Abend artinya?",
+      "options": [
+        "Selamat pagi",
+        "Selamat siang",
+        "Selamat sore/malam",
+        "Selamat tidur"
+      ],
+      "answer": 2,
+      "explain": "Guten Abend = sore/malam. Gute Nacht = selamat tidur. ✓ Jawaban benar: Selamat sore/malam."
+    },
+    {
+      "id": 7,
+      "q": "Saya tidak mengerti = ?",
+      "options": [
+        "Ich verstehe nicht",
+        "Ich heiße nicht",
+        "Ich komme nicht",
+        "Ich bin nicht"
+      ],
+      "answer": 0,
+      "explain": "verstehen = mengerti. ✓ «Ich verstehe nicht» = saya tidak mengerti. ✗ «Ich heiße nicht» = bukan nama saya / saya tidak bernama. ✗ «Ich komme nicht» = saya tidak datang. ✗ «Ich bin nicht» = saya bukan."
+    },
+    {
+      "id": 8,
+      "q": "Huruf khusus Jerman:",
+      "options": [
+        "ä, ö, ü, ß",
+        "ñ, ç",
+        "ł, ż",
+        "Tidak ada"
+      ],
+      "answer": 0,
+      "explain": "Umlaut + Eszett. ✓ «ä, ö, ü, ß» = huruf khusus Jerman (umlaut & eszett)."
+    },
+    {
+      "id": 9,
+      "q": "A: Wie heißt du? B: _____ Tomas.",
+      "options": [
+        "Ich bin",
+        "Ich heiße",
+        "Ich komme",
+        "Ich habe"
+      ],
+      "answer": 1,
+      "explain": "Ich heiße Tomas. ✓ «Ich heiße» = nama saya. ✗ «Ich bin» = saya adalah. ✗ «Ich komme» = saya datang/berasal. ✗ «Ich habe» = saya punya."
+    },
+    {
+      "id": 10,
+      "q": "Freut mich artinya?",
+      "options": [
+        "Sampai jumpa",
+        "Senang berkenalan",
+        "Apa kabar?",
+        "Terima kasih"
+      ],
+      "answer": 1,
+      "explain": "Senang berkenalan. ✓ Jawaban benar: Senang berkenalan."
+    },
+    {
+      "id": 11,
+      "q": "Guten Morgen dipakai kapan?",
+      "options": [
+        "Pagi",
+        "Siang",
+        "Malam",
+        "Kapan saja formal"
+      ],
+      "answer": 0,
+      "explain": "Pagi hari. ✓ Jawaban benar: Pagi."
+    },
+    {
+      "id": 12,
+      "q": "Auf Wiedersehen artinya?",
+      "options": [
+        "Halo",
+        "Sampai jumpa (formal)",
+        "Terima kasih",
+        "Permisi"
+      ],
+      "answer": 1,
+      "explain": "Sampai jumpa formal. ✓ Jawaban benar: Sampai jumpa (formal)."
+    },
+    {
+      "id": 13,
+      "q": "Ich bin Student artinya?",
+      "options": [
+        "Nama saya Student",
+        "Saya adalah mahasiswa",
+        "Saya dari Student",
+        "Saya punya Student"
+      ],
+      "answer": 1,
+      "explain": "Ich bin = saya adalah. ✓ Jawaban benar: Saya adalah mahasiswa."
+    },
+    {
+      "id": 14,
+      "q": "Bagaimana menyapa formal ke Ibu Schmidt?",
+      "options": [
+        "Hallo Schmidt",
+        "Guten Tag, Frau Schmidt",
+        "Tschüss Schmidt",
+        "Hey Schmidt"
+      ],
+      "answer": 1,
+      "explain": "Frau + nama belakang. ✓ Jawaban benar: «Guten Tag, Frau Schmidt». ✗ «Hallo Schmidt» (bukan jawaban tepat di sini). ✗ «Tschüss Schmidt» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 15,
+      "q": "Entschuldigung artinya?",
+      "options": [
+        "Terima kasih",
+        "Permisi / Maaf",
+        "Selamat tinggal",
+        "Apa kabar"
+      ],
+      "answer": 1,
+      "explain": "Permisi atau maaf. ✓ Jawaban benar: Permisi / Maaf."
+    },
+    {
+      "id": 16,
+      "q": "du vs Sie – mana formal?",
+      "options": [
+        "du",
+        "Sie",
+        "keduanya formal",
+        "keduanya informal"
+      ],
+      "answer": 1,
+      "explain": "Sie = Anda formal (selalu kapital). ✓ Jawaban benar: «Sie». ✗ «du» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 17,
+      "q": "Wie heißt du? artinya?",
+      "options": [
+        "Dari mana kamu?",
+        "Siapa namamu?",
+        "Apa kabar?",
+        "Berapa umurmu?"
+      ],
+      "answer": 1,
+      "explain": "Siapa namamu?. ✓ Jawaban benar: Siapa namamu?."
+    },
+    {
+      "id": 18,
+      "q": "Jawaban untuk 'Woher kommst du?' dari Indonesia:",
+      "options": [
+        "Ich heiße Indonesien",
+        "Ich komme aus Indonesien",
+        "Ich bin Indonesien Name",
+        "Ich habe Indonesien"
+      ],
+      "answer": 1,
+      "explain": "Ich komme aus . ✓ «Ich komme aus Indonesien» = saya berasal dari Indonesia. ✗ «Ich heiße Indonesien» (bukan jawaban tepat di sini). ✗ «Ich bin Indonesien Name» (bukan jawaban tepat di sini). ✗ «Ich habe Indonesien» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 19,
+      "q": "Tschüss lebih ...",
+      "options": [
+        "formal",
+        "informal",
+        "untuk pagi saja",
+        "salah eja"
+      ],
+      "answer": 1,
+      "explain": "Informal goodbye. ✓ Jawaban benar: informal."
+    },
+    {
+      "id": 20,
+      "q": "Buchstabieren artinya?",
+      "options": [
+        "Menghitung",
+        "Mengeja",
+        "Menulis",
+        "Membaca"
+      ],
+      "answer": 1,
+      "explain": "Mengeja (alphabet). ✓ Jawaban benar: Mengeja."
+    },
+    {
+      "id": 21,
+      "q": "Personalpronomen 'wir' artinya?",
+      "options": [
+        "saya",
+        "kamu",
+        "kami/kita",
+        "mereka"
+      ],
+      "answer": 2,
+      "explain": "wir = kami/kita. ✓ Jawaban benar: kami/kita."
+    },
+    {
+      "id": 22,
+      "q": "er/sie/es ist – 'ist' untuk?",
+      "options": [
+        "saya",
+        "kamu",
+        "dia (tunggal)",
+        "kami"
+      ],
+      "answer": 2,
+      "explain": "dia laki/perempuan/benda. ✓ Jawaban benar: dia (tunggal)."
+    },
+    {
+      "id": 23,
+      "q": "Schön, dich kennenzulernen artinya?",
+      "options": [
+        "Sampai jumpa",
+        "Senang berkenalan denganmu",
+        "Apa kabar?",
+        "Terima kasih banyak"
+      ],
+      "answer": 1,
+      "explain": "Senang berkenalan. ✓ Jawaban benar: Senang berkenalan denganmu."
+    },
+    {
+      "id": 24,
+      "q": "Lengkapi: _____ heißt du?",
+      "options": [
+        "Was",
+        "Wie",
+        "Wo",
+        "Wer"
+      ],
+      "answer": 1,
+      "explain": "Wie heißt du?. ✓ «Wie» = bagaimana. ✗ «Was» = apa. ✗ «Wo» = di mana. ✗ «Wer» = siapa."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "'Freut mich' ≈ · ekstra",
+      "q": "Danke artinya?",
       "options": [
-        "Selamat tinggal",
-        "Senang berkenalan",
-        "Tidak mengerti",
-        "Ulangi"
+        "Tolong",
+        "Terima kasih",
+        "Sama-sama",
+        "Permisi"
       ],
       "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "du-Form von sein? · ekstra",
-      "options": [
-        "bin",
-        "bist",
-        "ist",
-        "sind"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "'Ich verstehe nicht' · ekstra",
-      "options": [
-        "Saya mengerti",
-        "Saya tidak mengerti",
-        "Saya lapar",
-        "Saya siap"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "W-Frage nama · ekstra",
-      "options": [
-        "Wo?",
-        "Wie heißt du?",
-        "Wann?",
-        "Wie viel?"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "Formal 'Anda' · ekstra",
-      "options": [
-        "du",
-        "ihr",
-        "Sie",
-        "wir"
-      ],
-      "answer": 2,
-      "explain": ""
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "'Guten Abend' untuk · ekstra",
-      "options": [
-        "pagi",
-        "siang awal",
-        "sore/malam",
-        "hanya tengah malam"
-      ],
-      "answer": 2,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "Negasi saat tidak paham · ekstra",
-      "options": [
-        "Ich verstehe nicht.",
-        "Ich heiße nicht."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "'aus Indonesien' dengan · ekstra",
-      "options": [
-        "Ich komme",
-        "Ich heiße",
-        "Ich bin Jahre"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "Pilih benar · ekstra",
-      "options": [
-        "Ich bin Student.",
-        "Ich bist Student."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Respon 'Freut mich' · ekstra",
-      "options": [
-        "Gleichfalls!",
-        "Ich bin 20."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "W-Frage asal · ekstra",
-      "options": [
-        "Woher?",
-        "Wie alt?"
-      ],
-      "answer": 0,
-      "explain": ""
+      "explain": "Terima kasih. Bitte = tolong/sama-sama. ✓ Jawaban benar: Terima kasih."
     }
   ]
 }

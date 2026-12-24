@@ -1,129 +1,59 @@
 {
   "sessionId": "b2-s4",
-  "title": "Prüfungsvorbereitung B2 & Ausbildung-ready",
-  "titleId": "Persiapan Ujian B2 & Siap Ausbildung",
+  "title": "Prüfungsvorbereitung B2",
+  "titleId": "Persiapan Ujian B2",
   "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi",
-      "contentId": "Format Goethe/telc B2, strategi modul, simulasi situasi Ausbildung, Redemittel B2.",
-      "contentDe": "B2-Prüfung und reale Ausbildungssituationen."
+      "title": "Sesi 14",
+      "contentId": "Format Goethe/telc B2, strategi, dan checklist sebelum ujian. B2 sangat membantu di Berufsschule dan untuk bidang Pflege.",
+      "contentDe": "Goethe/telc B2 – Strategien."
     },
     {
       "type": "vocab",
-      "title": "📚 Kosakata",
+      "title": "📚 Format B2 (Goethe)",
       "items": [
         {
-          "de": "die schriftliche Prüfung / die mündliche Prüfung",
-          "id": "ujian tulis / ujian lisan",
-          "example": "Die schriftliche Prüfung dauert länger als bei B1.",
-          "exampleId": "Ujian tulis lebih lama daripada B1."
+          "de": "Lesen ~65–80 Min",
+          "id": "Teks kompleks, opini, laporan",
+          "example": "Multiple Choice, Zuordnung, Richtig/Falsch"
         },
         {
-          "de": "der Forumsbeitrag / die formelle Nachricht",
-          "id": "kiriman forum / pesan formal",
-          "example": "Beim B2-Schreiben gibt es oft einen Forumsbeitrag.",
-          "exampleId": "Di menulis B2 sering ada kiriman forum."
+          "de": "Hören ~40–50 Min",
+          "id": "Wawancara, diskusi, pengumuman",
+          "example": "Beberapa bagian 1× saja – latihan intensif!"
         },
         {
-          "de": "die Argumentationsstruktur",
-          "id": "struktur argumentasi",
-          "example": "These – Begründung – Beispiel – Schluss.",
-          "exampleId": "Tesis – alasan – contoh – kesimpulan."
+          "de": "Schreiben ~75 Min",
+          "id": "Forum + email formal / laporan",
+          "example": "Struktur jelas + konnektor B2"
         },
         {
-          "de": "nachfragen / paraphrasieren",
-          "id": "bertanya ulang / memparafrase",
-          "example": "Wenn ich Sie richtig verstehe, meinen Sie ...",
-          "exampleId": "Jika saya memahami Anda benar, maksud Anda ..."
+          "de": "Sprechen ~15 Min pair",
+          "id": "Presentasi singkat + diskusi",
+          "example": "Persiapan + interaksi"
         },
         {
-          "de": "die Fachkraft / die Übernahmequote",
-          "id": "tenaga ahli / rasio pengangkatan",
-          "example": "Ziel ist die Arbeit als Fachkraft.",
-          "exampleId": "Tujuannya bekerja sebagai tenaga ahli."
+          "de": "Goethe / telc / ÖSD B2",
+          "id": "Lembaga ujian yang diakui",
+          "example": "Ich mache das Goethe-Zertifikat B2."
         },
         {
-          "de": "sich integrieren / Verantwortung übernehmen",
-          "id": "berintegrasi / mengambil tanggung jawab",
-          "example": "Im Betrieb sollte man aktiv Verantwortung übernehmen.",
-          "exampleId": "Di perusahaan sebaiknya aktif mengambil tanggung jawab."
-        }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title": "🧩 Grammatik",
-      "blocks": [
-        {
-          "title": "Review B2 Schreiben",
-          "explanation": "Forum ~150 Wörter + formelle Nachricht ~100",
-          "explanationId": "Jawab semua bullet points; register sesuai jenis teks.",
-          "examples": [
-            "Hallo zusammen, ich möchte meine Meinung zu ... äußern."
-          ],
-          "examplesId": [
-            "Halo semuanya, saya ingin menyampaikan pendapat tentang ..."
-          ]
-        },
-        {
-          "title": "Hörstrategien B2",
-          "explanation": "Einmal gehörte Teile priorisieren",
-          "explanationId": "Beberapa bagian hanya diputar sekali – tangkap ide global dulu.",
-          "examples": [
-            "Achte auf Meinungen und Standpunkte der Sprecher."
-          ],
-          "examplesId": [
-            "Perhatikan pendapat dan sudut pandang pembicara."
-          ]
-        },
-        {
-          "title": "Sprechen B2",
-          "explanation": "Kurzvortrag + Diskussion",
-          "explanationId": "Struktur presentasi singkat + diskusi berpasangan.",
-          "examples": [
-            "Zuerst möchte ich auf ... eingehen. Anschließend ..."
-          ],
-          "examplesId": [
-            "Pertama saya ingin membahas ... Kemudian ..."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "dialogue",
-      "title": "💬 Dialog",
-      "lines": [
-        {
-          "speaker": "A",
-          "de": "Was ist der größte Unterschied zwischen B1 und B2?",
-          "id": "Apa perbedaan terbesar antara B1 dan B2?"
-        },
-        {
-          "speaker": "B",
-          "de": "Bei B2 muss man komplexer argumentieren und formeller schreiben.",
-          "id": "Di B2 harus berargumentasi lebih kompleks dan menulis lebih formal."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie bereitest du dich auf die Ausbildung vor?",
-          "id": "Bagaimana kamu siap untuk Ausbildung?"
-        },
-        {
-          "speaker": "B",
-          "de": "Ich lerne Fachvokabular, übe formelle E-Mails und trainiere Pünktlichkeit sowie Teamarbeit.",
-          "id": "Saya pelajari kosakata bidang, latihan email formal, serta ketepatan waktu dan kerja tim."
+          "de": "mindestens 60 Punkte",
+          "id": "minimal 60 poin per modul",
+          "example": "Man braucht mindestens 60 Punkte."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "💡 Tips",
+      "title": "💡 Checklist",
       "items": [
-        "Goethe B2: Lesen 30 item, Hören 30 item, Schreiben 2 teks, Sprechen berpasangan.",
-        "Simulasikan 1 hari Azubi: email ke Ausbilder + laporan singkat.",
-        "Kriteria lulus modul 60/100 – fokus modul terlemah dulu."
+        "Minimal 60/100 per modul (Goethe modular).",
+        "B2 sering diminta untuk Pflegefachkraft dan banyak IHK-Prüfung.",
+        "Visa Ausbildung: B1 cukup secara hukum (§16a); B2 = keunggulan kompetitif.",
+        "Sumber resmi: make-it-in-germany.com, Goethe-Institut, telc."
       ]
     }
   ]

@@ -1,71 +1,127 @@
 {
   "sessionId": "a2-s3",
   "type": "pretest",
-  "title": "Pre-Test A2-S3",
+  "title": "Pre-Test: Review Gesundheit & Modal",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Ausbildung di Jerman sering bersifat:",
+      "q": "Mein Kopf tut weh = ?",
       "options": [
-        "hanya teori",
-        "dual (praktik+sekolah)",
-        "hanya online",
-        "magang 2 minggu"
+        "lapar",
+        "kepala sakit",
+        "lelah",
+        "senang"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "sakit kepala. ✓ Jawaban benar: kepala sakit."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'werden + infinitiv' membentuk:",
+      "q": "müssen = ?",
       "options": [
-        "Perfekt",
-        "Futur",
-        "Passiv selalu",
-        "Imperativ"
+        "bisa",
+        "harus",
+        "boleh",
+        "ingin"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "harus. ✓ Jawaban benar: harus."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'um ... zu' mengekspresikan:",
+      "q": "Ich kann Deutsch = ?",
       "options": [
-        "lawan",
-        "tujuan",
-        "waktu lampau",
-        "kepunyaan"
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "bisa. ✓ Jawaban benar: bisa."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Berufsschule adalah:",
+      "q": "Darf ich = ?",
       "options": [
-        "universitas",
-        "sekolah kejuruan untuk Azubi",
-        "taman kanak-kanak",
-        "kantor imigrasi"
+        "Harus?",
+        "Boleh?",
+        "Bisa?",
+        "Mau?"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Boleh?. ✓ Jawaban benar: Boleh?."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "Bentuk sopan dari permintaan:",
+      "q": "Modal posisi?",
       "options": [
-        "Mach das!",
-        "Würden Sie das bitte machen?",
-        "Du machst!"
+        "akhir",
+        "posisi 2 + infinitif akhir",
+        "awal saja",
+        "bebas"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "posisi 2. ✓ Jawaban benar: posisi 2 + infinitif akhir."
+    },
+    {
+      "id": 6,
+      "q": "krank = ?",
+      "options": [
+        "sehat",
+        "sakit",
+        "lelah",
+        "lapar"
+      ],
+      "answer": 1,
+      "explain": "sakit. ✓ Jawaban benar: sakit."
+    },
+    {
+      "id": 7,
+      "q": "sollen = ?",
+      "options": [
+        "harus mutlak",
+        "seharusnya",
+        "boleh",
+        "bisa"
+      ],
+      "answer": 1,
+      "explain": "seharusnya. ✓ Jawaban benar: seharusnya."
+    },
+    {
+      "id": 8,
+      "q": "wollen = ?",
+      "options": [
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 3,
+      "explain": "ingin. ✓ Jawaban benar: ingin."
+    },
+    {
+      "id": 9,
+      "q": "die Tablette = ?",
+      "options": [
+        "resep",
+        "tablet",
+        "dokter",
+        "RS"
+      ],
+      "answer": 1,
+      "explain": "tablet. ✓ Jawaban benar: tablet."
+    },
+    {
+      "id": 10,
+      "q": "Mir geht es nicht gut = ?",
+      "options": [
+        "baik",
+        "tidak enak badan",
+        "lapar",
+        "senang"
+      ],
+      "answer": 1,
+      "explain": "tidak enak badan. ✓ Jawaban benar: tidak enak badan."
     }
   ]
 }

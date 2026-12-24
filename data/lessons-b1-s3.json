@@ -1,135 +1,60 @@
 {
   "sessionId": "b1-s3",
-  "title": "Leben in DE & Berufsschule",
-  "titleId": "Kehidupan di Jerman & Berufsschule",
+  "title": "Prüfungsvorbereitung B1",
+  "titleId": "Persiapan Ujian B1",
   "level": "B1",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi",
-      "contentId": "Kehidupan sehari-hari di Jerman, Berufsschule, bank/asuransi/kontrak; Relativsätze, Passiv Präsens, preposisi waktu.",
-      "contentDe": "Alltag in Deutschland, Verträge, Berufsschule."
+      "title": "Sesi 10",
+      "contentId": "Format Goethe/telc B1, strategi 4 modul, redemittel.",
+      "contentDe": "Prüfungsformat und Strategien."
     },
     {
       "type": "vocab",
-      "title": "📚 Kosakata",
+      "title": "📚 Format",
       "items": [
         {
-          "de": "der Mietvertrag / die Kaution",
-          "id": "kontrak sewa / uang jaminan",
-          "example": "Unterschreiben Sie den Mietvertrag.",
-          "exampleId": "Tandatangani kontrak sewa."
+          "de": "Lesen 65 Min",
+          "id": "Membaca – blog, artikel, iklan, opini",
+          "example": "Richtig/Falsch, Multiple Choice"
         },
         {
-          "de": "das Konto / die Überweisung",
-          "id": "rekening / transfer",
-          "example": "Ich eröffne ein Konto.",
-          "exampleId": "Saya membuka rekening."
+          "de": "Hören ~40 Min",
+          "id": "Mendengar – pengumuman, dialog, radio",
+          "example": "Beberapa bagian 2×"
         },
         {
-          "de": "die Versicherung / die Krankenkasse",
-          "id": "asuransi / asuransi kesehatan",
-          "example": "In Deutschland braucht man eine Krankenkasse.",
-          "exampleId": "Di Jerman perlu asuransi kesehatan."
+          "de": "Schreiben 60 Min",
+          "id": "Menulis – email, forum, email formal",
+          "example": "~80+80+40 kata"
         },
         {
-          "de": "die Berufsschule / der Unterricht",
-          "id": "sekolah kejuruan / pelajaran",
-          "example": "Der Unterricht beginnt um 8 Uhr.",
-          "exampleId": "Pelajaran mulai pukul 8."
+          "de": "Sprechen ~15 Min pair",
+          "id": "Berbicara – rencana, presentasi, reaksi",
+          "example": "+15 menit persiapan"
         },
         {
-          "de": "die Regel / pünktlich",
-          "id": "aturan / tepat waktu",
-          "example": "Pünktlichkeit ist sehr wichtig.",
-          "exampleId": "Ketepatan waktu sangat penting."
+          "de": "Lesen / Hören / Schreiben / Sprechen",
+          "id": "Modul: membaca / mendengar / menulis / berbicara",
+          "example": "Das Modul Lesen dauert 65 Minuten."
         },
         {
-          "de": "der Nachbar / die Wohnung",
-          "id": "tetangga / apartemen",
-          "example": "Mein Nachbar ist freundlich.",
-          "exampleId": "Tetangga saya ramah."
-        }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title": "🧩 Grammatik",
-      "blocks": [
-        {
-          "title": "Relativsätze",
-          "explanation": "der/die/das als Relativpronomen",
-          "explanationId": "Anak kalimat penjelas; kata kerja di akhir.",
-          "examples": [
-            "Das ist der Betrieb, in dem ich arbeite.",
-            "Die Frau, die mir geholfen hat, ist Lehrerin."
-          ],
-          "examplesId": [
-            "Itu perusahaan tempat saya bekerja.",
-            "Wanita yang membantu saya adalah guru."
-          ]
-        },
-        {
-          "title": "Passiv Präsens",
-          "explanation": "wird / werden + Partizip II",
-          "explanationId": "",
-          "examples": [
-            "Hier wird Deutsch gesprochen.",
-            "Die Aufgaben werden besprochen."
-          ],
-          "examplesId": [
-            "Di sini bahasa Jerman digunakan.",
-            "Tugas-tugas dibahas."
-          ]
-        },
-        {
-          "title": "Temporalpräpositionen",
-          "explanation": "seit, vor, nach, bei, während",
-          "explanationId": "",
-          "examples": [
-            "Seit einem Jahr lerne ich Deutsch.",
-            "Nach der Arbeit gehe ich nach Hause."
-          ],
-          "examplesId": [
-            "Sejak setahun saya belajar bahasa Jerman.",
-            "Setelah kerja saya pulang."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "dialogue",
-      "title": "💬 Dialog",
-      "lines": [
-        {
-          "speaker": "A",
-          "de": "Wie ist das Leben in Deutschland für Azubis?",
-          "id": "Bagaimana kehidupan di Jerman bagi Azubi?"
-        },
-        {
-          "speaker": "B",
-          "de": "Man muss pünktlich sein. Außerdem braucht man ein Konto und eine Versicherung.",
-          "id": "Harus tepat waktu. Selain itu perlu rekening dan asuransi."
-        },
-        {
-          "speaker": "A",
-          "de": "Und die Berufsschule?",
-          "id": "Kalau Berufsschule-nya?"
-        },
-        {
-          "speaker": "B",
-          "de": "Dort lernt man Theorie. Der Unterricht ist an zwei Tagen pro Woche.",
-          "id": "Di sana belajar teori. Pelajaran dua hari per minggu."
+          "de": "Ich schlage vor, dass ...",
+          "id": "Saya mengusulkan agar ...",
+          "example": "Ich schlage vor, dass wir um 10 Uhr beginnen."
         }
       ]
     },
     {
       "type": "tips",
-      "title": "💡 Tips",
+      "title": "💡 Tips lulus",
       "items": [
-        "Pahami dokumen: Mietvertrag, Gehaltsabrechnung, Krankenkasse.",
-        "Budaya: Pünktlichkeit, Siezen di konteks formal.",
-        "Latih menjelaskan duales System dalam 5 kalimat."
+        "Minimal 60/100 per modul. Goethe modular (bisa ulang per modul).",
+        "Latihan listening tiap hari. Tulis 2–3 email/minggu. Rekam diri bicara 2 menit.",
+        "Provider diterima visa: Goethe, telc, ÖSD.",
+        "B1 cukup untuk visa Ausbildung (umum). B2 lebih aman untuk perawatan.",
+        "Setelah website ini: model tes resmi + praktik berbicara konsisten."
       ]
     }
   ]

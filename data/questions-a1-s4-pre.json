@@ -13,7 +13,7 @@
         "Ich bin Kaffee"
       ],
       "answer": 1,
-      "explain": "möchte ... bitte."
+      "explain": "möchte ... bitte. ✓ «Ich möchte einen Kaffee, bitte» = saya mau kopi, tolong. ✗ «Ich will Kaffee» = saya mau kopi (kurang sopan dari möchten). ✗ «Ich bin Kaffee» (bukan jawaban tepat di sini)."
     },
     {
       "id": 2,
@@ -25,7 +25,7 @@
         "Saya senang"
       ],
       "answer": 1,
-      "explain": "lapar."
+      "explain": "lapar. ✓ Jawaban benar: Saya lapar."
     },
     {
       "id": 3,
@@ -37,7 +37,7 @@
         "camilan"
       ],
       "answer": 1,
-      "explain": "makan siang."
+      "explain": "makan siang. ✓ Jawaban benar: makan siang."
     },
     {
       "id": 4,
@@ -49,7 +49,7 @@
         "Kapan?"
       ],
       "answer": 1,
-      "explain": "harga."
+      "explain": "harga. ✓ Jawaban benar: Berapa harganya?."
     },
     {
       "id": 5,
@@ -61,7 +61,7 @@
         "heiße"
       ],
       "answer": 1,
-      "explain": "esse = makan."
+      "explain": "esse = makan. ✓ Jawaban benar: esse. ✗ «kaufe bin» (bukan jawaban tepat di sini). ✗ «heiße» = bernama (Ich heiße = nama saya)."
     },
     {
       "id": 6,
@@ -73,7 +73,7 @@
         "panas"
       ],
       "answer": 1,
-      "explain": "enak."
+      "explain": "enak. ✓ Jawaban benar: enak."
     },
     {
       "id": 7,
@@ -85,7 +85,7 @@
         "air"
       ],
       "answer": 1,
-      "explain": "nasi."
+      "explain": "nasi. ✓ Jawaban benar: nasi."
     },
     {
       "id": 8,
@@ -97,7 +97,7 @@
         "halo"
       ],
       "answer": 1,
-      "explain": "terima kasih."
+      "explain": "terima kasih. ✓ Jawaban benar: terima kasih."
     },
     {
       "id": 9,
@@ -109,7 +109,7 @@
         "kerja"
       ],
       "answer": 1,
-      "explain": "sarapan."
+      "explain": "sarapan. ✓ Jawaban benar: sarapan."
     },
     {
       "id": 10,
@@ -121,7 +121,7 @@
         "sakit"
       ],
       "answer": 1,
-      "explain": "haus."
+      "explain": "haus. ✓ Jawaban benar: haus."
     }
   ]
 }

@@ -1,72 +1,127 @@
 {
   "sessionId": "a2-s2",
   "type": "pretest",
-  "title": "Pre-Test A2-S2",
+  "title": "Pre-Test: Review Perfekt",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Modalverben contohnya:",
+      "q": "Ich bin nach Hause _____ .",
       "options": [
-        "sein, haben",
-        "können, müssen, dürfen",
-        "der, die, das",
-        "und, oder"
+        "gegangen",
+        "gemacht",
+        "gegessen",
+        "gesehen"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "gegangen. ✓ Jawaban benar: gegangen."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'weh tun' berkaitan dengan:",
+      "q": "Perfekt = haben/sein + ?",
       "options": [
-        "harga",
-        "nyeri/sakit",
-        "cuaca",
-        "transportasi"
+        "Infinitiv",
+        "Partizip II akhir",
+        "Präteritum",
+        "Imperativ"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Partizip II. ✓ Jawaban benar: Partizip II akhir. ✗ «Präteritum» (bukan jawaban tepat di sini)."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "Dativ dari 'ich' adalah:",
+      "q": "Gestern habe ich _____ .",
       "options": [
-        "mich",
-        "mir",
-        "mein",
-        "michs"
+        "gearbeitet",
+        "arbeiten",
+        "arbeite",
+        "bin gearbeitet"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "gearbeitet. ✓ Jawaban benar: gearbeitet. ✗ «bin gearbeitet» (bukan jawaban tepat di sini)."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Ke apotek =",
+      "q": "Verb gerak → ?",
       "options": [
-        "zum Bahnhof",
-        "zur Apotheke",
-        "zur Schule",
-        "zum Film"
+        "haben",
+        "sein",
+        "werden",
+        "können"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "sein. ✓ Jawaban benar: sein. ✗ «können» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "Infinitif setelah modal diletakkan:",
+      "q": "Was hast du gestern gemacht? = ?",
       "options": [
-        "di awal",
-        "di akhir",
-        "sebelum modal",
-        "dihapus"
+        "sekarang",
+        "kemarin",
+        "besok",
+        "nanti"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "kemarin. ✓ Jawaban benar: kemarin."
+    },
+    {
+      "id": 6,
+      "q": "schon = ?",
+      "options": [
+        "belum",
+        "sudah",
+        "nanti",
+        "tidak"
+      ],
+      "answer": 1,
+      "explain": "sudah. ✓ Jawaban benar: sudah."
+    },
+    {
+      "id": 7,
+      "q": "weil → verb di?",
+      "options": [
+        "awal",
+        "akhir anak kalimat",
+        "hilang",
+        "tengah"
+      ],
+      "answer": 1,
+      "explain": "akhir. ✓ Jawaban benar: akhir anak kalimat."
+    },
+    {
+      "id": 8,
+      "q": "gewesen dari?",
+      "options": [
+        "haben",
+        "sein",
+        "machen",
+        "gehen"
+      ],
+      "answer": 1,
+      "explain": "sein. ✓ Jawaban benar: sein."
+    },
+    {
+      "id": 9,
+      "q": "Ich habe Pizza _____ .",
+      "options": [
+        "essen",
+        "gegessen",
+        "aß",
+        "isst"
+      ],
+      "answer": 1,
+      "explain": "gegessen. ✓ Jawaban benar: gegessen. ✗ «aß» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 10,
+      "q": "noch nicht = ?",
+      "options": [
+        "sudah",
+        "belum",
+        "selalu",
+        "pernah"
+      ],
+      "answer": 1,
+      "explain": "belum. ✓ Jawaban benar: belum."
     }
   ]
 }

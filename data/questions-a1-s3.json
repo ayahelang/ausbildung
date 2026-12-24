@@ -1,414 +1,307 @@
 {
   "sessionId": "a1-s3",
   "type": "posttest",
-  "title": "Post-Test a1-s3 · Bank besar (target 90%+)",
+  "title": "Post-Test: Sehari-hari & Makanan (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "ich (essen)",
+      "q": "Saya lapar = ?",
       "options": [
-        "esse",
-        "isst",
-        "essen"
+        "Ich habe Durst",
+        "Ich habe Hunger",
+        "Ich bin Hunger",
+        "Ich esse Hunger"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Hunger = lapar. ✓ «Ich habe Hunger» = saya lapar. ✗ «Ich habe Durst» = saya haus. ✗ «Ich bin Hunger» = salah — harus 'Ich habe Hunger'. ✗ «Ich esse Hunger» = salah."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'möchten' untuk",
+      "q": "Ich möchte einen Kaffee = ?",
       "options": [
-        "perintah kasar",
-        "permintaan sopan"
+        "Saya punya kopi",
+        "Saya mau kopi",
+        "Saya minum kopi",
+        "Saya beli kopi"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "möchten = ingin sopan. ✓ Jawaban benar: Saya mau kopi."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'das Brot'",
+      "q": "Was kostet das? = ?",
       "options": [
-        "roti",
-        "air"
+        "Apa ini?",
+        "Berapa harganya?",
+        "Di mana?",
+        "Kapan?"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Berapa harganya?. ✓ Jawaban benar: Berapa harganya?."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Pagi: kegiatan",
+      "q": "das Frühstück = ?",
       "options": [
-        "aufstehen",
-        "nur schlafen um 12"
+        "makan siang",
+        "sarapan",
+        "makan malam",
+        "camilan"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "sarapan. ✓ Jawaban benar: sarapan."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'Ich möchte einen Kaffee'",
+      "q": "Cara paling sopan memesan:",
       "options": [
-        "ingin kopi",
-        "benci kopi"
+        "Gib mir Wasser!",
+        "Ich will Wasser",
+        "Ich möchte Wasser, bitte",
+        "Wasser jetzt"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "Ich möchte ..., bitte. ✓ «Ich möchte Wasser, bitte» = saya mau air, tolong (sopan). ✗ «Gib mir Wasser!» = kasih saya air! (kasar). ✗ «Ich will Wasser» = saya mau air (kurang sopan). ✗ «Wasser jetzt» = air sekarang (kasar)."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "'trinken'",
+      "q": "lecker = ?",
       "options": [
-        "minum",
-        "makan"
+        "mahal",
+        "enak",
+        "panas",
+        "dingin"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "enak/lezat. ✓ Jawaban benar: enak."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "'Wie viel kostet das?'",
+      "q": "Ich _____ um 6 Uhr auf.",
       "options": [
-        "harga",
-        "toilet"
+        "stehe",
+        "stehe auf",
+        "aufstehe",
+        "stehe ich"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "trennbar: stehe ... auf. ✓ Jawaban benar: «stehe auf». ✗ «stehe ich» (bukan jawaban tepat di sini)."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "bitte & danke",
+      "q": "Möchtest du Tee oder Kaffee? = ?",
       "options": [
-        "penting",
-        "tidak perlu"
+        "Kamu punya teh?",
+        "Kamu mau teh atau kopi?",
+        "Kamu minum apa?",
+        "Kamu jual teh?"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "mau ... atau . ✓ Jawaban benar: Kamu mau teh atau kopi?."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "'um 6 Uhr'",
+      "q": "der Reis = ?",
       "options": [
-        "jam 6",
-        "tahun 6"
+        "roti",
+        "nasi",
+        "mie",
+        "daging"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "nasi. ✓ Jawaban benar: nasi."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "'das Wasser'",
+      "q": "Setelah menerima sesuatu bilang:",
       "options": [
-        "air",
-        "roti"
+        "Bitte",
+        "Danke",
+        "Tschüss",
+        "Guten Tag"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Danke. ✓ «Danke» = terima kasih. ✗ «Bitte» = tolong / sama-sama. ✗ «Tschüss» = dadah (informal). ✗ «Guten Tag» = selamat siang (formal)."
     },
     {
       "id": 11,
-      "type": "mc",
-      "q": "'frühstücken'",
+      "q": "das Mittagessen = ?",
       "options": [
         "sarapan",
-        "tidur"
+        "makan siang",
+        "makan malam",
+        "minuman"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "makan siang. ✓ Jawaban benar: makan siang."
     },
     {
       "id": 12,
-      "type": "mc",
-      "q": "'der Tee'",
+      "q": "das Abendessen = ?",
       "options": [
-        "teh",
-        "mobil"
+        "sarapan",
+        "makan siang",
+        "makan malam",
+        "camilan"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "makan malam. ✓ Jawaban benar: makan malam."
     },
     {
       "id": 13,
-      "type": "mc",
-      "q": "Kata kerja 'essen' berarti?",
+      "q": "Ich habe Durst = ?",
       "options": [
-        "makan",
-        "minum"
+        "Saya lapar",
+        "Saya haus",
+        "Saya lelah",
+        "Saya sakit"
       ],
-      "answer": 0,
-      "explain": "'Essen' = makan."
+      "answer": 1,
+      "explain": "haus. ✓ Jawaban benar: Saya haus."
     },
     {
       "id": 14,
-      "type": "mc",
-      "q": "Modal sopan pesan",
+      "q": "trinken = ?",
       "options": [
-        "möchten",
-        "sein"
+        "makan",
+        "minum",
+        "beli",
+        "masak"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "minum. ✓ Jawaban benar: minum."
     },
     {
       "id": 15,
-      "type": "mc",
-      "q": "Rutinitas pagi benar",
+      "q": "essen = ?",
       "options": [
-        "Ich stehe um 6 auf.",
-        "Ich aufstehe um 6."
+        "minum",
+        "makan",
+        "tidur",
+        "kerja"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "makan. ✓ Jawaban benar: makan."
     },
     {
       "id": 16,
-      "type": "rf",
-      "text": "Am Morgen stehe ich um sechs auf. Dann frühstücke ich Brot mit Tee.",
-      "q": "Die Person frühstückt Brot.",
-      "answer": true,
+      "q": "das Brot = ?",
       "options": [
-        "Richtig",
-        "Falsch"
+        "nasi",
+        "roti",
+        "daging",
+        "air"
       ],
-      "explain": "Sesuai teks."
+      "answer": 1,
+      "explain": "roti. ✓ Jawaban benar: roti."
     },
     {
       "id": 17,
-      "type": "rf",
-      "text": "Am Morgen stehe ich um sechs auf. Dann frühstücke ich Brot mit Tee.",
-      "q": "Die Person steht um zehn auf.",
-      "answer": false,
+      "q": "das Wasser = ?",
       "options": [
-        "Richtig",
-        "Falsch"
+        "kopi",
+        "air",
+        "teh",
+        "susu"
       ],
-      "explain": "Tidak sesuai teks."
+      "answer": 1,
+      "explain": "air. ✓ Jawaban benar: air."
     },
     {
       "id": 18,
-      "type": "listening",
-      "audioText": "Ich möchte bitte Wasser und Reis.",
-      "q": "Was möchte die Person?",
+      "q": "der Kaffee = ?",
       "options": [
-        "Wasser und Reis",
-        "Nur Kuchen",
-        "Auto"
+        "teh",
+        "kopi",
+        "susu",
+        "air"
       ],
-      "answer": 0,
-      "explain": "Dengar kata kunci."
+      "answer": 1,
+      "explain": "kopi. ✓ Jawaban benar: kopi."
     },
     {
       "id": 19,
-      "type": "matching",
-      "q": "Pasangkan:",
-      "left": [
-        "aufstehen",
-        "das Wasser",
-        "möchten",
-        "der Tee"
+      "q": "kaufen = ?",
+      "options": [
+        "menjual",
+        "membeli",
+        "memasak",
+        "membayar"
       ],
-      "right": [
-        "ingin sopan",
-        "teh",
-        "bangun",
-        "air"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Kosakata."
+      "answer": 1,
+      "explain": "membeli. ✓ Jawaban benar: membeli."
     },
     {
       "id": 20,
-      "type": "schreiben",
-      "q": "Tulis rutinitas pagi (3 kalimat).",
-      "promptPoints": [
-        "Bangun",
-        "Makan/minum",
-        "möchten"
+      "q": "bezahlen = ?",
+      "options": [
+        "membeli",
+        "membayar",
+        "memesan",
+        "mengambil"
       ],
-      "minWords": 30,
-      "modelAnswer": "Ich stehe um sechs auf. Ich esse Brot und trinke Tee. Ich möchte später Kaffee.",
-      "modelAnswerId": "Saya bangun jam 6. Makan roti minum teh. Nanti ingin kopi.",
-      "explain": ""
+      "answer": 1,
+      "explain": "membayar. ✓ Jawaban benar: membayar."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "ich (essen) · ekstra",
+      "q": "bitte dalam konteks pesan = ?",
       "options": [
-        "esse",
-        "isst",
-        "essen"
+        "terima kasih",
+        "tolong/silakan",
+        "sampai jumpa",
+        "permisi"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "tolong/silakan. ✓ Jawaban benar: tolong/silakan."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "'möchten' untuk · ekstra",
+      "q": "Ich esse gerne ... = ?",
       "options": [
-        "perintah kasar",
-        "permintaan sopan"
+        "Saya tidak suka",
+        "Saya suka makan ...",
+        "Saya masak ...",
+        "Saya beli ..."
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "gerne = senang/suka. ✓ Jawaban benar: Saya suka makan ..."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "'das Brot' · ekstra",
+      "q": "der Apfel = ?",
       "options": [
-        "roti",
-        "air"
+        "pisang",
+        "apel",
+        "jeruk",
+        "anggur"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "apel. ✓ Jawaban benar: apel."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "Pagi: kegiatan · ekstra",
+      "q": "am Morgen = ?",
       "options": [
-        "aufstehen",
-        "nur schlafen um 12"
+        "pada malam",
+        "pada pagi",
+        "pada siang",
+        "pada sore"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "pada pagi. ✓ Jawaban benar: pada pagi."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "'Ich möchte einen Kaffee' · ekstra",
+      "q": "Was möchten Sie? (di kafe) = ?",
       "options": [
-        "ingin kopi",
-        "benci kopi"
+        "Siapa nama Anda?",
+        "Anda mau apa?",
+        "Dari mana?",
+        "Berapa umur?"
       ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "'trinken' · ekstra",
-      "options": [
-        "minum",
-        "makan"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "'Wie viel kostet das?' · ekstra",
-      "options": [
-        "harga",
-        "toilet"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "bitte & danke · ekstra",
-      "options": [
-        "penting",
-        "tidak perlu"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "'um 6 Uhr' · ekstra",
-      "options": [
-        "jam 6",
-        "tahun 6"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "'das Wasser' · ekstra",
-      "options": [
-        "air",
-        "roti"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "'frühstücken' · ekstra",
-      "options": [
-        "sarapan",
-        "tidur"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "'der Tee' · ekstra",
-      "options": [
-        "teh",
-        "mobil"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "'essen' · ekstra",
-      "options": [
-        "makan",
-        "minum"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Modal sopan pesan · ekstra",
-      "options": [
-        "möchten",
-        "sein"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "Rutinitas pagi benar · ekstra",
-      "options": [
-        "Ich stehe um 6 auf.",
-        "Ich aufstehe um 6."
-      ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Anda mau apa?. ✓ Jawaban benar: Anda mau apa?."
     }
   ]
 }

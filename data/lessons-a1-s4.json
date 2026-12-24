@@ -17,26 +17,67 @@
         {
           "de": "Wohnung, Haus, Zimmer, Küche, Bad",
           "id": "apartemen, rumah, kamar, dapur, KM",
-          "example": "Ich wohne in einer Wohnung.",
-          "exampleId": "Saya tinggal di sebuah apartemen."
+          "example": "Ich wohne in einer Wohnung."
         },
         {
           "de": "Bahnhof, Supermarkt, Schule, Krankenhaus",
           "id": "stasiun, supermarket, sekolah, RS",
-          "example": "Wo ist der Bahnhof?",
-          "exampleId": "Di mana stasiunnya?"
+          "example": "Wo ist der Bahnhof?"
         },
         {
           "de": "links, rechts, geradeaus, in der Nähe, weit",
           "id": "kiri, kanan, lurus, dekat, jauh",
-          "example": "Gehen Sie geradeaus.",
-          "exampleId": "Jalan saja lurus."
+          "example": "Gehen Sie geradeaus."
         },
         {
           "de": "neben, zwischen, vor, hinter",
           "id": "di samping, di antara, di depan, di belakang",
-          "example": "Die Bank ist neben dem Park.",
-          "exampleId": "Bank itu di samping taman."
+          "example": "Die Bank ist neben dem Park."
+        },
+        {
+          "de": "Wo ist ...?",
+          "id": "Di mana ...?",
+          "example": "Wo ist der Bahnhof?"
+        },
+        {
+          "de": "Es gibt ...",
+          "id": "Ada ...",
+          "example": "Es gibt einen Supermarkt hier."
+        },
+        {
+          "de": "die Küche / das Bad / das Schlafzimmer / das Wohnzimmer",
+          "id": "dapur / kamar mandi / kamar tidur / ruang tamu",
+          "example": "Die Küche ist groß."
+        },
+        {
+          "de": "das Haus / die Wohnung",
+          "id": "rumah / apartemen",
+          "example": "Ich wohne in einer Wohnung."
+        },
+        {
+          "de": "wohnen",
+          "id": "tinggal",
+          "example": "Wo wohnst du?"
+        },
+        {
+          "de": "der Bahnhof / der Supermarkt / das Krankenhaus",
+          "id": "stasiun / supermarket / rumah sakit",
+          "example": "Der Bahnhof ist weit."
+        },
+        {
+          "de": "links / rechts / geradeaus",
+          "id": "kiri / kanan / lurus",
+          "example": "Gehen Sie geradeaus, dann links."
+        },
+        {
+          "de": "in der Nähe / weit",
+          "id": "dekat / jauh",
+          "example": "Der Park ist in der Nähe."
+        },
+        {
+          "de": "neben / zwischen / vor / hinter",
+          "id": "di samping / di antara / di depan / di belakang",
+          "example": "Die Schule ist neben dem Park."
         }
       ]
     },
@@ -49,10 +90,6 @@
           "explanation": "Hafalkan bersama kata benda",
           "examples": [
             "der Bahnhof, die Schule, das Haus"
-          ],
-          "explanationId": "Artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama kata bendanya.",
-          "examplesId": [
-            "stasiun (der), sekolah (die), rumah (das)"
           ]
         },
         {
@@ -60,10 +97,6 @@
           "explanation": "Es gibt + Akkusativ",
           "examples": [
             "Es gibt einen Supermarkt hier."
-          ],
-          "explanationId": "es gibt + Akkusativ = ada (there is/are).",
-          "examplesId": [
-            "Ada sebuah supermarket di sini."
           ]
         }
       ]

@@ -1,68 +1,127 @@
 {
   "sessionId": "b1-s1",
   "type": "pretest",
-  "title": "Pre-Test B1-S1",
+  "title": "Pre-Test: Review Arbeit & Ausbildung",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "'obwohl' memperkenalkan:",
+      "q": "die Ausbildung = ?",
       "options": [
-        "akibat",
-        "kontras",
-        "nama orang",
-        "angka"
+        "univ",
+        "pelatihan vokasi dual",
+        "liburan",
+        "sampingan"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "dual. ✓ Jawaban benar: pelatihan vokasi dual."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "Redemittel opini:",
+      "q": "Ich möchte eine Ausbildung machen = ?",
       "options": [
-        "Guten Appetit",
-        "Meiner Meinung nach",
-        "Auf Wiedersehen"
+        "sudah ikut",
+        "ingin ikut",
+        "tidak mau",
+        "kerja di"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "ingin. ✓ Jawaban benar: ingin ikut."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'trotzdem' biasanya di:",
+      "q": "weil untuk?",
       "options": [
-        "hanya anak kalimat verb akhir wajib identik meskipun",
-        "kalimat utama sebagai konektor kontras"
+        "waktu",
+        "alasan",
+        "sapa",
+        "hitung"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "alasan. ✓ Jawaban benar: alasan."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Konjunktiv II contoh:",
+      "q": "Azubi = ?",
       "options": [
-        "ich gehe",
-        "ich würde gehen",
-        "ich bin gegangen"
+        "guru",
+        "peserta Ausbildung",
+        "bos",
+        "dokter"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "peserta. ✓ Jawaban benar: peserta Ausbildung."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'Nachteil' =",
+      "q": "Könnten Sie lebih?",
       "options": [
-        "kelebihan",
-        "kekurangan",
-        "jadwal",
-        "gaji"
+        "kasar",
+        "sopan",
+        "salah",
+        "sama du"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "sopan. ✓ Jawaban benar: sopan. ✗ «sama du» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 6,
+      "q": "der Betrieb = ?",
+      "options": [
+        "sekolah",
+        "perusahaan",
+        "RS",
+        "kafe"
+      ],
+      "answer": 1,
+      "explain": "perusahaan. ✓ Jawaban benar: perusahaan."
+    },
+    {
+      "id": 7,
+      "q": "die Bewerbung = ?",
+      "options": [
+        "wawancara",
+        "lamaran",
+        "gaji",
+        "CV"
+      ],
+      "answer": 1,
+      "explain": "lamaran. ✓ Jawaban benar: lamaran."
+    },
+    {
+      "id": 8,
+      "q": "frei haben = ?",
+      "options": [
+        "kerja",
+        "libur",
+        "sakit",
+        "belajar"
+      ],
+      "answer": 1,
+      "explain": "libur. ✓ Jawaban benar: libur."
+    },
+    {
+      "id": 9,
+      "q": "werde + infinitif = ?",
+      "options": [
+        "lampau",
+        "Futur (akan)",
+        "perintah",
+        "pasif"
+      ],
+      "answer": 1,
+      "explain": "akan. ✓ Jawaban benar: Futur (akan)."
+    },
+    {
+      "id": 10,
+      "q": "der Chef = ?",
+      "options": [
+        "rekan",
+        "bos",
+        "siswa",
+        "tamu"
+      ],
+      "answer": 1,
+      "explain": "bos. ✓ Jawaban benar: bos."
     }
   ]
 }

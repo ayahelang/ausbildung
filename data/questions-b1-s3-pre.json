@@ -1,66 +1,127 @@
 {
   "sessionId": "b1-s3",
   "type": "pretest",
-  "title": "Pre-Test B1-S3",
+  "title": "Pre-Test: Review Bewerbung",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "'Krankenkasse' =",
+      "q": "Vorstellungsgespräch = ?",
       "options": [
-        "asuransi kesehatan",
-        "stasiun",
-        "perpustakaan"
+        "CV",
+        "wawancara",
+        "gaji",
+        "kontrak"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "wawancara. ✓ Jawaban benar: wawancara."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "Relativsätze menjelaskan:",
+      "q": "um ... zu untuk?",
       "options": [
-        "nomor telepon saja",
-        "nomina dengan info tambahan",
-        "cuaca wajib"
+        "alasan",
+        "tujuan",
+        "waktu",
+        "tempat"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "tujuan. ✓ Jawaban benar: tujuan."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'seit' + waktu sering =",
+      "q": "zuverlässig = ?",
       "options": [
-        "titik waktu selesai",
-        "durasi sampai sekarang"
+        "malas",
+        "dapat diandalkan",
+        "marah",
+        "lambat"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "andal. ✓ Jawaban benar: dapat diandalkan."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Duales System melibatkan:",
+      "q": "Formal wawancara pakai?",
       "options": [
-        "hanya YouTube",
-        "Betrieb + Berufsschule",
-        "hanya ujian online"
+        "du",
+        "Sie",
+        "ihr",
+        "euch"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Sie. ✓ Jawaban benar: «Sie». ✗ «du» (bukan jawaban tepat di sini). ✗ «ihr» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'Kaution' =",
+      "q": "Bewerbung = ?",
       "options": [
-        "jaminan sewa",
-        "nilai ujian",
-        "jenis kereta"
+        "wawancara",
+        "lamaran",
+        "CV",
+        "gaji"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "lamaran. ✓ Jawaban benar: lamaran."
+    },
+    {
+      "id": 6,
+      "q": "Lebenslauf = ?",
+      "options": [
+        "surat",
+        "CV",
+        "wawancara",
+        "libur"
+      ],
+      "answer": 1,
+      "explain": "CV. ✓ Jawaban benar: CV."
+    },
+    {
+      "id": 7,
+      "q": "teamfähig = ?",
+      "options": [
+        "sendiri",
+        "kerja tim",
+        "malas",
+        "marah"
+      ],
+      "answer": 1,
+      "explain": "tim. ✓ Jawaban benar: kerja tim."
+    },
+    {
+      "id": 8,
+      "q": "lernbereit = ?",
+      "options": [
+        "tidak mau belajar",
+        "siap belajar",
+        "sudah pintar",
+        "bosan"
+      ],
+      "answer": 1,
+      "explain": "siap belajar. ✓ Jawaban benar: siap belajar."
+    },
+    {
+      "id": 9,
+      "q": "Passiv pakai?",
+      "options": [
+        "haben",
+        "werden + Partizip II",
+        "nur sein",
+        "können"
+      ],
+      "answer": 1,
+      "explain": "werden. ✓ Jawaban benar: werden + Partizip II. ✗ «können» (bukan jawaban tepat di sini)."
+    },
+    {
+      "id": 10,
+      "q": "motiviert = ?",
+      "options": [
+        "bosan",
+        "termotivasi",
+        "lelah",
+        "sakit"
+      ],
+      "answer": 1,
+      "explain": "termotivasi. ✓ Jawaban benar: termotivasi."
     }
   ]
 }

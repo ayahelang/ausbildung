@@ -1,123 +1,80 @@
 {
   "sessionId": "b2-s1",
-  "title": "Komplexe Meinung & Diskussion",
-  "titleId": "Pendapat Kompleks & Diskusi",
+  "title": "Komplexe Texte & Diskussion",
+  "titleId": "Teks Kompleks & Diskusi",
   "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi",
-      "contentId": "Argumentasi mendalam, debat, pro-kontra berlapis; Konjunktiv II lanjutan, Nominalisierung, konnektor kompleks.",
-      "contentDe": "Komplex argumentieren und diskutieren."
+      "title": "Sesi 11 – B2",
+      "contentId": "B2 = tingkat yang membuat kamu nyaman di Berufsschule dan percakapan kerja. Di sini belajar memahami teks kompleks dan berdiskusi.",
+      "contentDe": "Komplexe Texte verstehen und diskutieren."
     },
     {
       "type": "vocab",
-      "title": "📚 Kosakata",
+      "title": "📚 Redemittel Diskusi",
       "items": [
         {
-          "de": "einerseits … andererseits",
-          "id": "di satu sisi … di sisi lain",
-          "example": "Einerseits spart man Zeit, andererseits fehlt der Kontakt.",
-          "exampleId": "Di satu sisi menghemat waktu, di sisi lain kurang kontak."
+          "de": "Meines Erachtens / Ich bin der Ansicht, dass",
+          "id": "Menurut hemat saya / Saya berpendapat bahwa",
+          "example": "Meines Erachtens ist B2 sehr wichtig."
         },
         {
-          "de": "darüber hinaus / darüber hinaus hinausgehend",
-          "id": "selain itu",
-          "example": "Darüber hinaus muss man die Kosten bedenken.",
-          "exampleId": "Selain itu biaya harus dipertimbangkan."
+          "de": "Dem stimme ich zu / Dem muss ich widersprechen",
+          "id": "Saya setuju / Saya harus membantah",
+          "example": "Dem stimme ich voll und ganz zu."
         },
         {
-          "de": "im Gegensatz zu",
-          "id": "berbeda dengan",
-          "example": "Im Gegensatz zu früher ist alles digital.",
-          "exampleId": "Berbeda dengan dulu, semuanya digital."
+          "de": "Einerseits ... andererseits ... / Im Gegensatz dazu",
+          "id": "Di satu sisi ... di sisi lain / Sebaliknya",
+          "example": "Im Gegensatz dazu sieht die Praxis anders aus."
         },
         {
-          "de": "es lässt sich nicht leugnen, dass",
-          "id": "tidak bisa disangkal bahwa",
-          "example": "Es lässt sich nicht leugnen, dass KI den Alltag verändert.",
-          "exampleId": "Tidak bisa disangkal bahwa AI mengubah sehari-hari."
+          "de": "Zusammenfassend lässt sich sagen, dass",
+          "id": "Secara ringkas dapat dikatakan bahwa",
+          "example": "Zusammenfassend lässt sich sagen, dass Übung den Meister macht."
         },
         {
-          "de": "zu einem Kompromiss kommen",
-          "id": "mencapai kompromi",
-          "example": "Am Ende sind wir zu einem Kompromiss gekommen.",
-          "exampleId": "Pada akhirnya kami mencapai kompromi."
+          "de": "Meines Erachtens",
+          "id": "Menurut hemat saya",
+          "example": "Meines Erachtens ist B2 wichtig."
         },
         {
-          "de": "die Auswirkung / die Herausforderung",
-          "id": "dampak / tantangan",
-          "example": "Das hat große Auswirkungen auf die Ausbildung.",
-          "exampleId": "Itu berdampak besar pada Ausbildung."
+          "de": "Dem stimme ich zu",
+          "id": "Saya setuju",
+          "example": "Dem stimme ich voll zu."
+        },
+        {
+          "de": "Im Gegensatz dazu",
+          "id": "Sebaliknya",
+          "example": "Im Gegensatz dazu ist die Praxis anders."
+        },
+        {
+          "de": "Zusammenfassend lässt sich sagen",
+          "id": "Secara ringkas dapat dikatakan",
+          "example": "Zusammenfassend lässt sich sagen, dass ..."
         }
       ]
     },
     {
       "type": "grammar",
-      "title": "🧩 Grammatik",
+      "title": "🧩 Grammatik B2",
       "blocks": [
         {
-          "title": "Konjunktiv II lanjutan",
-          "explanation": "hätte / wäre / würde + Partizip/Inf",
-          "explanationId": "Pengandaian masa lalu & saran sopan.",
+          "title": "Partizipialattribute",
+          "explanation": "Partizip sebagai atribut di depan kata benda (gaya tertulis Jerman).",
           "examples": [
-            "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
-            "An deiner Stelle würde ich das klären."
-          ],
-          "examplesId": [
-            "Seandainya saya tahu, saya datang lebih awal.",
-            "Andai saya di posisimu, saya akan mengklarifikasi itu."
+            "die in Deutschland anerkannte Ausbildung",
+            "die vom Betrieb angebotene Stelle"
           ]
         },
         {
-          "title": "Nominalisierung",
-          "explanation": "Verb/Adj → Nomen",
-          "explanationId": "Gaya formal tertulis.",
+          "title": "Konjunktiv I (intro)",
+          "explanation": "Untuk laporan tidak langsung (berita, formal).",
           "examples": [
-            "Die Einführung neuer Regeln führt zu Problemen."
-          ],
-          "examplesId": [
-            "Penerapan aturan baru menyebabkan masalah."
+            "Er sagt, er habe keine Zeit.",
+            "Sie behauptet, die Prüfung sei schwer."
           ]
-        },
-        {
-          "title": "Konnektoren komplex",
-          "explanation": "zwar … aber / je … desto / indem",
-          "explanationId": "",
-          "examples": [
-            "Zwar ist es teuer, aber es lohnt sich.",
-            "Je mehr man übt, desto sicherer wird man."
-          ],
-          "examplesId": [
-            "Memang mahal, tapi sepadan.",
-            "Semakin sering berlatih, semakin yakin."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "dialogue",
-      "title": "💬 Dialog",
-      "lines": [
-        {
-          "speaker": "A",
-          "de": "Sollte Homeoffice für Azubis möglich sein?",
-          "id": "Haruskah home office dimungkinkan untuk Azubi?"
-        },
-        {
-          "speaker": "B",
-          "de": "Einerseits fördert es die Selbstständigkeit. Andererseits fehlt der direkte Austausch im Betrieb.",
-          "id": "Di satu sisi mendorong kemandirian. Di sisi lain kurang interaksi langsung di perusahaan."
-        },
-        {
-          "speaker": "A",
-          "de": "Welchen Kompromiss schlägst du vor?",
-          "id": "Kompromi apa yang kamu usulkan?"
-        },
-        {
-          "speaker": "B",
-          "de": "Ein bis zwei Tage pro Woche wären sinnvoll, sofern die Aufgaben klar sind.",
-          "id": "Satu sampai dua hari per minggu masuk akal, selama tugasnya jelas."
         }
       ]
     },
@@ -125,9 +82,8 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Latih struktur: tesis → argumen → contoh → bantahan → kesimpulan.",
-        "Hindari hanya 'ich finde'; pakai formal connectors.",
-        "Tulis 150 kata pro/kontra satu topik Ausbildung."
+        "Baca berita sederhana (Nachrichtenleicht / Deutsche Welle Langsam).",
+        "Latih berpendapat 2–3 menit tanpa teks."
       ]
     }
   ]

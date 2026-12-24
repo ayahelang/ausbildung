@@ -1,456 +1,307 @@
 {
   "sessionId": "b1-s1",
   "type": "posttest",
-  "title": "Post-Test B1-S1: Meinung & Argumentation · bank besar 35",
+  "title": "Post-Test: Meinung & Argumentation (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "'Meiner Meinung nach' dipakai untuk:",
+      "q": "Meiner Meinung nach = ?",
       "options": [
-        "menyapa",
-        "mengungkapkan pendapat",
-        "menanyakan harga",
-        "mengakhiri email saja"
+        "Menurut saya",
+        "Tidak setuju",
+        "Tidak tahu",
+        "Harus"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "Menurut pendapat saya. ✓ «Menurut saya» = Menurut saya."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "Pasangan kontras yang tepat:",
+      "q": "obwohl vs trotzdem benar?",
       "options": [
-        "obwohl / trotzdem",
-        "weil / dass hanya",
-        "und / oder saja"
+        "obwohl = meskipun, verb di akhir",
+        "trotzdem = meskipun verb di akhir",
+        "sama persis",
+        "obwohl tidak di B1"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "obwohl anak kalimat. ✓ Jawaban benar: «obwohl = meskipun, verb di akhir»."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "Kalimat benar:",
+      "q": "Ich will nach DE. _____ lerne ich Deutsch.",
       "options": [
-        "Obwohl es regnet, gehe ich spazieren.",
-        "Obwohl es regnet, ich gehe spazieren."
+        "Obwohl",
+        "Deshalb",
+        "Wenn",
+        "Ob"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Deshalb = oleh karena itu. ✓ Jawaban benar: Deshalb. ✗ «Obwohl» (bukan jawaban tepat di sini). ✗ «Wenn» (bukan jawaban tepat di sini)."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "'deshalb' menunjukkan:",
+      "q": "Lebih sopan 'saya ingin':",
       "options": [
-        "kontras",
-        "akibat",
-        "syarat",
-        "pilihan"
+        "Ich will",
+        "Ich würde gerne",
+        "Ich muss",
+        "Ich darf"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "würde gerne. ✓ Jawaban benar: «Ich würde gerne». ✗ «Ich will» (bukan jawaban tepat di sini). ✗ «Ich muss» (bukan jawaban tepat di sini). ✗ «Ich darf» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "Konjunktiv II sering untuk:",
+      "q": "Der Vorteil ist = ?",
       "options": [
-        "hanya masa lalu wajib",
-        "sopan/pengandaian",
-        "imperatif kasar"
+        "Kerugian",
+        "Keuntungan",
+        "Pendapat",
+        "Masalah"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "keuntungan. ✓ Jawaban benar: Keuntungan."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "'zustimmen' =",
+      "q": "_____ es schwer ist, mache ich weiter.",
       "options": [
-        "menentang",
-        "setuju",
-        "menunda",
-        "membayar"
+        "Deshalb",
+        "Obwohl",
+        "Darum",
+        "Trotzdem"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Obwohl. ✓ Jawaban benar: «Obwohl»."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "Struktur opini yang baik:",
+      "q": "Frasa bagus mulai pendapat?",
       "options": [
-        "hanya kesimpulan",
-        "pendapat-alasan-contoh",
-        "hanya contoh tanpa pendapat"
+        "Ich bin müde",
+        "Ich finde, dass ...",
+        "Was kostet das?",
+        "Ich habe Hunger"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Ich finde, dass. ✓ Jawaban benar: «Ich finde, dass ...». ✗ «Ich bin müde» (bukan jawaban tepat di sini). ✗ «Was kostet das?» (bukan jawaban tepat di sini). ✗ «Ich habe Hunger» = saya lapar."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "'Es kommt darauf an' ≈",
+      "q": "Einerseits ... andererseits untuk?",
       "options": [
-        "itu mustahil",
-        "tergantung",
-        "saya setuju total",
-        "tidak peduli"
+        "hitung",
+        "dua sisi pro-kontra",
+        "sapa",
+        "pesan"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "pro-kontra. ✓ Jawaban benar: dua sisi pro-kontra."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "Pilih formal opinion:",
+      "q": "Schreiben B1 penting?",
       "options": [
-        "Blöd!",
-        "Meiner Ansicht nach ist das problematisch.",
-        "Nee."
+        "hanya pendek",
+        "beri alasan weil/deshalb",
+        "tanpa struktur",
+        "hanya A1 vocab"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "alasan + struktur. ✓ Jawaban benar: «beri alasan weil/deshalb»."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "'Vorteil' lawannya:",
+      "q": "Trotzdem posisi?",
       "options": [
-        "Ergebnis",
-        "Nachteil",
-        "Anfang",
-        "Beispiel"
+        "hanya akhir",
+        "posisi 1 atau tengah",
+        "hanya anak kalimat",
+        "tidak boleh"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "adverb posisi 1/tengah. ✓ Jawaban benar: posisi 1 atau tengah."
     },
     {
       "id": 11,
-      "type": "rf",
-      "text": "Viele Menschen finden Homeoffice praktisch. Trotzdem fehlt manchen der direkte Kontakt zu den Kollegen.",
-      "q": "Manche vermissen den direkten Kontakt.",
-      "answer": true,
-      "explain": "Sesuai teks.",
+      "q": "Ich bin der Meinung, dass = ?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "Saya rasa bahwa",
+        "Saya harus",
+        "Saya bisa",
+        "Saya tidak"
+      ],
+      "answer": 0,
+      "explain": "berpendapat bahwa. ✓ Jawaban benar: Saya rasa bahwa."
     },
     {
       "id": 12,
-      "type": "rf",
-      "text": "Viele Menschen finden Homeoffice praktisch. Trotzdem fehlt manchen der direkte Kontakt zu den Kollegen.",
-      "q": "Alle Menschen lehnen Homeoffice ab.",
-      "answer": false,
-      "explain": "Tidak sesuai teks.",
+      "q": "Nachteil = ?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "keuntungan",
+        "kerugian",
+        "pendapat",
+        "contoh"
+      ],
+      "answer": 1,
+      "explain": "kerugian. ✓ Jawaban benar: kerugian."
     },
     {
       "id": 13,
-      "type": "listening",
-      "audioText": "Meiner Meinung nach sollte man soziale Medien nur begrenzt nutzen, weil sie Zeit kosten können.",
-      "q": "Was ist die Meinung der Person?",
+      "q": "darum / deswegen mirip?",
       "options": [
-        "Pakai media sosial tanpa batas",
-        "Batasi penggunaan karena bisa memakan waktu",
-        "Hapus semua akun wajib",
-        "Tidak punya opini"
+        "obwohl",
+        "deshalb",
+        "wenn",
+        "ob"
       ],
       "answer": 1,
-      "explain": "Dengarkan kata kunci."
+      "explain": "deshalb. ✓ Jawaban benar: deshalb. ✗ «obwohl» (bukan jawaban tepat di sini). ✗ «wenn» (bukan jawaban tepat di sini)."
     },
     {
       "id": 14,
-      "type": "matching",
-      "q": "Pasangkan istilah dengan artinya:",
-      "left": [
-        "der Vorteil",
-        "widersprechen",
-        "trotzdem",
-        "deshalb"
+      "q": "trotzdem contoh benar?",
+      "options": [
+        "Trotzdem ich müde bin, lerne ich",
+        "Ich bin müde. Trotzdem lerne ich",
+        "Trotzdem lerne, ich müde",
+        "Ich trotzdem bin müde"
       ],
-      "right": [
-        "meskipun demikian",
-        "karena itu",
-        "kelebihan",
-        "menentang"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Cocokkan kosakata sesi ini."
+      "answer": 1,
+      "explain": "kalimat terpisah + trotzdem. ✓ Jawaban benar: «Ich bin müde. Trotzdem lerne ich». ✗ «Trotzdem ich müde bin, lerne ich» (bukan jawaban tepat di sini). ✗ «Trotzdem lerne, ich müde» (bukan jawaban tepat di sini). ✗ «Ich trotzdem bin müde» (bukan jawaban tepat di sini)."
     },
     {
       "id": 15,
-      "type": "schreiben",
-      "q": "Tulis opini singkat (B1): pro atau kontra HP di tempat kerja / Ausbildung.",
-      "promptPoints": [
-        "Nyatakan pendapat",
-        "Satu alasan",
-        "Satu contoh atau akibat"
+      "q": "Konjunktiv II sering pakai?",
+      "options": [
+        "machte",
+        "würde + infinitif",
+        "hat gemacht",
+        "ist gegangen"
       ],
-      "minWords": 40,
-      "modelAnswer": "Meiner Meinung nach sollte man während der Arbeit das Handy nur privat wenig nutzen. Es lenkt ab und deshalb sinkt die Konzentration. In Pausen kann man selbstverständlich Nachrichten lesen.",
-      "modelAnswerId": "Menurut saya saat kerja HP pribadi sebaiknya minim. Itu mengalihkan fokus sehingga konsentrasi turun. Di waktu istirahat tentu boleh membaca pesan.",
-      "explain": "Bandingkan struktur & kosakata."
+      "answer": 1,
+      "explain": "würde + inf. ✓ Jawaban benar: «würde + infinitif». ✗ «hat gemacht» (bukan jawaban tepat di sini). ✗ «ist gegangen» (bukan jawaban tepat di sini)."
     },
     {
       "id": 16,
-      "type": "mc",
-      "q": "'zustimmen' = (ulangi pemahaman)",
+      "q": "Aus diesem Grund = ?",
       "options": [
-        "menentang",
-        "setuju",
-        "menunda",
-        "membayar"
+        "meskipun",
+        "oleh karena itu",
+        "jika",
+        "atau"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "oleh karena itu. ✓ Jawaban benar: oleh karena itu."
     },
     {
       "id": 17,
-      "type": "mc",
-      "q": "Struktur opini yang baik: (ulangi pemahaman)",
+      "q": "Di forum B1, struktur baik?",
       "options": [
-        "hanya kesimpulan",
-        "pendapat-alasan-contoh",
-        "hanya contoh tanpa pendapat"
+        "hanya 1 kalimat",
+        "pendapat + alasan + contoh",
+        "hanya tanya",
+        "hanya sapa"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "pendapat+alasan+contoh. ✓ Jawaban benar: pendapat + alasan + contoh."
     },
     {
       "id": 18,
-      "type": "mc",
-      "q": "'Es kommt darauf an' ≈ (ulangi pemahaman)",
+      "q": "Was hältst du von ...? = ?",
       "options": [
-        "itu mustahil",
-        "tergantung",
-        "saya setuju total",
-        "tidak peduli"
+        "Berapa harga?",
+        "Bagaimana pendapatmu tentang?",
+        "Di mana?",
+        "Kapan?"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "pendapat tentang. ✓ Jawaban benar: Bagaimana pendapatmu tentang?."
     },
     {
       "id": 19,
-      "type": "mc",
-      "q": "'Meiner Meinung nach' dipakai untuk: · ekstra",
+      "q": "obwohl saya lelah, saya belajar – benar:",
       "options": [
-        "menyapa",
-        "mengungkapkan pendapat",
-        "menanyakan harga",
-        "mengakhiri email saja"
+        "Obwohl ich müde bin, lerne ich",
+        "Obwohl ich bin müde, lerne ich",
+        "Obwohl müde ich bin",
+        "Ich obwohl müde lerne"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "verb di akhir: bin. ✓ Jawaban benar: «Obwohl ich müde bin, lerne ich». ✗ «Obwohl ich bin müde, lerne ich» (bukan jawaban tepat di sini). ✗ «Obwohl müde ich bin» (bukan jawaban tepat di sini). ✗ «Ich obwohl müde lerne» (bukan jawaban tepat di sini)."
     },
     {
       "id": 20,
-      "type": "mc",
-      "q": "Pasangan kontras yang tepat: · ekstra",
+      "q": "Redemittel artinya?",
       "options": [
-        "obwohl / trotzdem",
-        "weil / dass hanya",
-        "und / oder saja"
+        "kosakata angka",
+        "frasa siap pakai",
+        "tata bahasa",
+        "huruf"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "frasa siap pakai. ✓ Jawaban benar: frasa siap pakai."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "Kalimat benar: · ekstra",
+      "q": "Ich finde es gut, weil ... pola?",
       "options": [
-        "Obwohl es regnet, gehe ich spazieren.",
-        "Obwohl es regnet, ich gehe spazieren."
+        "pendapat + alasan",
+        "hanya pendapat",
+        "hanya alasan",
+        "perintah"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "pendapat+alasan. ✓ Jawaban benar: pendapat + alasan."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "'deshalb' menunjukkan: · ekstra",
+      "q": "B1 butuh bisa?",
       "options": [
-        "kontras",
-        "akibat",
-        "syarat",
-        "pilihan"
+        "hanya menyapa",
+        "menyatakan & membela pendapat",
+        "hanya angka",
+        "hanya makanan"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "argumentasi. ✓ Jawaban benar: menyatakan & membela pendapat."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "Konjunktiv II sering untuk: · ekstra",
+      "q": "Liebe Grüße dipakai di?",
       "options": [
-        "hanya masa lalu wajib",
-        "sopan/pengandaian",
-        "imperatif kasar"
+        "email formal sangat kaku",
+        "email informal/semi",
+        "hanya lisan",
+        "tidak pernah"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "penutup email ramah. ✓ Jawaban benar: email informal/semi."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "'zustimmen' = · ekstra",
+      "q": "Zusammenfassend kann man sagen = ?",
       "options": [
-        "menentang",
-        "setuju",
-        "menunda",
-        "membayar"
+        "Pertama-tama",
+        "Secara ringkas dapat dikatakan",
+        "Sebaliknya",
+        "Selain itu"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "kesimpulan. ✓ Jawaban benar: Secara ringkas dapat dikatakan."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "Struktur opini yang baik: · ekstra",
+      "q": "Latihan berbicara B1: idealnya?",
       "options": [
-        "hanya kesimpulan",
-        "pendapat-alasan-contoh",
-        "hanya contoh tanpa pendapat"
+        "tidak perlu",
+        "1–2 menit topik sederhana tiap hari",
+        "hanya tulis",
+        "hanya dengar"
       ],
       "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "'Es kommt darauf an' ≈ · ekstra",
-      "options": [
-        "itu mustahil",
-        "tergantung",
-        "saya setuju total",
-        "tidak peduli"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "Pilih formal opinion: · ekstra",
-      "options": [
-        "Blöd!",
-        "Meiner Ansicht nach ist das problematisch.",
-        "Nee."
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "'Vorteil' lawannya: · ekstra",
-      "options": [
-        "Ergebnis",
-        "Nachteil",
-        "Anfang",
-        "Beispiel"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "'zustimmen' = (ulangi pemahaman) · ekstra",
-      "options": [
-        "menentang",
-        "setuju",
-        "menunda",
-        "membayar"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "Struktur opini yang baik: (ulangi pemahaman) · ekstra",
-      "options": [
-        "hanya kesimpulan",
-        "pendapat-alasan-contoh",
-        "hanya contoh tanpa pendapat"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "'Es kommt darauf an' ≈ (ulangi pemahaman) · ekstra",
-      "options": [
-        "itu mustahil",
-        "tergantung",
-        "saya setuju total",
-        "tidak peduli"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "'Meiner Meinung nach' dipakai untuk: · ekstra",
-      "options": [
-        "menyapa",
-        "mengungkapkan pendapat",
-        "menanyakan harga",
-        "mengakhiri email saja"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "Pasangan kontras yang tepat: · ekstra",
-      "options": [
-        "obwohl / trotzdem",
-        "weil / dass hanya",
-        "und / oder saja"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Kalimat benar: · ekstra",
-      "options": [
-        "Obwohl es regnet, gehe ich spazieren.",
-        "Obwohl es regnet, ich gehe spazieren."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "'deshalb' menunjukkan: · ekstra",
-      "options": [
-        "kontras",
-        "akibat",
-        "syarat",
-        "pilihan"
-      ],
-      "answer": 1,
-      "explain": ""
+      "explain": "praktik lisan rutin. ✓ Jawaban benar: 1–2 menit topik sederhana tiap hari."
     }
   ]
 }

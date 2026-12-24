@@ -1,431 +1,307 @@
 {
   "sessionId": "b2-s4",
   "type": "posttest",
-  "title": "Post-Test B2-S4: Prüfung B2 & Ausbildung-ready · bank besar 35",
+  "title": "Post-Test: Persiapan Ujian B2 (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Goethe B2 Lesen memuat sekitar:",
+      "q": "Meines Erachtens artinya?",
       "options": [
-        "5 item",
-        "30 item",
-        "100 essay"
+        "Menurut hemat saya",
+        "Saya harus",
+        "Saya bisa",
+        "Saya dari"
       ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 0,
+      "explain": "Pendapat formal. ✓ Jawaban benar: Menurut hemat saya."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "Schreiben B2 tipikal:",
+      "q": "Dem stimme ich zu = ?",
       "options": [
-        "1 kata",
-        "Forumsbeitrag + formelle Nachricht",
-        "hanya matching"
+        "Saya menolak",
+        "Saya setuju",
+        "Saya bertanya",
+        "Saya diam"
       ],
       "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "Setuju. ✓ Jawaban benar: Saya setuju."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "Lulus modul B2 umumnya:",
+      "q": "Partizipialattribut contoh?",
       "options": [
-        "60/100",
-        "10/100",
-        "lulus otomatis"
+        "die anerkannte Ausbildung",
+        "Ich gehe",
+        "Hallo",
+        "Danke"
       ],
       "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "Partizip sebagai atribut. ✓ Jawaban benar: «die anerkannte Ausbildung». ✗ «Ich gehe» (bukan jawaban tepat di sini). ✗ «Hallo» = halo (informal). ✗ «Danke» = terima kasih."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Saat Hören B2, sebagian rekaman:",
+      "q": "Konjunktiv I dipakai untuk?",
       "options": [
-        "selalu 5x",
-        "bisa hanya 1x — fokus global dulu",
-        "tidak ada audio"
+        "perintah",
+        "laporan tidak langsung",
+        "angka",
+        "waktu"
       ],
       "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "indirect speech. ✓ Jawaban benar: laporan tidak langsung."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'paraphrasieren' berguna di Sprechen untuk:",
+      "q": "die Berufsschule = ?",
       "options": [
-        "mengulangi ide dengan kata lain / cek pemahaman",
-        "menghapus lawan bicara"
+        "universitas",
+        "sekolah vokasi Ausbildung",
+        "kafe",
+        "RS"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "Berufsschule. ✓ Jawaban benar: sekolah vokasi Ausbildung."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "Struktur argumentasi:",
+      "q": "Sicherheitsunterweisung = ?",
       "options": [
-        "These–Begründung–Beispiel–Schluss",
-        "hanya Schluss"
+        "gaji",
+        "briefing keselamatan",
+        "libur",
+        "ujian"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "keselamatan kerja. ✓ Jawaban benar: briefing keselamatan."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "Azubi siap kerja unggul dalam:",
+      "q": "Passiv proses memakai?",
       "options": [
-        "hanya teori tanpa sikap",
-        "Pünktlichkeit, Team, Kommunikation",
-        "hanya bekerja sendirian tanpa komunikasi"
+        "haben",
+        "werden + Partizip",
+        "sein saja",
+        "können"
       ],
       "answer": 1,
-      "explain": "Azubi yang siap kerja menonjol di ketepatan waktu (Pünktlichkeit), kerja tim, dan komunikasi — bukan hanya teori."
+      "explain": "werden + Partizip. ✓ Jawaban benar: werden + Partizip. ✗ «können» (bukan jawaban tepat di sini)."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "Perbedaan mencolok B2 vs B1:",
+      "q": "dennoch = ?",
       "options": [
-        "argumen & tulisan lebih kompleks",
-        "tidak ada speaking"
+        "karena",
+        "meskipun demikian",
+        "jika",
+        "atau"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "meskipun demikian. ✓ Jawaban benar: meskipun demikian."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "'Fachkraft' =",
+      "q": "An deiner Stelle würde ich ... = ?",
       "options": [
-        "tenaga ahli",
-        "pemula total tanpa pelatihan"
+        "Saya di tempatmu akan...",
+        "Saya harus",
+        "Saya dari",
+        "Saya tidak"
       ],
       "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "Konjunktiv II saran. ✓ Jawaban benar: Saya di tempatmu akan..."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "Strategi modul lemah:",
+      "q": "Relatif 'deren' = ?",
       "options": [
-        "abaikan",
-        "latih modul terlemah lebih intensif dulu"
+        "yang (genitif feminin/plural)",
+        "yang (nominatif)",
+        "dan",
+        "atau"
       ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 0,
+      "explain": "genitif. ✓ Jawaban benar: yang (genitif feminin/plural)."
     },
     {
       "id": 11,
-      "type": "rf",
-      "text": "Im Goethe-B2-Schreiben verfasst man häufig einen Forumsbeitrag von etwa 150 Wörtern und eine formelle Nachricht von etwa 100 Wörtern. Die Bestehensgrenze liegt bei 60 Punkten pro Modul.",
-      "q": "Ein Forumsbeitrag kann Teil der B2-Prüfung sein.",
-      "answer": true,
-      "explain": "Sesuai teks.",
+      "q": "Goethe B2 modul lulus min?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "answer": 1,
+      "explain": "60/100. ✓ Jawaban benar: 60."
     },
     {
       "id": 12,
-      "type": "rf",
-      "text": "Im Goethe-B2-Schreiben verfasst man häufig einen Forumsbeitrag von etwa 150 Wörtern und eine formelle Nachricht von etwa 100 Wörtern. Die Bestehensgrenze liegt bei 60 Punkten pro Modul.",
-      "q": "Man braucht 20 Punkte pro Modul zum Bestehen.",
-      "answer": false,
-      "explain": "Tidak sesuai teks.",
+      "q": "Visa Ausbildung hukum min?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "A1",
+        "A2",
+        "B1",
+        "C1"
+      ],
+      "answer": 2,
+      "explain": "B1 (§16a AufenthG). ✓ Jawaban benar: B1."
     },
     {
       "id": 13,
-      "type": "listening",
-      "audioText": "Zuerst möchte ich auf die Vorteile eingehen. Anschließend diskutiere ich mögliche Lösungen.",
-      "q": "Was macht die Person?",
+      "q": "Pflege sering minta?",
       "options": [
-        "Menyusun struktur presentasi/argumen",
-        "Membeli tiket",
-        "Membatalkan ujian"
+        "A2",
+        "B1 saja",
+        "B2",
+        "C2"
       ],
-      "answer": 0,
-      "explain": "Dengarkan kata kunci."
+      "answer": 2,
+      "explain": "B2 + Fachsprache. ✓ Jawaban benar: B2."
     },
     {
       "id": 14,
-      "type": "matching",
-      "q": "Pasangkan istilah dengan artinya:",
-      "left": [
-        "der Forumsbeitrag",
-        "die Fachkraft",
-        "nachfragen",
-        "die Argumentationsstruktur"
+      "q": "Zusammenfassend lässt sich sagen = ?",
+      "options": [
+        "Pertama",
+        "Secara ringkas dapat dikatakan",
+        "Sebaliknya",
+        "Selain itu"
       ],
-      "right": [
-        "bertanya ulang",
-        "struktur argumentasi",
-        "kiriman forum",
-        "tenaga ahli"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Cocokkan kosakata sesi ini.",
-      "options": []
+      "answer": 1,
+      "explain": "kesimpulan formal. ✓ Jawaban benar: Secara ringkas dapat dikatakan."
     },
     {
       "id": 15,
-      "type": "schreiben",
-      "q": "Tulis Forumsbeitrag singkat B2: pendapat tentang kewajiban bahasa Jerman di tempat Arbeit + 1 saran.",
-      "promptPoints": [
-        "Pendapat jelas",
-        "Alasan",
-        "Saran praktis",
-        "Register sesuai forum"
+      "q": "die Reklamation = ?",
+      "options": [
+        "pujian",
+        "keluhan pelanggan",
+        "gaji",
+        "kontrak"
       ],
-      "minWords": 40,
-      "modelAnswer": "Hallo zusammen, meiner Ansicht nach ist Deutsch am Arbeitsplatz wichtig, weil Sicherheitshinweise klar sein müssen. Gleichzeitig sollten Betriebe einfache Erklärungen und Mentoring anbieten, damit neue Azubis schneller verstehen. Viele Grüße!",
-      "modelAnswerId": "Halo semuanya, menurut saya bahasa Jerman di tempat kerja penting karena instruksi keselamatan harus jelas. Sekaligus perusahaan sebaiknya memberi penjelasan sederhana dan mentoring agar Azubi baru lebih cepat paham. Salam!",
-      "explain": "Bandingkan struktur & kosakata.",
-      "options": []
+      "answer": 1,
+      "explain": "keluhan. ✓ Jawaban benar: keluhan pelanggan."
     },
     {
       "id": 16,
-      "type": "mc",
-      "q": "Struktur argumentasi: (ulangi pemahaman)",
+      "q": "Im Gegensatz dazu = ?",
       "options": [
-        "These–Begründung–Beispiel–Schluss",
-        "hanya Schluss"
+        "Selain itu",
+        "Sebaliknya",
+        "Karena",
+        "Jika"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "sebaliknya. ✓ Jawaban benar: Sebaliknya."
     },
     {
       "id": 17,
-      "type": "mc",
-      "q": "Azubi siap kerja unggul dalam: (ulangi pemahaman)",
+      "q": "der Ausbilder = ?",
       "options": [
-        "hanya teori tanpa sikap",
-        "Pünktlichkeit, Team, Kommunikation",
-        "hanya bekerja sendirian tanpa komunikasi"
+        "siswa",
+        "pembimbing Ausbildung",
+        "pelanggan",
+        "dokter"
       ],
       "answer": 1,
-      "explain": "Azubi yang siap kerja menonjol di ketepatan waktu (Pünktlichkeit), kerja tim, dan komunikasi — bukan hanya teori."
+      "explain": "pembimbing. ✓ Jawaban benar: pembimbing Ausbildung."
     },
     {
       "id": 18,
-      "type": "mc",
-      "q": "Perbedaan mencolok B2 vs B1: (ulangi pemahaman)",
+      "q": "Dokumentation di kerja Jerman?",
       "options": [
-        "argumen & tulisan lebih kompleks",
-        "tidak ada speaking"
+        "opsional",
+        "sangat penting",
+        "tidak ada",
+        "hanya lisan"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "sangat penting. ✓ Jawaban benar: sangat penting."
     },
     {
       "id": 19,
-      "type": "mc",
-      "q": "Goethe B2 Lesen memuat sekitar: · ekstra",
+      "q": "vorausgesetzt, dass = ?",
       "options": [
-        "5 item",
-        "30 item",
-        "100 essay"
+        "kecuali",
+        "dengan syarat bahwa",
+        "meskipun",
+        "atau"
       ],
       "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "dengan syarat. ✓ Jawaban benar: dengan syarat bahwa."
     },
     {
       "id": 20,
-      "type": "mc",
-      "q": "Schreiben B2 tipikal: · ekstra",
+      "q": "B2 membuat kamu lebih siap di?",
       "options": [
-        "1 kata",
-        "Forumsbeitrag + formelle Nachricht",
-        "hanya matching"
+        "hanya wisata",
+        "Berufsschule & tempat kerja",
+        "hanya A1",
+        "tidak berguna"
       ],
       "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "Berufsschule & kerja. ✓ Jawaban benar: Berufsschule & tempat kerja."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "Lulus modul B2 umumnya: · ekstra",
+      "q": "telc / Goethe / ÖSD untuk B2?",
       "options": [
-        "60/100",
-        "10/100",
-        "lulus otomatis"
+        "tidak diterima",
+        "diterima untuk visa & kerja",
+        "hanya di Austria",
+        "hanya online"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "diterima. ✓ Jawaban benar: diterima untuk visa & kerja."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "Saat Hören B2, sebagian rekaman: · ekstra",
+      "q": "Listening B2 sering?",
       "options": [
-        "selalu 5x",
-        "bisa hanya 1x — fokus global dulu",
-        "tidak ada audio"
+        "diputar 3×",
+        "beberapa bagian hanya 1×",
+        "tidak ada listening",
+        "hanya baca"
       ],
       "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "latihan intensif perlu. ✓ Jawaban benar: beberapa bagian hanya 1×."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "'paraphrasieren' berguna di Sprechen untuk: · ekstra",
+      "q": "Nominalstil = ?",
       "options": [
-        "mengulangi ide dengan kata lain / cek pemahaman",
-        "menghapus lawan bicara"
+        "banyak kata benda (gaya formal tertulis)",
+        "hanya verb",
+        "hanya adj",
+        "salah eja"
       ],
       "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "gaya formal. ✓ Jawaban benar: banyak kata benda (gaya formal tertulis)."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "Struktur argumentasi: · ekstra",
+      "q": "Make it in Germany menyebut B1 untuk?",
       "options": [
-        "These–Begründung–Beispiel–Schluss",
-        "hanya Schluss"
+        "hanya wisata",
+        "visa Ausbildung (sebagai aturan)",
+        "tidak disebut",
+        "hanya C1"
       ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "answer": 1,
+      "explain": "B1 sebagai aturan. ✓ Jawaban benar: visa Ausbildung (sebagai aturan)."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "Azubi siap kerja unggul dalam: · ekstra",
+      "q": "Setelah B2 langkah praktis?",
       "options": [
-        "hanya teori tanpa sikap",
-        "Pünktlichkeit, Team, Kommunikation",
-        "hanya bekerja sendirian tanpa komunikasi"
+        "berhenti belajar",
+        "model tes resmi + praktik kerja/ Fachsprache",
+        "hanya hafal A1",
+        "tidak perlu ujian"
       ],
       "answer": 1,
-      "explain": "Azubi yang siap kerja menonjol di ketepatan waktu (Pünktlichkeit), kerja tim, dan komunikasi — bukan hanya teori."
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "Perbedaan mencolok B2 vs B1: · ekstra",
-      "options": [
-        "argumen & tulisan lebih kompleks",
-        "tidak ada speaking"
-      ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "'Fachkraft' = · ekstra",
-      "options": [
-        "tenaga ahli",
-        "pemula total tanpa pelatihan"
-      ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "Strategi modul lemah: · ekstra",
-      "options": [
-        "abaikan",
-        "latih modul terlemah lebih intensif dulu"
-      ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "Struktur argumentasi: (ulangi pemahaman) · ekstra",
-      "options": [
-        "These–Begründung–Beispiel–Schluss",
-        "hanya Schluss"
-      ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "Azubi siap kerja unggul dalam: (ulangi pemahaman) · ekstra",
-      "options": [
-        "hanya teori tanpa sikap",
-        "Pünktlichkeit, Team, Kommunikation",
-        "hanya bekerja sendirian tanpa komunikasi"
-      ],
-      "answer": 1,
-      "explain": "Azubi yang siap kerja menonjol di ketepatan waktu (Pünktlichkeit), kerja tim, dan komunikasi — bukan hanya teori."
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "Perbedaan mencolok B2 vs B1: (ulangi pemahaman) · ekstra",
-      "options": [
-        "argumen & tulisan lebih kompleks",
-        "tidak ada speaking"
-      ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "Goethe B2 Lesen memuat sekitar: · ekstra",
-      "options": [
-        "5 item",
-        "30 item",
-        "100 essay"
-      ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "Schreiben B2 tipikal: · ekstra",
-      "options": [
-        "1 kata",
-        "Forumsbeitrag + formelle Nachricht",
-        "hanya matching"
-      ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Lulus modul B2 umumnya: · ekstra",
-      "options": [
-        "60/100",
-        "10/100",
-        "lulus otomatis"
-      ],
-      "answer": 0,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "Saat Hören B2, sebagian rekaman: · ekstra",
-      "options": [
-        "selalu 5x",
-        "bisa hanya 1x — fokus global dulu",
-        "tidak ada audio"
-      ],
-      "answer": 1,
-      "explain": "Periksa kembali pilihan yang paling tepat sesuai konteks B2."
+      "explain": "tes resmi + praktik. ✓ Jawaban benar: model tes resmi + praktik kerja/ Fachsprache."
     }
   ]
 }

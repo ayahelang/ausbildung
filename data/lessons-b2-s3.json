@@ -1,54 +1,43 @@
 {
   "sessionId": "b2-s3",
-  "title": "Bewerbung & Interview B2",
-  "titleId": "Lamaran & Wawancara Tingkat B2",
+  "title": "Schreiben & Sprechen B2",
+  "titleId": "Menulis & Berbicara B2",
   "level": "B2",
   "sections": [
     {
       "type": "intro",
-      "title": "Sesi",
-      "contentId": "Anschreiben profesional, wawancara mendalam, soft skills; indirekte Rede, Passiv + Modal, register tinggi.",
-      "contentDe": "Professionelle Bewerbung und Interview."
+      "title": "Sesi 13",
+      "contentId": "Latihan menulis formal dan presentasi lisan setingkat B2.",
+      "contentDe": "Formelles Schreiben und Präsentieren."
     },
     {
       "type": "vocab",
-      "title": "📚 Kosakata",
+      "title": "📚 Konnektoren B2",
       "items": [
         {
-          "de": "das Anschreiben / die Motivation",
-          "id": "surat lamaran / motivasi",
-          "example": "In meinem Anschreiben erläutere ich meine Motivation.",
-          "exampleId": "Di surat lamaran saya menjelaskan motivasi."
+          "de": "dennoch / allerdings / darüber hinaus",
+          "id": "meskipun demikian / memang / selain itu",
+          "example": "Dennoch mache ich weiter."
         },
         {
-          "de": "die Qualifikation / die Kompetenz",
-          "id": "kualifikasi / kompetensi",
-          "example": "Meine Qualifikationen passen zur Stelle.",
-          "exampleId": "Kualifikasi saya cocok dengan posisi ini."
+          "de": "infolgedessen / infolgedessen / somit",
+          "id": "akibatnya / dengan demikian",
+          "example": "Somit ergibt sich folgende Lösung."
         },
         {
-          "de": "Konfliktfähigkeit / Eigeninitiative",
-          "id": "kemampuan kelola konflik / inisiatif",
-          "example": "Eigeninitiative wird im Betrieb geschätzt.",
-          "exampleId": "Inisiatif dihargai di perusahaan."
+          "de": "vorausgesetzt, dass / es sei denn",
+          "id": "dengan syarat / kecuali",
+          "example": "Vorausgesetzt, dass wir genug Zeit haben."
         },
         {
-          "de": "sich auf eine Stelle bewerben",
-          "id": "melamar suatu posisi",
-          "example": "Ich bewerbe mich auf die Stelle als ...",
-          "exampleId": "Saya melamar posisi sebagai ..."
+          "de": "vorausgesetzt, dass",
+          "id": "dengan syarat bahwa",
+          "example": "Vorausgesetzt, dass wir Zeit haben."
         },
         {
-          "de": "die Probezeit / die Übernahme",
-          "id": "masa percobaan / pengangkatan",
-          "example": "Nach der Probezeit ist eine Übernahme möglich.",
-          "exampleId": "Setelah masa percobaan, pengangkatan memungkinkan."
-        },
-        {
-          "de": "auf eine Frage eingehen",
-          "id": "menanggapi suatu pertanyaan",
-          "example": "Darauf möchte ich genauer eingehen.",
-          "exampleId": "Saya ingin menanggapi itu lebih rinci."
+          "de": "An deiner Stelle würde ich ...",
+          "id": "Seandainya saya di posisimu, saya akan ...",
+          "example": "An deiner Stelle würde ich das machen."
         }
       ]
     },
@@ -57,67 +46,20 @@
       "title": "🧩 Grammatik",
       "blocks": [
         {
-          "title": "Indirekte Rede",
-          "explanation": "Konjunktiv I / würde",
-          "explanationId": "Melaporkan ucapan orang lain secara formal.",
+          "title": "Konjunktiv II lanjutan",
+          "explanation": "Bukan hanya würde – bentuk ringkas (hätte, wäre, könnte...).",
           "examples": [
-            "Er sagte, er habe genug Erfahrung.",
-            "Sie meinte, sie würde sich freuen."
-          ],
-          "examplesId": [
-            "Dia bilang dia punya cukup pengalaman.",
-            "Dia bilang dia akan senang."
+            "Wenn ich Zeit hätte, würde ich mehr lernen.",
+            "An deiner Stelle würde ich das machen."
           ]
         },
         {
-          "title": "Passiv mit Modalverben",
-          "explanation": "muss / kann / sollte ... werden",
-          "explanationId": "",
+          "title": "Relativsätze kompleks",
+          "explanation": "Relatif dengan preposisi & genitif.",
           "examples": [
-            "Die Unterlagen müssen eingereicht werden.",
-            "Das Problem sollte schnell gelöst werden."
-          ],
-          "examplesId": [
-            "Dokumen harus diserahkan.",
-            "Masalah itu sebaiknya cepat diselesaikan."
+            "Der Betrieb, in dem ich arbeite, ...",
+            "Die Frau, deren Sohn Azubi ist, ..."
           ]
-        },
-        {
-          "title": "Höheres Register",
-          "explanation": "Nominalstil, Distanz",
-          "explanationId": "Hindari terlalu kolokuial di dokumen resmi.",
-          "examples": [
-            "Eine zeitnahe Rückmeldung wäre wünschenswert."
-          ],
-          "examplesId": [
-            "Tanggapan segera akan sangat diapresiasi."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "dialogue",
-      "title": "💬 Dialog",
-      "lines": [
-        {
-          "speaker": "A",
-          "de": "Warum sollten wir gerade Sie einstellen?",
-          "id": "Mengapa kami harus menerima Anda?"
-        },
-        {
-          "speaker": "B",
-          "de": "Weil ich sowohl fachlich als auch persönlich gut passe und schnell lerne.",
-          "id": "Karena saya cocok secara teknis maupun personal dan cepat belajar."
-        },
-        {
-          "speaker": "A",
-          "de": "Beschreiben Sie eine schwierige Situation im Team.",
-          "id": "Ceritakan situasi sulit dalam tim."
-        },
-        {
-          "speaker": "B",
-          "de": "In einem Projekt gab es einen Konflikt. Wir haben die Erwartungen geklärt und einen Plan erstellt.",
-          "id": "Dalam sebuah proyek ada konflik. Kami klarifikasi ekspektasi dan membuat rencana."
         }
       ]
     },
@@ -125,9 +67,8 @@
       "type": "tips",
       "title": "💡 Tips",
       "items": [
-        "Anschreiben ≠ ulang CV; fokus motivasi + nilai tambah.",
-        "Wawancara: jawab konkret dengan contoh.",
-        "Siapkan pertanyaan cerdas tentang duales System / Betreuung."
+        "Tulis 1 Stellungnahme (150–200 kata) per minggu.",
+        "Rekam presentasi 3 menit tentang topik Arbeit/Ausbildung."
       ]
     }
   ]

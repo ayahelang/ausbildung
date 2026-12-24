@@ -13,7 +13,7 @@
         "Saya tinggal"
       ],
       "answer": 1,
-      "explain": "Nama saya."
+      "explain": "Nama saya. ✓ Jawaban benar: Nama saya."
     },
     {
       "id": 2,
@@ -25,7 +25,7 @@
         "Hanya tidur"
       ],
       "answer": 1,
-      "explain": "Siang/formal."
+      "explain": "Siang/formal. ✓ Jawaban benar: Siang/formal."
     },
     {
       "id": 3,
@@ -37,7 +37,7 @@
         "Guten Morgen"
       ],
       "answer": 1,
-      "explain": "Ich komme aus ..."
+      "explain": "Ich komme aus . ✓ «Ich komme aus Indonesien» = saya berasal dari Indonesia. ✗ «Ich heiße Budi» = nama saya Budi. ✗ «Mir geht es gut» (bukan jawaban tepat di sini). ✗ «Guten Morgen» = selamat pagi."
     },
     {
       "id": 4,
@@ -49,7 +49,7 @@
         "ł"
       ],
       "answer": 0,
-      "explain": "ä ö ü ß."
+      "explain": "ä ö ü ß. ✓ Jawaban benar: «ä ö ü ß»."
     },
     {
       "id": 5,
@@ -61,7 +61,7 @@
         "Saya tidak tinggal"
       ],
       "answer": 1,
-      "explain": "tidak mengerti."
+      "explain": "tidak mengerti. ✓ Jawaban benar: Saya tidak mengerti."
     },
     {
       "id": 6,
@@ -73,7 +73,7 @@
         "Terima kasih"
       ],
       "answer": 1,
-      "explain": "Senang berkenalan."
+      "explain": "Senang berkenalan. ✓ Jawaban benar: Senang berkenalan."
     },
     {
       "id": 7,
@@ -85,7 +85,7 @@
         "sama dengan du"
       ],
       "answer": 1,
-      "explain": "Kapital."
+      "explain": "Kapital. ✓ Jawaban benar: huruf kapital."
     },
     {
       "id": 8,
@@ -97,7 +97,7 @@
         "Sampai jumpa"
       ],
       "answer": 0,
-      "explain": "Selamat pagi."
+      "explain": "Selamat pagi. ✓ Jawaban benar: Selamat pagi."
     },
     {
       "id": 9,
@@ -109,7 +109,7 @@
         "Berapa umur?"
       ],
       "answer": 1,
-      "explain": "Apa kabar?"
+      "explain": "Apa kabar?. ✓ Jawaban benar: Apa kabar?."
     },
     {
       "id": 10,
@@ -121,7 +121,7 @@
         "Halo"
       ],
       "answer": 1,
-      "explain": "Terima kasih."
+      "explain": "Terima kasih. ✓ Jawaban benar: Terima kasih."
     }
   ]
 }

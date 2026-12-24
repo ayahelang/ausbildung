@@ -1,416 +1,307 @@
 {
   "sessionId": "a1-s4",
   "type": "posttest",
-  "title": "Post-Test a1-s4 · Bank besar (target 90%+)",
+  "title": "Post-Test: Tempat Tinggal & Lokasi (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "'die Wohnung'",
+      "q": "Di mana stasiun? = ?",
       "options": [
-        "apartemen",
-        "mobil"
+        "Was ist der Bahnhof?",
+        "Wo ist der Bahnhof?",
+        "Wie ist der Bahnhof?",
+        "Wer ist der Bahnhof?"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Wo ist ...?. ✓ Jawaban benar: «Wo ist der Bahnhof?». ✗ «Was ist der Bahnhof?» (bukan jawaban tepat di sini). ✗ «Wie ist der Bahnhof?» (bukan jawaban tepat di sini). ✗ «Wer ist der Bahnhof?» (bukan jawaban tepat di sini)."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'es gibt' +",
+      "q": "Es gibt einen Supermarkt hier = ?",
       "options": [
-        "Akkusativ",
-        "tanpa objek selalu"
+        "Supermarket bagus",
+        "Ada supermarket di sini",
+        "Saya ke supermarket",
+        "Supermarket tutup"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Es gibt = Ada. ✓ Jawaban benar: Ada supermarket di sini."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'der Bahnhof'",
+      "q": "die Küche = ?",
       "options": [
-        "maskulin",
-        "feminin"
+        "kamar tidur",
+        "dapur",
+        "kamar mandi",
+        "ruang tamu"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "dapur. ✓ Jawaban benar: dapur."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "'Wo ist ...?'",
+      "q": "Ich wohne _____ einer Wohnung.",
       "options": [
-        "lokasi",
-        "harga saja"
+        "auf",
+        "in",
+        "an",
+        "neben"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "in. ✓ Jawaban benar: «in». ✗ «auf» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'das Zimmer'",
+      "q": "geradeaus = ?",
       "options": [
-        "kamar",
-        "cuaca"
+        "kiri",
+        "kanan",
+        "lurus",
+        "belok"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "lurus. ✓ Jawaban benar: lurus."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "'die Küche'",
+      "q": "Artikel 'rumah' yang benar?",
       "options": [
-        "dapur",
-        "KM"
+        "der Haus",
+        "die Haus",
+        "das Haus",
+        "den Haus"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "das Haus. ✓ Jawaban benar: «das Haus». ✗ «der Haus» (bukan jawaban tepat di sini). ✗ «die Haus» (bukan jawaban tepat di sini). ✗ «den Haus» (bukan jawaban tepat di sini)."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "Es gibt einen Park.",
+      "q": "dekat = ?",
       "options": [
-        "benar",
-        "salah"
+        "weit",
+        "in der Nähe",
+        "links",
+        "groß"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "in der Nähe. ✓ Jawaban benar: «in der Nähe». ✗ «groß» (bukan jawaban tepat di sini)."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "'das Krankenhaus'",
+      "q": "das Wohnzimmer = ?",
       "options": [
-        "RS",
-        "sekolah"
+        "kamar tidur",
+        "ruang tamu",
+        "dapur",
+        "kamar mandi"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "ruang tamu. ✓ Jawaban benar: ruang tamu."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "Artikel feminin",
+      "q": "Die Schule ist _____ dem Park.",
       "options": [
-        "die",
-        "der",
-        "das"
+        "in",
+        "auf",
+        "neben",
+        "zwischen"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "neben = di samping. ✓ Jawaban benar: neben. ✗ «in» (bukan jawaban tepat di sini). ✗ «auf» (bukan jawaban tepat di sini)."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "'Ich wohne in ...'",
+      "q": "Setelah ditanya arah, jawab sopan:",
       "options": [
-        "tinggal",
-        "makan"
+        "Tschüss",
+        "Bitte, gern geschehen!",
+        "Ich heiße ...",
+        "Ich habe Hunger"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Sama-sama. ✓ Jawaban benar: «Bitte, gern geschehen!». ✗ «Tschüss» = dadah (informal). ✗ «Ich heiße ...» (bukan jawaban tepat di sini). ✗ «Ich habe Hunger» = saya lapar."
     },
     {
       "id": 11,
-      "type": "mc",
-      "q": "'das Bad'",
+      "q": "das Schlafzimmer = ?",
       "options": [
-        "kamar mandi",
-        "stasiun"
+        "dapur",
+        "kamar tidur",
+        "ruang tamu",
+        "toilet"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "kamar tidur. ✓ Jawaban benar: kamar tidur."
     },
     {
       "id": 12,
-      "type": "mc",
-      "q": "'der Supermarkt'",
+      "q": "das Bad = ?",
       "options": [
-        "supermarket",
-        "bandara"
+        "dapur",
+        "kamar mandi",
+        "balkon",
+        "taman"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "kamar mandi. ✓ Jawaban benar: kamar mandi."
     },
     {
       "id": 13,
-      "type": "mc",
-      "q": "'die Schule'",
+      "q": "der Bahnhof = ?",
       "options": [
-        "sekolah",
-        "pabrik"
+        "halte bus",
+        "stasiun",
+        "bandara",
+        "pelabuhan"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "stasiun. ✓ Jawaban benar: stasiun."
     },
     {
       "id": 14,
-      "type": "mc",
-      "q": "Artikel netral",
+      "q": "links = ?",
       "options": [
-        "das",
-        "der",
-        "die"
+        "kanan",
+        "kiri",
+        "lurus",
+        "belakang"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "kiri. ✓ Jawaban benar: kiri."
     },
     {
       "id": 15,
-      "type": "mc",
-      "q": "Lokasi benar",
+      "q": "rechts = ?",
       "options": [
-        "Wo ist der Bahnhof?",
-        "Was ist der Bahnhof kosten?"
+        "kiri",
+        "kanan",
+        "lurus",
+        "depan"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "kanan. ✓ Jawaban benar: kanan."
     },
     {
       "id": 16,
-      "type": "rf",
-      "text": "In meiner Wohnung gibt es eine Küche, ein Bad und zwei Zimmer. Der Bahnhof ist nicht weit.",
-      "q": "Es gibt eine Küche in der Wohnung.",
-      "answer": true,
+      "q": "weit = ?",
       "options": [
-        "Richtig",
-        "Falsch"
+        "dekat",
+        "jauh",
+        "besar",
+        "kecil"
       ],
-      "explain": "Sesuai teks."
+      "answer": 1,
+      "explain": "jauh. ✓ Jawaban benar: jauh."
     },
     {
       "id": 17,
-      "type": "rf",
-      "text": "In meiner Wohnung gibt es eine Küche, ein Bad und zwei Zimmer. Der Bahnhof ist nicht weit.",
-      "q": "Es gibt kein Bad.",
-      "answer": false,
+      "q": "die Wohnung = ?",
       "options": [
-        "Richtig",
-        "Falsch"
+        "rumah besar",
+        "apartemen",
+        "sekolah",
+        "kantor"
       ],
-      "explain": "Tidak sesuai teks."
+      "answer": 1,
+      "explain": "apartemen. ✓ Jawaban benar: apartemen."
     },
     {
       "id": 18,
-      "type": "listening",
-      "audioText": "Entschuldigung, wo ist der Supermarkt?",
-      "q": "Wonach wird gefragt?",
+      "q": "wohnen = ?",
       "options": [
-        "Supermarkt",
-        "Flugzeug",
-        "Wetter"
+        "bekerja",
+        "tinggal",
+        "makan",
+        "belajar"
       ],
-      "answer": 0,
-      "explain": "Dengar kata kunci."
+      "answer": 1,
+      "explain": "tinggal. ✓ Jawaban benar: tinggal."
     },
     {
       "id": 19,
-      "type": "matching",
-      "q": "Pasangkan:",
-      "left": [
-        "die Wohnung",
-        "der Bahnhof",
-        "die Küche",
-        "es gibt"
+      "q": "der Supermarkt = ?",
+      "options": [
+        "sekolah",
+        "supermarket",
+        "rumah sakit",
+        "bank"
       ],
-      "right": [
-        "dapur",
-        "ada",
-        "apartemen",
-        "stasiun"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Kosakata."
+      "answer": 1,
+      "explain": "supermarket. ✓ Jawaban benar: supermarket."
     },
     {
       "id": 20,
-      "type": "schreiben",
-      "q": "Deskripsikan tempat tinggal (3 kalimat, pakai es gibt).",
-      "promptPoints": [
-        "Hunian",
-        "2 ruangan",
-        "Tempat dekat"
+      "q": "das Krankenhaus = ?",
+      "options": [
+        "sekolah",
+        "rumah sakit",
+        "stasiun",
+        "kafe"
       ],
-      "minWords": 30,
-      "modelAnswer": "Ich wohne in einer Wohnung. Es gibt eine Küche und ein Bad. Der Supermarkt ist in der Nähe.",
-      "modelAnswerId": "Saya tinggal di apartemen. Ada dapur dan KM. Supermarket di dekat sini.",
-      "explain": ""
+      "answer": 1,
+      "explain": "rumah sakit. ✓ Jawaban benar: rumah sakit."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "'die Wohnung' · ekstra",
+      "q": "Wo wohnst du? = ?",
       "options": [
-        "apartemen",
-        "mobil"
+        "Siapa namamu?",
+        "Di mana kamu tinggal?",
+        "Berapa umur?",
+        "Apa kabar?"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Di mana tinggal?. ✓ Jawaban benar: Di mana kamu tinggal?."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "'es gibt' + · ekstra",
+      "q": "zwischen = ?",
       "options": [
-        "Akkusativ",
-        "tanpa objek selalu"
+        "di samping",
+        "di antara",
+        "di depan",
+        "di belakang"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "di antara. ✓ Jawaban benar: di antara."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "'der Bahnhof' · ekstra",
+      "q": "vor = ?",
       "options": [
-        "maskulin",
-        "feminin"
+        "di belakang",
+        "di depan",
+        "di samping",
+        "di atas"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "di depan. ✓ Jawaban benar: di depan."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "'Wo ist ...?' · ekstra",
+      "q": "hinter = ?",
       "options": [
-        "lokasi",
-        "harga saja"
+        "di depan",
+        "di belakang",
+        "di samping",
+        "di dalam"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "di belakang. ✓ Jawaban benar: di belakang."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "'das Zimmer' · ekstra",
+      "q": "Entschuldigung, wo ist ...? dipakai untuk?",
       "options": [
-        "kamar",
-        "cuaca"
+        "memesan makanan",
+        "bertanya arah/lokasi",
+        "menyapa teman",
+        "mengucapkan terima kasih"
       ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "'die Küche' · ekstra",
-      "options": [
-        "dapur",
-        "KM"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "Es gibt einen Park. · ekstra",
-      "options": [
-        "benar",
-        "salah"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "'das Krankenhaus' · ekstra",
-      "options": [
-        "RS",
-        "sekolah"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "Artikel feminin · ekstra",
-      "options": [
-        "die",
-        "der",
-        "das"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "'Ich wohne in ...' · ekstra",
-      "options": [
-        "tinggal",
-        "makan"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "'das Bad' · ekstra",
-      "options": [
-        "kamar mandi",
-        "stasiun"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "'der Supermarkt' · ekstra",
-      "options": [
-        "supermarket",
-        "bandara"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "'die Schule' · ekstra",
-      "options": [
-        "sekolah",
-        "pabrik"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Artikel netral · ekstra",
-      "options": [
-        "das",
-        "der",
-        "die"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "Lokasi benar · ekstra",
-      "options": [
-        "Wo ist der Bahnhof?",
-        "Was ist der Bahnhof kosten?"
-      ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "bertanya lokasi. ✓ Jawaban benar: bertanya arah/lokasi."
     }
   ]
 }

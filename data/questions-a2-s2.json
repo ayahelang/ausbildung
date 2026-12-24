@@ -1,473 +1,307 @@
 {
   "sessionId": "a2-s2",
   "type": "posttest",
-  "title": "Post-Test A2-S2: Gesundheit & Modal · bank besar 35",
+  "title": "Post-Test: Gesundheit & Modalverben (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Modal yang benar: Du _____ dich ausruhen.",
+      "q": "Kepala saya sakit = ?",
       "options": [
-        "kannst",
-        "musst",
-        "darfst nur",
-        "seid"
+        "Ich bin Kopf",
+        "Mein Kopf tut weh",
+        "Ich habe Kopf",
+        "Der Kopf ist ich"
       ],
       "answer": 1,
-      "explain": "Harus istirahat → müssen."
+      "explain": "tut weh. ✓ «Mein Kopf tut weh» = kepala saya sakit. ✗ «Ich bin Kopf» = salah. ✗ «Ich habe Kopf» = salah. ✗ «Der Kopf ist ich» = salah."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "'Mir tut der Kopf weh' artinya:",
+      "q": "müssen = ?",
       "options": [
-        "Kepala saya pusing sedikit",
-        "Kepala saya sakit/nyeri",
-        "Saya tidak punya kepala",
-        "Saya sehat"
+        "bisa",
+        "harus",
+        "boleh",
+        "ingin"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "harus. ✓ Jawaban benar: harus."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "Setelah modal, kata kerja utama berbentuk:",
+      "q": "Ich _____ Deutsch sprechen. (bisa)",
       "options": [
-        "Partizip",
-        "Präsens konjugasi",
-        "Infinitiv di akhir",
-        "Imperativ"
+        "muss",
+        "kann",
+        "soll",
+        "darf"
       ],
-      "answer": 2,
-      "explain": ""
+      "answer": 1,
+      "explain": "kann. ✓ «kann» = bisa. ✗ «muss» = harus. ✗ «soll» = seharusnya. ✗ «darf» = boleh."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "Formal ke dokter, sapaan:",
+      "q": "Saya harus ke dokter:",
       "options": [
-        "du",
-        "ihr",
-        "Sie",
-        "wir"
+        "Ich zum Arzt gehen muss",
+        "Ich muss zum Arzt gehen",
+        "Muss ich gehen zum Arzt",
+        "Ich gehen muss"
       ],
-      "answer": 2,
-      "explain": ""
+      "answer": 1,
+      "explain": "Modal posisi 2. ✓ Jawaban benar: «Ich muss zum Arzt gehen». ✗ «Ich zum Arzt gehen muss» (bukan jawaban tepat di sini). ✗ «Muss ich gehen zum Arzt» (bukan jawaban tepat di sini). ✗ «Ich gehen muss» (bukan jawaban tepat di sini)."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "'Darf ich hier rauchen?' =",
+      "q": "Darf ich ...? = ?",
       "options": [
-        "Haruskah saya merokok di sini?",
-        "Bolehkah saya merokok di sini?",
-        "Bisakah saya merokok?",
-        "Saya harus merokok"
+        "Haruskah?",
+        "Bolehkah?",
+        "Bisakah?",
+        "Maukah?"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "Bolehkah. ✓ Jawaban benar: Bolehkah?."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "Dativ: 'Kannst du _____ helfen?'",
+      "q": "Ich bin krank = ?",
       "options": [
-        "mich",
-        "mir",
-        "ich",
-        "mein"
+        "lelah",
+        "sakit",
+        "sehat",
+        "lapar"
       ],
       "answer": 1,
-      "explain": "helfen + Dativ."
+      "explain": "sakit. ✓ Jawaban benar: sakit."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "'die Apotheke' =",
+      "q": "Du _____ mehr schlafen. (seharusnya)",
       "options": [
-        "rumah sakit",
-        "apotek",
-        "klinik gigi",
-        "asuransi"
+        "kannst",
+        "musst",
+        "sollst",
+        "willst"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 2,
+      "explain": "sollst. ✓ Jawaban benar: sollst."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "Kalimat benar:",
+      "q": "Dokter: Anda harus istirahat",
       "options": [
-        "Ich muss zum Arzt gehen.",
-        "Ich muss zum Arzt gehe.",
-        "Ich muss gehe zum Arzt.",
-        "Ich zum Arzt muss."
+        "Sie können arbeiten",
+        "Sie sollen sich ausruhen",
+        "Sie dürfen nicht",
+        "Sie wollen Medizin"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "sollen ausruhen. ✓ Jawaban benar: «Sie sollen sich ausruhen». ✗ «Sie können arbeiten» (bukan jawaban tepat di sini). ✗ «Sie dürfen nicht» (bukan jawaban tepat di sini). ✗ «Sie wollen Medizin» (bukan jawaban tepat di sini)."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "‘Fieber’ berarti:",
+      "q": "der Arzt = ?",
       "options": [
-        "batuk",
-        "demam",
-        "alergi",
-        "luka"
+        "RS",
+        "dokter pria",
+        "obat",
+        "sakit"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "dokter pria. ✓ Jawaban benar: dokter pria."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "Bentuk: Sie _____ gut schwimmen.",
+      "q": "Kannst du mir helfen? = ?",
       "options": [
-        "kann",
-        "können",
-        "kannst",
-        "könnt"
+        "Kamu harus bantu?",
+        "Kamu bisa bantu?",
+        "Kamu mau bantu?",
+        "Kamu boleh bantu?"
       ],
       "answer": 1,
-      "explain": "Sie formal/plural → können."
+      "explain": "bisa bantu. ✓ Jawaban benar: Kamu bisa bantu?."
     },
     {
       "id": 11,
-      "type": "rf",
-      "text": "Herr Braun hat seit drei Tagen Husten und Fieber. Der Arzt sagt, er muss zu Hause bleiben und viel trinken.",
-      "q": "Herr Braun hat Fieber.",
-      "answer": true,
-      "explain": "Sesuai teks.",
+      "q": "können = ?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 1,
+      "explain": "bisa. ✓ Jawaban benar: bisa."
     },
     {
       "id": 12,
-      "type": "rf",
-      "text": "Herr Braun hat seit drei Tagen Husten und Fieber. Der Arzt sagt, er muss zu Hause bleiben und viel trinken.",
-      "q": "Herr Braun soll jeden Tag ins Fitnessstudio gehen.",
-      "answer": false,
-      "explain": "Tidak sesuai teks.",
+      "q": "wollen = ?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
+      ],
+      "answer": 3,
+      "explain": "ingin. ✓ Jawaban benar: ingin."
     },
     {
       "id": 13,
-      "type": "listening",
-      "audioText": "Ich habe starke Halsschmerzen. Deshalb möchte ich einen Termin beim Arzt.",
-      "q": "Was ist das Problem?",
+      "q": "dürfen = ?",
       "options": [
-        "Halsschmerzen",
-        "Nur Hunger",
-        "Kaputtes Auto",
-        "Zu viel Arbeit"
+        "harus",
+        "bisa",
+        "boleh",
+        "ingin"
       ],
-      "answer": 0,
-      "explain": "Dengarkan kata kunci."
+      "answer": 2,
+      "explain": "boleh. ✓ Jawaban benar: boleh."
     },
     {
       "id": 14,
-      "type": "matching",
-      "q": "Pasangkan istilah dengan artinya:",
-      "left": [
-        "der Arzt",
-        "die Tablette",
-        "müssen",
-        "die Erkältung"
+      "q": "sollen = ?",
+      "options": [
+        "harus mutlak",
+        "seharusnya",
+        "boleh",
+        "bisa"
       ],
-      "right": [
-        "harus",
-        "pilek",
-        "dokter",
-        "tablet"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Cocokkan kosakata sesi ini."
+      "answer": 1,
+      "explain": "seharusnya. ✓ Jawaban benar: seharusnya."
     },
     {
       "id": 15,
-      "type": "schreiben",
-      "q": "Tulis pesan singkat ke teman: kamu sakit dan tidak bisa datang (pakai Modalverben).",
-      "promptPoints": [
-        "Sebut keluhan",
-        "Pakai müssen/können/dürfen",
-        "Usulkan waktu lain"
+      "q": "der Bauch = ?",
+      "options": [
+        "kepala",
+        "perut",
+        "punggung",
+        "kaki"
       ],
-      "minWords": 40,
-      "modelAnswer": "Hallo Mira, mir geht es nicht gut. Ich habe Fieber und muss im Bett bleiben. Deshalb kann ich heute nicht kommen. Können wir uns nächste Woche treffen?",
-      "modelAnswerId": "Halo Mira, saya kurang sehat. Saya demam dan harus istirahat. Karena itu saya tidak bisa datang hari ini. Bisakah kita ketemu minggu depan?",
-      "explain": "Bandingkan struktur & kosakata."
+      "answer": 1,
+      "explain": "perut. ✓ Jawaban benar: perut."
     },
     {
       "id": 16,
-      "type": "mc",
-      "q": "Dativ: 'Kannst du _____ helfen?' (ulangi pemahaman)",
+      "q": "der Rücken = ?",
       "options": [
-        "mich",
-        "mir",
-        "ich",
-        "mein"
+        "kepala",
+        "perut",
+        "punggung",
+        "tangan"
       ],
-      "answer": 1,
-      "explain": "helfen + Dativ."
+      "answer": 2,
+      "explain": "punggung. ✓ Jawaban benar: punggung."
     },
     {
       "id": 17,
-      "type": "mc",
-      "q": "'die Apotheke' = (ulangi pemahaman)",
+      "q": "gesund = ?",
       "options": [
-        "rumah sakit",
-        "apotek",
-        "klinik gigi",
-        "asuransi"
+        "sakit",
+        "sehat",
+        "lelah",
+        "lapar"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "sehat. ✓ Jawaban benar: sehat."
     },
     {
       "id": 18,
-      "type": "mc",
-      "q": "Kalimat benar: (ulangi pemahaman)",
+      "q": "müde = ?",
       "options": [
-        "Ich muss zum Arzt gehen.",
-        "Ich muss zum Arzt gehe.",
-        "Ich muss gehe zum Arzt.",
-        "Ich zum Arzt muss."
+        "sakit",
+        "sehat",
+        "lelah",
+        "senang"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 2,
+      "explain": "lelah. ✓ Jawaban benar: lelah."
     },
     {
       "id": 19,
-      "type": "mc",
-      "q": "Modal yang benar: Du _____ dich ausruhen. · ekstra",
+      "q": "die Tablette = ?",
       "options": [
-        "kannst",
-        "musst",
-        "darfst nur",
-        "seid"
+        "resep",
+        "tablet/obat",
+        "dokter",
+        "RS"
       ],
       "answer": 1,
-      "explain": "Harus istirahat → müssen."
+      "explain": "tablet. ✓ Jawaban benar: tablet/obat."
     },
     {
       "id": 20,
-      "type": "mc",
-      "q": "'Mir tut der Kopf weh' artinya: · ekstra",
+      "q": "das Rezept = ?",
       "options": [
-        "Kepala saya pusing sedikit",
-        "Kepala saya sakit/nyeri",
-        "Saya tidak punya kepala",
-        "Saya sehat"
+        "obat",
+        "resep dokter",
+        "dokter",
+        "sakit"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "resep. ✓ Jawaban benar: resep dokter."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "Setelah modal, kata kerja utama berbentuk: · ekstra",
+      "q": "Modal + infinitif di?",
       "options": [
-        "Partizip",
-        "Präsens konjugasi",
-        "Infinitiv di akhir",
-        "Imperativ"
+        "awal",
+        "posisi 2 keduanya",
+        "akhir",
+        "tengah"
       ],
       "answer": 2,
-      "explain": ""
+      "explain": "infinitif di akhir. ✓ Jawaban benar: akhir."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "Formal ke dokter, sapaan: · ekstra",
+      "q": "Mir geht es nicht gut = ?",
       "options": [
-        "du",
-        "ihr",
-        "Sie",
-        "wir"
+        "Saya baik",
+        "Saya tidak enak badan",
+        "Saya lapar",
+        "Saya senang"
       ],
-      "answer": 2,
-      "explain": ""
+      "answer": 1,
+      "explain": "tidak enak badan. ✓ Jawaban benar: Saya tidak enak badan."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "'Darf ich hier rauchen?' = · ekstra",
+      "q": "Kopfschmerzen = ?",
       "options": [
-        "Haruskah saya merokok di sini?",
-        "Bolehkah saya merokok di sini?",
-        "Bisakah saya merokok?",
-        "Saya harus merokok"
+        "sakit perut",
+        "sakit kepala",
+        "sakit kaki",
+        "demam"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "sakit kepala. ✓ Jawaban benar: sakit kepala."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "Dativ: 'Kannst du _____ helfen?' · ekstra",
+      "q": "Ich muss mich krankmelden = ?",
       "options": [
-        "mich",
-        "mir",
-        "ich",
-        "mein"
+        "Saya harus kerja",
+        "Saya harus lapor sakit",
+        "Saya harus tidur",
+        "Saya harus makan"
       ],
       "answer": 1,
-      "explain": "helfen + Dativ."
+      "explain": "lapor sakit (penting di kerja/Ausbildung). ✓ Jawaban benar: Saya harus lapor sakit."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "'die Apotheke' = · ekstra",
+      "q": "Können Sie mir helfen? lebih ... daripada Kannst du",
       "options": [
-        "rumah sakit",
-        "apotek",
-        "klinik gigi",
-        "asuransi"
+        "kasar",
+        "sopan (Sie)",
+        "salah",
+        "sama"
       ],
       "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "Kalimat benar: · ekstra",
-      "options": [
-        "Ich muss zum Arzt gehen.",
-        "Ich muss zum Arzt gehe.",
-        "Ich muss gehe zum Arzt.",
-        "Ich zum Arzt muss."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "‘Fieber’ berarti: · ekstra",
-      "options": [
-        "batuk",
-        "demam",
-        "alergi",
-        "luka"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "Bentuk: Sie _____ gut schwimmen. · ekstra",
-      "options": [
-        "kann",
-        "können",
-        "kannst",
-        "könnt"
-      ],
-      "answer": 1,
-      "explain": "Sie formal/plural → können."
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "Dativ: 'Kannst du _____ helfen?' (ulangi pemahaman) · ekstra",
-      "options": [
-        "mich",
-        "mir",
-        "ich",
-        "mein"
-      ],
-      "answer": 1,
-      "explain": "helfen + Dativ."
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "'die Apotheke' = (ulangi pemahaman) · ekstra",
-      "options": [
-        "rumah sakit",
-        "apotek",
-        "klinik gigi",
-        "asuransi"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "Kalimat benar: (ulangi pemahaman) · ekstra",
-      "options": [
-        "Ich muss zum Arzt gehen.",
-        "Ich muss zum Arzt gehe.",
-        "Ich muss gehe zum Arzt.",
-        "Ich zum Arzt muss."
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "Modal yang benar: Du _____ dich ausruhen. · ekstra",
-      "options": [
-        "kannst",
-        "musst",
-        "darfst nur",
-        "seid"
-      ],
-      "answer": 1,
-      "explain": "Harus istirahat → müssen."
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "'Mir tut der Kopf weh' artinya: · ekstra",
-      "options": [
-        "Kepala saya pusing sedikit",
-        "Kepala saya sakit/nyeri",
-        "Saya tidak punya kepala",
-        "Saya sehat"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "Setelah modal, kata kerja utama berbentuk: · ekstra",
-      "options": [
-        "Partizip",
-        "Präsens konjugasi",
-        "Infinitiv di akhir",
-        "Imperativ"
-      ],
-      "answer": 2,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "Formal ke dokter, sapaan: · ekstra",
-      "options": [
-        "du",
-        "ihr",
-        "Sie",
-        "wir"
-      ],
-      "answer": 2,
-      "explain": ""
+      "explain": "Sie = formal/sopan. ✓ Jawaban benar: «sopan (Sie)»."
     }
   ]
 }

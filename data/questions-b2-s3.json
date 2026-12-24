@@ -1,423 +1,307 @@
 {
   "sessionId": "b2-s3",
   "type": "posttest",
-  "title": "Post-Test B2-S3: Bewerbung & Interview B2 · bank besar 35",
+  "title": "Post-Test: Menulis & Berbicara B2 (25 soal)",
   "questions": [
     {
       "id": 1,
-      "type": "mc",
-      "q": "Anschreiben sebaiknya:",
+      "q": "Meines Erachtens artinya?",
       "options": [
-        "menyalin seluruh CV",
-        "menjelaskan motivasi & nilai tambah",
-        "hanya satu kata 'Hallo'"
+        "Menurut hemat saya",
+        "Saya harus",
+        "Saya bisa",
+        "Saya dari"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "Pendapat formal. ✓ Jawaban benar: Menurut hemat saya."
     },
     {
       "id": 2,
-      "type": "mc",
-      "q": "Indirekte Rede formal sering pakai:",
+      "q": "Dem stimme ich zu = ?",
       "options": [
-        "Konjunktiv I / konstruksi reported",
-        "hanya present kasual"
+        "Saya menolak",
+        "Saya setuju",
+        "Saya bertanya",
+        "Saya diam"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Setuju. ✓ Jawaban benar: Saya setuju."
     },
     {
       "id": 3,
-      "type": "mc",
-      "q": "'Probezeit' =",
+      "q": "Partizipialattribut contoh?",
       "options": [
-        "masa percobaan",
-        "liburan panjang",
-        "nilai ujian"
+        "die anerkannte Ausbildung",
+        "Ich gehe",
+        "Hallo",
+        "Danke"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "Partizip sebagai atribut. ✓ Jawaban benar: «die anerkannte Ausbildung». ✗ «Ich gehe» (bukan jawaban tepat di sini). ✗ «Hallo» = halo (informal). ✗ «Danke» = terima kasih."
     },
     {
       "id": 4,
-      "type": "mc",
-      "q": "'Eigeninitiative' =",
+      "q": "Konjunktiv I dipakai untuk?",
       "options": [
-        "inisiatif sendiri",
-        "datang terlambat",
-        "menolak tugas selalu"
+        "perintah",
+        "laporan tidak langsung",
+        "angka",
+        "waktu"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "indirect speech. ✓ Jawaban benar: laporan tidak langsung."
     },
     {
       "id": 5,
-      "type": "mc",
-      "q": "Passiv+modal: dokumen _____ eingereicht werden.",
+      "q": "die Berufsschule = ?",
       "options": [
-        "müssen",
-        "seid",
-        "habt"
+        "universitas",
+        "sekolah vokasi Ausbildung",
+        "kafe",
+        "RS"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Berufsschule. ✓ Jawaban benar: sekolah vokasi Ausbildung."
     },
     {
       "id": 6,
-      "type": "mc",
-      "q": "'sich auf eine Stelle bewerben' =",
+      "q": "Sicherheitsunterweisung = ?",
       "options": [
-        "melamar posisi",
-        "membatalkan kerja selalu"
+        "gaji",
+        "briefing keselamatan",
+        "libur",
+        "ujian"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "keselamatan kerja. ✓ Jawaban benar: briefing keselamatan."
     },
     {
       "id": 7,
-      "type": "mc",
-      "q": "Jawaban wawancara yang kuat:",
+      "q": "Passiv proses memakai?",
       "options": [
-        "umum tanpa contoh",
-        "konkret + contoh situasi"
+        "haben",
+        "werden + Partizip",
+        "sein saja",
+        "können"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "werden + Partizip. ✓ Jawaban benar: werden + Partizip. ✗ «können» (bukan jawaban tepat di sini)."
     },
     {
       "id": 8,
-      "type": "mc",
-      "q": "'Übernahme' setelah Ausbildung:",
+      "q": "dennoch = ?",
       "options": [
-        "pengangkatan/diterima tetap",
-        "tiket bus"
+        "karena",
+        "meskipun demikian",
+        "jika",
+        "atau"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "meskipun demikian. ✓ Jawaban benar: meskipun demikian."
     },
     {
       "id": 9,
-      "type": "mc",
-      "q": "Register tinggi menghindari:",
+      "q": "An deiner Stelle würde ich ... = ?",
       "options": [
-        "slang berlebihan di dokumen resmi",
-        "semua konektor formal"
+        "Saya di tempatmu akan...",
+        "Saya harus",
+        "Saya dari",
+        "Saya tidak"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "Konjunktiv II saran. ✓ Jawaban benar: Saya di tempatmu akan..."
     },
     {
       "id": 10,
-      "type": "mc",
-      "q": "'auf eine Frage eingehen' =",
+      "q": "Relatif 'deren' = ?",
       "options": [
-        "menghindari pertanyaan",
-        "menanggapi pertanyaan secara substantif"
+        "yang (genitif feminin/plural)",
+        "yang (nominatif)",
+        "dan",
+        "atau"
       ],
-      "answer": 1,
-      "explain": ""
+      "answer": 0,
+      "explain": "genitif. ✓ Jawaban benar: yang (genitif feminin/plural)."
     },
     {
       "id": 11,
-      "type": "rf",
-      "text": "In dem Anschreiben sollte man Motivation und passende Qualifikationen klar formulieren. Im Interview sind konkrete Beispiele aus Praxis oder Schule überzeugend.",
-      "q": "Konkrete Beispiele sind im Interview hilfreich.",
-      "answer": true,
-      "explain": "Sesuai teks.",
+      "q": "Goethe B2 modul lulus min?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "answer": 1,
+      "explain": "60/100. ✓ Jawaban benar: 60."
     },
     {
       "id": 12,
-      "type": "rf",
-      "text": "In dem Anschreiben sollte man Motivation und passende Qualifikationen klar formulieren. Im Interview sind konkrete Beispiele aus Praxis oder Schule überzeugend.",
-      "q": "Ein Anschreiben soll nur das Wort 'Bitte' enthalten.",
-      "answer": false,
-      "explain": "Tidak sesuai teks.",
+      "q": "Visa Ausbildung hukum min?",
       "options": [
-        "Richtig",
-        "Falsch"
-      ]
+        "A1",
+        "A2",
+        "B1",
+        "C1"
+      ],
+      "answer": 2,
+      "explain": "B1 (§16a AufenthG). ✓ Jawaban benar: B1."
     },
     {
       "id": 13,
-      "type": "listening",
-      "audioText": "Er sagte, er habe in einem Teamprojekt Konflikte geklärt und einen neuen Plan erstellt.",
-      "q": "Was hat er berichtet?",
+      "q": "Pflege sering minta?",
       "options": [
-        "Menyelesaikan konflik & membuat rencana baru",
-        "Tidak pernah kerja tim",
-        "Menghapus proyek"
+        "A2",
+        "B1 saja",
+        "B2",
+        "C2"
       ],
-      "answer": 0,
-      "explain": "Dengarkan kata kunci."
+      "answer": 2,
+      "explain": "B2 + Fachsprache. ✓ Jawaban benar: B2."
     },
     {
       "id": 14,
-      "type": "matching",
-      "q": "Pasangkan istilah dengan artinya:",
-      "left": [
-        "das Anschreiben",
-        "die Probezeit",
-        "die Kompetenz",
-        "die Motivation"
+      "q": "Zusammenfassend lässt sich sagen = ?",
+      "options": [
+        "Pertama",
+        "Secara ringkas dapat dikatakan",
+        "Sebaliknya",
+        "Selain itu"
       ],
-      "right": [
-        "kompetensi",
-        "motivasi",
-        "surat lamaran",
-        "masa percobaan"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "explain": "Cocokkan kosakata sesi ini."
+      "answer": 1,
+      "explain": "kesimpulan formal. ✓ Jawaban benar: Secara ringkas dapat dikatakan."
     },
     {
       "id": 15,
-      "type": "schreiben",
-      "q": "Jawab secara tertulis: 'Warum sollten wir gerade Sie einstellen?' (B2, 80–120 kata ideal).",
-      "promptPoints": [
-        "Kesesuaian kualifikasi",
-        "Sikap/soft skill",
-        "Manfaat bagi Betrieb"
+      "q": "die Reklamation = ?",
+      "options": [
+        "pujian",
+        "keluhan pelanggan",
+        "gaji",
+        "kontrak"
       ],
-      "minWords": 40,
-      "modelAnswer": "Sie sollten mich einstellen, weil meine Qualifikationen zur Stelle passen und ich schnell lerne. In Projekten übernehme ich Verantwortung und arbeite lösungsorientiert im Team. Dadurch kann ich dem Betrieb schon während der Ausbildung konkreten Nutzen bringen.",
-      "modelAnswerId": "Anda sebaiknya menerima saya karena kualifikasi saya cocok dan saya cepat belajar. Dalam proyek saya mengambil tanggung jawab dan berorientasi solusi dalam tim. Dengan begitu saya bisa memberi manfaat konkret bagi perusahaan selama Ausbildung.",
-      "explain": "Bandingkan struktur & kosakata."
+      "answer": 1,
+      "explain": "keluhan. ✓ Jawaban benar: keluhan pelanggan."
     },
     {
       "id": 16,
-      "type": "mc",
-      "q": "'sich auf eine Stelle bewerben' = (ulangi pemahaman)",
+      "q": "Im Gegensatz dazu = ?",
       "options": [
-        "melamar posisi",
-        "membatalkan kerja selalu"
+        "Selain itu",
+        "Sebaliknya",
+        "Karena",
+        "Jika"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "sebaliknya. ✓ Jawaban benar: Sebaliknya."
     },
     {
       "id": 17,
-      "type": "mc",
-      "q": "Jawaban wawancara yang kuat: (ulangi pemahaman)",
+      "q": "der Ausbilder = ?",
       "options": [
-        "umum tanpa contoh",
-        "konkret + contoh situasi"
+        "siswa",
+        "pembimbing Ausbildung",
+        "pelanggan",
+        "dokter"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "pembimbing. ✓ Jawaban benar: pembimbing Ausbildung."
     },
     {
       "id": 18,
-      "type": "mc",
-      "q": "'Übernahme' setelah Ausbildung: (ulangi pemahaman)",
+      "q": "Dokumentation di kerja Jerman?",
       "options": [
-        "pengangkatan/diterima tetap",
-        "tiket bus"
+        "opsional",
+        "sangat penting",
+        "tidak ada",
+        "hanya lisan"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "sangat penting. ✓ Jawaban benar: sangat penting."
     },
     {
       "id": 19,
-      "type": "mc",
-      "q": "Anschreiben sebaiknya: · ekstra",
+      "q": "vorausgesetzt, dass = ?",
       "options": [
-        "menyalin seluruh CV",
-        "menjelaskan motivasi & nilai tambah",
-        "hanya satu kata 'Hallo'"
+        "kecuali",
+        "dengan syarat bahwa",
+        "meskipun",
+        "atau"
       ],
       "answer": 1,
-      "explain": ""
+      "explain": "dengan syarat. ✓ Jawaban benar: dengan syarat bahwa."
     },
     {
       "id": 20,
-      "type": "mc",
-      "q": "Indirekte Rede formal sering pakai: · ekstra",
+      "q": "B2 membuat kamu lebih siap di?",
       "options": [
-        "Konjunktiv I / konstruksi reported",
-        "hanya present kasual"
+        "hanya wisata",
+        "Berufsschule & tempat kerja",
+        "hanya A1",
+        "tidak berguna"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "Berufsschule & kerja. ✓ Jawaban benar: Berufsschule & tempat kerja."
     },
     {
       "id": 21,
-      "type": "mc",
-      "q": "'Probezeit' = · ekstra",
+      "q": "telc / Goethe / ÖSD untuk B2?",
       "options": [
-        "masa percobaan",
-        "liburan panjang",
-        "nilai ujian"
+        "tidak diterima",
+        "diterima untuk visa & kerja",
+        "hanya di Austria",
+        "hanya online"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "diterima. ✓ Jawaban benar: diterima untuk visa & kerja."
     },
     {
       "id": 22,
-      "type": "mc",
-      "q": "'Eigeninitiative' = · ekstra",
+      "q": "Listening B2 sering?",
       "options": [
-        "inisiatif sendiri",
-        "datang terlambat",
-        "menolak tugas selalu"
+        "diputar 3×",
+        "beberapa bagian hanya 1×",
+        "tidak ada listening",
+        "hanya baca"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "latihan intensif perlu. ✓ Jawaban benar: beberapa bagian hanya 1×."
     },
     {
       "id": 23,
-      "type": "mc",
-      "q": "Passiv+modal: dokumen _____ eingereicht werden. · ekstra",
+      "q": "Nominalstil = ?",
       "options": [
-        "müssen",
-        "seid",
-        "habt"
+        "banyak kata benda (gaya formal tertulis)",
+        "hanya verb",
+        "hanya adj",
+        "salah eja"
       ],
       "answer": 0,
-      "explain": ""
+      "explain": "gaya formal. ✓ Jawaban benar: banyak kata benda (gaya formal tertulis)."
     },
     {
       "id": 24,
-      "type": "mc",
-      "q": "'sich auf eine Stelle bewerben' = · ekstra",
+      "q": "Make it in Germany menyebut B1 untuk?",
       "options": [
-        "melamar posisi",
-        "membatalkan kerja selalu"
+        "hanya wisata",
+        "visa Ausbildung (sebagai aturan)",
+        "tidak disebut",
+        "hanya C1"
       ],
-      "answer": 0,
-      "explain": ""
+      "answer": 1,
+      "explain": "B1 sebagai aturan. ✓ Jawaban benar: visa Ausbildung (sebagai aturan)."
     },
     {
       "id": 25,
-      "type": "mc",
-      "q": "Jawaban wawancara yang kuat: · ekstra",
+      "q": "Setelah B2 langkah praktis?",
       "options": [
-        "umum tanpa contoh",
-        "konkret + contoh situasi"
+        "berhenti belajar",
+        "model tes resmi + praktik kerja/ Fachsprache",
+        "hanya hafal A1",
+        "tidak perlu ujian"
       ],
       "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 26,
-      "type": "mc",
-      "q": "'Übernahme' setelah Ausbildung: · ekstra",
-      "options": [
-        "pengangkatan/diterima tetap",
-        "tiket bus"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 27,
-      "type": "mc",
-      "q": "Register tinggi menghindari: · ekstra",
-      "options": [
-        "slang berlebihan di dokumen resmi",
-        "semua konektor formal"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 28,
-      "type": "mc",
-      "q": "'auf eine Frage eingehen' = · ekstra",
-      "options": [
-        "menghindari pertanyaan",
-        "menanggapi pertanyaan secara substantif"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 29,
-      "type": "mc",
-      "q": "'sich auf eine Stelle bewerben' = (ulangi pemahaman) · ekstra",
-      "options": [
-        "melamar posisi",
-        "membatalkan kerja selalu"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 30,
-      "type": "mc",
-      "q": "Jawaban wawancara yang kuat: (ulangi pemahaman) · ekstra",
-      "options": [
-        "umum tanpa contoh",
-        "konkret + contoh situasi"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 31,
-      "type": "mc",
-      "q": "'Übernahme' setelah Ausbildung: (ulangi pemahaman) · ekstra",
-      "options": [
-        "pengangkatan/diterima tetap",
-        "tiket bus"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 32,
-      "type": "mc",
-      "q": "Anschreiben sebaiknya: · ekstra",
-      "options": [
-        "menyalin seluruh CV",
-        "menjelaskan motivasi & nilai tambah",
-        "hanya satu kata 'Hallo'"
-      ],
-      "answer": 1,
-      "explain": ""
-    },
-    {
-      "id": 33,
-      "type": "mc",
-      "q": "Indirekte Rede formal sering pakai: · ekstra",
-      "options": [
-        "Konjunktiv I / konstruksi reported",
-        "hanya present kasual"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 34,
-      "type": "mc",
-      "q": "'Probezeit' = · ekstra",
-      "options": [
-        "masa percobaan",
-        "liburan panjang",
-        "nilai ujian"
-      ],
-      "answer": 0,
-      "explain": ""
-    },
-    {
-      "id": 35,
-      "type": "mc",
-      "q": "'Eigeninitiative' = · ekstra",
-      "options": [
-        "inisiatif sendiri",
-        "datang terlambat",
-        "menolak tugas selalu"
-      ],
-      "answer": 0,
-      "explain": ""
+      "explain": "tes resmi + praktik. ✓ Jawaban benar: model tes resmi + praktik kerja/ Fachsprache."
     }
   ]
 }

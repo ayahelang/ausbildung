@@ -17,32 +17,92 @@
         {
           "de": "aufstehen, frühstücken, essen, trinken",
           "id": "bangun, sarapan, makan, minum",
-          "example": "Ich stehe um 6 auf.",
-          "exampleId": "Saya bangun jam 6."
+          "example": "Ich stehe um 6 auf."
         },
         {
           "de": "Brot, Reis, Wasser, Kaffee, Tee",
           "id": "roti, nasi, air, kopi, teh",
-          "example": "Ich möchte einen Kaffee.",
-          "exampleId": "Saya ingin (pesan) satu kopi."
+          "example": "Ich möchte einen Kaffee."
         },
         {
           "de": "Frühstück, Mittagessen, Abendessen",
           "id": "sarapan, makan siang, makan malam",
-          "example": "Was gibt es zum Mittagessen?",
-          "exampleId": "Ada apa untuk makan siang?"
+          "example": "Was gibt es zum Mittagessen?"
         },
         {
           "de": "Hunger / Durst haben, lecker",
           "id": "lapar / haus, enak",
-          "example": "Ich habe Hunger.",
-          "exampleId": "Saya lapar."
+          "example": "Ich habe Hunger."
         },
         {
           "de": "Was kostet das? Ich möchte ..., bitte",
           "id": "Berapa harga? Saya mau ..., tolong",
-          "example": "Was kostet das Brot?",
-          "exampleId": "Berapa harga roti itu?"
+          "example": "Was kostet das Brot?"
+        },
+        {
+          "de": "Ich habe Hunger / Durst",
+          "id": "Saya lapar / haus",
+          "example": "Ich habe Hunger."
+        },
+        {
+          "de": "Ich möchte ..., bitte",
+          "id": "Saya mau ..., tolong (sopan)",
+          "example": "Ich möchte einen Kaffee, bitte."
+        },
+        {
+          "de": "Was kostet das?",
+          "id": "Berapa harganya?",
+          "example": "Was kostet das Brot?"
+        },
+        {
+          "de": "das Frühstück / Mittagessen / Abendessen",
+          "id": "sarapan / makan siang / makan malam",
+          "example": "Zum Frühstück esse ich Brot."
+        },
+        {
+          "de": "essen / trinken",
+          "id": "makan / minum",
+          "example": "Ich esse Reis."
+        },
+        {
+          "de": "das Brot / der Reis / das Wasser / der Kaffee",
+          "id": "roti / nasi / air / kopi",
+          "example": "Ich trinke Wasser."
+        },
+        {
+          "de": "lecker",
+          "id": "enak / lezat",
+          "example": "Das ist lecker!"
+        },
+        {
+          "de": "aufstehen",
+          "id": "bangun tidur",
+          "example": "Ich stehe um 6 Uhr auf."
+        },
+        {
+          "de": "kaufen / bezahlen",
+          "id": "membeli / membayar",
+          "example": "Ich kaufe Brot."
+        },
+        {
+          "de": "Ich esse gerne ...",
+          "id": "Saya suka makan ...",
+          "example": "Ich esse gerne Äpfel."
+        },
+        {
+          "de": "der Apfel",
+          "id": "apel",
+          "example": "Ein Apfel, bitte."
+        },
+        {
+          "de": "am Morgen",
+          "id": "pada pagi hari",
+          "example": "Am Morgen trinke ich Kaffee."
+        },
+        {
+          "de": "Was möchten Sie?",
+          "id": "Anda mau apa? (formal)",
+          "example": "Was möchten Sie trinken?"
         }
       ]
     },
@@ -55,10 +115,6 @@
           "explanation": "Sopan untuk memesan/keinginan",
           "examples": [
             "Ich möchte einen Tee, bitte."
-          ],
-          "explanationId": "möchten = ingin (sopan), sering dipakai saat memesan.",
-          "examplesId": [
-            "Saya ingin (pesan) satu teh, tolong."
           ]
         },
         {
@@ -67,11 +123,6 @@
           "examples": [
             "Ich arbeite.",
             "Du trinkst Wasser."
-          ],
-          "explanationId": "Kata kerja bentuk sekarang: ich lerne, du lernst, er/sie lernt, ...",
-          "examplesId": [
-            "Saya bekerja.",
-            "Kamu minum air."
           ]
         }
       ]

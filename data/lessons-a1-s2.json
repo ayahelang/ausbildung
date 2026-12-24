@@ -17,32 +17,97 @@
         {
           "de": "null–zehn, zwanzig, hundert",
           "id": "0–10, 20, 100",
-          "example": "Ich bin 18 Jahre alt.",
-          "exampleId": "Saya berumur 18 tahun."
+          "example": "Ich bin 18 Jahre alt."
         },
         {
           "de": "heute / morgen / gestern",
           "id": "hari ini / besok / kemarin",
-          "example": "Heute ist Montag.",
-          "exampleId": "Hari ini hari Senin."
+          "example": "Heute ist Montag."
         },
         {
           "de": "Montag–Sonntag",
           "id": "Senin–Minggu",
-          "example": "Am Samstag habe ich frei.",
-          "exampleId": "Pada hari Sabtu saya libur."
+          "example": "Am Samstag habe ich frei."
         },
         {
           "de": "die Familie, Vater, Mutter, Eltern",
           "id": "keluarga, ayah, ibu, orang tua",
-          "example": "Das ist meine Familie.",
-          "exampleId": "Ini keluarga saya."
+          "example": "Das ist meine Familie."
         },
         {
           "de": "Bruder / Schwester / Geschwister",
           "id": "saudara laki/perempuan",
-          "example": "Hast du Geschwister?",
-          "exampleId": "Apakah kamu punya saudara?"
+          "example": "Hast du Geschwister?"
+        },
+        {
+          "de": "Ich bin ... Jahre alt",
+          "id": "Saya berumur ... tahun",
+          "example": "Ich bin 18 Jahre alt."
+        },
+        {
+          "de": "Wie alt bist du?",
+          "id": "Berapa umurmu?",
+          "example": "Wie alt bist du?"
+        },
+        {
+          "de": "die Eltern",
+          "id": "orang tua",
+          "example": "Das sind meine Eltern."
+        },
+        {
+          "de": "der Vater / die Mutter",
+          "id": "ayah / ibu",
+          "example": "Mein Vater heißt Toni."
+        },
+        {
+          "de": "der Bruder / die Schwester",
+          "id": "saudara laki-laki / perempuan",
+          "example": "Ich habe eine Schwester."
+        },
+        {
+          "de": "die Geschwister",
+          "id": "saudara (kakak-adik)",
+          "example": "Hast du Geschwister?"
+        },
+        {
+          "de": "der Sohn / die Tochter",
+          "id": "anak laki-laki / perempuan",
+          "example": "Das ist meine Tochter."
+        },
+        {
+          "de": "die Großmutter / Oma",
+          "id": "nenek",
+          "example": "Meine Oma ist 70."
+        },
+        {
+          "de": "mein / dein",
+          "id": "punya saya / punya kamu",
+          "example": "Das ist mein Bruder."
+        },
+        {
+          "de": "heute / gestern / morgen",
+          "id": "hari ini / kemarin / besok",
+          "example": "Heute ist Montag."
+        },
+        {
+          "de": "am Wochenende",
+          "id": "pada akhir pekan",
+          "example": "Am Wochenende lerne ich."
+        },
+        {
+          "de": "null, zehn, zwanzig, hundert",
+          "id": "0, 10, 20, 100",
+          "example": "Ich habe zwanzig Euro."
+        },
+        {
+          "de": "Wie spät ist es?",
+          "id": "Jam berapa sekarang?",
+          "example": "Es ist drei Uhr."
+        },
+        {
+          "de": "Ich habe ...",
+          "id": "Saya punya ...",
+          "example": "Ich habe einen Bruder."
         }
       ]
     },
@@ -55,10 +120,6 @@
           "explanation": "ich habe, du hast, er hat, wir haben...",
           "examples": [
             "Ich habe einen Bruder."
-          ],
-          "explanationId": "Konjugasi \"haben\" (mempunyai): ich habe, du hast, er/sie hat, ...",
-          "examplesId": [
-            "Saya punya saudara laki-laki."
           ]
         },
         {
@@ -67,11 +128,6 @@
           "examples": [
             "Das ist mein Vater.",
             "Ist das deine Schwester?"
-          ],
-          "explanationId": "Kata ganti kepunyaan: mein (saya), dein (kamu), sein/ihr (dia).",
-          "examplesId": [
-            "Ini ayah saya.",
-            "Apakah itu saudara perempuanmu?"
           ]
         },
         {
@@ -79,10 +135,6 @@
           "explanation": "Ich bin X Jahre alt.",
           "examples": [
             "Ich bin 17 Jahre alt."
-          ],
-          "explanationId": "Pola umur: Ich bin X Jahre alt. = Saya berumur X tahun.",
-          "examplesId": [
-            "Saya berumur 17 tahun."
           ]
         }
       ]
