@@ -1772,14 +1772,14 @@ function renderAdminScoresTable(rows){
     return;
   }
   const sorted = sortAdminScores(rows);
-  const arrow = (k)=> _scoreSortKey===k ? (_scoreSortDir===1?" ▲":" ▼") : "";
+  const arrow = (k)=> _scoreSortKey===k ? `<span class="sort-arrow">${_scoreSortDir===1?"▲":"▼"}</span>` : "";
   box.innerHTML=`<div style="overflow-x:auto"><table class="admin-table admin-scores-table">
     <thead><tr>
-      <th data-sort="name" style="cursor:pointer;user-select:none">Nama${arrow("name")}</th>
-      <th data-sort="sessionId" style="cursor:pointer;user-select:none">Sesi${arrow("sessionId")}</th>
-      <th data-sort="score" style="cursor:pointer;user-select:none">Skor${arrow("score")}</th>
-      <th data-sort="type" style="cursor:pointer;user-select:none">Tipe${arrow("type")}</th>
-      <th data-sort="date" style="cursor:pointer;user-select:none">Tanggal &amp; Jam${arrow("date")}</th>
+      <th data-sort="name" style="cursor:pointer;user-select:none;white-space:nowrap">Nama${arrow("name")}</th>
+      <th data-sort="sessionId" style="cursor:pointer;user-select:none;white-space:nowrap">Sesi${arrow("sessionId")}</th>
+      <th data-sort="score" style="cursor:pointer;user-select:none;white-space:nowrap">Skor${arrow("score")}</th>
+      <th data-sort="type" style="cursor:pointer;user-select:none;white-space:nowrap">Tipe${arrow("type")}</th>
+      <th data-sort="date" style="cursor:pointer;user-select:none;white-space:nowrap">Tanggal${arrow("date")}</th>
     </tr></thead>
     <tbody>`+
     sorted.map(s=>`<tr>
