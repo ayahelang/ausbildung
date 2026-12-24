@@ -55,7 +55,14 @@
     .btn-focus-mode{ display:none; }
   }
 
-  </style>
+  
+  .tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;gap:8px;padding-bottom:4px}
+  .tabs .tab{flex-shrink:0!important;white-space:nowrap!important}
+  .admin-table th,.admin-scores-table th{white-space:nowrap!important;vertical-align:middle}
+  .admin-table th[data-sort],.admin-scores-table th[data-sort]{white-space:nowrap!important}
+  .sort-arrow{display:inline;margin-left:2px;font-size:.75em}
+
+</style>
 </head>
 <body
   data-shlock-mode="normal"
