@@ -55,15 +55,17 @@ function initTTS(){
 /* TTS user prefs (volume 0–1, rate 0.6–1.4) — disimpan di localStorage */
 let ttsUserVol = 1.0;
 let ttsUserRate = 0.92;
+let ttsUserRepeat = 1; // berapa kali diputar (1–3)
 function loadTtsSettings(){
   try{
     const s = JSON.parse(localStorage.getItem("adp_tts_settings")||"{}");
     if(typeof s.vol === "number") ttsUserVol = Math.min(1, Math.max(0.3, s.vol));
     if(typeof s.rate === "number") ttsUserRate = Math.min(1.4, Math.max(0.6, s.rate));
+    if(typeof s.repeat === "number") ttsUserRepeat = Math.min(3, Math.max(1, Math.round(s.repeat)));
   }catch(_){}
 }
 function saveTtsSettings(){
-  localStorage.setItem("adp_tts_settings", JSON.stringify({vol:ttsUserVol, rate:ttsUserRate}));
+  localStorage.setItem("adp_tts_settings", JSON.stringify({vol:ttsUserVol, rate:ttsUserRate, repeat:ttsUserRepeat}));
 }
 function openTtsSettings(){
   const m = $("ttsSettingsModal");
@@ -72,6 +74,8 @@ function openTtsSettings(){
   const volL = $("ttsVolLabel"), rateL = $("ttsRateLabel");
   if(vol){ vol.value = Math.round(ttsUserVol*100); if(volL) volL.textContent = Math.round(ttsUserVol*100)+"%"; }
   if(rate){ rate.value = Math.round(ttsUserRate*100); if(rateL) rateL.textContent = ttsUserRate.toFixed(2)+"x"; }
+  const rep = $("ttsRepeatSlider"), repL = $("ttsRepeatLabel");
+  if(rep){ rep.value = ttsUserRepeat; if(repL) repL.textContent = ttsUserRepeat + "×"; }
   m.classList.remove("hidden");
   m.style.display = "flex";
   document.body.style.overflow = "hidden";
@@ -106,69 +110,25 @@ function speak(text,isSentence=false){
   }
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
 
-  // Web Speech volume max = 1. Untuk volume tinggi: multi-layer + audio boost
-  // agar terdengar ~2–3× lebih keras tanpa mengubah suara animasi (oscillator).
   const baseRate = isSentence ? ttsUserRate : Math.max(0.6, ttsUserRate * 0.95);
-  const layers = ttsUserVol >= 0.95 ? 3 : ttsUserVol >= 0.75 ? 2 : 1;
+  const times = Math.min(3, Math.max(1, Number(ttsUserRepeat)||1));
+  let left = times;
 
-  const speakNative = ()=>{
-    if(myGen !== speakGen) return; // sudah diganti speak lain
-    for(let i=0;i<layers;i++){
-      const u=new SpeechSynthesisUtterance(str);
-      u.lang=CONFIG.TTS_LANG||"de-DE";
-      u.rate = baseRate * (1 + i*0.008);
-      u.pitch = (CONFIG.TTS_PITCH||1) * (1 + i*0.012);
-      u.volume = 1; // selalu max API; "volume" user = jumlah layer
-      if(ttsVoice) u.voice=ttsVoice;
-      try{ speechSynthesis.speak(u); }catch(_){}
-    }
+  const playOne = ()=>{
+    if(myGen !== speakGen || left <= 0) return;
+    left--;
+    const u=new SpeechSynthesisUtterance(str);
+    u.lang=CONFIG.TTS_LANG||"de-DE";
+    u.rate = baseRate;
+    u.pitch = CONFIG.TTS_PITCH||1;
+    u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
+    if(ttsVoice) u.voice=ttsVoice;
+    u.onend = ()=>{ if(left > 0 && myGen === speakGen) setTimeout(playOne, 180); };
+    try{ speechSynthesis.speak(u); }catch(_){}
   };
-
-  // Coba audio TTS eksternal yang bisa di-gain (lebih keras), fallback native
-  if(ttsUserVol >= 0.7 && str.length <= 180){
-    try{
-      const url = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=de&q=" + encodeURIComponent(str);
-      const audio = new Audio(url);
-      window._ttsAudio = audio;
-      audio.playbackRate = Math.min(1.3, Math.max(0.7, baseRate));
-      // volume elemen 1 + Web Audio gain jika memungkinkan
-      const tryPlay = async ()=>{
-        if(myGen !== speakGen) return;
-        try{
-          audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
-          if(audioCtx.state==="suspended") await audioCtx.resume();
-          // MediaElementSource hanya boleh 1× per element
-          if(!audio._wired){
-            audio.crossOrigin = "anonymous";
-            const src = audioCtx.createMediaElementSource(audio);
-            const g = audioCtx.createGain();
-            // 0.7→~2.1, 1.0→~3.0
-            g.gain.value = Math.min(3.2, 0.3 + ttsUserVol * 2.7);
-            src.connect(g);
-            g.connect(audioCtx.destination);
-            audio._wired = true;
-          }
-        }catch(_){
-          // CORS / MediaElement gagal → native multi-layer
-          speakNative();
-          return;
-        }
-        audio.onended = ()=>{ if(window._ttsAudio===audio) window._ttsAudio=null; };
-        audio.onerror = ()=>{ if(myGen===speakGen) speakNative(); };
-        try{
-          await audio.play();
-        }catch(_){
-          if(myGen===speakGen) speakNative();
-        }
-      };
-      tryPlay();
-      return;
-    }catch(_){ /* fall through */ }
-  }
-  speakNative();
+  playOne();
 }
 
-/** Play dialogue-style listening text: segments starting with A:/B: spoken in sequence */
 function speakDialogue(text){
   const raw = String(text||"").trim();
   if(!raw) return;
@@ -178,7 +138,7 @@ function speakDialogue(text){
   const myGen = speakGen;
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
   let i=0;
-  const layers = ttsUserVol >= 0.95 ? 3 : ttsUserVol >= 0.75 ? 2 : 1;
+  const layers = 1; // sequential repeat handled in speak()
   const playNext=()=>{
     if(myGen !== speakGen) return;
     if(i>=parts.length) return;
@@ -659,7 +619,12 @@ async function openSession(sid){
 function renderLesson(lesson){
   let html="";
   (lesson.sections||[]).forEach(sec=>{
-    if(sec.type==="intro")html+=`<div class="lesson-section card"><p>${sec.contentId||""}</p>${sec.contentDe?`<p class="de" style="margin-top:8px;font-style:italic;color:var(--muted)">${sec.contentDe}</p>`:""}</div>`;
+    if(sec.type==="intro"){
+      html+=`<div class="lesson-section card">`;
+      if(sec.contentDe) html+=`<p class="de" style="font-weight:600">${sec.contentDe}</p>`;
+      if(sec.contentId) html+=`<p class="id" style="margin-top:6px;color:var(--muted)">${sec.contentId}</p>`;
+      html+=`</div>`;
+    }
     if(sec.type==="vocab"){html+=`<div class="lesson-section"><h3>${sec.title}</h3><div class="vocab-grid">`;
       (sec.items||[]).forEach(v=>{
         // Jangan tampilkan exampleId yang kosong / hanya "Contoh: <teks DE>" / sama persis dengan example
@@ -679,33 +644,28 @@ function renderLesson(lesson){
       (sec.blocks||[]).forEach((b,bi)=>{
         const detailId = "gdetail-"+Math.random().toString(36).slice(2,9);
         const explId = b.explanationId ? `<p class="grammar-summary-id">${b.explanationId}</p>` : "";
+        // Examples always visible with ID translation under each DE line
+        let exHtml = "";
+        if(b.examples && b.examples.length){
+          exHtml = `<p style="font-weight:600;margin:10px 0 4px">Contoh:</p><ul style="padding-left:18px;margin:0">`;
+          b.examples.forEach((ex,ei)=>{
+            const tr = (b.examplesId && b.examplesId[ei]) ? `<div class="example-id">${b.examplesId[ei]}</div>` : "";
+            if(typeof ex === "object" && ex.de){
+              exHtml+=`<li style="margin-bottom:8px"><span class="de">${ex.de}</span>${ex.id?`<div class="example-id">${ex.id}</div>`:(tr||"")}</li>`;
+            } else {
+              exHtml+=`<li style="margin-bottom:8px"><span class="de">${ex}</span>${tr}</li>`;
+            }
+          });
+          exHtml+=`</ul>`;
+        }
         html+=`<div class="grammar-block">
           <h4>${b.title}</h4>
           <p class="grammar-summary de">${b.explanation||""}</p>
           ${explId}
-          <button type="button" class="btn-collapse" data-target="${detailId}">▼ Detail & contoh lengkap</button>
-          <div id="${detailId}" class="grammar-detail hidden">
-            <p style="font-size:.9rem;color:var(--muted);margin-bottom:8px">Yang bisa dipelajari dari poin ini:</p>
-            <ul style="padding-left:18px;margin-bottom:10px;font-size:.9rem">
-              <li>Bentuk / konjugasi / pola yang dipakai</li>
-              <li>Kapan dan dalam situasi apa struktur ini muncul</li>
-              <li>Contoh kalimat nyata (klik kata untuk dengar pengucapan)</li>
-            </ul>`;
-        if(b.examples && b.examples.length){
-          html+=`<p style="font-weight:600;margin-bottom:4px">Contoh:</p><ul style="padding-left:18px">`;
-          b.examples.forEach((ex,ei)=>{
-            const tr = (b.examplesId && b.examplesId[ei]) ? `<div class="example-id">${b.examplesId[ei]}</div>` : "";
-            if(typeof ex === "object" && ex.de){
-              html+=`<li style="margin-bottom:6px"><span class="de">${ex.de}</span>${ex.id?`<div class="example-id">${ex.id}</div>`:""}</li>`;
-            } else {
-              html+=`<li style="margin-bottom:6px"><span class="de">${ex}</span>${tr}</li>`;
-            }
-          });
-          html+=`</ul>`;
-        }
-        if(b.notes){html+=`<p style="margin-top:8px;font-size:.85rem;color:var(--muted)">${b.notes}</p>`}
-        if(b.notesId){html+=`<p style="margin-top:4px;font-size:.85rem;color:var(--muted)">${b.notesId}</p>`}
-        html+=`</div></div>`;
+          ${exHtml}
+          ${b.notes?`<p style="margin-top:8px;font-size:.85rem;color:var(--muted)">${b.notes}</p>`:""}
+          ${b.notesId?`<p style="margin-top:4px;font-size:.85rem;color:var(--muted)">${b.notesId}</p>`:""}
+        </div>`;
       });
       html+=`</div>`}
     if(sec.type==="dialogue"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
@@ -2019,6 +1979,14 @@ async function init(){
     rateSlider.oninput=()=>{
       ttsUserRate = Number(rateSlider.value)/100;
       if($("ttsRateLabel")) $("ttsRateLabel").textContent = ttsUserRate.toFixed(2)+"x";
+      saveTtsSettings();
+    };
+  }
+  const repSlider=$("ttsRepeatSlider");
+  if(repSlider){
+    repSlider.oninput=()=>{
+      ttsUserRepeat = Math.min(3, Math.max(1, Number(repSlider.value)||1));
+      if($("ttsRepeatLabel")) $("ttsRepeatLabel").textContent = ttsUserRepeat + "×";
       saveTtsSettings();
     };
   }
