@@ -17,32 +17,38 @@
         {
           "de": "Lesen ~65–80 Min",
           "id": "Teks kompleks, opini, laporan",
-          "example": "Multiple Choice, Zuordnung, Richtig/Falsch"
+          "example": "Multiple Choice, Zuordnung, Richtig/Falsch",
+          "exampleId": "Pilihan ganda, menjodohkan, benar/salah"
         },
         {
           "de": "Hören ~40–50 Min",
           "id": "Wawancara, diskusi, pengumuman",
-          "example": "Beberapa bagian 1× saja – latihan intensif!"
+          "example": "Beberapa bagian 1× saja – latihan intensif!",
+          "exampleId": "Beberapa bagian hanya 1× — latihan intensif!"
         },
         {
           "de": "Schreiben ~75 Min",
           "id": "Forum + email formal / laporan",
-          "example": "Struktur jelas + konnektor B2"
+          "example": "Struktur jelas + konnektor B2",
+          "exampleId": "Struktur jelas + konnektor B2"
         },
         {
           "de": "Sprechen ~15 Min pair",
           "id": "Presentasi singkat + diskusi",
-          "example": "Persiapan + interaksi"
+          "example": "Persiapan + interaksi",
+          "exampleId": "Persiapan + interaksi"
         },
         {
           "de": "Goethe / telc / ÖSD B2",
           "id": "Lembaga ujian yang diakui",
-          "example": "Ich mache das Goethe-Zertifikat B2."
+          "example": "Ich mache das Goethe-Zertifikat B2.",
+          "exampleId": "Saya ikut Goethe-Zertifikat B2."
         },
         {
           "de": "mindestens 60 Punkte",
           "id": "minimal 60 poin per modul",
-          "example": "Man braucht mindestens 60 Punkte."
+          "example": "Man braucht mindestens 60 Punkte.",
+          "exampleId": "Dibutuhkan minimal 60 poin."
         }
       ]
     },

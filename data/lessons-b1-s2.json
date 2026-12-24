@@ -17,32 +17,38 @@
         {
           "de": "Bewerbung, Lebenslauf, Anschreiben, Vorstellungsgespräch",
           "id": "lamaran, CV, surat, wawancara",
-          "example": "Ich bewerbe mich um eine Stelle."
+          "example": "Ich bewerbe mich um eine Stelle.",
+          "exampleId": "Saya melamar sebuah posisi."
         },
         {
           "de": "zuverlässig, motiviert, teamfähig, lernbereit, pünktlich",
           "id": "andal, termotivasi, kerja tim, siap belajar, tepat waktu",
-          "example": "Ich bin zuverlässig und motiviert."
+          "example": "Ich bin zuverlässig und motiviert.",
+          "exampleId": "Saya dapat diandalkan dan termotivasi."
         },
         {
           "de": "zuverlässig / motiviert / lernbereit / pünktlich / teamfähig",
           "id": "andal / termotivasi / siap belajar / tepat waktu / kerja tim",
-          "example": "Ich bin zuverlässig und motiviert."
+          "example": "Ich bin zuverlässig und motiviert.",
+          "exampleId": "Saya dapat diandalkan dan termotivasi."
         },
         {
           "de": "um ... zu",
           "id": "untuk / agar (menyatakan tujuan)",
-          "example": "Ich lerne Deutsch, um eine Ausbildung zu machen."
+          "example": "Ich lerne Deutsch, um eine Ausbildung zu machen.",
+          "exampleId": "Saya belajar bahasa Jerman untuk ikut Ausbildung."
         },
         {
           "de": "das Anschreiben / die Stelle / die Erfahrung",
           "id": "surat lamaran / posisi / pengalaman",
-          "example": "Ich bewerbe mich um die Stelle."
+          "example": "Ich bewerbe mich um die Stelle.",
+          "exampleId": "Saya melamar posisi itu."
         },
         {
           "de": "Sehr geehrte Damen und Herren",
           "id": "Yang terhormat Bapak/Ibu",
-          "example": "Sehr geehrte Damen und Herren,"
+          "example": "Sehr geehrte Damen und Herren,",
+          "exampleId": "Yang terhormat Bapak/Ibu,"
         }
       ]
     },
@@ -55,6 +61,9 @@
           "explanation": "Tujuan",
           "examples": [
             "Ich lerne Deutsch, um eine Ausbildung zu machen."
+          ],
+          "examplesId": [
+            "Saya belajar bahasa Jerman untuk ikut Ausbildung."
           ]
         },
         {
@@ -62,6 +71,9 @@
           "explanation": "werden + Partizip II",
           "examples": [
             "Die Stelle wird ausgeschrieben."
+          ],
+          "examplesId": [
+            "Lowongan itu diumumkan (bentuk pasif)."
           ]
         }
       ]

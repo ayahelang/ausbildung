@@ -17,47 +17,56 @@
         {
           "de": "Kopf, Bauch, Rücken, krank, gesund, müde",
           "id": "kepala, perut, punggung, sakit, sehat, lelah",
-          "example": "Mein Kopf tut weh."
+          "example": "Mein Kopf tut weh.",
+          "exampleId": "Kepala saya sakit."
         },
         {
           "de": "Arzt, Krankenhaus, Tablette, Rezept",
           "id": "dokter, RS, tablet, resep",
-          "example": "Ich muss zum Arzt."
+          "example": "Ich muss zum Arzt.",
+          "exampleId": "Saya harus ke dokter."
         },
         {
           "de": "können, müssen, sollen, wollen, dürfen",
           "id": "bisa, harus, seharusnya, ingin, boleh",
-          "example": "Ich kann Deutsch sprechen."
+          "example": "Ich kann Deutsch sprechen.",
+          "exampleId": "Saya bisa berbicara bahasa Jerman."
         },
         {
           "de": "Mein Kopf tut weh",
           "id": "Kepala saya sakit",
-          "example": "Mein Kopf tut weh."
+          "example": "Mein Kopf tut weh.",
+          "exampleId": "Kepala saya sakit."
         },
         {
           "de": "können / müssen / sollen / wollen / dürfen",
           "id": "bisa / harus / seharusnya / ingin / boleh",
-          "example": "Ich muss zum Arzt gehen."
+          "example": "Ich muss zum Arzt gehen.",
+          "exampleId": "Saya harus pergi ke dokter."
         },
         {
           "de": "krank / gesund / müde",
           "id": "sakit / sehat / lelah",
-          "example": "Ich bin krank."
+          "example": "Ich bin krank.",
+          "exampleId": "Saya sakit."
         },
         {
           "de": "der Arzt / die Tablette / das Rezept",
           "id": "dokter / tablet / resep",
-          "example": "Ich brauche ein Rezept."
+          "example": "Ich brauche ein Rezept.",
+          "exampleId": "Saya butuh resep."
         },
         {
           "de": "der Bauch / der Rücken / Kopfschmerzen",
           "id": "perut / punggung / sakit kepala",
-          "example": "Mein Bauch tut weh."
+          "example": "Mein Bauch tut weh.",
+          "exampleId": "Perut saya sakit."
         },
         {
           "de": "sich krankmelden",
           "id": "melapor sakit (ke kerja/sekolah)",
-          "example": "Ich muss mich krankmelden."
+          "example": "Ich muss mich krankmelden.",
+          "exampleId": "Saya harus melapor sakit."
         }
       ]
     },
@@ -71,6 +80,10 @@
           "examples": [
             "Ich muss zum Arzt gehen.",
             "Darf ich fragen?"
+          ],
+          "examplesId": [
+            "Saya harus pergi ke dokter.",
+            "Bolehkah saya bertanya?"
           ]
         }
       ]

@@ -17,92 +17,110 @@
         {
           "de": "aufstehen, frühstücken, essen, trinken",
           "id": "bangun, sarapan, makan, minum",
-          "example": "Ich stehe um 6 auf."
+          "example": "Ich stehe um 6 auf.",
+          "exampleId": "Saya bangun jam 6."
         },
         {
           "de": "Brot, Reis, Wasser, Kaffee, Tee",
           "id": "roti, nasi, air, kopi, teh",
-          "example": "Ich möchte einen Kaffee."
+          "example": "Ich möchte einen Kaffee.",
+          "exampleId": "Saya mau kopi."
         },
         {
           "de": "Frühstück, Mittagessen, Abendessen",
           "id": "sarapan, makan siang, makan malam",
-          "example": "Was gibt es zum Mittagessen?"
+          "example": "Was gibt es zum Mittagessen?",
+          "exampleId": "Ada apa untuk makan siang?"
         },
         {
           "de": "Hunger / Durst haben, lecker",
           "id": "lapar / haus, enak",
-          "example": "Ich habe Hunger."
+          "example": "Ich habe Hunger.",
+          "exampleId": "Saya lapar."
         },
         {
           "de": "Was kostet das? Ich möchte ..., bitte",
           "id": "Berapa harga? Saya mau ..., tolong",
-          "example": "Was kostet das Brot?"
+          "example": "Was kostet das Brot?",
+          "exampleId": "Berapa harga rotinya?"
         },
         {
           "de": "Ich habe Hunger / Durst",
           "id": "Saya lapar / haus",
-          "example": "Ich habe Hunger."
+          "example": "Ich habe Hunger.",
+          "exampleId": "Saya lapar."
         },
         {
           "de": "Ich möchte ..., bitte",
           "id": "Saya mau ..., tolong (sopan)",
-          "example": "Ich möchte einen Kaffee, bitte."
+          "example": "Ich möchte einen Kaffee, bitte.",
+          "exampleId": "Saya mau kopi, tolong."
         },
         {
           "de": "Was kostet das?",
           "id": "Berapa harganya?",
-          "example": "Was kostet das Brot?"
+          "example": "Was kostet das Brot?",
+          "exampleId": "Berapa harga rotinya?"
         },
         {
           "de": "das Frühstück / Mittagessen / Abendessen",
           "id": "sarapan / makan siang / makan malam",
-          "example": "Zum Frühstück esse ich Brot."
+          "example": "Zum Frühstück esse ich Brot.",
+          "exampleId": "Untuk sarapan saya makan roti."
         },
         {
           "de": "essen / trinken",
           "id": "makan / minum",
-          "example": "Ich esse Reis."
+          "example": "Ich esse Reis.",
+          "exampleId": "Saya makan nasi."
         },
         {
           "de": "das Brot / der Reis / das Wasser / der Kaffee",
           "id": "roti / nasi / air / kopi",
-          "example": "Ich trinke Wasser."
+          "example": "Ich trinke Wasser.",
+          "exampleId": "Saya minum air."
         },
         {
           "de": "lecker",
           "id": "enak / lezat",
-          "example": "Das ist lecker!"
+          "example": "Das ist lecker!",
+          "exampleId": "Ini enak!"
         },
         {
           "de": "aufstehen",
           "id": "bangun tidur",
-          "example": "Ich stehe um 6 Uhr auf."
+          "example": "Ich stehe um 6 Uhr auf.",
+          "exampleId": "Saya bangun jam 6."
         },
         {
           "de": "kaufen / bezahlen",
           "id": "membeli / membayar",
-          "example": "Ich kaufe Brot."
+          "example": "Ich kaufe Brot.",
+          "exampleId": "Saya membeli roti."
         },
         {
           "de": "Ich esse gerne ...",
           "id": "Saya suka makan ...",
-          "example": "Ich esse gerne Äpfel."
+          "example": "Ich esse gerne Äpfel.",
+          "exampleId": "Saya suka makan apel."
         },
         {
           "de": "der Apfel",
           "id": "apel",
-          "example": "Ein Apfel, bitte."
+          "example": "Ein Apfel, bitte.",
+          "exampleId": "Satu apel, tolong."
         },
         {
           "de": "am Morgen",
           "id": "pada pagi hari",
-          "example": "Am Morgen trinke ich Kaffee."
+          "example": "Am Morgen trinke ich Kaffee.",
+          "exampleId": "Pada pagi hari saya minum kopi."
         },
         {
           "de": "Was möchten Sie?",
           "id": "Anda mau apa? (formal)",
-          "example": "Was möchten Sie trinken?"
+          "example": "Was möchten Sie trinken?",
+          "exampleId": "Anda mau minum apa?"
         }
       ]
     },
@@ -115,6 +133,9 @@
           "explanation": "Sopan untuk memesan/keinginan",
           "examples": [
             "Ich möchte einen Tee, bitte."
+          ],
+          "examplesId": [
+            "Saya mau teh, tolong."
           ]
         },
         {
@@ -123,6 +144,10 @@
           "examples": [
             "Ich arbeite.",
             "Du trinkst Wasser."
+          ],
+          "examplesId": [
+            "Saya bekerja.",
+            "Kamu minum air."
           ]
         }
       ]

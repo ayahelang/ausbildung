@@ -17,42 +17,50 @@
         {
           "de": "Meines Erachtens / Ich bin der Ansicht, dass",
           "id": "Menurut hemat saya / Saya berpendapat bahwa",
-          "example": "Meines Erachtens ist B2 sehr wichtig."
+          "example": "Meines Erachtens ist B2 sehr wichtig.",
+          "exampleId": "Menurut hemat saya B2 sangat penting."
         },
         {
           "de": "Dem stimme ich zu / Dem muss ich widersprechen",
           "id": "Saya setuju / Saya harus membantah",
-          "example": "Dem stimme ich voll und ganz zu."
+          "example": "Dem stimme ich voll und ganz zu.",
+          "exampleId": "Saya setuju sepenuhnya."
         },
         {
           "de": "Einerseits ... andererseits ... / Im Gegensatz dazu",
           "id": "Di satu sisi ... di sisi lain / Sebaliknya",
-          "example": "Im Gegensatz dazu sieht die Praxis anders aus."
+          "example": "Im Gegensatz dazu sieht die Praxis anders aus.",
+          "exampleId": "Sebaliknya, praktiknya terlihat berbeda."
         },
         {
           "de": "Zusammenfassend lässt sich sagen, dass",
           "id": "Secara ringkas dapat dikatakan bahwa",
-          "example": "Zusammenfassend lässt sich sagen, dass Übung den Meister macht."
+          "example": "Zusammenfassend lässt sich sagen, dass Übung den Meister macht.",
+          "exampleId": "Secara ringkas, latihan menjadikan ahli."
         },
         {
           "de": "Meines Erachtens",
           "id": "Menurut hemat saya",
-          "example": "Meines Erachtens ist B2 wichtig."
+          "example": "Meines Erachtens ist B2 wichtig.",
+          "exampleId": "Menurut hemat saya B2 penting."
         },
         {
           "de": "Dem stimme ich zu",
           "id": "Saya setuju",
-          "example": "Dem stimme ich voll zu."
+          "example": "Dem stimme ich voll zu.",
+          "exampleId": "Saya setuju sepenuhnya."
         },
         {
           "de": "Im Gegensatz dazu",
           "id": "Sebaliknya",
-          "example": "Im Gegensatz dazu ist die Praxis anders."
+          "example": "Im Gegensatz dazu ist die Praxis anders.",
+          "exampleId": "Sebaliknya, praktiknya berbeda."
         },
         {
           "de": "Zusammenfassend lässt sich sagen",
           "id": "Secara ringkas dapat dikatakan",
-          "example": "Zusammenfassend lässt sich sagen, dass ..."
+          "example": "Zusammenfassend lässt sich sagen, dass ...",
+          "exampleId": "Secara ringkas dapat dikatakan bahwa ..."
         }
       ]
     },
@@ -66,6 +74,10 @@
           "examples": [
             "die in Deutschland anerkannte Ausbildung",
             "die vom Betrieb angebotene Stelle"
+          ],
+          "examplesId": [
+            "Ausbildung yang diakui di Jerman",
+            "posisi yang ditawarkan perusahaan"
           ]
         },
         {
@@ -74,6 +86,10 @@
           "examples": [
             "Er sagt, er habe keine Zeit.",
             "Sie behauptet, die Prüfung sei schwer."
+          ],
+          "examplesId": [
+            "Dia bilang dia tidak punya waktu. (Konjunktiv I)",
+            "Dia mengklaim ujiannya sulit. (Konjunktiv I)"
           ]
         }
       ]

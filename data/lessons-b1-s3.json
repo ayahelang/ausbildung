@@ -17,32 +17,38 @@
         {
           "de": "Lesen 65 Min",
           "id": "Membaca – blog, artikel, iklan, opini",
-          "example": "Richtig/Falsch, Multiple Choice"
+          "example": "Richtig/Falsch, Multiple Choice",
+          "exampleId": "Benar/Salah, pilihan ganda"
         },
         {
           "de": "Hören ~40 Min",
           "id": "Mendengar – pengumuman, dialog, radio",
-          "example": "Beberapa bagian 2×"
+          "example": "Beberapa bagian 2×",
+          "exampleId": "Beberapa bagian diputar 2 kali"
         },
         {
           "de": "Schreiben 60 Min",
           "id": "Menulis – email, forum, email formal",
-          "example": "~80+80+40 kata"
+          "example": "~80+80+40 kata",
+          "exampleId": "kira-kira 80+80+40 kata"
         },
         {
           "de": "Sprechen ~15 Min pair",
           "id": "Berbicara – rencana, presentasi, reaksi",
-          "example": "+15 menit persiapan"
+          "example": "+15 menit persiapan",
+          "exampleId": "+15 menit persiapan"
         },
         {
           "de": "Lesen / Hören / Schreiben / Sprechen",
           "id": "Modul: membaca / mendengar / menulis / berbicara",
-          "example": "Das Modul Lesen dauert 65 Minuten."
+          "example": "Das Modul Lesen dauert 65 Minuten.",
+          "exampleId": "Modul membaca berlangsung 65 menit."
         },
         {
           "de": "Ich schlage vor, dass ...",
           "id": "Saya mengusulkan agar ...",
-          "example": "Ich schlage vor, dass wir um 10 Uhr beginnen."
+          "example": "Ich schlage vor, dass wir um 10 Uhr beginnen.",
+          "exampleId": "Saya usul kita mulai jam 10."
         }
       ]
     },

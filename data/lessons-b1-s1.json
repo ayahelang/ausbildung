@@ -17,37 +17,44 @@
         {
           "de": "Meiner Meinung nach / Ich finde, dass",
           "id": "Menurut saya / Saya rasa bahwa",
-          "example": "Meiner Meinung nach ist Deutsch wichtig."
+          "example": "Meiner Meinung nach ist Deutsch wichtig.",
+          "exampleId": "Menurut saya bahasa Jerman penting."
         },
         {
           "de": "Einerseits ... andererseits ...",
           "id": "Di satu sisi ... di sisi lain",
-          "example": "Einerseits teuer, andererseits nützlich."
+          "example": "Einerseits teuer, andererseits nützlich.",
+          "exampleId": "Di satu sisi mahal, di sisi lain bermanfaat."
         },
         {
           "de": "Vorteil / Nachteil / deshalb / trotzdem / obwohl",
           "id": "Keuntungan / kerugian / oleh karena itu / meskipun",
-          "example": "Deshalb lerne ich jeden Tag."
+          "example": "Deshalb lerne ich jeden Tag.",
+          "exampleId": "Oleh karena itu saya belajar setiap hari."
         },
         {
           "de": "obwohl / trotzdem / deshalb",
           "id": "meskipun / meskipun begitu / oleh karena itu",
-          "example": "Obwohl ich müde bin, lerne ich."
+          "example": "Obwohl ich müde bin, lerne ich.",
+          "exampleId": "Meskipun saya lelah, saya belajar."
         },
         {
           "de": "der Vorteil / der Nachteil",
           "id": "keuntungan / kerugian",
-          "example": "Der Vorteil ist, dass ..."
+          "example": "Der Vorteil ist, dass ...",
+          "exampleId": "Keuntungannya adalah bahwa ..."
         },
         {
           "de": "Was hältst du von ...?",
           "id": "Bagaimana pendapatmu tentang ...?",
-          "example": "Was hältst du von Ausbildung?"
+          "example": "Was hältst du von Ausbildung?",
+          "exampleId": "Bagaimana pendapatmu tentang Ausbildung?"
         },
         {
           "de": "Liebe Grüße",
           "id": "Salam hangat (penutup email)",
-          "example": "Liebe Grüße, Budi"
+          "example": "Liebe Grüße, Budi",
+          "exampleId": "Salam hangat, Budi"
         }
       ]
     },
@@ -61,6 +68,10 @@
           "examples": [
             "Obwohl ich müde bin, lerne ich.",
             "Trotzdem lerne ich."
+          ],
+          "examplesId": [
+            "Meskipun saya lelah, saya belajar.",
+            "Meskipun begitu saya tetap belajar."
           ]
         },
         {
@@ -68,6 +79,9 @@
           "explanation": "Kesopanan",
           "examples": [
             "Ich würde gerne eine Ausbildung machen."
+          ],
+          "examplesId": [
+            "Saya ingin sekali ikut Ausbildung."
           ]
         }
       ]

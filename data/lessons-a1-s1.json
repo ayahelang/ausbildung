@@ -17,112 +17,134 @@
         {
           "de": "Hallo / Guten Tag",
           "id": "Halo informal / formal",
-          "example": "Guten Tag! Ich heiße Budi."
+          "example": "Guten Tag! Ich heiße Budi.",
+          "exampleId": "Selamat siang! Nama saya Budi."
         },
         {
           "de": "Guten Morgen / Abend / Nacht",
           "id": "Pagi / Sore-malam / Selamat tidur",
-          "example": "Guten Morgen!"
+          "example": "Guten Morgen!",
+          "exampleId": "Selamat pagi!"
         },
         {
           "de": "Ich heiße ... / Ich bin ...",
           "id": "Nama saya ... / Saya adalah ...",
-          "example": "Ich heiße Siti."
+          "example": "Ich heiße Siti.",
+          "exampleId": "Nama saya Siti."
         },
         {
           "de": "Woher kommst du?",
           "id": "Dari mana kamu?",
-          "example": "Ich komme aus Indonesien."
+          "example": "Ich komme aus Indonesien.",
+          "exampleId": "Saya berasal dari Indonesia."
         },
         {
           "de": "Wie geht es dir?",
           "id": "Apa kabar?",
-          "example": "Mir geht es gut, danke."
+          "example": "Mir geht es gut, danke.",
+          "exampleId": "Saya baik-baik saja, terima kasih."
         },
         {
           "de": "Freut mich / Ich verstehe nicht",
           "id": "Senang berkenalan / Saya tidak mengerti",
-          "example": "Freut mich!"
+          "example": "Freut mich!",
+          "exampleId": "Senang berkenalan!"
         },
         {
           "de": "Guten Tag",
           "id": "Selamat siang (formal)",
-          "example": "Guten Tag, Frau Schmidt!"
+          "example": "Guten Tag, Frau Schmidt!",
+          "exampleId": "Selamat siang, Ibu Schmidt!"
         },
         {
           "de": "Guten Morgen",
           "id": "Selamat pagi",
-          "example": "Guten Morgen!"
+          "example": "Guten Morgen!",
+          "exampleId": "Selamat pagi!"
         },
         {
           "de": "Guten Abend",
           "id": "Selamat sore/malam",
-          "example": "Guten Abend!"
+          "example": "Guten Abend!",
+          "exampleId": "Selamat sore/malam!"
         },
         {
           "de": "Gute Nacht",
           "id": "Selamat tidur",
-          "example": "Gute Nacht!"
+          "example": "Gute Nacht!",
+          "exampleId": "Selamat tidur!"
         },
         {
           "de": "Tschüss",
           "id": "Dadah (informal)",
-          "example": "Tschüss, bis morgen!"
+          "example": "Tschüss, bis morgen!",
+          "exampleId": "Dadah, sampai besok!"
         },
         {
           "de": "Auf Wiedersehen",
           "id": "Sampai jumpa (formal)",
-          "example": "Auf Wiedersehen!"
+          "example": "Auf Wiedersehen!",
+          "exampleId": "Sampai jumpa!"
         },
         {
           "de": "Ich heiße ...",
           "id": "Nama saya ...",
-          "example": "Ich heiße Budi."
+          "example": "Ich heiße Budi.",
+          "exampleId": "Nama saya Budi."
         },
         {
           "de": "Ich bin ...",
           "id": "Saya adalah ...",
-          "example": "Ich bin Student."
+          "example": "Ich bin Student.",
+          "exampleId": "Saya adalah mahasiswa."
         },
         {
           "de": "Freut mich",
           "id": "Senang berkenalan",
-          "example": "Freut mich!"
+          "example": "Freut mich!",
+          "exampleId": "Senang berkenalan!"
         },
         {
           "de": "Ich verstehe nicht",
           "id": "Saya tidak mengerti",
-          "example": "Entschuldigung, ich verstehe nicht."
+          "example": "Entschuldigung, ich verstehe nicht.",
+          "exampleId": "Permisi, saya tidak mengerti."
         },
         {
           "de": "Danke / Bitte",
           "id": "Terima kasih / Tolong atau sama-sama",
-          "example": "Danke! — Bitte!"
+          "example": "Danke! — Bitte!",
+          "exampleId": "Terima kasih! — Sama-sama!"
         },
         {
           "de": "Entschuldigung",
           "id": "Permisi / Maaf",
-          "example": "Entschuldigung!"
+          "example": "Entschuldigung!",
+          "exampleId": "Permisi! / Maaf!"
         },
         {
           "de": "Frau / Herr",
           "id": "Ibu / Bapak (panggilan formal)",
-          "example": "Guten Tag, Frau Müller."
+          "example": "Guten Tag, Frau Müller.",
+          "exampleId": "Selamat siang, Ibu Müller."
         },
         {
           "de": "du / Sie",
           "id": "kamu (informal) / Anda (formal, kapital)",
-          "example": "Wie heißen Sie?"
+          "example": "Wie heißen Sie?",
+          "exampleId": "Siapa nama Anda? (formal)"
         },
         {
           "de": "Buchstabieren",
           "id": "Mengeja",
-          "example": "Können Sie das bitte buchstabieren?"
+          "example": "Können Sie das bitte buchstabieren?",
+          "exampleId": "Bisakah Anda mengejanya, tolong?"
         },
         {
           "de": "Schön, dich kennenzulernen",
           "id": "Senang berkenalan denganmu",
-          "example": "Schön, dich kennenzulernen!"
+          "example": "Schön, dich kennenzulernen!",
+          "exampleId": "Senang berkenalan denganmu!"
         }
       ]
     },
@@ -136,6 +158,10 @@
           "examples": [
             "Ich bin Student.",
             "Du bist aus Jakarta."
+          ],
+          "examplesId": [
+            "Saya adalah mahasiswa.",
+            "Kamu dari Jakarta."
           ]
         },
         {
@@ -144,6 +170,10 @@
           "examples": [
             "Wie heißt du?",
             "Woher kommst du?"
+          ],
+          "examplesId": [
+            "Siapa namamu?",
+            "Dari mana kamu berasal?"
           ]
         }
       ]

@@ -17,37 +17,44 @@
         {
           "de": "die Berufsschule / der Ausbilder / die Ausbildungsordnung",
           "id": "sekolah vokasi / pembimbing / peraturan Ausbildung",
-          "example": "In der Berufsschule lernen wir Theorie."
+          "example": "In der Berufsschule lernen wir Theorie.",
+          "exampleId": "Di sekolah vokasi kami belajar teori."
         },
         {
           "de": "die Sicherheitsunterweisung / die Schutzkleidung / die Unfallverhütung",
           "id": "briefing keselamatan / APD / pencegahan kecelakaan",
-          "example": "Vor Arbeitsbeginn gibt es eine Sicherheitsunterweisung."
+          "example": "Vor Arbeitsbeginn gibt es eine Sicherheitsunterweisung.",
+          "exampleId": "Sebelum mulai kerja ada briefing keselamatan."
         },
         {
           "de": "die Dokumentation / der Bericht / das Protokoll",
           "id": "dokumentasi / laporan / notulen",
-          "example": "Bitte dokumentieren Sie den Vorgang."
+          "example": "Bitte dokumentieren Sie den Vorgang.",
+          "exampleId": "Tolong dokumentasikan prosesnya."
         },
         {
           "de": "der Kunde / die Kundin / die Reklamation",
           "id": "pelanggan / keluhan",
-          "example": "Wie gehen wir mit Reklamationen um?"
+          "example": "Wie gehen wir mit Reklamationen um?",
+          "exampleId": "Bagaimana kita menangani keluhan?"
         },
         {
           "de": "die Berufsschule / der Ausbilder",
           "id": "sekolah vokasi / pembimbing",
-          "example": "In der Berufsschule lernen wir Theorie."
+          "example": "In der Berufsschule lernen wir Theorie.",
+          "exampleId": "Di sekolah vokasi kami belajar teori."
         },
         {
           "de": "die Sicherheitsunterweisung",
           "id": "briefing keselamatan kerja",
-          "example": "Es gibt eine Sicherheitsunterweisung."
+          "example": "Es gibt eine Sicherheitsunterweisung.",
+          "exampleId": "Ada briefing keselamatan."
         },
         {
           "de": "die Dokumentation / die Reklamation",
           "id": "dokumentasi / keluhan pelanggan",
-          "example": "Bitte dokumentieren Sie das."
+          "example": "Bitte dokumentieren Sie das.",
+          "exampleId": "Tolong dokumentasikan itu."
         }
       ]
     },
@@ -61,6 +68,10 @@
           "examples": [
             "Die Maschine wird gewartet.",
             "Die Maschine ist gewartet."
+          ],
+          "examplesId": [
+            "Mesin itu sedang dirawat (proses).",
+            "Mesin itu sudah dirawat (keadaan)."
           ]
         },
         {
@@ -69,6 +80,10 @@
           "examples": [
             "Die Prüfung wird schwer sein.",
             "Er wird schon angekommen sein."
+          ],
+          "examplesId": [
+            "Ujiannya akan sulit.",
+            "Dia mungkin sudah tiba."
           ]
         }
       ]

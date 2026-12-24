@@ -17,42 +17,50 @@
         {
           "de": "gemacht, gegangen, gewesen, gehabt",
           "id": "sudah buat/pergi/ada/punya",
-          "example": "Ich habe gearbeitet."
+          "example": "Ich habe gearbeitet.",
+          "exampleId": "Saya sudah bekerja."
         },
         {
           "de": "gegessen, getrunken, gesehen, gekommen",
           "id": "makan/minum/lihat/datang",
-          "example": "Wir haben Pizza gegessen."
+          "example": "Wir haben Pizza gegessen.",
+          "exampleId": "Kami sudah makan pizza."
         },
         {
           "de": "gestern, letzte Woche, schon, noch nicht",
           "id": "kemarin, minggu lalu, sudah, belum",
-          "example": "Hast du schon gegessen?"
+          "example": "Hast du schon gegessen?",
+          "exampleId": "Kamu sudah makan?"
         },
         {
           "de": "Perfekt = haben/sein + Partizip II",
           "id": "Bentuk lampau lisan",
-          "example": "Ich habe gearbeitet. / Ich bin gegangen."
+          "example": "Ich habe gearbeitet. / Ich bin gegangen.",
+          "exampleId": "Saya sudah bekerja. / Saya sudah pergi."
         },
         {
           "de": "gegangen / gegessen / gemacht / gewesen",
           "id": "Partizip: pergi / makan / buat / ada",
-          "example": "Ich bin nach Hause gegangen."
+          "example": "Ich bin nach Hause gegangen.",
+          "exampleId": "Saya sudah pulang ke rumah."
         },
         {
           "de": "gestern / letzte Woche / früher",
           "id": "kemarin / minggu lalu / dulu",
-          "example": "Gestern habe ich gelernt."
+          "example": "Gestern habe ich gelernt.",
+          "exampleId": "Kemarin saya belajar."
         },
         {
           "de": "schon / noch nicht",
           "id": "sudah / belum",
-          "example": "Hast du schon gegessen?"
+          "example": "Hast du schon gegessen?",
+          "exampleId": "Kamu sudah makan?"
         },
         {
           "de": "weil / dass",
           "id": "karena / bahwa (verb di akhir anak kalimat)",
-          "example": "..., weil ich müde bin."
+          "example": "..., weil ich müde bin.",
+          "exampleId": "... karena saya lelah."
         }
       ]
     },
@@ -66,6 +74,10 @@
           "examples": [
             "Ich habe gearbeitet.",
             "Ich bin gegangen."
+          ],
+          "examplesId": [
+            "Saya sudah bekerja.",
+            "Saya sudah pergi."
           ]
         },
         {
@@ -74,6 +86,10 @@
           "examples": [
             "gegangen, gefahren → sein",
             "gemacht, gelesen → haben"
+          ],
+          "examplesId": [
+            "pergi, berkendara → pakai sein",
+            "membuat, membaca → pakai haben"
           ]
         },
         {
@@ -81,6 +97,9 @@
           "explanation": "Verb di akhir anak kalimat",
           "examples": [
             "..., weil ich gearbeitet habe."
+          ],
+          "examplesId": [
+            "... karena saya sudah bekerja."
           ]
         }
       ]

@@ -17,47 +17,56 @@
         {
           "de": "Arbeit, Beruf, Ausbildung, Azubi, Betrieb",
           "id": "kerja, profesi, pelatihan, peserta, perusahaan",
-          "example": "Ich mache eine Ausbildung."
+          "example": "Ich mache eine Ausbildung.",
+          "exampleId": "Saya sedang ikut Ausbildung."
         },
         {
           "de": "Bewerbung, Lebenslauf, Vorstellungsgespräch",
           "id": "lamaran, CV, wawancara",
-          "example": "Ich schreibe eine Bewerbung."
+          "example": "Ich schreibe eine Bewerbung.",
+          "exampleId": "Saya menulis lamaran."
         },
         {
           "de": "Ich möchte ... / nächstes Jahr / in der Zukunft",
           "id": "Saya ingin / tahun depan / masa depan",
-          "example": "Nächstes Jahr gehe ich nach Deutschland."
+          "example": "Nächstes Jahr gehe ich nach Deutschland.",
+          "exampleId": "Tahun depan saya pergi ke Jerman."
         },
         {
           "de": "die Ausbildung / der Azubi / der Betrieb",
           "id": "pelatihan vokasi / peserta / perusahaan",
-          "example": "Ich mache eine Ausbildung."
+          "example": "Ich mache eine Ausbildung.",
+          "exampleId": "Saya sedang ikut Ausbildung."
         },
         {
           "de": "die Bewerbung / der Lebenslauf / das Vorstellungsgespräch",
           "id": "lamaran / CV / wawancara",
-          "example": "Ich schreibe eine Bewerbung."
+          "example": "Ich schreibe eine Bewerbung.",
+          "exampleId": "Saya menulis lamaran."
         },
         {
           "de": "der Beruf / der Chef / der Kollege",
           "id": "profesi / bos / rekan kerja",
-          "example": "Mein Chef ist nett."
+          "example": "Mein Chef ist nett.",
+          "exampleId": "Bos saya baik."
         },
         {
           "de": "die Schicht / die Ausbildungsvergütung",
           "id": "shift / gaji Azubi",
-          "example": "Ich habe Frühschicht."
+          "example": "Ich habe Frühschicht.",
+          "exampleId": "Saya dapat shift pagi."
         },
         {
           "de": "nächstes Jahr / in der Zukunft",
           "id": "tahun depan / di masa depan",
-          "example": "Nächstes Jahr gehe ich nach Deutschland."
+          "example": "Nächstes Jahr gehe ich nach Deutschland.",
+          "exampleId": "Tahun depan saya pergi ke Jerman."
         },
         {
           "de": "würde / könnten",
           "id": "bentuk sopan (akan/bisa)",
-          "example": "Ich würde gerne ..."
+          "example": "Ich würde gerne ...",
+          "exampleId": "Saya ingin sekali ... (lebih sopan)"
         }
       ]
     },
@@ -70,6 +79,9 @@
           "explanation": "Verb di akhir",
           "examples": [
             "..., weil ich eine Ausbildung machen will."
+          ],
+          "examplesId": [
+            "... karena saya ingin ikut Ausbildung."
           ]
         },
         {
@@ -78,6 +90,10 @@
           "examples": [
             "Ich würde gerne ...",
             "Könnten Sie ...?"
+          ],
+          "examplesId": [
+            "Saya ingin sekali ... (lebih sopan)",
+            "Bisakah Anda ...? (sopan)"
           ]
         }
       ]
