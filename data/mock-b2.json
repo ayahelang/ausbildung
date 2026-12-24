@@ -390,337 +390,337 @@
     {
       "id": 30,
       "type": "listening",
-      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
+      "audioText": "A: Bis wann brauchen wir den Bericht? B: Bis Freitag, bitte.",
       "q": "Bis wann soll der Bericht fertig sein?",
       "options": [
-        "Freitag",
-        "Montag in einem Jahr",
-        "Ohne Termin"
+        "bis Freitag",
+        "bis Montag",
+        "bis nächsten Monat"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «der Bericht» = dokumentasi / laporan / notulen ✓ «Frei» = libur ✗ «Termin» = janji temu Audio: «verantwortlich» = bertanggung jawab; «Der Bericht» = dokumentasi / laporan / notulen; «Können» = bisa / harus / seharusnya / ingin / boleh; «Frau» = Ibu / Bapak (panggilan formal)",
+      "explain": "bis Freitag = sampai Jumat.",
       "module": "Hören"
     },
     {
       "id": 31,
       "type": "listening",
-      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
+      "audioText": "A: Wie lösen wir das? B: Ein Kompromiss: teilweise online, teilweise in Präsenz.",
       "q": "Welchen Kompromiss nennt B?",
       "options": [
-        "Ein bis zwei Tage",
-        "Nie Homeoffice",
-        "Nur Homeoffice ohne Betrieb"
+        "Teil online, Teil in Präsenz",
+        "Nur Urlaub",
+        "Keine Dokumentation"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «Kompromiss» = kompromi ✓ Jawaban: Ein bis zwei Tage ✗ «Betrieb» = perusahaan / tempat kerja Audio: «Kompromiss» = kompromi; «Azubi» = peserta Ausbildung",
+      "explain": "Kompromiss = kompromi.",
       "module": "Hören"
     },
     {
       "id": 32,
       "type": "listening",
-      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
+      "audioText": "A: Was ist dir wichtig? B: In Projekten übernehme ich Verantwortung.",
       "q": "Was betont B?",
       "options": [
-        "Passung, Lernbereitschaft, Verantwortung",
-        "Nur das Gehalt",
-        "Keine Motivation"
+        "Verantwortung im Projekt",
+        "Nur Preise",
+        "Nur Wetter"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «Lernbereit» = andal / termotivasi / siap belajar / tepat waktu / kerja tim Audio: «mein» = punya saya / punya kamu; «Weil» = karena / bahwa (verb di akhir anak kalimat); «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Verantwortung = tanggung jawab.",
       "module": "Hören"
     },
     {
       "id": 33,
       "type": "listening",
-      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
+      "audioText": "A: Was ist am ersten Tag Pflicht? B: Die Sicherheitsunterweisung.",
       "q": "Was ist Pflicht?",
       "options": [
-        "Schutzbrille",
-        "Laut Musik",
-        "Kein Schutz"
+        "Sicherheitsunterweisung",
+        "Nur Musik hören",
+        "Nur Kaffee trinken"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Schutzbrille Audio: «vor» = di samping / di antara / di depan / di belakang",
+      "explain": "Pflicht = kewajiban.",
       "module": "Hören"
     },
     {
       "id": 34,
       "type": "listening",
-      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
+      "audioText": "A: Was erwartet der Betrieb? B: Pünktliches Erscheinen.",
       "q": "Was wird erwartet?",
       "options": [
-        "Rückmeldung bis morgen",
-        "Keine Antwort",
-        "Antwort in einem Jahr"
+        "pünktliches Erscheinen",
+        "zu spät kommen",
+        "ohne Meldung fehlen"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «morgen» = hari ini / kemarin / besok Audio: «morgen» = hari ini / kemarin / besok; «Bitte» = tolong / silakan; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "erwartet = diharapkan; pünktlich = tepat waktu.",
       "module": "Hören"
     },
     {
       "id": 35,
       "type": "listening",
-      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
+      "audioText": "A: Kannst du zustimmen? B: Ja, wenn die Frist realistisch ist.",
       "q": "Unter welcher Bedingung stimmt B zu?",
       "options": [
-        "Wenn die Qualität stimmt",
-        "Wenn es schlechter wird",
-        "Nie"
+        "wenn die Frist realistisch ist",
+        "wenn es keine Pause gibt",
+        "wenn niemand dokumentiert"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Wenn die Qualität stimmt Audio: «frist» = batas waktu / tenggat; «sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "zustimmen = setuju; wenn = jika.",
       "module": "Hören"
     },
     {
       "id": 36,
       "type": "listening",
-      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
+      "audioText": "A: Was schreibe ich ins Anschreiben? B: Motivation und Stärken, die zur Stelle passen.",
       "q": "Was soll das Anschreiben betonen?",
       "options": [
-        "Motivation und Nutzen",
-        "Nur Adresse",
-        "Nur Hobbys ohne Bezug"
+        "Motivation und passende Stärken",
+        "nur Hobbys ohne Bezug",
+        "nur Wetter"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «das Anschreiben» = surat lamaran / posisi / pengalaman ✓ Jawaban: Motivation und Nutzen Audio: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Richtig» = benar; «Betrieb» = perusahaan / tempat kerja; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Anschreiben = surat lamaran.",
       "module": "Hören"
     },
     {
       "id": 37,
       "type": "listening",
-      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
+      "audioText": "A: Hast du eine Idee? B: Ja, ich ergänze das mit einem praktischen Vorschlag.",
       "q": "Was ergänzt B?",
       "options": [
-        "Praxisbeispiele",
-        "Keine Argumente",
-        "Nur Adjektive ohne Inhalt"
+        "einen praktischen Vorschlag",
+        "nur Kritik ohne Idee",
+        "Stille"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Praxisbeispiele Audio: «Allerdings» = meskipun demikian / memang / selain itu",
+      "explain": "ergänzen = melengkapi.",
       "module": "Hören"
     },
     {
       "id": 38,
       "type": "listening",
-      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
-      "q": "Bis wann soll der Bericht fertig sein?",
+      "audioText": "A: Wie lang soll der Text sein? B: Etwa zwanzig Seiten.",
+      "q": "Wie viele Seiten soll der Text haben?",
       "options": [
-        "Freitag",
-        "Montag in einem Jahr",
-        "Ohne Termin"
+        "etwa zwanzig",
+        "etwa zwei",
+        "etwa zweihundert"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «der Bericht» = dokumentasi / laporan / notulen ✓ «Frei» = libur ✗ «Termin» = janji temu Audio: «verantwortlich» = bertanggung jawab; «Der Bericht» = dokumentasi / laporan / notulen; «Können» = bisa / harus / seharusnya / ingin / boleh; «Frau» = Ibu / Bapak (panggilan formal)",
+      "explain": "etwa zwanzig = kira-kira 20.",
       "module": "Hören"
     },
     {
       "id": 39,
       "type": "listening",
-      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
-      "q": "Welchen Kompromiss nennt B?",
+      "audioText": "A: Was ist die Probezeit? B: Die ersten Monate, in denen beide Seiten prüfen, ob es passt.",
+      "q": "Was bedeutet Probezeit?",
       "options": [
-        "Ein bis zwei Tage",
-        "Nie Homeoffice",
-        "Nur Homeoffice ohne Betrieb"
+        "eine Testphase am Anfang der Arbeit",
+        "eine lange Ferienzeit",
+        "eine Farbe"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «Kompromiss» = kompromi ✓ Jawaban: Ein bis zwei Tage ✗ «Betrieb» = perusahaan / tempat kerja Audio: «Kompromiss» = kompromi; «Azubi» = peserta Ausbildung",
+      "explain": "Probezeit = masa percobaan.",
       "module": "Hören"
     },
     {
       "id": 40,
       "type": "listening",
-      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
-      "q": "Was betont B?",
+      "audioText": "A: Wie lange dauert die Sitzung? B: Sechzig Minuten.",
+      "q": "Wie lange dauert die Sitzung?",
       "options": [
-        "Passung, Lernbereitschaft, Verantwortung",
-        "Nur das Gehalt",
-        "Keine Motivation"
+        "sechzig Minuten",
+        "zehn Minuten",
+        "drei Stunden"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «Lernbereit» = andal / termotivasi / siap belajar / tepat waktu / kerja tim Audio: «mein» = punya saya / punya kamu; «Weil» = karena / bahwa (verb di akhir anak kalimat); «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "sechzig = 60.",
       "module": "Hören"
     },
     {
       "id": 41,
       "type": "listening",
-      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
-      "q": "Was ist Pflicht?",
+      "audioText": "A: Bis wann ist die Frist? B: Bis zum dreißigsten.",
+      "q": "Bis wann gilt die Frist?",
       "options": [
-        "Schutzbrille",
-        "Laut Musik",
-        "Kein Schutz"
+        "bis dreißigsten des Monats",
+        "bis übermorgen unklar",
+        "ohne Datum"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Schutzbrille Audio: «vor» = di samping / di antara / di depan / di belakang",
+      "explain": "Frist = tenggat; dreißigsten = tanggal 30.",
       "module": "Hören"
     },
     {
       "id": 42,
       "type": "listening",
-      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
-      "q": "Was wird erwartet?",
+      "audioText": "A: Wann startet die Frühschicht? B: Um sechs Uhr.",
+      "q": "Um wie viel Uhr startet die Schicht?",
       "options": [
-        "Rückmeldung bis morgen",
-        "Keine Antwort",
-        "Antwort in einem Jahr"
+        "um sechs Uhr",
+        "um zwölf Uhr",
+        "um zweiundzwanzig Uhr"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «morgen» = hari ini / kemarin / besok Audio: «morgen» = hari ini / kemarin / besok; «Bitte» = tolong / silakan; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Schicht = shift; sechs Uhr = jam 6.",
       "module": "Hören"
     },
     {
       "id": 43,
       "type": "listening",
-      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
-      "q": "Unter welcher Bedingung stimmt B zu?",
+      "audioText": "A: Welche Chancen siehst du? B: Flexibles Üben auf Lernplattformen.",
+      "q": "Was sind Chancen der Digitalisierung?",
       "options": [
-        "Wenn die Qualität stimmt",
-        "Wenn es schlechter wird",
-        "Nie"
+        "flexibles Üben online",
+        "weniger Lernen",
+        "keine Berufsschule"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Wenn die Qualität stimmt Audio: «frist» = batas waktu / tenggat; «sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Chancen = peluang.",
       "module": "Hören"
     },
     {
       "id": 44,
       "type": "listening",
-      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
-      "q": "Was soll das Anschreiben betonen?",
+      "audioText": "A: Wie beende ich die E-Mail formal? B: Mit freundlichen Grüßen.",
+      "q": "Welche Grußformel ist formal?",
       "options": [
-        "Motivation und Nutzen",
-        "Nur Adresse",
-        "Nur Hobbys ohne Bezug"
+        "Mit freundlichen Grüßen",
+        "Tschüss",
+        "Hey"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «das Anschreiben» = surat lamaran / posisi / pengalaman ✓ Jawaban: Motivation und Nutzen Audio: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Richtig» = benar; «Betrieb» = perusahaan / tempat kerja; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Grußformel formal.",
       "module": "Hören"
     },
     {
       "id": 45,
       "type": "listening",
-      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
-      "q": "Was ergänzt B?",
+      "audioText": "A: Wie lang die Präsentation? B: Etwa zehn Minuten.",
+      "q": "Bis wann soll die Präsentation dauern?",
       "options": [
-        "Praxisbeispiele",
-        "Keine Argumente",
-        "Nur Adjektive ohne Inhalt"
+        "etwa zehn Minuten",
+        "etwa zwei Stunden",
+        "ohne Limit"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Praxisbeispiele Audio: «Allerdings» = meskipun demikian / memang / selain itu",
+      "explain": "etwa zehn = kira-kira 10.",
       "module": "Hören"
     },
     {
       "id": 46,
       "type": "listening",
-      "audioText": "A: Können Sie den Stand kurz zusammenfassen? B: Der erste Schritt wurde abgeschlossen. Der Bericht wird bis Freitag fertiggestellt. A: Wer ist verantwortlich? B: Frau Keller.",
-      "q": "Bis wann soll der Bericht fertig sein?",
+      "audioText": "A: Markieren Sie Fehler bitte in Rot. B: In Ordnung.",
+      "q": "In welcher Farbe soll die Markierung sein?",
       "options": [
-        "Freitag",
-        "Montag in einem Jahr",
-        "Ohne Termin"
+        "rot",
+        "grau",
+        "weiß"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «der Bericht» = dokumentasi / laporan / notulen ✓ «Frei» = libur ✗ «Termin» = janji temu Audio: «verantwortlich» = bertanggung jawab; «Der Bericht» = dokumentasi / laporan / notulen; «Können» = bisa / harus / seharusnya / ingin / boleh; «Frau» = Ibu / Bapak (panggilan formal)",
+      "explain": "rot = merah.",
       "module": "Hören"
     },
     {
       "id": 47,
       "type": "listening",
-      "audioText": "A: Sollte Homeoffice für Azubis möglich sein? B: Einerseits fördert es Selbstständigkeit. Andererseits fehlt der direkte Austausch. Ein bis zwei Tage wären ein Kompromiss.",
-      "q": "Welchen Kompromiss nennt B?",
+      "audioText": "A: Wann bin ich Fachkraft? B: Nach erfolgreicher Ausbildung und Abschluss.",
+      "q": "Ab wann ist man Fachkraft?",
       "options": [
-        "Ein bis zwei Tage",
-        "Nie Homeoffice",
-        "Nur Homeoffice ohne Betrieb"
+        "nach erfolgreicher Ausbildung",
+        "am ersten Tag",
+        "ohne Prüfung"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «Kompromiss» = kompromi ✓ Jawaban: Ein bis zwei Tage ✗ «Betrieb» = perusahaan / tempat kerja Audio: «Kompromiss» = kompromi; «Azubi» = peserta Ausbildung",
+      "explain": "Fachkraft = tenaga ahli.",
       "module": "Hören"
     },
     {
       "id": 48,
       "type": "listening",
-      "audioText": "A: Warum sollten wir gerade Sie einstellen? B: Weil meine Qualifikationen passen und ich schnell lerne. In Projekten übernehme ich Verantwortung.",
-      "q": "Was betont B?",
+      "audioText": "A: Was brauchen Azubis heute? B: Kommunikationsfähigkeit im Team.",
+      "q": "Welche Kompetenz ist zentral?",
       "options": [
-        "Passung, Lernbereitschaft, Verantwortung",
-        "Nur das Gehalt",
-        "Keine Motivation"
+        "Kommunikationsfähigkeit",
+        "Nur Auswendiglernen",
+        "Nur Schlafen"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «Lernbereit» = andal / termotivasi / siap belajar / tepat waktu / kerja tim Audio: «mein» = punya saya / punya kamu; «Weil» = karena / bahwa (verb di akhir anak kalimat); «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Kommunikationsfähigkeit = kemampuan komunikasi.",
       "module": "Hören"
     },
     {
       "id": 49,
       "type": "listening",
-      "audioText": "A: Die Sicherheitsvorschrift verlangt eine Schutzbrille. B: Verstanden. Ich setze die Brille sofort auf und melde Schäden am Gerät.",
-      "q": "Was ist Pflicht?",
+      "audioText": "A: Wer dokumentiert? B: Das Team vor Ort ist verantwortlich.",
+      "q": "Wer ist verantwortlich für die Dokumentation?",
       "options": [
-        "Schutzbrille",
-        "Laut Musik",
-        "Kein Schutz"
+        "das Team vor Ort",
+        "nur Gäste",
+        "nur Touristen"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Schutzbrille Audio: «vor» = di samping / di antara / di depan / di belakang",
+      "explain": "verantwortlich = bertanggung jawab.",
       "module": "Hören"
     },
     {
       "id": 50,
       "type": "listening",
-      "audioText": "A: Bitte melden Sie sich bis morgen zurück. B: Das mache ich. Bei Problemen setze ich Sie sofort in Kenntnis.",
-      "q": "Was wird erwartet?",
+      "audioText": "A: Wie sieht das Warnschild aus? B: Gelb-schwarz.",
+      "q": "Welche Farbe hat das Warnschild?",
       "options": [
-        "Rückmeldung bis morgen",
-        "Keine Antwort",
-        "Antwort in einem Jahr"
+        "gelb-schwarz",
+        "rosa",
+        "hellblau"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ «morgen» = hari ini / kemarin / besok Audio: «morgen» = hari ini / kemarin / besok; «Bitte» = tolong / silakan; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Warnschild = rambu peringatan.",
       "module": "Hören"
     },
     {
       "id": 51,
       "type": "listening",
-      "audioText": "A: Zwar ist die Lösung teurer, aber sie lohnt sich langfristig. B: Da stimme ich zu, sofern die Qualität stimmt.",
-      "q": "Unter welcher Bedingung stimmt B zu?",
+      "audioText": "A: Und die Risiken? B: Zu wenig direkte Praxis vor Ort.",
+      "q": "Was sind Risiken?",
       "options": [
-        "Wenn die Qualität stimmt",
-        "Wenn es schlechter wird",
-        "Nie"
+        "zu wenig Präsenzpraxis",
+        "zu viel Praxis",
+        "zu viele Mentoren"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Wenn die Qualität stimmt Audio: «frist» = batas waktu / tenggat; «sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Risiken = risiko.",
       "module": "Hören"
     },
     {
       "id": 52,
       "type": "listening",
-      "audioText": "A: Im Anschreiben sollten Sie nicht den Lebenslauf wiederholen. B: Richtig. Ich formuliere Motivation und konkreten Nutzen für den Betrieb.",
-      "q": "Was soll das Anschreiben betonen?",
+      "audioText": "A: Wie viele Module? B: Vier — Lesen, Hören, Schreiben, Sprechen.",
+      "q": "Wie viele Module hat Goethe B2 typischerweise?",
       "options": [
-        "Motivation und Nutzen",
-        "Nur Adresse",
-        "Nur Hobbys ohne Bezug"
+        "vier",
+        "eins",
+        "zwanzig"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. Dalam soal: «das Anschreiben» = surat lamaran / posisi / pengalaman ✓ Jawaban: Motivation und Nutzen Audio: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Richtig» = benar; «Betrieb» = perusahaan / tempat kerja; «Sie» = kamu (informal) / Anda (formal, kapital)",
+      "explain": "Empat modul.",
       "module": "Hören"
     },
     {
       "id": 53,
       "type": "listening",
-      "audioText": "A: Je mehr man argumentiert, desto klarer wird die Position. B: Allerdings braucht man auch Beispiele aus der Praxis.",
-      "q": "Was ergänzt B?",
+      "audioText": "A: Was braucht man zum Bestehen? B: Mindestens sechzig Punkte pro Modul.",
+      "q": "Welche Zahl nennt B als Zielpunkt?",
       "options": [
-        "Praxisbeispiele",
-        "Keine Argumente",
-        "Nur Adjektive ohne Inhalt"
+        "mindestens sechzig Punkte",
+        "zehn Punkte",
+        "null Punkte"
       ],
       "answer": 0,
-      "explain": "Dialog formal — tangkap detail. ✓ Jawaban: Praxisbeispiele Audio: «Allerdings» = meskipun demikian / memang / selain itu",
+      "explain": "sechzig = 60; Bestehen = lulus.",
       "module": "Hören"
     },
     {

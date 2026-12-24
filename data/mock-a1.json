@@ -465,102 +465,102 @@
       "module": "Hören"
     },
     {
-      "id": 36,
+      "id": "36",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Woher kommt Siti?",
       "options": [
         "Jakarta",
         "Berlin",
         "Paris"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "audioText": "Hallo, ich heiße Siti. Ich komme aus Jakarta.",
+      "module": "Hören",
+      "explain": "Siti bilang: Ich komme aus Jakarta. ✓ Jakarta"
     },
     {
-      "id": 37,
+      "id": "37",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Wie alt ist Tom?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "sechzehn (16)",
+        "siebzehn (17)",
+        "achtzehn (18)"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Ich heiße Tom. Ich bin siebzehn Jahre alt.",
+      "module": "Hören",
+      "explain": "Tom: Ich bin siebzehn Jahre alt. ✓ siebzehn = 17"
     },
     {
-      "id": 38,
+      "id": "38",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Wie spät ist es?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "acht Uhr (08:00)",
+        "neun Uhr (09:00)",
+        "zehn Uhr (10:00)"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "audioText": "Entschuldigung, wie spät ist es? — Es ist acht Uhr.",
+      "module": "Hören",
+      "explain": "Es ist acht Uhr = jam 8. ✓ acht Uhr"
     },
     {
-      "id": 39,
+      "id": "39",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Welche Farbe hat das Auto?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "rot",
+        "blau",
+        "grün"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "audioText": "Mein Auto ist rot.",
+      "module": "Hören",
+      "explain": "rot = merah. ✓ rot"
     },
     {
-      "id": 40,
+      "id": "40",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Wohin geht Anna?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "zum Bahnhof",
+        "zum Supermarkt",
+        "zum Arzt"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Ich gehe zum Supermarkt.",
+      "module": "Hören",
+      "explain": "zum Supermarkt = ke supermarket. ✓ zum Supermarkt"
     },
     {
-      "id": 41,
+      "id": "41",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Wie viele Äpfel kauft er?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "drei (3)",
+        "fünf (5)",
+        "zwölf (12)"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "answer": 2,
+      "audioText": "Ich kaufe zwölf Äpfel.",
+      "module": "Hören",
+      "explain": "zwölf = 12. ✓ zwölf"
     },
     {
-      "id": 42,
+      "id": "42",
       "type": "listening",
-      "audioText": "Ich heiße Budi und komme aus Jakarta.",
-      "q": "Woher kommt Budi?",
+      "q": "Wann hat Lisa frei?",
       "options": [
-        "Jakarta",
-        "Berlin",
-        "Paris"
+        "am Montag",
+        "am Samstag",
+        "am Mittwoch"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Am Samstag habe ich frei.",
+      "module": "Hören",
+      "explain": "Samstag = Sabtu. ✓ am Samstag"
     },
     {
       "id": 43,

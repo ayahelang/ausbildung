@@ -121,6 +121,60 @@
           "id": "Anda mau apa? (formal)",
           "example": "Was möchten Sie trinken?",
           "exampleId": "Anda mau minum apa?"
+        },
+        {
+          "de": "rot",
+          "id": "merah",
+          "example": "Das Auto ist rot.",
+          "exampleId": "Mobil itu merah."
+        },
+        {
+          "de": "blau",
+          "id": "biru",
+          "example": "Der Himmel ist blau.",
+          "exampleId": "Langit biru."
+        },
+        {
+          "de": "grün",
+          "id": "hijau",
+          "example": "Das Gras ist grün.",
+          "exampleId": "Rumput hijau."
+        },
+        {
+          "de": "gelb",
+          "id": "kuning",
+          "example": "Die Banane ist gelb.",
+          "exampleId": "Pisangnya kuning."
+        },
+        {
+          "de": "schwarz",
+          "id": "hitam",
+          "example": "Die Tasche ist schwarz.",
+          "exampleId": "Tasnya hitam."
+        },
+        {
+          "de": "weiß",
+          "id": "putih",
+          "example": "Der Schnee ist weiß.",
+          "exampleId": "Salju putih."
+        },
+        {
+          "de": "braun",
+          "id": "cokelat",
+          "example": "Die Schokolade ist braun.",
+          "exampleId": "Cokelatnya cokelat."
+        },
+        {
+          "de": "grau",
+          "id": "abu-abu",
+          "example": "Die Maus ist grau.",
+          "exampleId": "Tikus abu-abu."
+        },
+        {
+          "de": "orange",
+          "id": "oranye",
+          "example": "Die Orange ist orange.",
+          "exampleId": "Jeruk itu oranye."
         }
       ]
     },

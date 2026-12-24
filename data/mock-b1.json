@@ -570,141 +570,141 @@
     {
       "id": 43,
       "type": "listening",
-      "audioText": "A: Hallo, ich möchte mich für die Ausbildung als Mechatroniker bewerben. B: Sehr gut. Haben Sie schon einen Lebenslauf? A: Ja, ich schicke ihn heute per E-Mail.",
+      "audioText": "A: Die duale Ausbildung bedeutet Lernen im Betrieb und in der Berufsschule. B: Genau, das ist der Hauptpunkt.",
       "q": "Was ist der Hauptpunkt des Gesprächs?",
       "options": [
-        "Ausbildung als Mechatroniker",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "Ausbildung im Betrieb und in der Berufsschule",
+        "Nur Urlaub planen",
+        "Nur Preise vergleichen"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ «Ausbildung» = pelatihan vokasi dual Audio: «die Ausbildung» = pelatihan vokasi / peserta / perusahaan; «möchte» = ingin (sopan); «Hallo» = Halo informal / formal; «heute» = hari ini / kemarin / besok",
+      "explain": "Hauptpunkt = poin utama: duale Ausbildung.",
       "module": "Hören"
     },
     {
       "id": 44,
       "type": "listening",
-      "audioText": "A: Warum lernst du so viel Deutsch? B: Weil ich eine Ausbildung in Deutschland machen will. A: Das klingt sinnvoll.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wann beginnt die Probezeit? B: Am ersten Tag der Ausbildung.",
+      "q": "Wann beginnt die Probezeit?",
       "options": [
-        "Für eine Ausbildung in Deutschland",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "am ersten Tag der Ausbildung",
+        "nach einem Jahr",
+        "nur im Sommer"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ «Ausbildung» = pelatihan vokasi dual Audio: «Ausbildung» = pelatihan vokasi dual; «Weil» = karena / bahwa (verb di akhir anak kalimat)",
+      "explain": "Probezeit = masa percobaan.",
       "module": "Hören"
     },
     {
       "id": 45,
       "type": "listening",
-      "audioText": "A: Wann beginnt der Unterricht in der Berufsschule? B: Um acht Uhr. Bitte sei pünktlich. A: Alles klar, danke.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wie lange ist die Pause? B: Dreißig Minuten.",
+      "q": "Wie lange dauert die Pause?",
       "options": [
-        "Um 8 Uhr",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "fünfzehn Minuten",
+        "dreißig Minuten",
+        "sechzig Minuten"
       ],
-      "answer": 0,
-      "explain": "Ide pokok dialog. ✓ Jawaban: Um 8 Uhr Audio: «Berufsschule» = sekolah vokasi; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «danke» = terima kasih; «Bitte» = tolong / silakan",
+      "answer": 1,
+      "explain": "dreißig = 30.",
       "module": "Hören"
     },
     {
       "id": 46,
       "type": "listening",
-      "audioText": "A: Meiner Meinung nach hat Homeoffice Vor- und Nachteile. B: Da stimme ich zu. Besonders Azubis brauchen Kontakt im Betrieb.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Was kostet die Monatskarte? B: Achtzig Euro.",
+      "q": "Was kostet die Monatskarte?",
       "options": [
-        "Homeoffice hat Vor- und Nachteile / Azubis brauchen Kontakt",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "achtzig Euro",
+        "sechzig Euro",
+        "hundert Euro"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Azubi» = peserta Ausbildung Audio: «Meiner Meinung nach» = Menurut saya / Saya rasa bahwa; «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Betrieb» = perusahaan / tempat kerja; «Azubi» = peserta Ausbildung",
+      "explain": "achtzig = 80.",
       "module": "Hören"
     },
     {
       "id": 47,
       "type": "listening",
-      "audioText": "A: Kannst du morgen zur Besprechung kommen? B: Leider nicht. Ich muss zum Arzt. Können wir am Donnerstag sprechen?",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wo lernst du Theorie? B: In der Berufsschule.",
+      "q": "Wohin muss der Azubi gehen?",
       "options": [
-        "Arzttermin",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "zur Berufsschule",
+        "nur nach Hause",
+        "zum Flughafen"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ «termin» = janji temu; «Arzt» = dokter Audio: «sprechen» = Modul: membaca / mendengar / menulis / berbicara; «morgen» = hari ini / kemarin / besok; «Können» = bisa / harus / seharusnya / ingin / boleh; «Arzt» = dokter",
+      "explain": "Berufsschule = sekolah vokasi.",
       "module": "Hören"
     },
     {
       "id": 48,
       "type": "listening",
-      "audioText": "A: Was sind deine Stärken? B: Ich bin zuverlässig und lerne schnell. Außerdem arbeite ich gern im Team.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Welche Farbe hat die Schutzkleidung? B: Gelb, damit man uns sieht.",
+      "q": "Welche Farbe hat die Schutzkleidung?",
       "options": [
-        "Ich hasse Teamarbeit",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "gelb",
+        "blau",
+        "rot"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ Jawaban: Ich hasse Teamarbeit Audio: «zuverlässig» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «Stärke» = kelebihan; «dein» = punya saya / punya kamu",
+      "explain": "gelb = kuning; Schutzkleidung = APD.",
       "module": "Hören"
     },
     {
       "id": 49,
       "type": "listening",
-      "audioText": "A: Wie lange dauert deine Ausbildung? B: In der Regel drei Jahre. Manchmal ist eine Verkürzung möglich.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wann beginnt der Unterricht? B: Um acht Uhr.",
+      "q": "Um wie viel Uhr beginnt der Unterricht?",
       "options": [
-        "Drei Jahre",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "um acht Uhr",
+        "um zehn Uhr",
+        "um zwölf Uhr"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ Jawaban: Drei Jahre Audio: «Ausbildung» = pelatihan vokasi dual; «dein» = punya saya / punya kamu",
+      "explain": "Unterricht = pelajaran.",
       "module": "Hören"
     },
     {
       "id": 50,
       "type": "listening",
-      "audioText": "A: Ich habe den Mietvertrag noch nicht unterschrieben. B: Lies ihn genau. Achte auf die Kaution und die Kündigungsfrist.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Was bedeutet Frist? B: Eine Zeitgrenze — bis wann etwas fertig sein muss.",
+      "q": "Was ist eine Frist?",
       "options": [
-        "Kaution und Kündigungsfrist",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "ein Termin / eine Zeitgrenze",
+        "ein Getränk",
+        "eine Farbe"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ «Kaution» = uang jaminan; «frist» = batas waktu / tenggat Audio: «die Kaution» = uang jaminan (mis. sewa rumah); «noch nicht» = sudah / belum; «frist» = batas waktu / tenggat",
+      "explain": "Frist = tenggat.",
       "module": "Hören"
     },
     {
       "id": 51,
       "type": "listening",
-      "audioText": "A: Sollen wir das Problem dem Ausbilder melden? B: Ja. Je früher, desto besser. Dann können wir eine Lösung finden.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wer unterstützt neue Azubis? B: Mentoren im Betrieb erklären viel.",
+      "q": "Wer hilft neuen Azubis?",
       "options": [
-        "Früh dem Ausbilder melden",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "Mentoren im Betrieb",
+        "nur Touristen",
+        "nur Kunden"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ Jawaban: Früh dem Ausbilder melden Audio: «früher» = kemarin / minggu lalu / dulu; «können» = bisa / harus / seharusnya / ingin / boleh; «Sollen» = bisa / harus / seharusnya / ingin / boleh",
+      "explain": "Mentor = pembimbing.",
       "module": "Hören"
     },
     {
       "id": 52,
       "type": "listening",
-      "audioText": "A: Ich finde Prüfungen stressig. B: Trotzdem solltest du jeden Tag ein bisschen üben. Kleine Schritte helfen.",
-      "q": "Was ist der Hauptpunkt des Gesprächs?",
+      "audioText": "A: Wie ist die B1-Prüfung aufgebaut? B: Vier Module: Lesen, Hören, Schreiben, Sprechen.",
+      "q": "Wie viele Module hat die Prüfung ungefähr?",
       "options": [
-        "Jeden Tag etwas üben",
-        "Nur das Wetter",
-        "Ein Kinofilm ohne Bezug"
+        "vier (Lesen, Hören, Schreiben, Sprechen)",
+        "eins",
+        "zehn"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog. ✓ Jawaban: Jeden Tag etwas üben Audio: «Trotzdem» = meskipun / meskipun begitu / oleh karena itu",
+      "explain": "Empat modul ujian.",
       "module": "Hören"
     },
     {

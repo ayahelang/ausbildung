@@ -127,6 +127,138 @@
           "id": "Saya punya ...",
           "example": "Ich habe einen Bruder.",
           "exampleId": "Saya punya seorang saudara laki-laki."
+        },
+        {
+          "de": "null (0)",
+          "id": "nol",
+          "example": "null Euro",
+          "exampleId": "nol euro"
+        },
+        {
+          "de": "eins (1)",
+          "id": "satu",
+          "example": "eins, zwei, drei",
+          "exampleId": "satu, dua, tiga"
+        },
+        {
+          "de": "zwei (2)",
+          "id": "dua",
+          "example": "zwei Äpfel",
+          "exampleId": "dua apel"
+        },
+        {
+          "de": "drei (3)",
+          "id": "tiga",
+          "example": "drei Uhr",
+          "exampleId": "jam tiga"
+        },
+        {
+          "de": "vier (4)",
+          "id": "empat",
+          "example": "vier Personen",
+          "exampleId": "empat orang"
+        },
+        {
+          "de": "fünf (5)",
+          "id": "lima",
+          "example": "fünf Tage",
+          "exampleId": "lima hari"
+        },
+        {
+          "de": "sechs (6)",
+          "id": "enam",
+          "example": "sechs Monate",
+          "exampleId": "enam bulan"
+        },
+        {
+          "de": "sieben (7)",
+          "id": "tujuh",
+          "example": "sieben Tage",
+          "exampleId": "tujuh hari"
+        },
+        {
+          "de": "acht (8)",
+          "id": "delapan",
+          "example": "acht Uhr",
+          "exampleId": "jam delapan"
+        },
+        {
+          "de": "neun (9)",
+          "id": "sembilan",
+          "example": "neun Euro",
+          "exampleId": "sembilan euro"
+        },
+        {
+          "de": "zehn (10)",
+          "id": "sepuluh",
+          "example": "zehn Minuten",
+          "exampleId": "sepuluh menit"
+        },
+        {
+          "de": "elf (11)",
+          "id": "sebelas",
+          "example": "elf Schüler",
+          "exampleId": "sebelas siswa"
+        },
+        {
+          "de": "zwölf (12)",
+          "id": "dua belas",
+          "example": "zwölf Monate",
+          "exampleId": "dua belas bulan"
+        },
+        {
+          "de": "dreizehn (13)",
+          "id": "tiga belas (bukan drei+zehn terpisah diucapkan agak menyatu)",
+          "example": "dreizehn Jahre",
+          "exampleId": "tiga belas tahun"
+        },
+        {
+          "de": "sechzehn (16)",
+          "id": "enam belas (sech- bukan sechs-)",
+          "example": "sechzehn Uhr",
+          "exampleId": "jam enam belas / 16:00"
+        },
+        {
+          "de": "siebzehn (17)",
+          "id": "tujuh belas (sieb- bukan sieben-)",
+          "example": "Ich bin siebzehn.",
+          "exampleId": "Saya tujuh belas tahun."
+        },
+        {
+          "de": "zwanzig (20)",
+          "id": "dua puluh",
+          "example": "zwanzig Euro",
+          "exampleId": "dua puluh euro"
+        },
+        {
+          "de": "einundzwanzig (21)",
+          "id": "dua puluh satu — pola: satuan + und + puluhan",
+          "example": "einundzwanzig Tage",
+          "exampleId": "dua puluh satu hari"
+        },
+        {
+          "de": "dreißig (30)",
+          "id": "tiga puluh (ß)",
+          "example": "dreißig Minuten",
+          "exampleId": "tiga puluh menit"
+        },
+        {
+          "de": "siebzig (70)",
+          "id": "tujuh puluh (sieb- bukan sieben-)",
+          "example": "siebzig Prozent",
+          "exampleId": "tujuh puluh persen"
+        },
+        {
+          "de": "hundert (100)",
+          "id": "seratus",
+          "example": "hundert Euro",
+          "exampleId": "seratus euro"
+        },
+        {
+          "de": "tausend (1000)",
+          "id": "seribu",
+          "example": "tausend Wörter",
+          "exampleId": "seribu kata"
         }
       ]
     },

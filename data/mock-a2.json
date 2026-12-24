@@ -284,199 +284,214 @@
       "module": "Lesen"
     },
     {
-      "id": 21,
+      "id": "21",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Warum bleibt er zu Hause?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "Das Wetter ist schlecht",
+        "Es gibt eine Party",
+        "Er hat Hunger"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich bleibe zu Hause, weil das Wetter schlecht ist.",
+      "module": "Hören",
+      "explain": "weil das Wetter schlecht ist = karena cuaca buruk."
     },
     {
-      "id": 22,
+      "id": "22",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Was hat sie gestern gemacht?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "gearbeitet",
+        "Pizza gegessen",
+        "Fußball gespielt"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Gestern habe ich Pizza gegessen.",
+      "module": "Hören",
+      "explain": "Perfekt: habe ... gegessen."
     },
     {
-      "id": 23,
+      "id": "23",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wann beginnt die Arbeit?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "um sieben Uhr",
+        "um acht Uhr",
+        "um neun Uhr"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Die Arbeit beginnt um acht Uhr.",
+      "module": "Hören",
+      "explain": "um acht Uhr = jam 8."
     },
     {
-      "id": 24,
+      "id": "24",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wohin ist er gefahren?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "nach Berlin",
+        "nach München",
+        "nach Hamburg"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich bin nach Berlin gefahren.",
+      "module": "Hören",
+      "explain": "gefahren → sein. nach Berlin."
     },
     {
-      "id": 25,
+      "id": "25",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Was muss er machen?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "zum Arzt gehen",
+        "Deutsch lernen",
+        "Brot kaufen"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich muss zum Arzt gehen. Mein Kopf tut weh.",
+      "module": "Hören",
+      "explain": "müssen + infinitif: muss ... gehen."
     },
     {
-      "id": 26,
+      "id": "26",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wie alt ist die Schwester?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "zwanzig (20)",
+        "zweiundzwanzig (22)",
+        "dreißig (30)"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Meine Schwester ist zwanzig Jahre alt.",
+      "module": "Hören",
+      "explain": "zwanzig = 20."
     },
     {
-      "id": 27,
+      "id": "27",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Welche Farbe hat die Tasche?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "schwarz",
+        "weiß",
+        "gelb"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Die Tasche ist schwarz.",
+      "module": "Hören",
+      "explain": "schwarz = hitam."
     },
     {
-      "id": 28,
+      "id": "28",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Warum lernt sie Deutsch?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "weil sie eine Ausbildung machen will",
+        "weil sie Hunger hat",
+        "weil es regnet"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich lerne Deutsch, weil ich eine Ausbildung machen will.",
+      "module": "Hören",
+      "explain": "weil + verb di akhir."
     },
     {
-      "id": 29,
+      "id": "29",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wie viel kostet das Brot?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "zwei Euro",
+        "drei Euro",
+        "fünf Euro"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Das Brot kostet drei Euro.",
+      "module": "Hören",
+      "explain": "kostet drei Euro."
     },
     {
-      "id": 30,
+      "id": "30",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wohin geht ihr am Wochenende?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "in den Park",
+        "zum Bahnhof",
+        "zum Arzt"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Am Wochenende gehen wir in den Park.",
+      "module": "Hören",
+      "explain": "am Wochenende = akhir pekan."
     },
     {
-      "id": 31,
+      "id": "31",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Was darf man hier nicht?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "rauchen",
+        "trinken",
+        "lernen"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Hier darf man nicht rauchen.",
+      "module": "Hören",
+      "explain": "dürfen = boleh; nicht rauchen = tidak merokok."
     },
     {
-      "id": 32,
+      "id": "32",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wann hat er Geburtstag?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "am dritten Mai",
+        "am zehnten Juni",
+        "am zwölften Juli"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Mein Geburtstag ist am dritten Mai.",
+      "module": "Hören",
+      "explain": "am dritten Mai = tanggal 3 Mei."
     },
     {
-      "id": 33,
+      "id": "33",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wie viele Stunden arbeitet sie?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "sechs Stunden",
+        "acht Stunden",
+        "zwölf Stunden"
       ],
-      "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "answer": 1,
+      "audioText": "Ich arbeite acht Stunden pro Tag.",
+      "module": "Hören",
+      "explain": "acht Stunden = 8 jam."
     },
     {
-      "id": 34,
+      "id": "34",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Was ist passiert?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "Er ist krank",
+        "Er hat frei",
+        "Er kommt aus Berlin"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich bin krank. Ich muss zu Hause bleiben.",
+      "module": "Hören",
+      "explain": "krank = sakit."
     },
     {
-      "id": 35,
+      "id": "35",
       "type": "listening",
-      "audioText": "Weil das Wetter schlecht war, sind wir zu Hause geblieben.",
-      "q": "Warum zu Hause?",
+      "q": "Wohin möchten Sie fahren?",
       "options": [
-        "Wetter schlecht",
-        "Party"
+        "nach Österreich",
+        "nach Frankreich",
+        "nach Spanien"
       ],
       "answer": 0,
-      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
-      "module": "Hören"
+      "audioText": "Ich möchte nach Österreich fahren.",
+      "module": "Hören",
+      "explain": "möchten = ingin sopan."
     },
     {
       "id": 36,
