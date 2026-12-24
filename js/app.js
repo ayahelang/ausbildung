@@ -52,6 +52,38 @@ function initTTS(){
   load();
   if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=load;
 }
+/* TTS user prefs (volume 0–1, rate 0.6–1.4) — disimpan di localStorage */
+let ttsUserVol = 1.0;
+let ttsUserRate = 0.92;
+function loadTtsSettings(){
+  try{
+    const s = JSON.parse(localStorage.getItem("adp_tts_settings")||"{}");
+    if(typeof s.vol === "number") ttsUserVol = Math.min(1, Math.max(0.3, s.vol));
+    if(typeof s.rate === "number") ttsUserRate = Math.min(1.4, Math.max(0.6, s.rate));
+  }catch(_){}
+}
+function saveTtsSettings(){
+  localStorage.setItem("adp_tts_settings", JSON.stringify({vol:ttsUserVol, rate:ttsUserRate}));
+}
+function openTtsSettings(){
+  const m = $("ttsSettingsModal");
+  if(!m) return;
+  const vol = $("ttsVolSlider"), rate = $("ttsRateSlider");
+  const volL = $("ttsVolLabel"), rateL = $("ttsRateLabel");
+  if(vol){ vol.value = Math.round(ttsUserVol*100); if(volL) volL.textContent = Math.round(ttsUserVol*100)+"%"; }
+  if(rate){ rate.value = Math.round(ttsUserRate*100); if(rateL) rateL.textContent = ttsUserRate.toFixed(2)+"x"; }
+  m.classList.remove("hidden");
+  m.style.display = "flex";
+  document.body.style.overflow = "hidden";
+}
+function closeTtsSettings(){
+  const m = $("ttsSettingsModal");
+  if(!m) return;
+  m.classList.add("hidden");
+  m.style.display = "";
+  document.body.style.overflow = "";
+}
+
 function speak(text,isSentence=false){
   if(!window.speechSynthesis||!text)return;
   try{ speechSynthesis.cancel(); }catch(_){}
@@ -59,10 +91,11 @@ function speak(text,isSentence=false){
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
   const u=new SpeechSynthesisUtterance(String(text).trim());
   u.lang=CONFIG.TTS_LANG||"de-DE";
-  u.rate=isSentence?(CONFIG.TTS_RATE||0.92):0.88;
+  const baseRate = isSentence ? ttsUserRate : Math.max(0.6, ttsUserRate * 0.95);
+  u.rate = baseRate;
   u.pitch=CONFIG.TTS_PITCH||1;
-  // Volume API max = 1. Paksa maksimal + prefer suara Google/Microsoft yang biasanya lebih kencang & jelas
-  u.volume = Math.min(1, Math.max(0.85, Number(CONFIG.TTS_VOLUME!=null?CONFIG.TTS_VOLUME:1)));
+  // Volume API max = 1 — pakai preferensi user (default 100%)
+  u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
   if(ttsVoice)u.voice=ttsVoice;
   speechSynthesis.speak(u);
 }
@@ -83,9 +116,9 @@ function speakDialogue(text){
     const label = parts[i-1].match(/^([AB]):/);
     const u = new SpeechSynthesisUtterance((label? label[1]+". ":"")+seg);
     u.lang = CONFIG.TTS_LANG||"de-DE";
-    u.rate = (CONFIG.TTS_RATE||0.92) * (label && label[1]==="B" ? 0.96 : 1);
+    u.rate = ttsUserRate * (label && label[1]==="B" ? 0.96 : 1);
     u.pitch = (CONFIG.TTS_PITCH||1) * (label && label[1]==="B" ? 1.08 : 0.95);
-    u.volume = Math.min(1, Math.max(0.85, Number(CONFIG.TTS_VOLUME!=null?CONFIG.TTS_VOLUME:1)));
+    u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
     if(typeof ttsVoice!=="undefined" && ttsVoice) u.voice = ttsVoice;
     u.onend = ()=> setTimeout(playNext, 350);
     speechSynthesis.speak(u);
@@ -523,8 +556,17 @@ function renderLesson(lesson){
     if(sec.type==="intro")html+=`<div class="lesson-section card"><p>${sec.contentId||""}</p>${sec.contentDe?`<p class="de" style="margin-top:8px;font-style:italic;color:var(--muted)">${sec.contentDe}</p>`:""}</div>`;
     if(sec.type==="vocab"){html+=`<div class="lesson-section"><h3>${sec.title}</h3><div class="vocab-grid">`;
       (sec.items||[]).forEach(v=>{
-        const exId = v.exampleId ? `<div class="ex-id">${v.exampleId}</div>` : "";
-        html+=`<div class="vocab-item"><div class="de">${v.de||""}</div><div class="id">${v.id||""}</div>${v.example?`<div class="ex de">${v.example}</div>${exId}`:""}</div>`;
+        // Jangan tampilkan exampleId yang kosong / hanya "Contoh: <teks DE>" / sama persis dengan example
+        let exIdHtml = "";
+        if(v.exampleId){
+          const raw = String(v.exampleId).trim();
+          const clean = raw.replace(/^Contoh:\s*/i,"").trim();
+          const isSameAsDe = v.example && clean.toLowerCase() === String(v.example).trim().toLowerCase();
+          if(raw && !isSameAsDe){
+            exIdHtml = `<div class="ex-id">${raw.replace(/^Contoh:\s*/i,"")}</div>`;
+          }
+        }
+        html+=`<div class="vocab-item"><div class="de">${v.de||""}</div><div class="id">${v.id||""}</div>${v.example?`<div class="ex de">${v.example}</div>${exIdHtml}`:""}</div>`;
       });
       html+=`</div></div>`}
     if(sec.type==="grammar"){html+=`<div class="lesson-section"><h3>${sec.title}</h3>`;
@@ -802,20 +844,23 @@ function tone(kind){
     audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
     if(audioCtx.state==="suspended") audioCtx.resume();
     let seq, peak, gap, dur;
-    // Peak jauh lebih tinggi agar terdengar nyaring di HP (mendekati 1.0)
-    if(kind==="yes"){ seq=[523,659,784]; peak=0.95; gap=0.10; dur=0.26; }
-    else if(kind==="win"){ seq=[523,659,784,1046]; peak=1.0; gap=0.12; dur=0.30; }
-    else if(kind==="no"){ seq=[392,330]; peak=0.88; gap=0.13; dur=0.24; }
-    else { seq=[440,554]; peak=0.85; gap=0.11; dur=0.22; }
+    // Peak maksimal (1.0) + master gain ekstra agar lebih nyaring di HP
+    if(kind==="yes"){ seq=[523,659,784]; peak=1.0; gap=0.10; dur=0.28; }
+    else if(kind==="win"){ seq=[523,659,784,1046]; peak=1.0; gap=0.11; dur=0.32; }
+    else if(kind==="no"){ seq=[392,330]; peak=1.0; gap=0.12; dur=0.26; }
+    else { seq=[440,554]; peak=1.0; gap=0.10; dur=0.24; }
+    const master = audioCtx.createGain();
+    master.gain.value = 1.8; // boost di atas oscillator peak (browser akan soft-limit)
+    master.connect(audioCtx.destination);
     seq.forEach((f,i)=>{
       const o=audioCtx.createOscillator(), g=audioCtx.createGain();
       const t=audioCtx.currentTime + i*gap;
       o.frequency.value=f;
-      o.type = kind==="no" ? "triangle" : "sine";
+      o.type = kind==="no" ? "square" : "square"; // square lebih "keras" dari sine di speaker kecil
       g.gain.setValueAtTime(0.001,t);
-      g.gain.exponentialRampToValueAtTime(peak, t+0.025);
+      g.gain.exponentialRampToValueAtTime(peak, t+0.02);
       g.gain.exponentialRampToValueAtTime(0.001, t+dur);
-      o.connect(g); g.connect(audioCtx.destination);
+      o.connect(g); g.connect(master);
       o.start(t); o.stop(t+dur+0.02);
     });
   }catch(e){}
@@ -1528,6 +1573,23 @@ function formatScoreDate(iso){
     });
   }catch(_){ return String(iso).slice(0,19); }
 }
+let _scoreSortKey = "date";
+let _scoreSortDir = -1; // -1 = desc, 1 = asc
+
+function sortAdminScores(rows){
+  const key = _scoreSortKey;
+  const dir = _scoreSortDir;
+  return rows.slice().sort((a,b)=>{
+    let va = a[key], vb = b[key];
+    if(key === "score"){ va = Number(va)||0; vb = Number(vb)||0; return (va-vb)*dir; }
+    va = String(va||"").toLowerCase();
+    vb = String(vb||"").toLowerCase();
+    if(va < vb) return -1*dir;
+    if(va > vb) return 1*dir;
+    return 0;
+  });
+}
+
 function renderAdminScoresTable(rows){
   const box=$("scoresList");
   if(!box) return;
@@ -1535,20 +1597,35 @@ function renderAdminScoresTable(rows){
     box.innerHTML="<p style='color:var(--muted)'>Tidak ada data yang cocok dengan filter.</p>";
     return;
   }
-  box.innerHTML=`<div style="overflow-x:auto"><table class="admin-table">
+  const sorted = sortAdminScores(rows);
+  const arrow = (k)=> _scoreSortKey===k ? (_scoreSortDir===1?" ▲":" ▼") : "";
+  box.innerHTML=`<div style="overflow-x:auto"><table class="admin-table admin-scores-table">
     <thead><tr>
-      <th>Nama</th><th>Sesi</th><th>Skor</th><th>Tipe</th><th>Tanggal &amp; Jam</th>
+      <th data-sort="name" style="cursor:pointer;user-select:none">Nama${arrow("name")}</th>
+      <th data-sort="sessionId" style="cursor:pointer;user-select:none">Sesi${arrow("sessionId")}</th>
+      <th data-sort="score" style="cursor:pointer;user-select:none">Skor${arrow("score")}</th>
+      <th data-sort="type" style="cursor:pointer;user-select:none">Tipe${arrow("type")}</th>
+      <th data-sort="date" style="cursor:pointer;user-select:none">Tanggal &amp; Jam${arrow("date")}</th>
     </tr></thead>
     <tbody>`+
-    rows.map(s=>`<tr>
+    sorted.map(s=>`<tr>
       <td>${escHtml(s.name)}</td>
-      <td>${escHtml(s.sessionId)}</td>
+      <td style="white-space:nowrap">${escHtml(s.sessionId)}</td>
       <td><strong>${s.score}%</strong></td>
       <td>${escHtml(s.type)}</td>
       <td style="white-space:nowrap;font-size:.8rem">${formatScoreDate(s.date)}</td>
     </tr>`).join("")+
     `</tbody></table></div>
-    <p style="font-size:.8rem;color:var(--muted);margin-top:8px">${rows.length} baris ditampilkan</p>`;
+    <p style="font-size:.8rem;color:var(--muted);margin-top:8px">${sorted.length} baris · klik judul kolom untuk sort</p>`;
+
+  box.querySelectorAll("th[data-sort]").forEach(th=>{
+    th.onclick = ()=>{
+      const k = th.dataset.sort;
+      if(_scoreSortKey === k) _scoreSortDir *= -1;
+      else { _scoreSortKey = k; _scoreSortDir = (k==="date"||k==="score") ? -1 : 1; }
+      applyScoreFilter();
+    };
+  });
 }
 function applyScoreFilter(){
   const q = ($("scoreSearch")?.value || "").trim().toLowerCase();
@@ -1641,7 +1718,19 @@ function trackVisitOncePerDay(){
   s.visits[todayKey()] = (s.visits[todayKey()]||0)+1;
   s.totalVisits = (s.totalVisits||0)+1;
   saveLocalStats(s);
-  // fire-and-forget to GAS
+  // fire-and-forget to GAS (wajib agar admin panel melihat data dari Sheet)
+  api("trackVisit",{date:todayKey()}).catch(()=>{});
+}
+
+/** Paksa kirim ulang visit hari ini ke server (untuk recovery jika sebelumnya gagal) */
+function syncVisitToServer(){
+  const key="adp_visit_"+todayKey();
+  // jika belum pernah dihitung hari ini di device ini, hitung dulu
+  if(!localStorage.getItem(key)){
+    trackVisitOncePerDay();
+    return;
+  }
+  // sudah dihitung lokal → pastikan server juga dapat (idempotent di server per-date row)
   api("trackVisit",{date:todayKey()}).catch(()=>{});
 }
 function trackDonateOpen(){
@@ -1665,20 +1754,23 @@ function closeDonateModal(){
   document.body.style.overflow = "";
 }
 async function loadAdminStats(){
+  // pastikan visit hari ini ikut terkirim ke Sheet sebelum baca
+  syncVisitToServer();
   const res=await api("adminGetStats",{adminToken});
   const local=getLocalStats();
   let today=0, yest=0, total=0, donate=0;
+  const localToday = (local.visits||{})[todayKey()]||0;
+  const localYest = (local.visits||{})[yesterdayKey()]||0;
+  const localTotal = local.totalVisits||0;
+  const localDonate = local.donateOpens||0;
   if(res && res.ok){
-    today = res.today||0;
-    yest = res.yesterday||0;
-    total = res.total||0;
-    donate = res.donateOpens||0;
+    // ambil nilai terbesar antara server & lokal (agar tidak "hilang" jika sync tertunda)
+    today = Math.max(Number(res.today)||0, localToday);
+    yest = Math.max(Number(res.yesterday)||0, localYest);
+    total = Math.max(Number(res.total)||0, localTotal);
+    donate = Math.max(Number(res.donateOpens)||0, localDonate);
   } else {
-    // local fallback
-    today = (local.visits||{})[todayKey()]||0;
-    yest = (local.visits||{})[yesterdayKey()]||0;
-    total = local.totalVisits||0;
-    donate = local.donateOpens||0;
+    today = localToday; yest = localYest; total = localTotal; donate = localDonate;
   }
   if($("statToday")) $("statToday").textContent = today;
   if($("statYesterday")) $("statYesterday").textContent = yest;
@@ -1689,10 +1781,14 @@ async function loadAdminStats(){
 
 async function init(){
   initTTS();
+  loadTtsSettings(); // volume & rate preferensi user
   try{
     const res=await fetch("data/curriculum.json");
     curriculum=await res.json();
   }catch(e){console.error(e);toast("Gagal muat kurikulum")}
+
+  // Hitung kunjungan (sekali per hari per perangkat) → simpan ke Google Sheet
+  trackVisitOncePerDay();
 
   // restore session
   try{
@@ -1730,6 +1826,30 @@ async function init(){
     };
   });
   if($("btnRefreshStats")) $("btnRefreshStats").onclick=()=>loadAdminStats();
+
+  // TTS settings UI
+  if($("btnTtsSettings")) $("btnTtsSettings").onclick=openTtsSettings;
+  if($("btnCloseTtsSettings")) $("btnCloseTtsSettings").onclick=closeTtsSettings;
+  if($("btnCloseTtsSettings2")) $("btnCloseTtsSettings2").onclick=closeTtsSettings;
+  const ttsModal=$("ttsSettingsModal");
+  if(ttsModal) ttsModal.addEventListener("click",e=>{ if(e.target===ttsModal) closeTtsSettings(); });
+  const volSlider=$("ttsVolSlider"), rateSlider=$("ttsRateSlider");
+  if(volSlider){
+    volSlider.oninput=()=>{
+      ttsUserVol = Number(volSlider.value)/100;
+      if($("ttsVolLabel")) $("ttsVolLabel").textContent = volSlider.value+"%";
+      saveTtsSettings();
+    };
+  }
+  if(rateSlider){
+    rateSlider.oninput=()=>{
+      ttsUserRate = Number(rateSlider.value)/100;
+      if($("ttsRateLabel")) $("ttsRateLabel").textContent = ttsUserRate.toFixed(2)+"x";
+      saveTtsSettings();
+    };
+  }
+  if($("btnTestTts")) $("btnTestTts").onclick=()=> speak("Guten Tag! Ich heiße Tomas. Wie geht es dir?", true);
+
   if($("btnSprechenBack")) $("btnSprechenBack").onclick=()=>{ stopRecordingOnly(); clearMockTimer(); page("home"); renderMocks(); };
   if($("btnSprechenNext")) $("btnSprechenNext").onclick=()=>{
     sprechenPos++;
