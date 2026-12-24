@@ -54,6 +54,9 @@ function doPost(e) {
       case "adminGetScores":
         result = adminGetScores(data.adminToken);
         break;
+      case "getMyScores":
+        result = getMyScores(data.name);
+        break;
       case "hallOfFame":
         result = hallOfFame();
         break;
@@ -426,6 +429,29 @@ function adminGetScores(token) {
     });
   }
   return { ok: true, scores: rows.slice(-200) };
+}
+
+/** Histori skor milik siswa sendiri (untuk halaman Profil) */
+function getMyScores(name) {
+  name = String(name || "").trim();
+  if (!name) return { ok: false, msg: "Nama kosong" };
+  const ss = getSS();
+  const sheet = ss.getSheetByName("Scores");
+  if (!sheet) return { ok: true, scores: [] };
+  const data = sheet.getDataRange().getValues();
+  const rows = [];
+  for (var i = 1; i < data.length; i++) {
+    if (String(data[i][0]).toLowerCase() === name.toLowerCase()) {
+      rows.push({
+        name: data[i][0],
+        sessionId: data[i][1],
+        score: data[i][2],
+        type: data[i][3],
+        date: data[i][4]
+      });
+    }
+  }
+  return { ok: true, scores: rows.slice(-100) };
 }
 
 
