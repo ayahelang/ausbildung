@@ -35,7 +35,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Disebut eksplisit.",
+      "explain": "Disebut eksplisit. Kosakata teks: «die Berufsschule» = sekolah vokasi / pembimbing; «duale Ausbildung» = Ausbildung dual (Betrieb + Berufsschule); «der Beruf» = profesi / bos / rekan kerja; «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «arbeiten» = bekerja Dalam soal: «Berufsschule» = sekolah vokasi; «Ausbildung» = pelatihan vokasi dual; «Betrieb» = perusahaan / tempat kerja ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -48,7 +48,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Teori di sekolah, praktik di Betrieb.",
+      "explain": "Teori di sekolah, praktik di Betrieb. Kosakata teks: «die Berufsschule» = sekolah vokasi / pembimbing; «duale Ausbildung» = Ausbildung dual (Betrieb + Berufsschule); «der Beruf» = profesi / bos / rekan kerja; «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «arbeiten» = bekerja Dalam soal: «Berufsschule» = sekolah vokasi; «Betrieb» = perusahaan / tempat kerja ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -61,7 +61,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «die Berufsschule» = sekolah vokasi / pembimbing; «duale Ausbildung» = Ausbildung dual (Betrieb + Berufsschule); «der Beruf» = profesi / bos / rekan kerja; «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «arbeiten» = bekerja Dalam soal: «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -74,7 +74,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Teks menyebut Krankenkasse/asuransi.",
+      "explain": "Teks menyebut Krankenkasse/asuransi. Kosakata teks: «die Berufsschule» = sekolah vokasi / pembimbing; «duale Ausbildung» = Ausbildung dual (Betrieb + Berufsschule); «der Beruf» = profesi / bos / rekan kerja; «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «arbeiten» = bekerja Dalam soal: «Krank» = sakit; «Azubi» = peserta Ausbildung ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -87,7 +87,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «die Berufsschule» = sekolah vokasi / pembimbing; «duale Ausbildung» = Ausbildung dual (Betrieb + Berufsschule); «der Beruf» = profesi / bos / rekan kerja; «Pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «arbeiten» = bekerja Dalam soal: «Betrieb» = perusahaan / tempat kerja; «Mentor» = pembimbing; «Azubi» = peserta Ausbildung ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -100,7 +100,7 @@
         "Nur Kochen"
       ],
       "answer": 1,
-      "explain": "",
+      "explain": "Dalam soal: «Berufsschule» = sekolah vokasi; «lernen» = belajar; «Azubi» = peserta Ausbildung ✓ Jawaban: Theorie, Gesetze und Fachbegriffe",
       "module": "Lesen"
     },
     {
@@ -113,7 +113,7 @@
         "Das Kino"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Die Sprache ✗ «sie» = kamu (informal) / Anda (formal, kapital)",
       "module": "Lesen"
     },
     {
@@ -126,7 +126,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Ada pro dan kontra.",
+      "explain": "Ada pro dan kontra. Kosakata teks: «Kompromiss» = kompromi; «arbeiten» = bekerja; «können» = bisa / harus / seharusnya / ingin / boleh; «lernen» = belajar; «weil» = karena / bahwa (verb di akhir anak kalimat) Dalam soal: «Vorteil» = Keuntungan / kerugian / oleh karena itu / meskipun ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -139,7 +139,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «Kompromiss» = kompromi; «arbeiten» = bekerja; «können» = bisa / harus / seharusnya / ingin / boleh; «lernen» = belajar; «weil» = karena / bahwa (verb di akhir anak kalimat) Dalam soal: «Azubi» = peserta Ausbildung ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -152,7 +152,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «Kompromiss» = kompromi; «arbeiten» = bekerja; «können» = bisa / harus / seharusnya / ingin / boleh; «lernen» = belajar; «weil» = karena / bahwa (verb di akhir anak kalimat) Dalam soal: «Kompromiss» = kompromi ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -165,7 +165,7 @@
         "Nur Urlaub"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «sie» = kamu (informal) / Anda (formal, kapital) ✓ Jawaban: Feedback von Ausbildern",
       "module": "Lesen"
     },
     {
@@ -178,7 +178,7 @@
         "Azubis dürfen nie arbeiten"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Azubi» = peserta Ausbildung ✓ «lernen» = belajar; «Sie» = kamu (informal) / Anda (formal, kapital) ✗ «arbeiten» = bekerja; «dürfen» = bisa / harus / seharusnya / ingin / boleh",
       "module": "Lesen"
     },
     {
@@ -191,7 +191,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «Berufsschule» = sekolah vokasi; «Ausbildung» = pelatihan vokasi dual; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Schwäche» = kelemahan Dalam soal: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «hören» = Modul: membaca / mendengar / menulis / berbicara ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -204,7 +204,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «Berufsschule» = sekolah vokasi; «Ausbildung» = pelatihan vokasi dual; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Schwäche» = kelemahan Dalam soal: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Bitte» = tolong / silakan ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -217,7 +217,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "",
+      "explain": "Kosakata teks: «Berufsschule» = sekolah vokasi; «Ausbildung» = pelatihan vokasi dual; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Schwäche» = kelemahan ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -230,7 +230,7 @@
         "Keine Motivation"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «schreiben» = Modul: membaca / mendengar / menulis / berbicara; «frei» = libur ✓ Jawaban: Konkrete Beispiele",
       "module": "Lesen"
     },
     {
@@ -243,7 +243,7 @@
         "nur schweigen"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim",
       "module": "Lesen"
     },
     {
@@ -255,7 +255,7 @@
         "warna"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «deshalb» = meskipun / meskipun begitu / oleh karena itu ✓ Jawaban: akibat",
       "module": "Lesen"
     },
     {
@@ -267,7 +267,7 @@
         "harga"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «obwohl» = meskipun / meskipun begitu / oleh karena itu ✓ Jawaban: kontras",
       "module": "Lesen"
     },
     {
@@ -279,7 +279,7 @@
         "nur Adjektiv"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: werden + Partizip II",
       "module": "Lesen"
     },
     {
@@ -291,7 +291,7 @@
         "makanan"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «um ... zu» = untuk / agar (menyatakan tujuan) ✓ Jawaban: tujuan",
       "module": "Lesen"
     },
     {
@@ -303,7 +303,7 @@
         "10/100"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Goethe» = Lembaga ujian yang diakui ✓ Jawaban: 60/100",
       "module": "Lesen"
     },
     {
@@ -315,7 +315,7 @@
         "selalu menolak"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «zustimmen» = setuju ✓ Jawaban: setuju",
       "module": "Lesen"
     },
     {
@@ -327,7 +327,7 @@
         "tiket bioskop"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Kaution» = uang jaminan ✓ Jawaban: jaminan sewa",
       "module": "Lesen"
     },
     {
@@ -339,7 +339,7 @@
         "selalu di awal saja"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: di akhir",
       "module": "Lesen"
     },
     {
@@ -351,7 +351,7 @@
         "stasiun"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Krankenkasse» = asuransi kesehatan ✓ Jawaban: asuransi kesehatan",
       "module": "Lesen"
     },
     {
@@ -363,7 +363,7 @@
         "jadwal kereta"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «schreiben» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: surat lamaran",
       "module": "Lesen"
     },
     {
@@ -375,7 +375,7 @@
         "kelebihan"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun ✓ Jawaban: kekurangan",
       "module": "Lesen"
     },
     {
@@ -387,7 +387,7 @@
         "hanya liburan"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ «Berufsschule» = sekolah vokasi; «Betrieb» = perusahaan / tempat kerja",
       "module": "Lesen"
     },
     {
@@ -399,7 +399,7 @@
         "angka bank"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Mein» = punya saya / punya kamu ✓ Jawaban: opini",
       "module": "Lesen"
     },
     {
@@ -411,7 +411,7 @@
         "cuaca"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Frist» = batas waktu / tenggat ✓ Jawaban: batas waktu",
       "module": "Lesen"
     },
     {
@@ -423,7 +423,7 @@
         "resep kue"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: CV",
       "module": "Lesen"
     },
     {
@@ -437,7 +437,7 @@
         "Das Büro schließen"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «möchte» = ingin (sopan) ✓ «Ausbildung» = pelatihan vokasi dual Audio: «die Ausbildung» = pelatihan vokasi / peserta / perusahaan; «möchte» = ingin (sopan); «Hallo» = Halo informal / formal; «heute» = hari ini / kemarin / besok",
       "module": "Hören"
     },
     {
@@ -451,7 +451,7 @@
         "B lernt kein Deutsch"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. ✓ «Ausbildung» = pelatihan vokasi dual Audio: «Ausbildung» = pelatihan vokasi dual; «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -465,7 +465,7 @@
         "Um 18 Uhr"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «Wann beginnt der Unterricht?» = Kapan pelajaran dimulai? ✓ Jawaban: Um 8 Uhr Audio: «Berufsschule» = sekolah vokasi; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «danke» = terima kasih; «Bitte» = tolong / silakan",
       "module": "Hören"
     },
     {
@@ -479,7 +479,7 @@
         "Azubis brauchen nie Kontakt"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. ✓ «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Azubi» = peserta Ausbildung ✗ «Azubi» = peserta Ausbildung Audio: «Meiner Meinung nach» = Menurut saya / Saya rasa bahwa; «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Betrieb» = perusahaan / tempat kerja; «Azubi» = peserta Ausbildung",
       "module": "Hören"
     },
     {
@@ -493,7 +493,7 @@
         "Kein Interesse"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «morgen» = hari ini / kemarin / besok ✓ «termin» = janji temu; «Arzt» = dokter ✗ «sie» = kamu (informal) / Anda (formal, kapital) Audio: «sprechen» = Modul: membaca / mendengar / menulis / berbicara; «morgen» = hari ini / kemarin / besok; «Können» = bisa / harus / seharusnya / ingin / boleh; «Arzt» = dokter",
       "module": "Hören"
     },
     {
@@ -508,7 +508,7 @@
         "Ich hasse Teamarbeit"
       ],
       "answer": 3,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «Stärke» = kelebihan ✓ Jawaban: Ich hasse Teamarbeit ✗ «Zuverlässigkeit» = keandalan ✗ «lernen» = belajar ✗ «Teamfähig» = andal / termotivasi / siap belajar / tepat waktu / kerja tim Audio: «zuverlässig» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «Stärke» = kelebihan; «dein» = punya saya / punya kamu",
       "module": "Hören"
     },
     {
@@ -522,7 +522,7 @@
         "Zehn Jahre"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «die Ausbildung» = pelatihan vokasi / peserta / perusahaan ✓ Jawaban: Drei Jahre Audio: «Ausbildung» = pelatihan vokasi dual; «dein» = punya saya / punya kamu",
       "module": "Hören"
     },
     {
@@ -536,7 +536,7 @@
         "Den Speiseplan"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. ✓ «Kaution» = uang jaminan; «frist» = batas waktu / tenggat Audio: «die Kaution» = uang jaminan (mis. sewa rumah); «noch nicht» = sudah / belum; «frist» = batas waktu / tenggat",
       "module": "Hören"
     },
     {
@@ -550,7 +550,7 @@
         "Sofort kündigen ohne Gespräch"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. Dalam soal: «vor» = di samping / di antara / di depan / di belakang ✓ Jawaban: Früh dem Ausbilder melden Audio: «früher» = kemarin / minggu lalu / dulu; «können» = bisa / harus / seharusnya / ingin / boleh; «Sollen» = bisa / harus / seharusnya / ingin / boleh",
       "module": "Hören"
     },
     {
@@ -564,7 +564,7 @@
         "Nur in der Nacht ohne Pause"
       ],
       "answer": 0,
-      "explain": "Dialog A/B — fokus pada jawaban B atau fakta.",
+      "explain": "Dialog A/B — fokus pada jawaban B atau fakta. ✓ Jawaban: Jeden Tag etwas üben ✗ «lernen» = belajar ✗ «Nacht» = Pagi / Sore-malam / Selamat tidur Audio: «Trotzdem» = meskipun / meskipun begitu / oleh karena itu",
       "module": "Hören"
     },
     {
@@ -578,7 +578,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ «Ausbildung» = pelatihan vokasi dual Audio: «die Ausbildung» = pelatihan vokasi / peserta / perusahaan; «möchte» = ingin (sopan); «Hallo» = Halo informal / formal; «heute» = hari ini / kemarin / besok",
       "module": "Hören"
     },
     {
@@ -592,7 +592,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ «Ausbildung» = pelatihan vokasi dual Audio: «Ausbildung» = pelatihan vokasi dual; «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -606,7 +606,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ Jawaban: Um 8 Uhr Audio: «Berufsschule» = sekolah vokasi; «pünktlich» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «danke» = terima kasih; «Bitte» = tolong / silakan",
       "module": "Hören"
     },
     {
@@ -620,7 +620,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Azubi» = peserta Ausbildung Audio: «Meiner Meinung nach» = Menurut saya / Saya rasa bahwa; «Nachteil» = Keuntungan / kerugian / oleh karena itu / meskipun; «Betrieb» = perusahaan / tempat kerja; «Azubi» = peserta Ausbildung",
       "module": "Hören"
     },
     {
@@ -634,7 +634,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ «termin» = janji temu; «Arzt» = dokter Audio: «sprechen» = Modul: membaca / mendengar / menulis / berbicara; «morgen» = hari ini / kemarin / besok; «Können» = bisa / harus / seharusnya / ingin / boleh; «Arzt» = dokter",
       "module": "Hören"
     },
     {
@@ -648,7 +648,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ Jawaban: Ich hasse Teamarbeit Audio: «zuverlässig» = andal / termotivasi / siap belajar / tepat waktu / kerja tim; «Stärke» = kelebihan; «dein» = punya saya / punya kamu",
       "module": "Hören"
     },
     {
@@ -662,7 +662,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ Jawaban: Drei Jahre Audio: «Ausbildung» = pelatihan vokasi dual; «dein» = punya saya / punya kamu",
       "module": "Hören"
     },
     {
@@ -676,7 +676,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ «Kaution» = uang jaminan; «frist» = batas waktu / tenggat Audio: «die Kaution» = uang jaminan (mis. sewa rumah); «noch nicht» = sudah / belum; «frist» = batas waktu / tenggat",
       "module": "Hören"
     },
     {
@@ -690,7 +690,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ Jawaban: Früh dem Ausbilder melden Audio: «früher» = kemarin / minggu lalu / dulu; «können» = bisa / harus / seharusnya / ingin / boleh; «Sollen» = bisa / harus / seharusnya / ingin / boleh",
       "module": "Hören"
     },
     {
@@ -704,7 +704,7 @@
         "Ein Kinofilm ohne Bezug"
       ],
       "answer": 0,
-      "explain": "Ide pokok dialog.",
+      "explain": "Ide pokok dialog. ✓ Jawaban: Jeden Tag etwas üben Audio: «Trotzdem» = meskipun / meskipun begitu / oleh karena itu",
       "module": "Hören"
     },
     {
@@ -720,7 +720,7 @@
       "minWords": 70,
       "modelAnswer": "Hallo Alex, danke für deine Einladung zur Party am Samstag! Leider kann ich nicht kommen, weil ich eine B1-Prüfung habe und noch lernen muss. Hast du am Sonntag Zeit? Dann könnten wir uns in Ruhe treffen. Viele Grüße, Siti",
       "modelAnswerId": "Halo Alex, terima kasih undangannya! Sabtu saya tidak bisa karena ujian B1. Minggu kamu ada waktu? Salam, Siti",
-      "explain": "Ikuti semua poin; register informal.",
+      "explain": "Ikuti semua poin; register informal. Dalam soal: «Schreiben» = Modul: membaca / mendengar / menulis / berbicara",
       "module": "Schreiben"
     },
     {
@@ -736,7 +736,7 @@
       "minWords": 70,
       "modelAnswer": "Meiner Meinung nach kann ein Homeoffice-Tag pro Woche sinnvoll sein. Ein Vorteil ist mehr Konzentration bei Theorieaufgaben. Ein Risiko ist weniger Kontakt zu Kollegen. Deshalb sollte der Betrieb klare Aufgaben und regelmäßiges Feedback planen.",
       "modelAnswerId": "Menurut saya 1 hari home office bisa masuk akal. Plus: lebih fokus. Risiko: kurang kontak. Jadi tugas harus jelas dan ada feedback.",
-      "explain": "",
+      "explain": "Dalam soal: «Schreiben» = Modul: membaca / mendengar / menulis / berbicara; «Azubi» = peserta Ausbildung",
       "module": "Schreiben"
     },
     {
@@ -752,7 +752,7 @@
       "minWords": 40,
       "modelAnswer": "Guten Tag Herrn Braun, ich habe eine Frage zur Aufgabe vom Montag. Könnten Sie mir bitte kurz erklären, welchen Schritt ich zuerst machen soll? Vielen Dank und freundliche Grüße, Rina Putri",
       "modelAnswerId": "Selamat siang Bapak Braun, saya ada pertanyaan tentang tugas Senin. Bisa dijelaskan langkah pertama? Terima kasih, Rina",
-      "explain": "",
+      "explain": "Dalam soal: «Schreiben» = Modul: membaca / mendengar / menulis / berbicara",
       "module": "Schreiben"
     }
   ]

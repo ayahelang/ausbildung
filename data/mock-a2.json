@@ -34,7 +34,7 @@
         "bin"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: habe",
       "module": "Lesen"
     },
     {
@@ -46,7 +46,7 @@
         "haben"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: sein",
       "module": "Lesen"
     },
     {
@@ -58,7 +58,7 @@
         "awal"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «weil» = karena / bahwa (verb di akhir anak kalimat) ✓ Jawaban: akhir",
       "module": "Lesen"
     },
     {
@@ -70,7 +70,7 @@
         "sebelum modal"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: akhir",
       "module": "Lesen"
     },
     {
@@ -82,7 +82,7 @@
         "turis"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Azubi» = peserta Ausbildung ✓ «Ausbildung» = pelatihan vokasi dual",
       "module": "Lesen"
     },
     {
@@ -94,7 +94,7 @@
         "mehr billig"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: billiger",
       "module": "Lesen"
     },
     {
@@ -106,7 +106,7 @@
         "Akkusativ arah"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Dativ",
       "module": "Lesen"
     },
     {
@@ -118,7 +118,7 @@
         "Dativ tetap"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Akkusativ",
       "module": "Lesen"
     },
     {
@@ -130,7 +130,7 @@
         "bukan verba"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: refleksif",
       "module": "Lesen"
     },
     {
@@ -142,7 +142,7 @@
         "partizip saja"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: infinitiv",
       "module": "Lesen"
     },
     {
@@ -154,7 +154,7 @@
         "nama"
       ],
       "answer": 0,
-      "explain": "'Deshalb' = karena itu / oleh sebab itu (menunjukkan akibat).",
+      "explain": "'Deshalb' = karena itu / oleh sebab itu (menunjukkan akibat). Dalam soal: «deshalb» = meskipun / meskipun begitu / oleh karena itu ✓ Jawaban: akibat",
       "module": "Lesen"
     },
     {
@@ -166,7 +166,7 @@
         "gesehen salah ejaan umum vs gesehen"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: gesehen",
       "module": "Lesen"
     },
     {
@@ -178,7 +178,7 @@
         "bandara"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Berufsschule» = sekolah vokasi ✓ Jawaban: sekolah kejuruan",
       "module": "Lesen"
     },
     {
@@ -190,7 +190,7 @@
         "perintah kasar"
       ],
       "answer": 0,
-      "explain": "'Möchten' = ingin / mau (sopan), bentuk Konjunktiv II dari mögen.",
+      "explain": "'Möchten' = ingin / mau (sopan), bentuk Konjunktiv II dari mögen. Dalam soal: «möchte» = ingin (sopan) ✓ Jawaban: ingin sopan",
       "module": "Lesen"
     },
     {
@@ -202,7 +202,7 @@
         "naik harga"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: ganti kendaraan",
       "module": "Lesen"
     },
     {
@@ -215,7 +215,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Sesuai teks.",
+      "explain": "Sesuai teks. Kosakata teks: «Berlin» = Berlin ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -228,7 +228,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Tidak sesuai teks.",
+      "explain": "Tidak sesuai teks. Kosakata teks: «Berlin» = Berlin ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -241,7 +241,7 @@
         "Nur geschlafen genannt"
       ],
       "answer": 0,
-      "explain": "Dengar kata kunci.",
+      "explain": "Dengar kata kunci. Dalam soal: «gemacht» = Partizip: pergi / makan / buat / ada ✓ «gegessen» = Partizip: pergi / makan / buat / ada Audio: «gegessen» = Partizip: pergi / makan / buat / ada; «gestern» = kemarin / minggu lalu / dulu",
       "module": "Lesen"
     },
     {
@@ -280,7 +280,7 @@
       "minWords": 40,
       "modelAnswer": "Gestern bin ich in die Stadt gefahren. Ich habe Freunde getroffen. Ich bin früh nach Hause gegangen, weil ich müde war.",
       "modelAnswerId": "Kemarin saya ke kota, ketemu teman, pulang cepat karena lelah.",
-      "explain": "",
+      "explain": "Ulangi kosakata sesi level ini di materi pelajaran sebelum mock.",
       "module": "Lesen"
     },
     {
@@ -293,7 +293,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -306,7 +306,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -319,7 +319,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -332,7 +332,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -345,7 +345,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -358,7 +358,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -371,7 +371,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -384,7 +384,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -397,7 +397,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -410,7 +410,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -423,7 +423,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -436,7 +436,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -449,7 +449,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -462,7 +462,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -475,7 +475,7 @@
         "Party"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Wetter schlecht Audio: «Weil» = karena / bahwa (verb di akhir anak kalimat)",
       "module": "Hören"
     },
     {
@@ -490,7 +490,7 @@
       "minWords": 40,
       "modelAnswer": "Hallo, mir geht es nicht gut. Ich muss zu Hause bleiben. Können wir nächste Woche treffen?",
       "modelAnswerId": "Halo, saya kurang fit. Harus di rumah. Minggu depan?",
-      "explain": "",
+      "explain": "Ulangi kosakata sesi level ini di materi pelajaran sebelum mock.",
       "module": "Schreiben"
     }
   ]

@@ -14,11 +14,26 @@
       "prompt": "Stellen Sie sich vor: Name, Herkunft, Wohnort, Sprachen, Hobbys.",
       "promptId": "Perkenalkan diri: nama, asal, tempat tinggal, bahasa, hobi.",
       "redemittel": [
-        "Guten Tag, ich heiße ...",
-        "Ich komme aus ...",
-        "Ich wohne in ...",
-        "Ich spreche ...",
-        "In meiner Freizeit ..."
+        {
+          "de": "Guten Tag, ich heiße ...",
+          "id": "«ich heiße ...» = Nama saya ...; «Guten Tag» = selamat siang"
+        },
+        {
+          "de": "Ich komme aus ...",
+          "id": ""
+        },
+        {
+          "de": "Ich wohne in ...",
+          "id": ""
+        },
+        {
+          "de": "Ich spreche ...",
+          "id": ""
+        },
+        {
+          "de": "In meiner Freizeit ...",
+          "id": "«mein» = punya saya / punya kamu; «Frei» = libur"
+        }
       ],
       "checklist": [
         "Menyebut nama",
@@ -36,11 +51,26 @@
       "prompt": "Fragen Sie Ihren Partner nach Name, Herkunft, Beruf/Schule und Hobbys. Antworten Sie auch auf Fragen.",
       "promptId": "Tanya partner: nama, asal, sekolah/kerja, hobi. Jawab juga pertanyaan.",
       "redemittel": [
-        "Wie heißt du?",
-        "Woher kommst du?",
-        "Was machst du?",
-        "Was sind deine Hobbys?",
-        "Und du?"
+        {
+          "de": "Wie heißt du?",
+          "id": ""
+        },
+        {
+          "de": "Woher kommst du?",
+          "id": "«Woher kommst du?» = Dari mana kamu?"
+        },
+        {
+          "de": "Was machst du?",
+          "id": ""
+        },
+        {
+          "de": "Was sind deine Hobbys?",
+          "id": "«dein» = punya saya / punya kamu"
+        },
+        {
+          "de": "Und du?",
+          "id": ""
+        }
       ],
       "checklist": [
         "Minimal 3 pertanyaan",
@@ -58,11 +88,26 @@
       "prompt": "Formulieren Sie eine höfliche Bitte (z. B. um Hilfe, um Information) und reagieren Sie auf eine Bitte.",
       "promptId": "Buat permintaan sopan (minta bantuan/info) dan tanggapi permintaan.",
       "redemittel": [
-        "Können Sie mir bitte helfen?",
-        "Entschuldigung, wo ist ...?",
-        "Ja, natürlich.",
-        "Einen Moment bitte.",
-        "Vielen Dank!"
+        {
+          "de": "Können Sie mir bitte helfen?",
+          "id": "«Können» = bisa / harus / seharusnya / ingin / boleh; «bitte» = tolong / silakan"
+        },
+        {
+          "de": "Entschuldigung, wo ist ...?",
+          "id": "«Entschuldigung» = permisi / maaf; «wo ist ...?» = Di mana ...?"
+        },
+        {
+          "de": "Ja, natürlich.",
+          "id": "«Ja, natürlich» = ya, tentu saja"
+        },
+        {
+          "de": "Einen Moment bitte.",
+          "id": "«bitte» = tolong / silakan"
+        },
+        {
+          "de": "Vielen Dank!",
+          "id": ""
+        }
       ],
       "checklist": [
         "Ada permintaan sopan (bitte)",

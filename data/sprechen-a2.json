@@ -14,10 +14,22 @@
       "prompt": "Erzählen Sie von Ihrem letzten Wochenende. Nutzen Sie das Perfekt.",
       "promptId": "Ceritakan akhir pekan terakhir. Pakai Perfekt.",
       "redemittel": [
-        "Am Wochenende habe ich ...",
-        "Ich bin ... gegangen.",
-        "Danach haben wir ...",
-        "Es war schön / anstrengend, weil ..."
+        {
+          "de": "Am Wochenende habe ich ...",
+          "id": "«Am Wochenende» = pada akhir pekan"
+        },
+        {
+          "de": "Ich bin ... gegangen.",
+          "id": "«Ich bin ...» = Saya adalah ...; «gegangen» = Partizip: pergi / makan / buat / ada"
+        },
+        {
+          "de": "Danach haben wir ...",
+          "id": ""
+        },
+        {
+          "de": "Es war schön / anstrengend, weil ...",
+          "id": "«weil» = karena / bahwa (verb di akhir anak kalimat)"
+        }
       ],
       "checklist": [
         "Pakai Perfekt (haben/sein + Partizip)",
@@ -35,11 +47,26 @@
       "prompt": "Planen Sie mit einem Partner einen Ausflug (Ort, Zeit, Transport, Kosten).",
       "promptId": "Rencanakan tamasya dengan partner (tempat, waktu, transport, biaya).",
       "redemittel": [
-        "Sollen wir ...?",
-        "Wie wäre es mit ...?",
-        "Wann treffen wir uns?",
-        "Wie kommen wir dorthin?",
-        "Das ist eine gute Idee."
+        {
+          "de": "Sollen wir ...?",
+          "id": "«Sollen» = bisa / harus / seharusnya / ingin / boleh"
+        },
+        {
+          "de": "Wie wäre es mit ...?",
+          "id": ""
+        },
+        {
+          "de": "Wann treffen wir uns?",
+          "id": ""
+        },
+        {
+          "de": "Wie kommen wir dorthin?",
+          "id": ""
+        },
+        {
+          "de": "Das ist eine gute Idee.",
+          "id": ""
+        }
       ],
       "checklist": [
         "Ada usulan tempat",
@@ -57,10 +84,22 @@
       "prompt": "Was ist besser: Stadt oder Dorf? Geben Sie Gründe.",
       "promptId": "Mana lebih baik: kota atau desa? Beri alasan.",
       "redemittel": [
-        "Meiner Meinung nach ...",
-        "Ein Vorteil ist ...",
-        "Allerdings ...",
-        "Deshalb finde ich ..."
+        {
+          "de": "Meiner Meinung nach ...",
+          "id": "«Meiner Meinung nach» = Menurut saya / Saya rasa bahwa"
+        },
+        {
+          "de": "Ein Vorteil ist ...",
+          "id": "«Vorteil» = Keuntungan / kerugian / oleh karena itu / meskipun"
+        },
+        {
+          "de": "Allerdings ...",
+          "id": "«Allerdings» = meskipun demikian / memang / selain itu"
+        },
+        {
+          "de": "Deshalb finde ich ...",
+          "id": "«Deshalb» = meskipun / meskipun begitu / oleh karena itu"
+        }
       ],
       "checklist": [
         "Pendapat jelas",

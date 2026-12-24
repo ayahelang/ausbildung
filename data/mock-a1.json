@@ -35,7 +35,7 @@
         "hanya email"
       ],
       "answer": 1,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang ✓ Jawaban: siang formal umum",
       "module": "Lesen"
     },
     {
@@ -47,7 +47,7 @@
         "umur saya"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Ich heiße» = nama saya ✓ Jawaban: nama saya",
       "module": "Lesen"
     },
     {
@@ -59,7 +59,7 @@
         "harga"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: asal",
       "module": "Lesen"
     },
     {
@@ -72,7 +72,7 @@
         "sind"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «sie» = kamu (informal) / Anda (formal, kapital) ✓ Jawaban: ist",
       "module": "Lesen"
     },
     {
@@ -84,7 +84,7 @@
         "selamat tinggal"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Freut mich» = Senang berkenalan ✓ Jawaban: senang berkenalan",
       "module": "Lesen"
     },
     {
@@ -96,7 +96,7 @@
         "kamu informal"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Sie» = kamu (informal) / Anda (formal, kapital) ✓ Jawaban: Anda",
       "module": "Lesen"
     },
     {
@@ -108,7 +108,7 @@
         "selamat pagi"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Gute Nacht» = Selamat tidur ✓ Jawaban: selamat tidur",
       "module": "Lesen"
     },
     {
@@ -120,7 +120,7 @@
         "sangat paham"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Ich verstehe nicht» = Saya tidak mengerti ✓ Jawaban: tidak mengerti",
       "module": "Lesen"
     },
     {
@@ -132,7 +132,7 @@
         "alamat"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Wie geht es dir?» = Apa kabar? ✓ Jawaban: kabar",
       "module": "Lesen"
     },
     {
@@ -144,7 +144,7 @@
         "saya lapar"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: saya baik",
       "module": "Lesen"
     },
     {
@@ -157,7 +157,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Sesuai teks.",
+      "explain": "Sesuai teks. Kosakata teks: «Hamburg» = nama kota di Jerman; «Berlin» = Berlin; «Frau» = Ibu / Bapak (panggilan formal); «Sie» = kamu (informal) / Anda (formal, kapital) Dalam soal: «Frau» = Ibu / Bapak (panggilan formal) ✓ «Richtig» = benar ✗ «Falsch» = salah",
       "module": "Lesen"
     },
     {
@@ -170,7 +170,7 @@
         "Richtig",
         "Falsch"
       ],
-      "explain": "Tidak sesuai teks.",
+      "explain": "Tidak sesuai teks. Kosakata teks: «Hamburg» = nama kota di Jerman; «Berlin» = Berlin; «Frau» = Ibu / Bapak (panggilan formal); «Sie» = kamu (informal) / Anda (formal, kapital) Dalam soal: «München» = München (kota di Jerman); «Frau» = Ibu / Bapak (panggilan formal) ✓ «Falsch» = salah ✗ «Richtig» = benar",
       "module": "Lesen"
     },
     {
@@ -182,7 +182,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -194,7 +194,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -206,7 +206,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -218,7 +218,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -230,7 +230,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -242,7 +242,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -254,7 +254,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -266,7 +266,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -278,7 +278,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -290,7 +290,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -302,7 +302,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -314,7 +314,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -326,7 +326,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -338,7 +338,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -350,7 +350,7 @@
         "selamat tidur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «Guten Tag» = selamat siang; «Lesen» = Modul: membaca / mendengar / menulis / berbicara ✓ Jawaban: selamat siang formal",
       "module": "Lesen"
     },
     {
@@ -364,7 +364,7 @@
         "Niemand"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ «sie» = kamu (informal) / Anda (formal, kapital) Audio: «Ich komme aus Indonesien.» = Saya dari Indonesia.; «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -377,7 +377,7 @@
         "Nein"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Ja Audio: «Wie geht es Ihnen» = apa kabar Anda; «Guten Abend» = Selamat sore/malam",
       "module": "Hören"
     },
     {
@@ -391,7 +391,7 @@
         "geradeaus nicht genannt als rechts"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «der Bahnhof» = stasiun / supermarket / rumah sakit ✓ «links» = kiri ✗ «rechts» = kanan ✗ «geradeaus» = lurus; «rechts» = kanan Audio: «Der Bahnhof» = stasiun / supermarket / rumah sakit; «links» = kiri",
       "module": "Hören"
     },
     {
@@ -405,7 +405,7 @@
         "Wasser nicht genannt"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «möchte» = ingin (sopan) ✓ Jawaban: Tee Audio: «möchte» = ingin (sopan); «bitte» = tolong / silakan",
       "module": "Hören"
     },
     {
@@ -419,7 +419,7 @@
         "Sonntag"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ «Frei» = libur Audio: «Heute» = hari ini / kemarin / besok; «Frei» = libur",
       "module": "Hören"
     },
     {
@@ -433,7 +433,7 @@
         "20"
       ],
       "answer": 1,
-      "explain": "Umur ditanyakan dengan 'Wie alt bist du?' / 'Wie alt sind Sie?'.",
+      "explain": "Umur ditanyakan dengan 'Wie alt bist du?' / 'Wie alt sind Sie?'. ✓ Jawaban: 19",
       "module": "Hören"
     },
     {
@@ -447,7 +447,7 @@
         "Sport nur"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "Dalam soal: «sie» = kamu (informal) / Anda (formal, kapital) ✓ Jawaban: Deutschunterricht",
       "module": "Hören"
     },
     {
@@ -461,7 +461,7 @@
         "Taxi"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Toilette Audio: «Entschuldigung» = permisi / maaf",
       "module": "Hören"
     },
     {
@@ -475,7 +475,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -489,7 +489,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -503,7 +503,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -517,7 +517,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -531,7 +531,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -545,7 +545,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -559,7 +559,7 @@
         "Paris"
       ],
       "answer": 0,
-      "explain": "",
+      "explain": "✓ Jawaban: Jakarta ✗ «Berlin» = Berlin Audio: «Ich heiße» = nama saya",
       "module": "Hören"
     },
     {
@@ -574,7 +574,7 @@
       "minWords": 30,
       "modelAnswer": "Hallo Anna, es tut mir leid. Ich kann morgen nicht kommen, weil ich zum Arzt muss. Können wir am Sonntag treffen? Liebe Grüße, Rina",
       "modelAnswerId": "Halo Anna, maaf. Besok saya tidak bisa karena ke dokter. Minggu saja? Salam, Rina",
-      "explain": "",
+      "explain": "Ulangi kosakata sesi level ini di materi pelajaran sebelum mock.",
       "module": "Schreiben"
     }
   ]

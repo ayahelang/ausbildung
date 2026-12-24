@@ -49,6 +49,66 @@
           "id": "minimal 60 poin per modul",
           "example": "Man braucht mindestens 60 Punkte.",
           "exampleId": "Dibutuhkan minimal 60 poin."
+        },
+        {
+          "de": "die Digitalisierung",
+          "id": "digitalisasi",
+          "example": "Die Digitalisierung verändert die Ausbildung.",
+          "exampleId": "Digitalisasi mengubah Ausbildung."
+        },
+        {
+          "de": "die Lernplattform",
+          "id": "platform belajar (online)",
+          "example": "Wir üben auf einer Lernplattform.",
+          "exampleId": "Kami berlatih di platform belajar."
+        },
+        {
+          "de": "die Probezeit",
+          "id": "masa percobaan kerja",
+          "example": "Die Probezeit dauert sechs Monate.",
+          "exampleId": "Masa percobaan berlangsung enam bulan."
+        },
+        {
+          "de": "die Fachkraft",
+          "id": "tenaga ahli / skilled worker",
+          "example": "Nach der Ausbildung bin ich Fachkraft.",
+          "exampleId": "Setelah Ausbildung saya jadi tenaga ahli."
+        },
+        {
+          "de": "verantwortlich für",
+          "id": "bertanggung jawab atas",
+          "example": "Ich bin verantwortlich für die Dokumentation.",
+          "exampleId": "Saya bertanggung jawab atas dokumentasi."
+        },
+        {
+          "de": "der Kompromiss",
+          "id": "kompromi",
+          "example": "Wir finden einen Kompromiss.",
+          "exampleId": "Kami menemukan kompromi."
+        },
+        {
+          "de": "die Kommunikationsfähigkeit",
+          "id": "kemampuan berkomunikasi",
+          "example": "Kommunikationsfähigkeit ist wichtig im Team.",
+          "exampleId": "Kemampuan komunikasi penting di tim."
+        },
+        {
+          "de": "Chancen und Risiken",
+          "id": "peluang dan risiko",
+          "example": "Es gibt Chancen und Risiken.",
+          "exampleId": "Ada peluang dan risiko."
+        },
+        {
+          "de": "höflicher Schluss / die Grußformel",
+          "id": "penutup sopan / formula salam",
+          "example": "Mit freundlichen Grüßen",
+          "exampleId": "Dengan salam hormat"
+        },
+        {
+          "de": "flexibles Üben",
+          "id": "latihan yang fleksibel",
+          "example": "Digitale Tools ermöglichen flexibles Üben.",
+          "exampleId": "Alat digital memungkinkan latihan fleksibel."
         }
       ]
     },

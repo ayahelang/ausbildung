@@ -55,6 +55,18 @@
           "id": "dokumentasi / keluhan pelanggan",
           "example": "Bitte dokumentieren Sie das.",
           "exampleId": "Tolong dokumentasikan itu."
+        },
+        {
+          "de": "die Probezeit",
+          "id": "masa percobaan",
+          "example": "In der Probezeit lerne ich viel.",
+          "exampleId": "Di masa percobaan saya banyak belajar."
+        },
+        {
+          "de": "die Fachkraft",
+          "id": "tenaga ahli",
+          "example": "Ziel ist, Fachkraft zu werden.",
+          "exampleId": "Tujuannya menjadi tenaga ahli."
         }
       ]
     },

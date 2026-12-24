@@ -49,6 +49,66 @@
           "id": "Saya mengusulkan agar ...",
           "example": "Ich schlage vor, dass wir um 10 Uhr beginnen.",
           "exampleId": "Saya usul kita mulai jam 10."
+        },
+        {
+          "de": "die duale Ausbildung",
+          "id": "Ausbildung dual: kerja di Betrieb + belajar di Berufsschule",
+          "example": "Ich mache eine duale Ausbildung.",
+          "exampleId": "Saya ikut Ausbildung dual."
+        },
+        {
+          "de": "der Mentor / die Mentorin",
+          "id": "pembimbing / mentor",
+          "example": "Mein Mentor hilft mir im Betrieb.",
+          "exampleId": "Mentor saya membantu di perusahaan."
+        },
+        {
+          "de": "die Kaution",
+          "id": "uang jaminan (mis. sewa rumah)",
+          "example": "Die Kaution beträgt zwei Monatsmieten.",
+          "exampleId": "Uang jaminannya dua bulan sewa."
+        },
+        {
+          "de": "die Krankenkasse",
+          "id": "asuransi kesehatan",
+          "example": "Ich bin bei einer Krankenkasse versichert.",
+          "exampleId": "Saya diasuransikan di sebuah Krankenkasse."
+        },
+        {
+          "de": "die Frist",
+          "id": "batas waktu / tenggat",
+          "example": "Die Frist endet am Freitag.",
+          "exampleId": "Tenggat berakhir hari Jumat."
+        },
+        {
+          "de": "Richtig / Falsch",
+          "id": "Benar / Salah (tipe soal Lesen)",
+          "example": "Ist der Satz richtig oder falsch?",
+          "exampleId": "Apakah kalimat ini benar atau salah?"
+        },
+        {
+          "de": "zustimmen",
+          "id": "setuju",
+          "example": "Ich stimme zu.",
+          "exampleId": "Saya setuju."
+        },
+        {
+          "de": "die Stärke / die Schwäche",
+          "id": "kelebihan / kelemahan",
+          "example": "Meine Stärke ist Pünktlichkeit.",
+          "exampleId": "Kelebihan saya ketepatan waktu."
+        },
+        {
+          "de": "Wann beginnt der Unterricht?",
+          "id": "Kapan pelajaran dimulai?",
+          "example": "Der Unterricht beginnt um 8 Uhr.",
+          "exampleId": "Pelajaran dimulai jam 8."
+        },
+        {
+          "de": "die Zuverlässigkeit",
+          "id": "keandalan",
+          "example": "Zuverlässigkeit ist wichtig im Beruf.",
+          "exampleId": "Keandalan penting di dunia kerja."
         }
       ]
     },

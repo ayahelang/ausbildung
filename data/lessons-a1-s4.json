@@ -91,6 +91,30 @@
           "id": "di samping / di antara / di depan / di belakang",
           "example": "Die Schule ist neben dem Park.",
           "exampleId": "Sekolah ada di samping taman."
+        },
+        {
+          "de": "wohnen in",
+          "id": "tinggal di",
+          "example": "Frau Becker wohnt in München.",
+          "exampleId": "Ibu Becker tinggal di München."
+        },
+        {
+          "de": "München / Berlin / Hamburg",
+          "id": "nama kota di Jerman",
+          "example": "Ich wohne in Berlin.",
+          "exampleId": "Saya tinggal di Berlin."
+        },
+        {
+          "de": "Ja, natürlich",
+          "id": "Ya, tentu saja",
+          "example": "Ja, natürlich!",
+          "exampleId": "Ya, tentu saja!"
+        },
+        {
+          "de": "Richtig / Falsch",
+          "id": "Benar / Salah",
+          "example": "Der Satz ist richtig.",
+          "exampleId": "Kalimatnya benar."
         }
       ]
     },

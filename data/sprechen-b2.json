@@ -14,11 +14,26 @@
       "prompt": "Halten Sie einen Kurzvortrag (ca. 3 Min.): 'Digitale Kompetenzen in der dualen Ausbildung – Chancen und Risiken'.",
       "promptId": "Pidato singkat ~3 menit: kompetensi digital di Ausbildung dual – peluang & risiko.",
       "redemittel": [
-        "Im Folgenden möchte ich auf ... eingehen.",
-        "Ein zentraler Punkt ist ...",
-        "Darüber hinaus ...",
-        "Im Gegensatz dazu ...",
-        "Zusammenfassend lässt sich sagen ..."
+        {
+          "de": "Im Folgenden möchte ich auf ... eingehen.",
+          "id": "«möchte» = ingin (sopan)"
+        },
+        {
+          "de": "Ein zentraler Punkt ist ...",
+          "id": ""
+        },
+        {
+          "de": "Darüber hinaus ...",
+          "id": "«Darüber hinaus» = meskipun demikian / memang / selain itu"
+        },
+        {
+          "de": "Im Gegensatz dazu ...",
+          "id": "«Im Gegensatz dazu» = Sebaliknya"
+        },
+        {
+          "de": "Zusammenfassend lässt sich sagen ...",
+          "id": "«Zusammenfassend lässt sich sagen» = Secara ringkas dapat dikatakan"
+        }
       ],
       "checklist": [
         "Struktur formal (pembuka–poin–penutup)",
@@ -37,11 +52,26 @@
       "prompt": "Diskutieren und entscheiden Sie: Welche Maßnahme sollte ein Betrieb zuerst umsetzen – mehr Mentoring, mehr Sprachkurse oder mehr digitale Lernmodule? Begründen Sie.",
       "promptId": "Diskusi & putuskan: prioritas perusahaan — mentoring, kursus bahasa, atau modul digital? Beri alasan.",
       "redemittel": [
-        "Priorität hätte ich ...",
-        "Das Argument überzeugt mich, weil ...",
-        "Wenn man die Kosten bedenkt ...",
-        "Ein praktikabler Kompromiss wäre ...",
-        "Wir sollten uns darauf einigen, dass ..."
+        {
+          "de": "Priorität hätte ich ...",
+          "id": ""
+        },
+        {
+          "de": "Das Argument überzeugt mich, weil ...",
+          "id": "«weil» = karena / bahwa (verb di akhir anak kalimat)"
+        },
+        {
+          "de": "Wenn man die Kosten bedenkt ...",
+          "id": ""
+        },
+        {
+          "de": "Ein praktikabler Kompromiss wäre ...",
+          "id": "«Kompromiss» = kompromi"
+        },
+        {
+          "de": "Wir sollten uns darauf einigen, dass ...",
+          "id": "«dass» = karena / bahwa (verb di akhir anak kalimat)"
+        }
       ],
       "checklist": [
         "Ada posisi jelas",
