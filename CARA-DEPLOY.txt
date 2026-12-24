@@ -1,75 +1,73 @@
 ============================================================
-  Ausbildung Deutsch Prep – Update Package (24 Des 2026)
+  Ausbildung Deutsch Prep – Update Package (24 Des 2026) v2
 ============================================================
 
-Isi ZIP ini (folder struktur sama dengan repo):
+Isi ZIP (struktur sama dengan repo):
 
   index.html
   js/app.js
+  js/config.js
   apps-script/Code.gs
-  CARA-DEPLOY.txt   ← file ini
-
-(File lain seperti css/, data/, assets/, config.js TIDAK perlu diganti
- kecuali kamu ingin update GAS_URL di config.js setelah redeploy.)
-
-------------------------------------------------------------
-PERUBAHAN YANG ADA
-------------------------------------------------------------
-1. QRIS bisa di-download
-   - Tombol "⬇️ Unduh QRIS" di modal Traktir Kopi
-
-2. Admin → tab Skor lebih detail
-   - Kolom: Nama, Sesi, Skor, Tipe, Tanggal & Jam (WIB)
-   - Search box + filter tipe (posttest / pretest / unlock / mock / sprechen)
-
-3. Profil siswa: histori skor lengkap
-   - List skor yang pernah dicapai + tanggal & jam
-   - Data diambil dari sheet Scores (action getMyScores baru)
-
-4. Suara animasi & feedback lebih nyaring
-   - Peak oscillator dinaikkan mendekati 1.0
-
-5. Login tetap aman multi-device
-   - Auth wajib lewat Google Apps Script (tidak silent fallback localStorage)
-   - Progress cache lokal + sync background (sudah ada sebelumnya)
+  data/lessons-a1-s2.json   ← terjemahan diperbaiki
+  data/lessons-a1-s3.json   ← terjemahan diperbaiki
+  data/lessons-a1-s4.json   ← terjemahan diperbaiki
+  CARA-DEPLOY.txt
 
 ------------------------------------------------------------
-CARA DEPLOY KE GITHUB
+PERUBAHAN v2 (24 Des)
 ------------------------------------------------------------
-A. Frontend (GitHub Pages)
-   1. Download & extract ZIP ini.
-   2. Buka repo ayahelang/ausbildung di GitHub.
-   3. Upload / replace file berikut (path harus sama):
-        - index.html          (di root)
-        - js/app.js           (di folder js/)
-   4. Commit changes.
+1. Terjemahan Indonesia yang hilang / salah (A1 Sesi 2–4)
+   - Vocab: exampleId "Contoh: <teks Jerman>" diganti terjemahan asli
+   - Grammar: Possessiv, Umur, möchten, Verben, Artikel, es gibt
+     sekarang punya examplesId
+   - Renderer: jika exampleId masih sama dengan DE, tidak ditampilkan
+   - Audit seluruh 16 sesi: hanya A1 s2–s4 yang bermasalah (sudah diperbaiki)
 
-B. Backend (Google Apps Script) — WAJIB
-   1. Buka https://script.google.com → project Ausbildung
-   2. Ganti SELURUH isi Code.gs dengan isi file:
-        apps-script/Code.gs  (dari ZIP ini)
-   3. Deploy → Manage deployments → New deployment
-        - Type: Web app
-        - Execute as: Me
-        - Who has access: Anyone
-   4. Copy URL Web App yang BARU
-   5. Paste ke js/config.js → GAS_URL
-   6. Commit & push config.js juga (atau upload via GitHub)
+2. Statistik kunjungan
+   - BUG: trackVisitOncePerDay TIDAK PERNAH dipanggil di init
+     → sekarang dipanggil setiap buka app (1×/hari/perangkat)
+   - Admin refresh: sync visit ke Sheet dulu, lalu baca
+   - Merge max(server, lokal) agar angka tidak "hilang"
 
-C. Tes setelah deploy
-   - Hard refresh browser (Ctrl+Shift+R / clear cache)
-   - Login dari gadget lain → harus bisa (akun sudah ada di Sheet)
-   - Buka modal QRIS → klik Unduh QRIS
-   - Admin → tab Skor → cek tanggal + search/filter
-   - Profil → lihat histori skor + jam
-   - Jawab soal benar/salah → suara harus lebih kencang
+3. Admin skor
+   - Klik judul kolom = sort naik/turun
+   - Kolom Sesi white-space:nowrap (a1-s1 tidak turun baris)
+
+4. Pengaturan TTS (tombol 🔊 di header kanan)
+   - Slider volume 30–100%
+   - Slider kecepatan 0.60x – 1.40x
+   - Tombol tes suara
+   - Preferensi disimpan di localStorage perangkat
+
+5. Suara feedback animasi lebih keras (master gain + square wave)
+
+6. (dari update sebelumnya)
+   - QRIS bisa di-unduh
+   - Admin skor: tanggal/jam + search + filter tipe
+   - Profil siswa: histori skor lengkap + jam
+   - getMyScores di Apps Script
 
 ------------------------------------------------------------
-Catatan
+CARA DEPLOY
 ------------------------------------------------------------
-- assets/qris-teddy.jpg tidak diganti (tetap pakai yang sudah ada di repo).
-- Jika GAS_URL lama sudah invalid (405), wajib New deployment + update config.js.
-- LocalStorage hanya cache progress; sumber kebenaran login & skor = Google Sheet.
+A. Frontend GitHub Pages — upload/replace:
+     index.html                 → root
+     js/app.js                  → js/
+     data/lessons-a1-s2.json    → data/
+     data/lessons-a1-s3.json    → data/
+     data/lessons-a1-s4.json    → data/
+
+B. Backend Apps Script (jika belum dari paket sebelumnya)
+   1. Ganti Code.gs dengan apps-script/Code.gs
+   2. Deploy → New deployment → Web app (Anyone)
+   3. Update GAS_URL di js/config.js → commit
+
+C. Tes
+   - Hard refresh (Ctrl+Shift+R)
+   - Sesi A1-2 → "Das ist meine Familie." harus ada terjemahan ID
+   - Admin → Statistik → Refresh (setelah buka app di device)
+   - Admin → Skor → klik header untuk sort; sesi 1 baris
+   - Header 🔊 → atur volume & kecepatan → Tes suara
 
 Powered by Silverhawk Network
 ============================================================

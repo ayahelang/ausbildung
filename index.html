@@ -22,6 +22,19 @@
   <link rel="stylesheet" href="css/style.css" />
   <!-- Silverhawk Lock -->
   <link rel="stylesheet" href="https://silverhawk.web.id/lock/lock.css">
+
+  <style>
+  .btn-tts-settings{
+    width:36px;height:36px;border-radius:50%;border:1px solid var(--border,#e2e8f0);
+    background:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+    box-shadow:0 2px 8px rgba(15,23,42,.06);
+  }
+  .btn-tts-settings:hover{background:#f0f9ff;border-color:#93c5fd}
+  .admin-scores-table th[data-sort]:hover{background:#e0f2fe}
+  .admin-scores-table td{white-space:nowrap}
+  .ex-id,.example-id{font-size:.85rem;color:#64748b;margin-top:2px}
+  input[type=range]{accent-color:#1e3a5f}
+  </style>
 </head>
 <body
   data-shlock-mode="normal"
@@ -33,7 +46,10 @@
   <header class="header">
     <div class="header-inner">
       <div class="logo"><div class="logo-icon">🇩🇪</div><span>Ausbildung Prep</span></div>
-      <div class="user-chip" id="userChip"><div class="avatar" id="avatarLetter">?</div><span id="userNameDisplay">Guest</span></div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button type="button" id="btnTtsSettings" class="btn-tts-settings" title="Pengaturan suara TTS" aria-label="Pengaturan suara">🔊</button>
+        <div class="user-chip" id="userChip"><div class="avatar" id="avatarLetter">?</div><span id="userNameDisplay">Guest</span></div>
+      </div>
     </div>
   </header>
 
@@ -279,6 +295,26 @@
       <div class="donate-row"><span class="donate-label">GoPay</span><strong id="gopayNum">085158822803</strong><button type="button" class="btn btn-outline btn-sm btn-copy" data-copy="085158822803">Salin</button></div>
     </div>
     <p class="donate-note">Atas nama: <strong>Teddy Mulyana</strong> · Merchant: Elang n Brili Homesh</p>
+  </div>
+</div>
+
+<!-- TTS SETTINGS MODAL -->
+<div id="ttsSettingsModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="ttsSettingsTitle">
+  <div class="modal-card" style="max-width:340px">
+    <button type="button" class="modal-close" id="btnCloseTtsSettings" aria-label="Tutup">×</button>
+    <h3 id="ttsSettingsTitle" style="margin:0 28px 6px 0">🔊 Pengaturan Suara</h3>
+    <p style="font-size:.85rem;color:var(--muted);margin:0 0 14px">Atur volume & kecepatan TTS sesuai selera. Disimpan di perangkatmu.</p>
+    <div class="form-group">
+      <label>Volume TTS: <strong id="ttsVolLabel">100%</strong></label>
+      <input type="range" id="ttsVolSlider" min="30" max="100" value="100" step="5" style="width:100%" />
+    </div>
+    <div class="form-group">
+      <label>Kecepatan baca: <strong id="ttsRateLabel">0.92x</strong></label>
+      <input type="range" id="ttsRateSlider" min="60" max="140" value="92" step="2" style="width:100%" />
+      <p style="font-size:.75rem;color:var(--muted);margin:4px 0 0">0.60x = lambat · 1.00x = normal · 1.40x = cepat</p>
+    </div>
+    <button type="button" class="btn btn-primary btn-block" id="btnTestTts">▶ Tes suara</button>
+    <button type="button" class="btn btn-outline btn-block" id="btnCloseTtsSettings2" style="margin-top:8px">Tutup</button>
   </div>
 </div>
 
