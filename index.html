@@ -78,6 +78,17 @@
       <div id="usersList">Memuat...</div>
     </div>
     <div id="adminScores" class="card hidden">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center">
+        <input type="search" id="scoreSearch" placeholder="Cari nama / sesi / tipe..." style="flex:1;min-width:160px;padding:8px 12px;border:2px solid var(--border);border-radius:10px;font-size:.9rem" />
+        <select id="scoreFilterType" style="padding:8px 10px;border:2px solid var(--border);border-radius:10px;font-size:.85rem">
+          <option value="">Semua tipe</option>
+          <option value="posttest">posttest</option>
+          <option value="pretest">pretest</option>
+          <option value="unlock">unlock</option>
+          <option value="mock">mock</option>
+          <option value="sprechen">sprechen</option>
+        </select>
+      </div>
       <div id="scoresList">Memuat...</div>
     </div>
     <div id="adminAdd" class="card hidden">
@@ -259,6 +270,9 @@
     <p class="donate-sub">Scan QRIS atau transfer via Dana / GoPay. Terima kasih atas dukungannya!</p>
     <div class="qris-wrap">
       <img src="assets/qris-teddy.jpg" alt="QRIS Teddy Mulyana - Elang n Brili Homesh" id="qrisImg" loading="lazy" />
+      <a href="assets/qris-teddy.jpg" download="QRIS-Teddy-Mulyana.jpg" class="btn btn-outline btn-sm" id="btnDownloadQris" style="margin-top:10px;display:inline-flex;align-items:center;gap:6px">
+        ⬇️ Unduh QRIS
+      </a>
     </div>
     <div class="donate-numbers">
       <div class="donate-row"><span class="donate-label">Dana</span><strong id="danaNum">85159922358</strong><button type="button" class="btn btn-outline btn-sm btn-copy" data-copy="85159922358">Salin</button></div>

@@ -1,0 +1,75 @@
+============================================================
+  Ausbildung Deutsch Prep – Update Package (24 Des 2026)
+============================================================
+
+Isi ZIP ini (folder struktur sama dengan repo):
+
+  index.html
+  js/app.js
+  apps-script/Code.gs
+  CARA-DEPLOY.txt   ← file ini
+
+(File lain seperti css/, data/, assets/, config.js TIDAK perlu diganti
+ kecuali kamu ingin update GAS_URL di config.js setelah redeploy.)
+
+------------------------------------------------------------
+PERUBAHAN YANG ADA
+------------------------------------------------------------
+1. QRIS bisa di-download
+   - Tombol "⬇️ Unduh QRIS" di modal Traktir Kopi
+
+2. Admin → tab Skor lebih detail
+   - Kolom: Nama, Sesi, Skor, Tipe, Tanggal & Jam (WIB)
+   - Search box + filter tipe (posttest / pretest / unlock / mock / sprechen)
+
+3. Profil siswa: histori skor lengkap
+   - List skor yang pernah dicapai + tanggal & jam
+   - Data diambil dari sheet Scores (action getMyScores baru)
+
+4. Suara animasi & feedback lebih nyaring
+   - Peak oscillator dinaikkan mendekati 1.0
+
+5. Login tetap aman multi-device
+   - Auth wajib lewat Google Apps Script (tidak silent fallback localStorage)
+   - Progress cache lokal + sync background (sudah ada sebelumnya)
+
+------------------------------------------------------------
+CARA DEPLOY KE GITHUB
+------------------------------------------------------------
+A. Frontend (GitHub Pages)
+   1. Download & extract ZIP ini.
+   2. Buka repo ayahelang/ausbildung di GitHub.
+   3. Upload / replace file berikut (path harus sama):
+        - index.html          (di root)
+        - js/app.js           (di folder js/)
+   4. Commit changes.
+
+B. Backend (Google Apps Script) — WAJIB
+   1. Buka https://script.google.com → project Ausbildung
+   2. Ganti SELURUH isi Code.gs dengan isi file:
+        apps-script/Code.gs  (dari ZIP ini)
+   3. Deploy → Manage deployments → New deployment
+        - Type: Web app
+        - Execute as: Me
+        - Who has access: Anyone
+   4. Copy URL Web App yang BARU
+   5. Paste ke js/config.js → GAS_URL
+   6. Commit & push config.js juga (atau upload via GitHub)
+
+C. Tes setelah deploy
+   - Hard refresh browser (Ctrl+Shift+R / clear cache)
+   - Login dari gadget lain → harus bisa (akun sudah ada di Sheet)
+   - Buka modal QRIS → klik Unduh QRIS
+   - Admin → tab Skor → cek tanggal + search/filter
+   - Profil → lihat histori skor + jam
+   - Jawab soal benar/salah → suara harus lebih kencang
+
+------------------------------------------------------------
+Catatan
+------------------------------------------------------------
+- assets/qris-teddy.jpg tidak diganti (tetap pakai yang sudah ada di repo).
+- Jika GAS_URL lama sudah invalid (405), wajib New deployment + update config.js.
+- LocalStorage hanya cache progress; sumber kebenaran login & skor = Google Sheet.
+
+Powered by Silverhawk Network
+============================================================
