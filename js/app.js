@@ -336,6 +336,7 @@ return{ok:false,msg:"Nama sudah dipakai"};
     return{ok:true,msg:"Dihapus"};
   }
   if(action==="adminGetScores")return{ok:true,scores:[]};
+  if(action==="getMyScores")return{ok:true,scores:[]};
   if(action==="saveProgress")return{ok:true};
   if(action==="getProgress")return{ok:true,progress};
 
@@ -801,18 +802,18 @@ function tone(kind){
     audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
     if(audioCtx.state==="suspended") audioCtx.resume();
     let seq, peak, gap, dur;
-    // Peak lebih kencang (masih aman, tidak clipping parah di kebanyakan HP)
-    if(kind==="yes"){ seq=[523,659,784]; peak=0.72; gap=0.11; dur=0.24; }
-    else if(kind==="win"){ seq=[523,659,784,1046]; peak=0.8; gap=0.13; dur=0.28; }
-    else if(kind==="no"){ seq=[392,330]; peak=0.6; gap=0.14; dur=0.22; }
-    else { seq=[440,554]; peak=0.55; gap=0.12; dur=0.2; }
+    // Peak jauh lebih tinggi agar terdengar nyaring di HP (mendekati 1.0)
+    if(kind==="yes"){ seq=[523,659,784]; peak=0.95; gap=0.10; dur=0.26; }
+    else if(kind==="win"){ seq=[523,659,784,1046]; peak=1.0; gap=0.12; dur=0.30; }
+    else if(kind==="no"){ seq=[392,330]; peak=0.88; gap=0.13; dur=0.24; }
+    else { seq=[440,554]; peak=0.85; gap=0.11; dur=0.22; }
     seq.forEach((f,i)=>{
       const o=audioCtx.createOscillator(), g=audioCtx.createGain();
       const t=audioCtx.currentTime + i*gap;
       o.frequency.value=f;
       o.type = kind==="no" ? "triangle" : "sine";
       g.gain.setValueAtTime(0.001,t);
-      g.gain.exponentialRampToValueAtTime(peak, t+0.03);
+      g.gain.exponentialRampToValueAtTime(peak, t+0.025);
       g.gain.exponentialRampToValueAtTime(0.001, t+dur);
       o.connect(g); g.connect(audioCtx.destination);
       o.start(t); o.stop(t+dur+0.02);
@@ -1378,7 +1379,7 @@ function renderProfile(){
   $("profileName").value=currentUser.name;
   $("profileFullName").value=currentUser.fullName||currentUser.name;
   $("profileNewPass").value="";
-  // history
+  // history — tampilkan dulu dari progress lokal, lalu overwrite dengan data lengkap dari server (ada tanggal/jam)
   let hist="";
   if(!curriculum){ $("profileHistory").innerHTML="<p>Belum ada data</p>"; return; }
   curriculum.levels.forEach(lv=>{
@@ -1409,6 +1410,21 @@ function renderProfile(){
     }
   });
   $("profileHistory").innerHTML=hist||"<p style='color:var(--muted)'>Belum ada histori skor.</p>";
+
+  // Enrich with full score history (timestamp) from database
+  api("getMyScores",{name:currentUser.name}).then(r=>{
+    if(!r || !r.ok || !Array.isArray(r.scores) || !r.scores.length) return;
+    const rows = r.scores.slice().sort((a,b)=> String(b.date||"").localeCompare(String(a.date||"")));
+    let html = `<p style="font-size:.85rem;color:var(--muted);margin:0 0 8px">Histori skor lengkap (terbaru di atas)</p>`;
+    rows.forEach(s=>{
+      const mark = Number(s.score)>=90 ? " ✅" : "";
+      html += `<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:.88rem">
+        <span><strong>${escHtml(s.sessionId)}</strong> · ${escHtml(s.type)} · <b>${s.score}%</b>${mark}</span>
+        <span style="color:var(--muted);white-space:nowrap;font-size:.8rem">${formatScoreDate(s.date)}</span>
+      </div>`;
+    });
+    $("profileHistory").innerHTML = html;
+  }).catch(()=>{});
 }
 
 async function saveProfile(){
@@ -1495,12 +1511,82 @@ async function createUser(){
   toast("Peserta dibuat");$("newUserName").value="";$("newUserPass").value="";if($("newUserFullName"))$("newUserFullName").value="";
   document.querySelector('.tab[data-tab="users"]').click();loadAdminUsers();
 }
+let _adminScoresCache = [];
+
+function escHtml(str){
+  return String(str??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function formatScoreDate(iso){
+  if(!iso) return "—";
+  try{
+    const d = new Date(iso);
+    if(isNaN(d.getTime())) return String(iso).slice(0,19);
+    return d.toLocaleString("id-ID", {
+      timeZone: "Asia/Jakarta",
+      day: "2-digit", month: "short", year: "numeric",
+      hour: "2-digit", minute: "2-digit"
+    });
+  }catch(_){ return String(iso).slice(0,19); }
+}
+function renderAdminScoresTable(rows){
+  const box=$("scoresList");
+  if(!box) return;
+  if(!rows.length){
+    box.innerHTML="<p style='color:var(--muted)'>Tidak ada data yang cocok dengan filter.</p>";
+    return;
+  }
+  box.innerHTML=`<div style="overflow-x:auto"><table class="admin-table">
+    <thead><tr>
+      <th>Nama</th><th>Sesi</th><th>Skor</th><th>Tipe</th><th>Tanggal &amp; Jam</th>
+    </tr></thead>
+    <tbody>`+
+    rows.map(s=>`<tr>
+      <td>${escHtml(s.name)}</td>
+      <td>${escHtml(s.sessionId)}</td>
+      <td><strong>${s.score}%</strong></td>
+      <td>${escHtml(s.type)}</td>
+      <td style="white-space:nowrap;font-size:.8rem">${formatScoreDate(s.date)}</td>
+    </tr>`).join("")+
+    `</tbody></table></div>
+    <p style="font-size:.8rem;color:var(--muted);margin-top:8px">${rows.length} baris ditampilkan</p>`;
+}
+function applyScoreFilter(){
+  const q = ($("scoreSearch")?.value || "").trim().toLowerCase();
+  const tipe = ($("scoreFilterType")?.value || "").toLowerCase();
+  let list = _adminScoresCache.slice();
+  if(tipe) list = list.filter(s => String(s.type||"").toLowerCase() === tipe);
+  if(q){
+    list = list.filter(s =>
+      String(s.name||"").toLowerCase().includes(q) ||
+      String(s.sessionId||"").toLowerCase().includes(q) ||
+      String(s.type||"").toLowerCase().includes(q) ||
+      String(s.score||"").includes(q)
+    );
+  }
+  renderAdminScoresTable(list);
+}
 async function loadAdminScores(){
   const res=await api("adminGetScores",{adminToken});
   const box=$("scoresList");
-  if(!res.ok||!res.scores||!res.scores.length){box.innerHTML="<p style='color:var(--muted)'>Belum ada skor di database atau masih kosong.</p>";return}
-  box.innerHTML=`<table class="admin-table"><thead><tr><th>Nama</th><th>Sesi</th><th>Skor</th><th>Tipe</th></tr></thead><tbody>`+
-    res.scores.map(s=>`<tr><td>${s.name}</td><td>${s.sessionId}</td><td>${s.score}%</td><td>${s.type}</td></tr>`).join("")+`</tbody></table>`;
+  if(!res.ok||!res.scores||!res.scores.length){
+    box.innerHTML="<p style='color:var(--muted)'>Belum ada skor di database atau masih kosong.</p>";
+    _adminScoresCache = [];
+    return;
+  }
+  // newest first
+  _adminScoresCache = res.scores.slice().sort((a,b)=> String(b.date||"").localeCompare(String(a.date||"")));
+  renderAdminScoresTable(_adminScoresCache);
+
+  const search = $("scoreSearch");
+  const filter = $("scoreFilterType");
+  if(search && !search.dataset.bound){
+    search.dataset.bound = "1";
+    search.oninput = () => applyScoreFilter();
+  }
+  if(filter && !filter.dataset.bound){
+    filter.dataset.bound = "1";
+    filter.onchange = () => applyScoreFilter();
+  }
 }
 
 /* Unlock codes admin */
