@@ -30,19 +30,19 @@
           "de": "Montag–Sonntag",
           "id": "Senin–Minggu",
           "example": "Am Samstag habe ich frei.",
-          "exampleId": "Contoh: Am Samstag habe ich frei."
+          "exampleId": "Pada hari Sabtu saya libur."
         },
         {
           "de": "die Familie, Vater, Mutter, Eltern",
           "id": "keluarga, ayah, ibu, orang tua",
           "example": "Das ist meine Familie.",
-          "exampleId": "Contoh: Das ist meine Familie."
+          "exampleId": "Ini keluarga saya."
         },
         {
           "de": "Bruder / Schwester / Geschwister",
           "id": "saudara laki/perempuan",
           "example": "Hast du Geschwister?",
-          "exampleId": "Contoh: Hast du Geschwister?"
+          "exampleId": "Apakah kamu punya saudara?"
         }
       ]
     },
@@ -68,7 +68,11 @@
             "Das ist mein Vater.",
             "Ist das deine Schwester?"
           ],
-          "explanationId": "Kata ganti kepunyaan: mein (saya), dein (kamu), sein/ihr (dia)."
+          "explanationId": "Kata ganti kepunyaan: mein (saya), dein (kamu), sein/ihr (dia).",
+          "examplesId": [
+            "Ini ayah saya.",
+            "Apakah itu saudara perempuanmu?"
+          ]
         },
         {
           "title": "Umur",
@@ -76,7 +80,10 @@
           "examples": [
             "Ich bin 17 Jahre alt."
           ],
-          "explanationId": "Pola umur: Ich bin X Jahre alt. = Saya berumur X tahun."
+          "explanationId": "Pola umur: Ich bin X Jahre alt. = Saya berumur X tahun.",
+          "examplesId": [
+            "Saya berumur 17 tahun."
+          ]
         }
       ]
     },

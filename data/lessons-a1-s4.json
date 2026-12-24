@@ -30,13 +30,13 @@
           "de": "links, rechts, geradeaus, in der Nähe, weit",
           "id": "kiri, kanan, lurus, dekat, jauh",
           "example": "Gehen Sie geradeaus.",
-          "exampleId": ""
+          "exampleId": "Jalan saja lurus."
         },
         {
           "de": "neben, zwischen, vor, hinter",
           "id": "di samping, di antara, di depan, di belakang",
           "example": "Die Bank ist neben dem Park.",
-          "exampleId": ""
+          "exampleId": "Bank itu di samping taman."
         }
       ]
     },
@@ -50,7 +50,10 @@
           "examples": [
             "der Bahnhof, die Schule, das Haus"
           ],
-          "explanationId": "Artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama kata bendanya."
+          "explanationId": "Artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama kata bendanya.",
+          "examplesId": [
+            "stasiun (der), sekolah (die), rumah (das)"
+          ]
         },
         {
           "title": "es gibt",
@@ -58,7 +61,10 @@
           "examples": [
             "Es gibt einen Supermarkt hier."
           ],
-          "explanationId": "es gibt + Akkusativ = ada (there is/are)."
+          "explanationId": "es gibt + Akkusativ = ada (there is/are).",
+          "examplesId": [
+            "Ada sebuah supermarket di sini."
+          ]
         }
       ]
     },

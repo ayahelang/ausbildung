@@ -30,19 +30,19 @@
           "de": "Frühstück, Mittagessen, Abendessen",
           "id": "sarapan, makan siang, makan malam",
           "example": "Was gibt es zum Mittagessen?",
-          "exampleId": ""
+          "exampleId": "Ada apa untuk makan siang?"
         },
         {
           "de": "Hunger / Durst haben, lecker",
           "id": "lapar / haus, enak",
           "example": "Ich habe Hunger.",
-          "exampleId": ""
+          "exampleId": "Saya lapar."
         },
         {
           "de": "Was kostet das? Ich möchte ..., bitte",
           "id": "Berapa harga? Saya mau ..., tolong",
           "example": "Was kostet das Brot?",
-          "exampleId": ""
+          "exampleId": "Berapa harga roti itu?"
         }
       ]
     },
@@ -56,7 +56,10 @@
           "examples": [
             "Ich möchte einen Tee, bitte."
           ],
-          "explanationId": "möchten = ingin (sopan), sering dipakai saat memesan."
+          "explanationId": "möchten = ingin (sopan), sering dipakai saat memesan.",
+          "examplesId": [
+            "Saya ingin (pesan) satu teh, tolong."
+          ]
         },
         {
           "title": "Verben Präsens",
@@ -65,7 +68,11 @@
             "Ich arbeite.",
             "Du trinkst Wasser."
           ],
-          "explanationId": "Kata kerja bentuk sekarang: ich lerne, du lernst, er/sie lernt, ..."
+          "explanationId": "Kata kerja bentuk sekarang: ich lerne, du lernst, er/sie lernt, ...",
+          "examplesId": [
+            "Saya bekerja.",
+            "Kamu minum air."
+          ]
         }
       ]
     },
