@@ -168,6 +168,41 @@ function clearHighlights(root){
     el.classList.remove("tts-active");
   });
 }
+/** Angka → kata Jerman agar TTS mengucapkan "siebzehn" bukan "seventeen/seventeen digit" */
+const DE_NUM = {
+  "0":"null","1":"eins","2":"zwei","3":"drei","4":"vier","5":"fünf","6":"sechs","7":"sieben","8":"acht","9":"neun",
+  "10":"zehn","11":"elf","12":"zwölf","13":"dreizehn","14":"vierzehn","15":"fünfzehn","16":"sechzehn","17":"siebzehn","18":"achtzehn","19":"neunzehn",
+  "20":"zwanzig","21":"einundzwanzig","22":"zweiundzwanzig","30":"dreißig","40":"vierzig","50":"fünfzig","60":"sechzig","70":"siebzig","80":"achtzig","90":"neunzig",
+  "100":"hundert","1000":"tausend"
+};
+function numberToGerman(token){
+  const t=String(token||"").trim();
+  if(DE_NUM[t]) return DE_NUM[t];
+  // 23-99 general: ones+und+tens if simple
+  if(/^\d{1,4}$/.test(t)){
+    const n=parseInt(t,10);
+    if(n>21 && n<100){
+      const ones=n%10, tens=Math.floor(n/10)*10;
+      const onesW=["","eins","zwei","drei","vier","fünf","sechs","sieben","acht","neun"][ones];
+      const tensW=DE_NUM[String(tens)];
+      if(onesW && tensW) return onesW+"und"+tensW;
+    }
+    if(n>100 && n<1000){
+      const h=Math.floor(n/100), rest=n%100;
+      const hW = h===1 ? "einhundert" : (DE_NUM[String(h)]||"")+"hundert";
+      return rest ? hW+numberToGerman(String(rest)) : hW;
+    }
+  }
+  return t; // biarkan kata biasa
+}
+function ttsSpeakToken(token){
+  // Jika murni angka → ucapkan versi Jerman
+  const raw=String(token||"").trim();
+  if(/^\d+$/.test(raw)) return numberToGerman(raw);
+  // pola "17" di dalam "siebzehn (17)" — jika token hanya digit di kurung sudah terpisah
+  return raw;
+}
+
 /** Wrap plain German text nodes into per-word spans + sentence container */
 function wrapGermanText(node){
   if(node.dataset.ttsReady) return;
@@ -176,9 +211,9 @@ function wrapGermanText(node){
   if(!original) return;
   node.dataset.fullText = original;
   node.classList.add("tts-sentence");
-  node.title = "Klik kata = dengar kata · Double-tap / double-klik = dengar kalimat";
+  node.title = "Klik kata/angka = dengar · Double-tap / double-klik = dengar kalimat";
 
-  // Split keeping punctuation attached reasonably
+  // Split keeping punctuation; ANGKA (digit) ikut jadi token kata
   const parts = original.split(/(\s+)/);
   const frag = document.createDocumentFragment();
   parts.forEach(part=>{
@@ -187,16 +222,22 @@ function wrapGermanText(node){
       return;
     }
     if(!part) return;
-    // further split punctuation from word edges
-    const m = part.match(/^([^A-Za-zÄÖÜäöüß]*)(.*?)([^A-Za-zÄÖÜäöüß]*)$/);
+    // huruf Jerman ATAU digit = kata; sisanya tanda baca
+    const m = part.match(/^([^A-Za-zÄÖÜäöüß0-9]*)(.*?)([^A-Za-zÄÖÜäöüß0-9]*)$/);
     if(m){
       if(m[1]) frag.appendChild(document.createTextNode(m[1]));
       if(m[2]){
-        const span = document.createElement("span");
-        span.className = "tts-word";
-        span.textContent = m[2];
-        span.dataset.word = m[2];
-        frag.appendChild(span);
+        // pecah lagi campuran huruf+angka? biarkan utuh dulu; digit murni OK
+        // split internal digit groups for "18Jahre" → rare; mostly "18" or "achtzehn"
+        const chunks = m[2].match(/[A-Za-zÄÖÜäöüß]+|\d+/g) || [m[2]];
+        chunks.forEach(ch=>{
+          const span = document.createElement("span");
+          span.className = "tts-word";
+          span.textContent = ch;
+          span.dataset.word = ch;
+          span.dataset.speak = ttsSpeakToken(ch);
+          frag.appendChild(span);
+        });
       }
       if(m[3]) frag.appendChild(document.createTextNode(m[3]));
     } else {
@@ -204,6 +245,7 @@ function wrapGermanText(node){
       span.className = "tts-word";
       span.textContent = part;
       span.dataset.word = part;
+      span.dataset.speak = ttsSpeakToken(part);
       frag.appendChild(span);
     }
   });
@@ -213,13 +255,16 @@ function wrapGermanText(node){
   const playWord = (w)=>{
     clearHighlights(node);
     w.classList.add("tts-active");
-    speak(w.dataset.word || w.textContent, false);
+    const toSpeak = w.dataset.speak || w.dataset.word || w.textContent;
+    speak(toSpeak, false);
     setTimeout(()=>w.classList.remove("tts-active"), 800);
   };
   const playSentence = ()=>{
     clearHighlights();
     node.classList.add("tts-active");
-    speak(original, true);
+    // Ganti digit murni di kalimat jadi kata Jerman agar TTS fasih
+    const spoken = original.replace(/\b(\d{1,4})\b/g, (_,n)=> numberToGerman(n));
+    speak(spoken, true);
     setTimeout(()=>node.classList.remove("tts-active"), 1400);
   };
 
