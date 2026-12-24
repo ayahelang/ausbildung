@@ -84,44 +84,120 @@ function closeTtsSettings(){
   document.body.style.overflow = "";
 }
 
-function speak(text,isSentence=false){
-  if(!window.speechSynthesis||!text)return;
+/* Generation counter: batalkan TTS lama saat pindah soal / speak baru */
+let speakGen = 0;
+function stopAllTts(){
+  speakGen++;
   try{ speechSynthesis.cancel(); }catch(_){}
-  // Beberapa browser mobile menahan TTS sampai resume
+  if(window._ttsAudio){
+    try{ window._ttsAudio.pause(); window._ttsAudio.src=""; }catch(_){}
+    window._ttsAudio=null;
+  }
+}
+
+function speak(text,isSentence=false){
+  const str=String(text||"").trim();
+  if(!str) return;
+  const myGen = ++speakGen;
+  try{ speechSynthesis.cancel(); }catch(_){}
+  if(window._ttsAudio){
+    try{ window._ttsAudio.pause(); window._ttsAudio.src=""; }catch(_){}
+    window._ttsAudio=null;
+  }
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
-  const u=new SpeechSynthesisUtterance(String(text).trim());
-  u.lang=CONFIG.TTS_LANG||"de-DE";
+
+  // Web Speech volume max = 1. Untuk volume tinggi: multi-layer + audio boost
+  // agar terdengar ~2–3× lebih keras tanpa mengubah suara animasi (oscillator).
   const baseRate = isSentence ? ttsUserRate : Math.max(0.6, ttsUserRate * 0.95);
-  u.rate = baseRate;
-  u.pitch=CONFIG.TTS_PITCH||1;
-  // Volume API max = 1 — pakai preferensi user (default 100%)
-  u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
-  if(ttsVoice)u.voice=ttsVoice;
-  speechSynthesis.speak(u);
+  const layers = ttsUserVol >= 0.95 ? 3 : ttsUserVol >= 0.75 ? 2 : 1;
+
+  const speakNative = ()=>{
+    if(myGen !== speakGen) return; // sudah diganti speak lain
+    for(let i=0;i<layers;i++){
+      const u=new SpeechSynthesisUtterance(str);
+      u.lang=CONFIG.TTS_LANG||"de-DE";
+      u.rate = baseRate * (1 + i*0.008);
+      u.pitch = (CONFIG.TTS_PITCH||1) * (1 + i*0.012);
+      u.volume = 1; // selalu max API; "volume" user = jumlah layer
+      if(ttsVoice) u.voice=ttsVoice;
+      try{ speechSynthesis.speak(u); }catch(_){}
+    }
+  };
+
+  // Coba audio TTS eksternal yang bisa di-gain (lebih keras), fallback native
+  if(ttsUserVol >= 0.7 && str.length <= 180){
+    try{
+      const url = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=de&q=" + encodeURIComponent(str);
+      const audio = new Audio(url);
+      window._ttsAudio = audio;
+      audio.playbackRate = Math.min(1.3, Math.max(0.7, baseRate));
+      // volume elemen 1 + Web Audio gain jika memungkinkan
+      const tryPlay = async ()=>{
+        if(myGen !== speakGen) return;
+        try{
+          audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+          if(audioCtx.state==="suspended") await audioCtx.resume();
+          // MediaElementSource hanya boleh 1× per element
+          if(!audio._wired){
+            audio.crossOrigin = "anonymous";
+            const src = audioCtx.createMediaElementSource(audio);
+            const g = audioCtx.createGain();
+            // 0.7→~2.1, 1.0→~3.0
+            g.gain.value = Math.min(3.2, 0.3 + ttsUserVol * 2.7);
+            src.connect(g);
+            g.connect(audioCtx.destination);
+            audio._wired = true;
+          }
+        }catch(_){
+          // CORS / MediaElement gagal → native multi-layer
+          speakNative();
+          return;
+        }
+        audio.onended = ()=>{ if(window._ttsAudio===audio) window._ttsAudio=null; };
+        audio.onerror = ()=>{ if(myGen===speakGen) speakNative(); };
+        try{
+          await audio.play();
+        }catch(_){
+          if(myGen===speakGen) speakNative();
+        }
+      };
+      tryPlay();
+      return;
+    }catch(_){ /* fall through */ }
+  }
+  speakNative();
 }
 
 /** Play dialogue-style listening text: segments starting with A:/B: spoken in sequence */
 function speakDialogue(text){
   const raw = String(text||"").trim();
   if(!raw) return;
-  // Split on A: / B: markers while keeping them
   const parts = raw.split(/(?=\b[AB]:\s*)/).map(s=>s.trim()).filter(Boolean);
   if(parts.length<=1){ speak(raw, true); return; }
-  try{ speechSynthesis.cancel(); }catch(_){}
+  stopAllTts();
+  const myGen = speakGen;
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
   let i=0;
+  const layers = ttsUserVol >= 0.95 ? 3 : ttsUserVol >= 0.75 ? 2 : 1;
   const playNext=()=>{
+    if(myGen !== speakGen) return;
     if(i>=parts.length) return;
     const seg = parts[i++].replace(/^[AB]:\s*/," ").trim();
     const label = parts[i-1].match(/^([AB]):/);
-    const u = new SpeechSynthesisUtterance((label? label[1]+". ":"")+seg);
-    u.lang = CONFIG.TTS_LANG||"de-DE";
-    u.rate = ttsUserRate * (label && label[1]==="B" ? 0.96 : 1);
-    u.pitch = (CONFIG.TTS_PITCH||1) * (label && label[1]==="B" ? 1.08 : 0.95);
-    u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
-    if(typeof ttsVoice!=="undefined" && ttsVoice) u.voice = ttsVoice;
-    u.onend = ()=> setTimeout(playNext, 350);
-    speechSynthesis.speak(u);
+    const line = (label? label[1]+". ":"")+seg;
+    for(let li=0; li<layers; li++){
+      const u = new SpeechSynthesisUtterance(line);
+      u.lang = CONFIG.TTS_LANG||"de-DE";
+      u.rate = ttsUserRate * (label && label[1]==="B" ? 0.96 : 1);
+      u.pitch = (CONFIG.TTS_PITCH||1) * (label && label[1]==="B" ? 1.08 : 0.95) * (1+li*0.01);
+      u.volume = 1;
+      if(ttsVoice) u.voice = ttsVoice;
+      if(li===0){
+        u.onend = ()=> setTimeout(playNext, 300);
+        u.onerror = ()=> setTimeout(playNext, 300);
+      }
+      try{ speechSynthesis.speak(u); }catch(_){}
+    }
   };
   playNext();
 }
@@ -140,7 +216,7 @@ function wrapGermanText(node){
   if(!original) return;
   node.dataset.fullText = original;
   node.classList.add("tts-sentence");
-  node.title = "Klik kata = dengar kata · Ctrl+klik / double-klik / double-tap = dengar kalimat";
+  node.title = "Klik kata = dengar kata · Double-tap / double-klik = dengar kalimat";
 
   // Split keeping punctuation attached reasonably
   const parts = original.split(/(\s+)/);
@@ -174,61 +250,65 @@ function wrapGermanText(node){
   node.textContent = "";
   node.appendChild(frag);
 
-  // Word click / hover
-  node.querySelectorAll(".tts-word").forEach(w=>{
-    w.addEventListener("mouseenter", ()=>{
-      clearHighlights(node.parentElement || document);
-      w.classList.add("tts-active");
-    });
-    w.addEventListener("mouseleave", ()=>{
-      w.classList.remove("tts-active");
-    });
-    w.addEventListener("click", e=>{
-      e.stopPropagation();
-      if(e.ctrlKey || e.metaKey){
-        // Ctrl+click word still triggers sentence
-        clearHighlights();
-        node.classList.add("tts-active");
-        speak(original, true);
-        setTimeout(()=>node.classList.remove("tts-active"), 1200);
-        return;
-      }
-      clearHighlights();
-      w.classList.add("tts-active");
-      speak(w.dataset.word || w.textContent, false);
-      setTimeout(()=>w.classList.remove("tts-active"), 800);
-    });
-  });
-
-  // Sentence: double-click or Ctrl+click on the sentence container (empty space / whole)
-  node.addEventListener("click", e=>{
-    if(e.ctrlKey || e.metaKey){
-      e.preventDefault();
-      e.stopPropagation();
-      clearHighlights();
-      node.classList.add("tts-active");
-      speak(original, true);
-      setTimeout(()=>node.classList.remove("tts-active"), 1400);
-    }
-  });
-  node.addEventListener("dblclick", e=>{
-    e.preventDefault();
-    e.stopPropagation();
+  const playWord = (w)=>{
+    clearHighlights(node);
+    w.classList.add("tts-active");
+    speak(w.dataset.word || w.textContent, false);
+    setTimeout(()=>w.classList.remove("tts-active"), 800);
+  };
+  const playSentence = ()=>{
     clearHighlights();
     node.classList.add("tts-active");
     speak(original, true);
     setTimeout(()=>node.classList.remove("tts-active"), 1400);
+  };
+
+  // Word: klik / tap = TTS kata saja (stopPropagation agar tidak memicu sentence)
+  node.querySelectorAll(".tts-word").forEach(w=>{
+    w.addEventListener("mouseenter", ()=>{
+      clearHighlights(node);
+      w.classList.add("tts-active");
+    });
+    w.addEventListener("mouseleave", ()=>{ w.classList.remove("tts-active"); });
+    w.addEventListener("click", e=>{
+      e.preventDefault();
+      e.stopPropagation();
+      if(e.ctrlKey || e.metaKey){ playSentence(); return; }
+      playWord(w);
+    });
+    // Mobile: pointerup lebih andal daripada mengandalkan click setelah touch
+    w.addEventListener("pointerup", e=>{
+      if(e.pointerType === "mouse") return; // biarkan click handle mouse
+      e.preventDefault();
+      e.stopPropagation();
+      playWord(w);
+    }, {passive:false});
   });
 
-  // Mobile double-tap on sentence
+  // Sentence: HANYA double-click / double-tap / Ctrl+click — BUKAN single click
+  node.addEventListener("click", e=>{
+    // jika klik di atas .tts-word, sudah di-stop di handler kata
+    if(e.target.closest && e.target.closest(".tts-word")) return;
+    if(e.ctrlKey || e.metaKey){
+      e.preventDefault();
+      e.stopPropagation();
+      playSentence();
+    }
+    // single click di area kosong kalimat = tidak play (hindari play kalimat tidak sengaja)
+  });
+  node.addEventListener("dblclick", e=>{
+    e.preventDefault();
+    e.stopPropagation();
+    playSentence();
+  });
+
+  // Mobile double-tap on sentence container (bukan pada kata — kata sudah di-handle pointerup)
   node.addEventListener("touchend", e=>{
+    if(e.target.closest && e.target.closest(".tts-word")) return;
     const now = Date.now();
     if(lastTapTarget === node && (now - lastTapTime) < 350){
       e.preventDefault();
-      clearHighlights();
-      node.classList.add("tts-active");
-      speak(original, true);
-      setTimeout(()=>node.classList.remove("tts-active"), 1400);
+      playSentence();
       lastTapTime = 0;
       lastTapTarget = null;
     } else {
@@ -450,12 +530,38 @@ async function doAuth(isReg){
     btn.textContent=originalText;
   }
 }
+/* Nama tampilan singkat: lewati prefix umum (Muhammad, Ahmad, Abdul, …) */
+const NAME_COMMON_PREFIX = /^(muhammad|mohammad|mohamed|muhamad|mochammad|moch|ahmad|ahmed|abdul|abdullah|siti|nur|bin|binti)\.?$/i;
+function shortDisplayName(fullName, username){
+  const raw = String(fullName||username||"").trim();
+  if(!raw) return username||"?";
+  const parts = raw.split(/\s+/).filter(Boolean);
+  if(parts.length===1) return parts[0];
+  let i=0;
+  while(i < parts.length-1 && NAME_COMMON_PREFIX.test(parts[i])) i++;
+  // Ambil max 2 token mulai dari nama khusus (hemat vertikal)
+  const special = parts.slice(i, i+2).join(" ");
+  return special || parts[parts.length-1];
+}
+let nameExpanded = false;
+function updateUserChip(expand){
+  if(!currentUser) return;
+  const full = (currentUser.fullName && currentUser.fullName.trim()) || currentUser.name;
+  const short = shortDisplayName(full, currentUser.name);
+  nameExpanded = !!expand;
+  const el = $("userNameDisplay");
+  if(el){
+    el.textContent = nameExpanded ? full : short;
+    el.title = full;
+    el.style.maxWidth = nameExpanded ? "none" : "9.5em";
+    el.style.whiteSpace = "nowrap";
+    el.style.overflow = "hidden";
+    el.style.textOverflow = "ellipsis";
+  }
+  if($("avatarLetter")) $("avatarLetter").textContent = short.charAt(0).toUpperCase();
+}
 function enterApp(){
-  const displayName = (currentUser.fullName && currentUser.fullName.trim() && currentUser.fullName.trim() !== currentUser.name)
-    ? currentUser.fullName.trim()
-    : currentUser.name;
-  $("userNameDisplay").textContent = displayName;
-  $("avatarLetter").textContent = displayName.charAt(0).toUpperCase();
+  updateUserChip(false);
   page("home");renderLevels();renderMocks();
 }
 function logout(){
@@ -988,6 +1094,8 @@ function prepareQuizSet(questions){
 
 async function startQuiz(sid,type){
   isMock=false; mockMeta=null; clearMockTimer();
+  quizRetryMeta=null;
+  stopAllTts();
   quizType=type;quizPos=0;quizAnswers=[];
   const file=type==="pretest"?`data/questions-${sid}-pre.json`:`data/questions-${sid}.json`;
   try{
@@ -1008,9 +1116,14 @@ function showNavAfterAnswer(){
 }
 
 function renderQuestion(){
+  // Hentikan TTS soal sebelumnya agar tidak "nyangkut" ke soal berikutnya
+  stopAllTts();
   const q=quizSet[quizPos];
   const type=qType(q);
-  $("quizProgress").textContent=`${quizPos+1} / ${quizSet.length}`;
+  const totalLabel = (typeof quizRetryMeta!=="undefined" && quizRetryMeta)
+    ? `${quizPos+1} / ${quizSet.length} (soal salah)`
+    : `${quizPos+1} / ${quizSet.length}`;
+  $("quizProgress").textContent=totalLabel;
   // module banner + timer switch for mock
   if(isMock && mockMeta){
     const mod=currentMockModule();
@@ -1300,14 +1413,39 @@ function selectOption(idx,btn){
 
   showNavAfterAnswer();
 }
-function nextQuestion(){quizPos++;renderQuestion()}
+function nextQuestion(){ stopAllTts(); quizPos++; renderQuestion(); }
+
+/* Retry-only-wrong: setelah ≥2 kali coba, skor 80–89 */
+let quizRetryMeta = null; // { baseCorrect, baseTotal, fullSetLen }
+
 async function finishQuiz(){
   clearMockTimer();
-  const good=quizAnswers.filter(a=>a.ok).length;
-  const score=quizAnswers.length?Math.round(good/quizAnswers.length*100):0;
+  stopAllTts();
+  let good=quizAnswers.filter(a=>a.ok).length;
+  let total=quizAnswers.length;
+  let score=total?Math.round(good/total*100):0;
+
+  // Jika ini mode retry soal salah: akumulasi dengan skor sebelumnya
+  if(quizRetryMeta){
+    const accCorrect = (quizRetryMeta.baseCorrect||0) + good;
+    const accTotal = quizRetryMeta.baseTotal || total;
+    good = accCorrect;
+    total = accTotal;
+    score = accTotal ? Math.round(accCorrect/accTotal*100) : 0;
+  }
+
   const stars=score===100?5:score>=90?4:score>=70?3:score>=50?2:1;
   const sid = isMock && mockMeta ? mockMeta.id : (currentSession && currentSession.id);
   const qtype = isMock ? "mock" : quizType;
+
+  // Simpan attempt + daftar soal salah (untuk tawaran retry)
+  if(sid && qtype==="posttest" && !quizRetryMeta){
+    if(!progress[sid]) progress[sid]={};
+    progress[sid].postAttempts = (progress[sid].postAttempts||0) + 1;
+    progress[sid].lastWrongQs = quizAnswers.filter(a=>!a.ok).map(a=>a.q);
+    progress[sid].lastCorrectCount = quizAnswers.filter(a=>a.ok).length;
+    progress[sid].lastTotalCount = quizAnswers.length;
+  }
 
   if(sid){
     if(!progress[sid]) progress[sid]={};
@@ -1321,32 +1459,69 @@ async function finishQuiz(){
       if(score>=CONFIG.PASS_SCORE) progress[sid].completed=true;
     }
     saveLocal();
-    // GAS optional — jangan blokir UI jika Sheet/Apps Script offline
     api("saveProgress",{name:currentUser.name,sessionId:sid,type:qtype,score}).catch(()=>{});
   }
 
   $("resultScore").textContent=score;$("resultStars").textContent="⭐".repeat(stars);
   const target = isMock ? 90 : CONFIG.PASS_SCORE;
-  $("resultMsg").textContent=score>=90?`Luar biasa, ${currentUser.fullName||currentUser.name}!`:score>=target?`Bagus target ${target}%.`:`Skor ${score}% (target latihan ${target}%). Semangat!`;
-  $("resultDetail").textContent=`${good} benar dari ${quizAnswers.length} soal`+(isMock?` · ${mockMeta?mockMeta.title: "Mock"}`:"");
+  const shortName = shortDisplayName(currentUser.fullName, currentUser.name);
+  $("resultMsg").textContent=score>=90?`Luar biasa, ${shortName}!`:score>=target?`Bagus target ${target}%.`:`Skor ${score}% (target latihan ${target}%). Semangat!`;
+  $("resultDetail").textContent=`${good} benar dari ${total} soal`+(isMock?` · ${mockMeta?mockMeta.title: "Mock"}`:"")+(quizRetryMeta?" · (akumulasi retry)":"");
+
+  // reset retry meta setelah hasil
+  const wasRetry = !!quizRetryMeta;
+  quizRetryMeta = null;
 
   if(isMock){
     $("btnContinue").textContent="Kembali ke Beranda";
     $("btnContinue").onclick=()=>{ isMock=false; mockMeta=null; page("home"); renderLevels(); renderMocks(); };
   } else {
     const pass=score>=CONFIG.PASS_SCORE;
-    $("btnContinue").textContent=quizType==="pretest"?"Lanjut ke Materi →":pass?"Sesi Selesai ✓":"Ulangi Post-Test";
+    $("btnContinue").textContent=quizType==="pretest"?"Lanjut ke Materi →":pass?"Sesi Selesai ✓":"Ulangi Post-Test (semua soal)";
     $("btnContinue").onclick=()=>{
       if(quizType==="pretest")openSession(currentSession.id);
       else if(pass){const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession.id));if(lv)openLevel(lv.id);else page("home")}
       else startQuiz(currentSession.id,"posttest");
     };
     if(quizType==="posttest"&&!pass){
-      $("resultDetail").innerHTML+=`<br><br><button class="btn btn-outline btn-sm" id="btnTryUnlock">Punya password unlock dari admin?</button>`;
-      setTimeout(()=>{ const b=$("btnTryUnlock"); if(b)b.onclick=()=>showUnlockModal(currentSession.id); },50);
+      let extra = `<br><br><button class="btn btn-outline btn-sm" id="btnTryUnlock">Punya password unlock dari admin?</button>`;
+      // Tawaran retry hanya soal salah: ≥2 percobaan, skor 80–89
+      const attempts = (progress[sid]&&progress[sid].postAttempts)||0;
+      const wrongQs = (progress[sid]&&progress[sid].lastWrongQs)||[];
+      if(!wasRetry && attempts>=2 && score>=80 && score<90 && wrongQs.length>0){
+        extra = `<br><br><div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px;margin-top:8px;text-align:left">
+          <p style="margin:0 0 8px;font-size:.9rem">Kamu sudah coba <strong>${attempts}×</strong> dan skor <strong>${score}%</strong> (di atas 80). Mau coba lagi <em>hanya soal yang belum benar</em>? Skor akan diakumulasi agar bisa tembus 90.</p>
+          <button class="btn btn-primary btn-sm" id="btnRetryWrong">Ya, kerjakan hanya yang salah</button>
+        </div>` + extra;
+      }
+      $("resultDetail").innerHTML += extra;
+      setTimeout(()=>{
+        const b=$("btnTryUnlock"); if(b)b.onclick=()=>showUnlockModal(currentSession.id);
+        const r=$("btnRetryWrong"); if(r)r.onclick=()=>startQuizRetryWrong(sid);
+      },50);
     }
   }
   page("result");
+}
+
+function startQuizRetryWrong(sid){
+  const p = progress[sid]||{};
+  const wrong = p.lastWrongQs||[];
+  if(!wrong.length){ toast("Tidak ada soal salah tersimpan"); return; }
+  quizRetryMeta = {
+    baseCorrect: p.lastCorrectCount||0,
+    baseTotal: p.lastTotalCount||wrong.length,
+    fullSetLen: p.lastTotalCount||wrong.length
+  };
+  quizType = "posttest";
+  quizPos = 0;
+  quizAnswers = [];
+  isMock = false;
+  quizSet = prepareQuizSet(wrong.map(q=>JSON.parse(JSON.stringify(q))));
+  $("quizTitle").textContent = "Post-Test · Soal yang belum benar";
+  renderQuestion();
+  page("quiz");
+  toast("Fokus ke soal yang belum benar. Semangat!");
 }
 
 /* ========== PROGRESS & PROFILE ========== */
@@ -1482,8 +1657,7 @@ async function saveProfile(){
   currentUser.fullName=fullName;
   if(newPass)$("profileNewPass").value="";
   saveLocal();
-  $("userNameDisplay").textContent=fullName;
-  $("avatarLetter").textContent=fullName.charAt(0).toUpperCase();
+  updateUserChip(false);
   toast("Profil disimpan ✅");
 }
 
@@ -1890,6 +2064,18 @@ async function init(){
   // draggable traktir kopi button
   initDraggableFab();
 
+  // Nama chip: tap = toggle singkat ↔ lengkap
+  const chip = $("userChip");
+  if(chip){
+    chip.onclick = ()=>{
+      if(!currentUser) return;
+      updateUserChip(!nameExpanded);
+    };
+  }
+
+  // Focus mode (sembunyikan header + bottom nav) — mobile only
+  initFocusMode();
+
   // bottom nav
   $$(".nav-item").forEach(n=>n.onclick=()=>{
     const p=n.dataset.page;
@@ -1898,6 +2084,57 @@ async function init(){
     else if(p==="about")page("about");
     else if(p==="home"){renderLevels();page("home")}
   });
+}
+
+/* ========== FOCUS MODE (mobile: hide header + bottom nav) ========== */
+function initFocusMode(){
+  // Tombol kecil mengambang untuk toggle (selalu bisa diakses)
+  if(!$("btnFocusMode")){
+    const b = document.createElement("button");
+    b.id = "btnFocusMode";
+    b.type = "button";
+    b.className = "btn-focus-mode";
+    b.title = "Mode fokus (sembunyikan bar)";
+    b.setAttribute("aria-label","Mode fokus");
+    b.textContent = "⛶";
+    b.onclick = ()=> toggleFocusMode();
+    document.body.appendChild(b);
+  }
+  // Swipe 2 jari dari tepi atas ke bawah atau bawah ke atas (mobile)
+  let touches = [];
+  let startY = null;
+  document.addEventListener("touchstart", e=>{
+    if(e.touches.length===2){
+      touches = [...e.touches];
+      startY = (e.touches[0].clientY + e.touches[1].clientY)/2;
+    }
+  }, {passive:true});
+  document.addEventListener("touchend", e=>{
+    if(startY==null || touches.length<2) { startY=null; return; }
+    // hanya di mobile viewport
+    if(window.innerWidth > 768){ startY=null; return; }
+    const t = e.changedTouches[0];
+    if(!t){ startY=null; return; }
+    // approximate end with remaining or changed
+    const endY = t.clientY;
+    const dy = endY - startY;
+    // swipe cukup panjang
+    if(Math.abs(dy) > 80){
+      toggleFocusMode(dy > 0); // swipe down → focus on, up → could toggle
+    }
+    startY = null;
+    touches = [];
+  }, {passive:true});
+}
+function toggleFocusMode(force){
+  const on = typeof force === "boolean" ? force : !document.body.classList.contains("focus-mode");
+  document.body.classList.toggle("focus-mode", on);
+  const b = $("btnFocusMode");
+  if(b){
+    b.textContent = on ? "☰" : "⛶";
+    b.title = on ? "Tampilkan bar" : "Mode fokus (sembunyikan bar)";
+  }
+  try{ localStorage.setItem("adp_focus_mode", on ? "1":"0"); }catch(_){}
 }
 
 /* ========== DRAGGABLE FAB (Traktir Kopi) ========== */
