@@ -1,0 +1,107 @@
+{
+  "level": "B2",
+  "title": "Modul Super Lengkap B2 – Goethe-Zertifikat B2 (modular)",
+  "titleId": "Modul Super Lengkap B2 (sering diminta Pflege, IT, banyak perusahaan & Berufsschule)",
+  "source": "Goethe-Zertifikat B2, CEFR B2, Make it in Germany, DW Top-Thema & Langsam gesprochene Nachrichten",
+  "examFormat": {
+    "lesen": "65 menit, 5 bagian, 30 soal (100 poin ≥60)",
+    "hören": "±40 menit, 4 bagian, 30 soal (100 poin ≥60)",
+    "schreiben": "75 menit, 2 tugas (forum ~150 kata + pesan formal ~100 kata)",
+    "sprechen": "±15 menit + 15 menit persiapan, berpasangan, 2 bagian (presentasi + diskusi)",
+    "note": "Modular. Teks lebih abstrak, argumentatif, profesional."
+  },
+  "canDo": [
+    "Berargumen pro-kontra secara terstruktur tentang isu abstrak/sosial/kerja",
+    "Memahami teks kerja, artikel, laporan, dan audio berita/diskusi",
+    "Menulis teks argumentatif dan pesan formal yang lebih panjang & presisi",
+    "Memberikan presentasi singkat (±4 menit) lalu berdiskusi",
+    "Menggunakan bahasa formal di lingkungan profesional"
+  ],
+  "coreGrammar": [
+    "Nominalisierung (dari verba/adjektiva ke nomina)",
+    "Passiv lengkap (Präsens, Perfekt, Modal + Passiv)",
+    "Konjunktiv I (indirekte Rede – laporan)",
+    "Konnektoren kompleks (weder…noch, sowohl…als auch, je…desto, insofern…)",
+    "Partizipialkonstruktionen dasar",
+    "Präpositionen + Genitiv / fixed expressions",
+    "Stil: formal vs informal, hedging (es scheint, möglicherweise)"
+  ],
+  "themes": [
+    {
+      "id": "w1",
+      "title": "Vor- und Nachteile / Argumentation",
+      "titleId": "Pro-Kontra & Argumentasi Lanjut",
+      "vocab": ["Vorteile", "Nachteile", "einerseits", "andererseits", "darüber hinaus", "zusammenfassend"],
+      "dialog": {
+        "de": "A: Was sind die Vor- und Nachteile von Homeoffice?\nB: Einerseits spart man Zeit, andererseits fehlt der direkte Kontakt mit Kollegen.",
+        "id": "A: Apa kelebihan dan kekurangan Homeoffice?\nB: Di satu sisi menghemat waktu, di sisi lain kurang kontak langsung dengan kolega."
+      }
+    },
+    {
+      "id": "w2",
+      "title": "Berufliche Kommunikation & Berichte",
+      "titleId": "Komunikasi Profesional & Laporan",
+      "vocab": ["Bericht", "Zusammenfassung", "Empfehlung", "Problemanalyse", "Lösungsvorschlag"],
+      "dialog": {
+        "de": "A: Können Sie mir eine kurze Zusammenfassung des Problems geben?\nB: Das System stürzt bei hoher Last ab. Wir empfehlen ein Update der Serverkapazität.",
+        "id": "A: Bisa beri saya ringkasan singkat masalahnya?\nB: Sistem crash saat beban tinggi. Kami rekomendasikan update kapasitas server."
+      }
+    },
+    {
+      "id": "w3",
+      "title": "Gesellschaft, Umwelt & Bildung",
+      "titleId": "Masyarakat, Lingkungan & Pendidikan",
+      "vocab": ["Integration", "Nachhaltigkeit", "Bildungssystem", "Chancengleichheit", "Digitalisierung"],
+      "dialog": {
+        "de": "A: Wie kann man die Integration von Auszubildenden aus dem Ausland verbessern?\nB: Sprachkurse und Mentoring-Programme wären hilfreich.",
+        "id": "A: Bagaimana cara memperbaiki integrasi peserta Ausbildung dari luar negeri?\nB: Kurs bahasa dan program mentoring akan membantu."
+      }
+    },
+    {
+      "id": "w4",
+      "title": "Präsentation & Diskussion",
+      "titleId": "Presentasi & Diskusi (Sprechen B2)",
+      "vocab": ["Ich möchte kurz vorstellen", "Zusammenfassend lässt sich sagen", "Was halten Sie davon?", "Dem stimme ich zu / nicht zu"],
+      "dialog": {
+        "de": "A: In meinem Vortrag habe ich die Vorteile der dualen Ausbildung dargestellt.\nB: Interessant. Glauben Sie, dass das Modell auch in anderen Ländern funktioniert?",
+        "id": "A: Dalam presentasi saya, saya paparkan kelebihan Ausbildung dual.\nB: Menarik. Menurut Anda model ini juga bisa jalan di negara lain?"
+      }
+    }
+  ],
+  "emailExamples": [
+    {
+      "title": "Forumbeitrag ~150 kata (contoh kerangka)",
+      "de": "Thema: Vor- und Nachteile von Homeoffice\n\nIn den letzten Jahren hat Homeoffice stark zugenommen. Einerseits bietet es Flexibilität und spart Pendelzeit. Andererseits kann die Trennung von Beruf und Privatleben schwierig sein und der informelle Austausch im Büro fehlt.\n\nMeiner Meinung nach sollte es eine Mischung aus Homeoffice und Präsenzarbeit geben, damit die Vorteile beider Modelle genutzt werden können.\n\nWas denkt ihr darüber?",
+      "id": "Topik: Kelebihan & kekurangan Homeoffice\n\nDalam beberapa tahun terakhir Homeoffice meningkat tajam. Di satu sisi memberi fleksibilitas dan menghemat waktu perjalanan. Di sisi lain pemisahan kerja-pribadi bisa sulit dan pertukaran informal di kantor hilang.\n\nMenurut saya sebaiknya ada campuran Homeoffice dan kerja di kantor agar kelebihan keduanya dimanfaatkan.\n\nApa pendapat kalian?"
+    },
+    {
+      "title": "Pesan formal ~100 kata",
+      "de": "Sehr geehrte Frau Weber,\nvielen Dank für Ihre Nachricht. Anbei sende ich den angeforderten Bericht zur Systemstörung vom 12. März.\nWir haben die Ursache identifiziert und einen Lösungsvorschlag erarbeitet.\nFür Rückfragen stehe ich gerne zur Verfügung.\nMit freundlichen Grüßen\nBudi Santoso",
+      "id": "Yang terhormat Ibu Weber,\nterima kasih atas pesan Anda. Terlampir saya kirim laporan gangguan sistem tanggal 12 Maret yang diminta.\nKami sudah identifikasi penyebab dan susun usulan solusi.\nSaya siap untuk pertanyaan lebih lanjut.\nHormat saya\nBudi Santoso"
+    }
+  ],
+  "fieldVariants": {
+    "umum": {
+      "title": "Umum / Kompetitif",
+      "focus": "Argumen abstrak, presentasi, teks profesional, listening berita."
+    },
+    "perhotelan": {
+      "title": "Perhotelan (sering minta B2)",
+      "vocabExtra": ["Gästezufriedenheit", "Qualitätsmanagement", "Beschwerdemanagement", "Revenue Management", "Nachhaltigkeit im Hotel"],
+      "dialog": {
+        "de": "A: Wie können wir die Gästezufriedenheit steigern?\nB: Durch besseres Beschwerdemanagement und personalisierten Service.",
+        "id": "A: Bagaimana kita bisa tingkatkan kepuasan tamu?\nB: Melalui manajemen keluhan yang lebih baik dan layanan yang dipersonalisasi."
+      }
+    },
+    "it": {
+      "title": "IT (banyak perusahaan & Berufsschule minta B2)",
+      "vocabExtra": ["Anforderungsanalyse", "Agile Methoden", "Code Review", "Sicherheit", "Dokumentation", "Stakeholder"],
+      "dialog": {
+        "de": "A: Welche Vorteile bietet die agile Arbeitsweise in unserem Projekt?\nB: Schnellere Anpassung an Änderungen und engere Zusammenarbeit mit dem Kunden.",
+        "id": "A: Apa kelebihan cara kerja agile di proyek kita?\nB: Adaptasi lebih cepat terhadap perubahan dan kolaborasi lebih erat dengan pelanggan."
+      }
+    }
+  },
+  "studyPath": "10–14 minggu setelah B1. DW Langsam gesprochene Nachrichten + Top-Thema, latihan Schreiben 150 kata, presentasi Sprechen, Modelltest B2.",
+  "hoursEstimate": "Tambahan 200–400 jam setelah B1 (sangat bervariasi)"
+}

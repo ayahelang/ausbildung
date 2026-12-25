@@ -1,0 +1,105 @@
+{
+  "level": "A1",
+  "title": "Modul Super Lengkap A1 – Start Deutsch 1",
+  "titleId": "Modul Super Lengkap A1 sesuai standar Goethe-Institut",
+  "source": "Berdasarkan CEFR + Goethe-Zertifikat A1 (Start Deutsch 1), DW Nicos Weg A1, vhs-Lernportal",
+  "examFormat": {
+    "hören": "±20 menit, 3 bagian, 15 soal",
+    "lesen": "25 menit, 3 bagian, 15 soal",
+    "schreiben": "20 menit, 2 tugas (formulir + pesan singkat ~30 kata)",
+    "sprechen": "±15 menit, grup, 3 bagian (perkenalan, tanya-jawab, permintaan)"
+  },
+  "canDo": [
+    "Memperkenalkan diri dan orang lain (nama, asal, umur, hobi, bahasa)",
+    "Mengisi formulir sederhana (alamat, nomor telepon, pekerjaan)",
+    "Memahami pengumuman singkat dan dialog sederhana (belanja, waktu, arah)",
+    "Menulis pesan singkat atau email sangat sederhana",
+    "Bertanya dan menjawab tentang kehidupan sehari-hari"
+  ],
+  "coreGrammar": [
+    "sein / haben (Präsens)",
+    "Verben reguler & tidak teratur dasar (kommen, wohnen, heißen, sprechen)",
+    "Personalpronomen & Possessivartikel (mein, dein, sein…)",
+    "Artikel der/die/das + Akkusativ dasar",
+    "W-Fragen (wer, was, wo, woher, wie, wann)",
+    "Modalverben intro: können, möchten, müssen (dasar)",
+    "Negasi: nicht / kein"
+  ],
+  "themes": [
+    {
+      "id": "w1",
+      "title": "Sich vorstellen",
+      "titleId": "Memperkenalkan Diri",
+      "vocab": ["Name", "Alter", "Land", "Stadt", "Beruf", "Sprache", "Hobby", "Adresse", "Telefonnummer"],
+      "dialog": {
+        "de": "A: Guten Tag, ich heiße Budi. Ich komme aus Indonesien. Ich wohne in Jakarta.\nB: Freut mich. Ich bin Anna. Ich komme aus Deutschland.",
+        "id": "A: Selamat siang, nama saya Budi. Saya berasal dari Indonesia. Saya tinggal di Jakarta.\nB: Senang berkenalan. Saya Anna. Saya berasal dari Jerman."
+      },
+      "hörenTip": "Dengarkan perkenalan, catat nama dan kota.",
+      "lesenTip": "Baca kartu nama dan formulir sederhana.",
+      "schreiben": "Isi formulir + tulis 4–5 kalimat tentang diri sendiri.",
+      "sprechen": "Perkenalan 1 menit + tanya-jawab berpasangan."
+    },
+    {
+      "id": "w2",
+      "title": "Familie, Zahlen & Zeit",
+      "titleId": "Keluarga, Angka & Waktu",
+      "vocab": ["Mutter", "Vater", "Geschwister", "Uhrzeit", "Wochentage", "Zahlen 0–100"],
+      "dialog": {
+        "de": "A: Wie spät ist es?\nB: Es ist halb drei.\nA: Hast du Geschwister?\nB: Ja, ich habe eine Schwester.",
+        "id": "A: Jam berapa sekarang?\nB: Jam setengah tiga.\nA: Kamu punya saudara?\nB: Ya, saya punya satu saudara perempuan."
+      }
+    },
+    {
+      "id": "w3",
+      "title": "Essen, Einkaufen & Alltag",
+      "titleId": "Makanan, Belanja & Sehari-hari",
+      "vocab": ["Brot", "Milch", "Obst", "Gemüse", "Preis", "euro", "kaufen", "möchten"],
+      "dialog": {
+        "de": "A: Was möchten Sie?\nB: Ich möchte ein Brot und Milch, bitte.\nA: Das macht 4 Euro 50.",
+        "id": "A: Anda mau apa?\nB: Saya mau roti dan susu, tolong.\nA: Totalnya 4 Euro 50."
+      }
+    },
+    {
+      "id": "w4",
+      "title": "Wohnen & Orientierung",
+      "titleId": "Tempat Tinggal & Orientasi",
+      "vocab": ["Wohnung", "Zimmer", "Küche", "Bad", "links", "rechts", "geradeaus", "Bahnhof"],
+      "dialog": {
+        "de": "A: Wo ist der Bahnhof?\nB: Gehen Sie geradeaus, dann links.",
+        "id": "A: Di mana stasiun?\nB: Jalan lurus saja, lalu belok kiri."
+      }
+    }
+  ],
+  "emailExamples": [
+    {
+      "title": "Pesan singkat / Email sangat sederhana",
+      "de": "Betreff: Termin\n\nHallo Frau Müller,\nich komme am Montag um 10 Uhr.\nViele Grüße\nBudi",
+      "id": "Subjek: Janji\n\nHalo Ibu Müller,\nsaya datang hari Senin jam 10.\nSalam\nBudi"
+    }
+  ],
+  "fieldVariants": {
+    "umum": {
+      "title": "Umum / Persiapan Ausbildung",
+      "focus": "Perkenalan, formulir, belanja, arah, keluarga – dasar untuk semua bidang."
+    },
+    "perhotelan": {
+      "title": "Perhotelan / Hotellerie",
+      "vocabExtra": ["Zimmer", "Rezeption", "Frühstück", "Schlüssel", "Gast", "Reservierung"],
+      "dialog": {
+        "de": "A: Guten Tag. Ich habe eine Reservierung.\nB: Wie ist Ihr Name?\nA: Mein Name ist Budi Santoso.",
+        "id": "A: Selamat siang. Saya punya reservasi.\nB: Siapa nama Anda?\nA: Nama saya Budi Santoso."
+      }
+    },
+    "it": {
+      "title": "IT / Fachinformatiker",
+      "vocabExtra": ["Computer", "Laptop", "Internet", "Passwort", "Hilfe", "Problem"],
+      "dialog": {
+        "de": "A: Entschuldigung, der Computer funktioniert nicht.\nB: Moment, ich helfe Ihnen.",
+        "id": "A: Maaf, komputer tidak berfungsi.\nB: Sebentar, saya bantu."
+      }
+    }
+  },
+  "studyPath": "6–8 minggu intensif. Rekomendasi: DW Nicos Weg A1 (76 pelajaran) + latihan formulir & Sprechen Goethe.",
+  "hoursEstimate": "80–150 jam (tergantung intensitas)"
+}

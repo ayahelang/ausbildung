@@ -1,0 +1,109 @@
+{
+  "level": "B1",
+  "title": "Modul Super Lengkap B1 – Goethe-Zertifikat B1 (modular)",
+  "titleId": "Modul Super Lengkap B1 sesuai standar Goethe (syarat umum visa Ausbildung)",
+  "source": "Goethe-Zertifikat B1, CEFR B1, Make it in Germany, DW Nicos Weg B1",
+  "examFormat": {
+    "lesen": "65 menit, 5 bagian, 30 soal (100 poin, lulus ≥60)",
+    "hören": "±40 menit, 4 bagian, 30 soal (100 poin, lulus ≥60)",
+    "schreiben": "60 menit, 3 tugas (email informal, forum, email formal)",
+    "sprechen": "±15 menit + 15 menit persiapan, berpasangan, 3 bagian",
+    "note": "Modular: setiap modul bisa diulang sendiri-sendiri. Lulus per modul minimal 60/100."
+  },
+  "canDo": [
+    "Mengungkapkan pendapat dan argumen pro-kontra tentang topik familiar (Ausbildung, kerja, lingkungan)",
+    "Menceritakan pengalaman dan rencana masa depan dengan jelas",
+    "Menulis email formal & informal serta kontribusi forum ±80–120 kata",
+    "Memahami teks dan audio yang lebih panjang (berita, dialog kerja, pengumuman)",
+    "Berdiskusi singkat dan merundingkan sesuatu"
+  ],
+  "coreGrammar": [
+    "Präteritum (war, hatte, Modalverben)",
+    "Konjunktiv II (würde, hätte, wäre – saran & situasi hipotetis)",
+    "Passiv Präsens dasar (wird + Partizip)",
+    "Relativsätze (der/die/das + Relativpronomen)",
+    "Genitiv dasar & Possessiv",
+    "Konnektoren: obwohl, trotzdem, deshalb, deshalb, um ... zu, damit",
+    "Adjektivendungen (Nominativ, Akkusativ, Dativ)"
+  ],
+  "themes": [
+    {
+      "id": "w1",
+      "title": "Meinung & Argumentation",
+      "titleId": "Pendapat & Argumentasi",
+      "vocab": ["meiner Meinung nach", "ich finde", "Vorteil", "Nachteil", "deshalb", "obwohl"],
+      "dialog": {
+        "de": "A: Was hältst du von der Ausbildung in Deutschland?\nB: Meiner Meinung nach ist das eine gute Chance, weil man Theorie und Praxis kombiniert.",
+        "id": "A: Apa pendapatmu tentang Ausbildung di Jerman?\nB: Menurut saya itu kesempatan bagus, karena menggabungkan teori dan praktik."
+      }
+    },
+    {
+      "id": "w2",
+      "title": "Beruf, Bewerbung & Ausbildung",
+      "titleId": "Profesi, Melamar & Ausbildung",
+      "vocab": ["Lebenslauf", "Bewerbung", "Vorstellungsgespräch", "Stärken", "Schwächen", "Berufsschule"],
+      "dialog": {
+        "de": "A: Warum möchten Sie diese Ausbildung machen?\nB: Ich interessiere mich für IT und möchte praktische Erfahrung sammeln.",
+        "id": "A: Mengapa Anda ingin mengikuti Ausbildung ini?\nB: Saya tertarik pada IT dan ingin mengumpulkan pengalaman praktis."
+      }
+    },
+    {
+      "id": "w3",
+      "title": "Alltag in Deutschland & Behördengänge",
+      "titleId": "Kehidupan di Jerman & Urusan Kantor",
+      "vocab": ["Anmeldung", "Krankenkasse", "Konto", "Mietvertrag", "Steuern", "Öffentliche Verkehrsmittel"],
+      "dialog": {
+        "de": "A: Wie melde ich mich beim Bürgeramt an?\nB: Sie brauchen Ihren Pass und den Mietvertrag.",
+        "id": "A: Bagaimana cara daftar di Bürgeramt?\nB: Anda butuh paspor dan kontrak sewa."
+      }
+    },
+    {
+      "id": "w4",
+      "title": "Pläne, Erfahrungen & Zukunft",
+      "titleId": "Rencana, Pengalaman & Masa Depan",
+      "vocab": ["in Zukunft", "planen", "hoffentlich", "Erfahrung", "Ziel"],
+      "dialog": {
+        "de": "A: Was sind deine Pläne nach der Ausbildung?\nB: Ich möchte in Deutschland bleiben und Berufserfahrung sammeln.",
+        "id": "A: Apa rencanamu setelah Ausbildung?\nB: Saya ingin tinggal di Jerman dan mengumpulkan pengalaman kerja."
+      }
+    }
+  ],
+  "emailExamples": [
+    {
+      "title": "Email formal (Bewerbung / Anfrage)",
+      "de": "Sehr geehrte Damen und Herren,\nich interessiere mich für eine Ausbildungsstelle als Fachinformatiker.\nAnbei sende ich meinen Lebenslauf.\nÜber eine Einladung zum Vorstellungsgespräch würde ich mich freuen.\nMit freundlichen Grüßen\nBudi Santoso",
+      "id": "Yang terhormat,\nsaya tertarik pada posisi Ausbildung sebagai ahli informatika.\nTerlampir saya kirim CV.\nSaya akan senang jika diundang wawancara.\nHormat saya\nBudi Santoso"
+    },
+    {
+      "title": "Email informal / Forum post",
+      "de": "Hallo zusammen,\nich mache gerade eine Ausbildung in Deutschland. Am Anfang war es schwer, aber jetzt geht es besser.\nHat jemand Tipps für die Berufsschule?\nViele Grüße\nBudi",
+      "id": "Halo semuanya,\nsaya sedang Ausbildung di Jerman. Awalnya sulit, tapi sekarang lebih baik.\nAda yang punya tips untuk Berufsschule?\nSalam\nBudi"
+    }
+  ],
+  "fieldVariants": {
+    "umum": {
+      "title": "Umum (syarat visa B1)",
+      "focus": "Pendapat tentang Ausbildung, kehidupan di Jerman, email formal, Sprechen argumentasi."
+    },
+    "perhotelan": {
+      "title": "Perhotelan / Hotellerie & Gastronomie",
+      "vocabExtra": ["Rezeption", "Housekeeping", "Gästebeschwerde", "Schichtplan", "Servicequalität", "Upselling"],
+      "dialog": {
+        "de": "A: Ein Gast hat sich über das Zimmer beschwert. Was sollen wir tun?\nB: Wir sollten uns entschuldigen und ein Upgrade anbieten.",
+        "id": "A: Ada tamu mengeluh tentang kamar. Apa yang harus kita lakukan?\nB: Kita harus minta maaf dan tawarkan upgrade."
+      },
+      "schreibenTip": "Latihan menulis email ke tamu atau laporan singkat kejadian di hotel."
+    },
+    "it": {
+      "title": "IT / Fachinformatiker (Systemintegration / Anwendungsentwicklung)",
+      "vocabExtra": ["Ticket", "Support", "Netzwerkproblem", "Dokumentation", "Deployment", "Kundengespräch"],
+      "dialog": {
+        "de": "A: Der Kunde meldet, dass das System langsam ist.\nB: Wir sollten zuerst die Logs prüfen und dann einen Fix vorschlagen.",
+        "id": "A: Pelanggan melaporkan sistem lambat.\nB: Kita harus periksa log dulu lalu usulkan perbaikan."
+      },
+      "schreibenTip": "Latihan menulis email teknis singkat ke kolega atau dokumentasi langkah troubleshooting."
+    }
+  },
+  "studyPath": "8–12 minggu intensif setelah A2. DW Nicos Weg B1 + Modelltest Goethe B1 (Lesen 65', Hören 40', Schreiben 60') + Sprechen berpasangan.",
+  "hoursEstimate": "350–650 jam total dari nol (Goethe), tergantung intensitas & bakat"
+}

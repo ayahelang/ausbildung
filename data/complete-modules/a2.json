@@ -1,0 +1,106 @@
+{
+  "level": "A2",
+  "title": "Modul Super Lengkap A2",
+  "titleId": "Modul Super Lengkap A2 sesuai standar Goethe-Institut",
+  "source": "CEFR A2 + Goethe-Zertifikat A2, DW Nicos Weg A2, vhs-Lernportal",
+  "examFormat": {
+    "hören": "±30 menit, 4 bagian, 20 soal",
+    "lesen": "30 menit, 4 bagian, 20 soal",
+    "schreiben": "30 menit, 2 tugas (pesan/email pendek)",
+    "sprechen": "±15 menit berpasangan, 3 bagian"
+  },
+  "canDo": [
+    "Menceritakan pengalaman kemarin/liburan dengan Perfekt",
+    "Mengungkapkan rencana dan keinginan sederhana",
+    "Berbicara tentang kesehatan, kerja sederhana, hobi",
+    "Menulis email pendek formal/informal",
+    "Memahami percakapan dan pengumuman yang sedikit lebih panjang"
+  ],
+  "coreGrammar": [
+    "Perfekt (haben/sein + Partizip II)",
+    "Dativ (mir, dir, ihm… + Artikel Dativ)",
+    "Präpositionen dua arah (in, an, auf + Akk/Dat)",
+    "Nebensätze: weil, dass, wenn",
+    "Modalverben lengkap (können, müssen, wollen, sollen, dürfen, möchten)",
+    "Komparativ & Superlativ dasar",
+    "Reflexivverben intro"
+  ],
+  "themes": [
+    {
+      "id": "w1",
+      "title": "Vergangenheit & Erlebnisse",
+      "titleId": "Bentuk Lampau & Pengalaman",
+      "vocab": ["gestern", "letzte Woche", "gemacht", "gefahren", "gewesen", "Urlaub"],
+      "dialog": {
+        "de": "A: Was hast du am Wochenende gemacht?\nB: Ich bin nach Bali gefahren. Es war sehr schön.",
+        "id": "A: Apa yang kamu lakukan akhir pekan?\nB: Saya pergi ke Bali. Sangat menyenangkan."
+      }
+    },
+    {
+      "id": "w2",
+      "title": "Gesundheit & Alltag",
+      "titleId": "Kesehatan & Kehidupan Sehari-hari",
+      "vocab": ["Kopfschmerzen", "Arzt", "Medizin", "müde", "fit", "Termin"],
+      "dialog": {
+        "de": "A: Mir geht es nicht gut. Ich habe Kopfschmerzen.\nB: Du solltest zum Arzt gehen.",
+        "id": "A: Saya tidak enak badan. Saya sakit kepala.\nB: Kamu sebaiknya pergi ke dokter."
+      }
+    },
+    {
+      "id": "w3",
+      "title": "Arbeit & Ausbildung Intro",
+      "titleId": "Kerja & Pengenalan Ausbildung",
+      "vocab": ["Ausbildung", "Betrieb", "Berufsschule", "Schicht", "Kollege", "Chef"],
+      "dialog": {
+        "de": "A: Was machst du beruflich?\nB: Ich mache eine Ausbildung als Fachinformatiker.",
+        "id": "A: Apa pekerjaanmu?\nB: Saya sedang Ausbildung sebagai ahli informatika."
+      }
+    },
+    {
+      "id": "w4",
+      "title": "Reisen, Einkaufen & Pläne",
+      "titleId": "Perjalanan, Belanja & Rencana",
+      "vocab": ["Zug", "Flugzeug", "buchen", "günstig", "teuer", "nächste Woche"],
+      "dialog": {
+        "de": "A: Wohin fährst du in den Ferien?\nB: Ich möchte nach Deutschland fahren, weil ich eine Ausbildung machen will.",
+        "id": "A: Kamu mau ke mana liburan?\nB: Saya ingin ke Jerman, karena saya mau ikut Ausbildung."
+      }
+    }
+  ],
+  "emailExamples": [
+    {
+      "title": "Email pendek informal",
+      "de": "Hallo Anna,\nich habe gestern einen Termin beim Arzt gehabt. Es geht mir schon besser.\nSchreibst du mir bald?\nLiebe Grüße\nBudi",
+      "id": "Halo Anna,\nsaya kemarin ada janji di dokter. Saya sudah lebih baik.\nKamu tulis ke saya segera ya?\nSalam hangat\nBudi"
+    },
+    {
+      "title": "Email formal singkat (A2)",
+      "de": "Sehr geehrte Frau Schmidt,\nich möchte einen Termin für nächste Woche machen.\nMit freundlichen Grüßen\nBudi Santoso",
+      "id": "Yang terhormat Ibu Schmidt,\nsaya ingin membuat janji untuk minggu depan.\nHormat saya\nBudi Santoso"
+    }
+  ],
+  "fieldVariants": {
+    "umum": {
+      "title": "Umum",
+      "focus": "Pengalaman, kesehatan, rencana Ausbildung, email pendek."
+    },
+    "perhotelan": {
+      "title": "Perhotelan",
+      "vocabExtra": ["Check-in", "Check-out", "Gäste", "Reinigung", "Frühstücksbuffet", "Beschwerde"],
+      "dialog": {
+        "de": "A: Entschuldigung, das Zimmer ist nicht sauber.\nB: Es tut mir leid. Ich schicke sofort jemanden.",
+        "id": "A: Maaf, kamarnya tidak bersih.\nB: Mohon maaf. Saya segera kirim orang."
+      }
+    },
+    "it": {
+      "title": "IT",
+      "vocabExtra": ["Software", "Hardware", "Fehler", "neu installieren", "Backup", "Netzwerk"],
+      "dialog": {
+        "de": "A: Der Drucker funktioniert nicht.\nB: Haben Sie den Computer neu gestartet?",
+        "id": "A: Printer tidak berfungsi.\nB: Sudahkah Anda restart komputer?"
+      }
+    }
+  },
+  "studyPath": "6–8 minggu. DW Nicos Weg A2 + latihan Perfekt intensif + email & Sprechen.",
+  "hoursEstimate": "150–250 jam kumulatif dari A1"
+}

@@ -13,3 +13,14 @@ Perbaikan:
    yang menjelaskan apa yang bisa dipelajari dari ringkasan tersebut + contoh.
 
 Cara pakai: replace file yang sama di root project kamu.
+
+=== 2026-12-25: Modul Super Lengkap + Karaoke Bilingual TTS ===
+- Tambah data/complete-modules/{a1,a2,b1,b2}.json
+  Modul lengkap sesuai standar Goethe/CEFR: format ujian, can-do, grammatik inti,
+  tema+dialog, contoh email, varian Umum / Perhotelan / IT.
+  Default disembunyikan; tampil saat tombol di halaman level diklik.
+- TTS bilingual: suara de-DE untuk teks Jerman, id-ID untuk teks Indonesia.
+- Fitur ▶ Play halaman / ▶ Play modul: baca berurutan dari atas ke bawah
+  dengan highlight karaoke per kata (onboundary + fallback timer).
+- Tombol ⏸ Pause untuk menghentikan.
+- Sesi pelajaran yang sudah ada (16 sesi) tidak diubah isinya.

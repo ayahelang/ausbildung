@@ -30,13 +30,14 @@ function page(name){
 }
 
 /* ========== TTS ENGINE ========== */
-let ttsVoice=null;
+let ttsVoice=null;      // German
+let ttsVoiceId=null;    // Indonesian
 function initTTS(){
   if(!window.speechSynthesis)return;
   const load=()=>{
     const voices=speechSynthesis.getVoices()||[];
-    // Prioritas suara yang biasanya lebih kencang/jelas di HP
-    const prefer = (v)=> {
+    // German preference
+    const preferDe = (v)=> {
       const n=(v.name||"").toLowerCase();
       const lang=(v.lang||"").toLowerCase();
       if(!lang.startsWith("de")) return 0;
@@ -46,8 +47,27 @@ function initTTS(){
       if(n.includes("enhanced") || n.includes("premium") || n.includes("neural")) return 85;
       return 50;
     };
-    const ranked = voices.filter(v=>(v.lang||"").toLowerCase().startsWith("de")).sort((a,b)=>prefer(b)-prefer(a));
-    ttsVoice = ranked[0] || voices.find(v=>(v.lang||"").toLowerCase().startsWith("de")) || null;
+    const rankedDe = voices.filter(v=>(v.lang||"").toLowerCase().startsWith("de")).sort((a,b)=>preferDe(b)-preferDe(a));
+    ttsVoice = rankedDe[0] || voices.find(v=>(v.lang||"").toLowerCase().startsWith("de")) || null;
+
+    // Indonesian preference
+    const preferId = (v)=> {
+      const n=(v.name||"").toLowerCase();
+      const lang=(v.lang||"").toLowerCase();
+      if(!(lang.startsWith("id") || lang.startsWith("in"))) return 0;
+      if(n.includes("google")) return 100;
+      if(n.includes("microsoft") || n.includes("damayanti")) return 90;
+      if(n.includes("enhanced") || n.includes("neural")) return 85;
+      return 50;
+    };
+    const rankedId = voices.filter(v=>{
+      const l=(v.lang||"").toLowerCase();
+      return l.startsWith("id") || l.startsWith("in");
+    }).sort((a,b)=>preferId(b)-preferId(a));
+    ttsVoiceId = rankedId[0] || voices.find(v=>{
+      const l=(v.lang||"").toLowerCase();
+      return l.startsWith("id") || l.startsWith("in");
+    }) || null;
   };
   load();
   if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=load;
@@ -99,7 +119,7 @@ function stopAllTts(){
   }
 }
 
-function speak(text,isSentence=false){
+function speak(text,isSentence=false,lang="de"){
   const str=String(text||"").trim();
   if(!str) return;
   const myGen = ++speakGen;
@@ -110,6 +130,7 @@ function speak(text,isSentence=false){
   }
   try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(_){}
 
+  const isId = (lang||"").toLowerCase().startsWith("id") || (lang||"").toLowerCase().startsWith("in");
   const baseRate = isSentence ? ttsUserRate : Math.max(0.6, ttsUserRate * 0.95);
   const times = Math.min(3, Math.max(1, Number(ttsUserRepeat)||1));
   let left = times;
@@ -118,15 +139,171 @@ function speak(text,isSentence=false){
     if(myGen !== speakGen || left <= 0) return;
     left--;
     const u=new SpeechSynthesisUtterance(str);
-    u.lang=CONFIG.TTS_LANG||"de-DE";
+    u.lang = isId ? "id-ID" : (CONFIG.TTS_LANG||"de-DE");
     u.rate = baseRate;
     u.pitch = CONFIG.TTS_PITCH||1;
     u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
-    if(ttsVoice) u.voice=ttsVoice;
+    if(isId && ttsVoiceId) u.voice = ttsVoiceId;
+    else if(!isId && ttsVoice) u.voice = ttsVoice;
     u.onend = ()=>{ if(left > 0 && myGen === speakGen) setTimeout(playOne, 180); };
     try{ speechSynthesis.speak(u); }catch(_){}
   };
   playOne();
+}
+
+/* Sequential karaoke-style reader: plays text blocks in order with word highlight */
+let karaokeGen = 0;
+let karaokePaused = false;
+let karaokeQueue = [];
+let karaokeIdx = 0;
+
+function stopKaraoke(){
+  karaokeGen++;
+  karaokePaused = false;
+  karaokeQueue = [];
+  karaokeIdx = 0;
+  try{ speechSynthesis.cancel(); }catch(_){}
+  document.querySelectorAll(".karaoke-word.karaoke-active, .tts-word.tts-active, .tts-sentence.tts-active").forEach(el=>{
+    el.classList.remove("karaoke-active","tts-active");
+  });
+}
+
+function pauseKaraoke(){
+  karaokePaused = true;
+  try{ speechSynthesis.cancel(); }catch(_){}
+}
+
+function collectKaraokeUnits(root){
+  const units = [];
+  if(!root) return units;
+  // Collect .de and .id blocks in document order, plus plain text in section titles if needed
+  const nodes = root.querySelectorAll(".de, .id, .grammar-summary, .example-id, h3, h4, p, li");
+  const seen = new Set();
+  nodes.forEach(node=>{
+    if(seen.has(node) || !node.textContent.trim()) return;
+    // Prefer leaf-ish content: if it has nested .de/.id children, skip parent
+    if(node.querySelector && node.querySelector(".de, .id")) return;
+    seen.add(node);
+    const isId = node.classList.contains("id") || node.classList.contains("example-id") ||
+                 (node.closest && node.closest(".id"));
+    const text = node.textContent.trim();
+    if(text.length < 2) return;
+    units.push({ node, text, lang: isId ? "id" : "de" });
+  });
+  return units;
+}
+
+function ensureWordSpans(node){
+  if(node.dataset.karaokeReady) return Array.from(node.querySelectorAll(".karaoke-word"));
+  const text = node.textContent;
+  const parts = text.split(/(\s+)/);
+  node.textContent = "";
+  const words = [];
+  parts.forEach(p=>{
+    if(!p) return;
+    if(/^\s+$/.test(p)){
+      node.appendChild(document.createTextNode(p));
+    } else {
+      const span = document.createElement("span");
+      span.className = "karaoke-word";
+      span.textContent = p;
+      node.appendChild(span);
+      words.push(span);
+    }
+  });
+  node.dataset.karaokeReady = "1";
+  return words;
+}
+
+function playKaraokeFrom(root, startIdx){
+  stopKaraoke();
+  const myGen = karaokeGen;
+  karaokeQueue = collectKaraokeUnits(root);
+  karaokeIdx = Math.max(0, startIdx||0);
+  karaokePaused = false;
+
+  const playNext = ()=>{
+    if(myGen !== karaokeGen || karaokePaused) return;
+    if(karaokeIdx >= karaokeQueue.length){
+      toast("Selesai membaca modul/halaman");
+      return;
+    }
+    const unit = karaokeQueue[karaokeIdx++];
+    // clear previous highlights
+    document.querySelectorAll(".karaoke-word.karaoke-active").forEach(el=>el.classList.remove("karaoke-active"));
+
+    const words = ensureWordSpans(unit.node);
+    const isId = unit.lang === "id";
+    const fullText = unit.text;
+
+    // Prefer boundary events for word sync; fallback to timed approx
+    const u = new SpeechSynthesisUtterance(fullText);
+    u.lang = isId ? "id-ID" : (CONFIG.TTS_LANG||"de-DE");
+    u.rate = ttsUserRate;
+    u.pitch = CONFIG.TTS_PITCH||1;
+    u.volume = Math.min(1, Math.max(0.3, ttsUserVol));
+    if(isId && ttsVoiceId) u.voice = ttsVoiceId;
+    else if(!isId && ttsVoice) u.voice = ttsVoice;
+
+    let wordPtr = 0;
+    u.onboundary = (ev)=>{
+      if(myGen !== karaokeGen) return;
+      if(ev.name === "word" || ev.name === "Word"){
+        // advance highlight
+        if(wordPtr > 0 && words[wordPtr-1]) words[wordPtr-1].classList.remove("karaoke-active");
+        if(words[wordPtr]) {
+          words[wordPtr].classList.add("karaoke-active");
+          try{ words[wordPtr].scrollIntoView({block:"nearest", behavior:"smooth"}); }catch(_){}
+        }
+        wordPtr++;
+      }
+    };
+    // Fallback timed highlight if boundary not fired (some browsers)
+    let fallbackTimer = null;
+    const startFallback = ()=>{
+      if(!words.length) return;
+      const perWord = Math.max(180, (fullText.length / Math.max(1,words.length)) * (isId?55:70) / ttsUserRate);
+      let i = 0;
+      fallbackTimer = setInterval(()=>{
+        if(myGen !== karaokeGen || karaokePaused){ clearInterval(fallbackTimer); return; }
+        words.forEach(w=>w.classList.remove("karaoke-active"));
+        if(i < words.length){
+          words[i].classList.add("karaoke-active");
+          try{ words[i].scrollIntoView({block:"nearest", behavior:"smooth"}); }catch(_){}
+          i++;
+        } else clearInterval(fallbackTimer);
+      }, perWord);
+    };
+
+    u.onstart = ()=>{
+      // if no boundary support detected quickly, start fallback
+      setTimeout(()=>{
+        if(wordPtr === 0 && words.length) startFallback();
+      }, 400);
+    };
+    u.onend = ()=>{
+      if(fallbackTimer) clearInterval(fallbackTimer);
+      words.forEach(w=>w.classList.remove("karaoke-active"));
+      if(myGen === karaokeGen && !karaokePaused) setTimeout(playNext, 280);
+    };
+    u.onerror = ()=>{
+      if(fallbackTimer) clearInterval(fallbackTimer);
+      if(myGen === karaokeGen && !karaokePaused) setTimeout(playNext, 200);
+    };
+    try{ speechSynthesis.speak(u); }catch(_){ setTimeout(playNext, 200); }
+  };
+  playNext();
+}
+
+function playLessonPage(){
+  const root = $("lessonContent");
+  if(!root) return toast("Tidak ada konten pelajaran");
+  playKaraokeFrom(root, 0);
+}
+function playCompleteModule(){
+  const root = $("completeModuleContent");
+  if(!root) return toast("Buka modul lengkap dulu");
+  playKaraokeFrom(root, 0);
 }
 
 function speakDialogue(text){
@@ -614,7 +791,130 @@ function openLevel(levelId){
       openSession(el.dataset.sid);
     };
   });
+  // Complete module panel: default hidden
+  const panel = $("completeModulePanel");
+  const btnToggle = $("btnToggleCompleteModule");
+  if(panel){ panel.classList.add("hidden"); panel.dataset.level = levelId; }
+  if(btnToggle){
+    btnToggle.textContent = "📚 Modul Super Lengkap (Standar Goethe / CEFR) — klik untuk tampilkan";
+    btnToggle.onclick = ()=> toggleCompleteModule(levelId);
+  }
   page("level");
+}
+
+async function toggleCompleteModule(levelId){
+  const panel = $("completeModulePanel");
+  const btn = $("btnToggleCompleteModule");
+  if(!panel) return;
+  const isHidden = panel.classList.contains("hidden");
+  if(!isHidden){
+    panel.classList.add("hidden");
+    if(btn) btn.textContent = "📚 Modul Super Lengkap (Standar Goethe / CEFR) — klik untuk tampilkan";
+    stopKaraoke();
+    return;
+  }
+  // load if needed
+  if(panel.dataset.loaded !== levelId){
+    await loadAndRenderCompleteModule(levelId);
+    panel.dataset.loaded = levelId;
+  }
+  panel.classList.remove("hidden");
+  if(btn) btn.textContent = "📚 Sembunyikan Modul Super Lengkap ▲";
+}
+
+async function loadAndRenderCompleteModule(levelId){
+  const box = $("completeModuleContent");
+  if(!box) return;
+  box.innerHTML = "<p style='color:var(--muted)'>Memuat modul lengkap…</p>";
+  try{
+    const res = await fetch("data/complete-modules/"+levelId+".json");
+    if(!res.ok) throw new Error("not found");
+    const m = await res.json();
+    let html = `<h3 style="margin-top:0;color:#6d28d9">${m.titleId||m.title}</h3>
+      <p style="font-size:.85rem;color:var(--muted)">Sumber: ${m.source||""}</p>
+      <div class="cm-section"><h4>📋 Format Ujian Goethe</h4>
+        <ul style="padding-left:18px;font-size:.9rem">
+          <li><strong>Hören:</strong> ${m.examFormat?.hören||"-"}</li>
+          <li><strong>Lesen:</strong> ${m.examFormat?.lesen||"-"}</li>
+          <li><strong>Schreiben:</strong> ${m.examFormat?.schreiben||"-"}</li>
+          <li><strong>Sprechen:</strong> ${m.examFormat?.sprechen||"-"}</li>
+          ${m.examFormat?.note?`<li style="margin-top:4px;color:#7c3aed">${m.examFormat.note}</li>`:""}
+        </ul></div>
+      <div class="cm-section"><h4>🎯 Target kemampuan (Can-Do)</h4><ul style="padding-left:18px">`;
+    (m.canDo||[]).forEach(c=> html += `<li style="margin-bottom:4px">${c}</li>`);
+    html += `</ul></div>
+      <div class="cm-section"><h4>📐 Grammatik inti</h4><ul style="padding-left:18px">`;
+    (m.coreGrammar||[]).forEach(g=> html += `<li class="de" style="margin-bottom:3px">${g}</li>`);
+    html += `</ul></div>`;
+
+    (m.themes||[]).forEach((th,i)=>{
+      html += `<div class="cm-section cm-theme"><h4>${i+1}. ${th.titleId||th.title} <span class="de" style="font-weight:400;font-size:.9rem">(${th.title})</span></h4>`;
+      if(th.vocab) html += `<p><strong>Kosakata:</strong> <span class="de">${(th.vocab||[]).join(", ")}</span></p>`;
+      if(th.dialog){
+        html += `<div class="dialogue-bubble" style="margin:8px 0"><div class="de" style="white-space:pre-line">${th.dialog.de||""}</div>
+          <div class="id" style="white-space:pre-line;margin-top:6px;color:#64748b">${th.dialog.id||""}</div></div>`;
+      }
+      if(th.hörenTip) html += `<p style="font-size:.85rem">🎧 Hören: ${th.hörenTip}</p>`;
+      if(th.lesenTip) html += `<p style="font-size:.85rem">📖 Lesen: ${th.lesenTip}</p>`;
+      if(th.schreiben) html += `<p style="font-size:.85rem">✍️ Schreiben: ${th.schreiben}</p>`;
+      if(th.sprechen) html += `<p style="font-size:.85rem">🗣️ Sprechen: ${th.sprechen}</p>`;
+      html += `</div>`;
+    });
+
+    if(m.emailExamples && m.emailExamples.length){
+      html += `<div class="cm-section"><h4>✉️ Contoh Email / Pesan</h4>`;
+      m.emailExamples.forEach(em=>{
+        html += `<div style="margin-bottom:12px;padding:10px;background:#fff;border-radius:8px;border:1px solid #e9d5ff">
+          <strong>${em.title}</strong>
+          <div class="de" style="white-space:pre-line;margin-top:6px;font-size:.9rem">${em.de||""}</div>
+          <div class="id" style="white-space:pre-line;margin-top:6px;font-size:.85rem;color:#64748b">${em.id||""}</div>
+        </div>`;
+      });
+      html += `</div>`;
+    }
+
+    if(m.fieldVariants){
+      html += `<div class="cm-section"><h4>🏢 Varian Bidang (Umum · Perhotelan · IT)</h4>`;
+      ["umum","perhotelan","it"].forEach(key=>{
+        const fv = m.fieldVariants[key];
+        if(!fv) return;
+        html += `<div style="margin-bottom:12px;padding:10px;background:#fff;border-radius:8px;border:1px solid #ddd6fe">
+          <strong>${fv.title}</strong>
+          <p style="font-size:.9rem;margin:4px 0">${fv.focus||""}</p>`;
+        if(fv.vocabExtra) html += `<p style="font-size:.85rem"><strong>Kosakata ekstra:</strong> <span class="de">${fv.vocabExtra.join(", ")}</span></p>`;
+        if(fv.dialog){
+          html += `<div class="dialogue-bubble" style="margin-top:6px"><div class="de" style="white-space:pre-line">${fv.dialog.de||""}</div>
+            <div class="id" style="white-space:pre-line;margin-top:4px;color:#64748b">${fv.dialog.id||""}</div></div>`;
+        }
+        if(fv.schreibenTip) html += `<p style="font-size:.85rem;margin-top:4px">✍️ ${fv.schreibenTip}</p>`;
+        html += `</div>`;
+      });
+      html += `</div>`;
+    }
+
+    html += `<div class="cm-section"><h4>🛤️ Jalur belajar realistis</h4>
+      <p>${m.studyPath||""}</p>
+      <p style="font-size:.9rem;color:var(--muted)">Estimasi jam: ${m.hoursEstimate||"-"}</p>
+      <p style="font-size:.8rem;color:#7c3aed;margin-top:8px">Catatan: Sertifikat yang diakui untuk visa biasanya dari Goethe / telc / ÖSD (ALTE). Materi DW bagus untuk belajar gratis.</p>
+    </div>`;
+
+    box.innerHTML = html;
+    makeGermanSpeakable(box);
+    // also make id text clickable for ID voice (simple)
+    box.querySelectorAll(".id").forEach(node=>{
+      if(node.dataset.ttsIdReady) return;
+      node.dataset.ttsIdReady = "1";
+      node.style.cursor = "pointer";
+      node.title = "Klik untuk dengar (suara Indonesia)";
+      node.addEventListener("click", e=>{
+        e.stopPropagation();
+        speak(node.textContent, true, "id");
+      });
+    });
+  }catch(e){
+    console.warn(e);
+    box.innerHTML = `<p style="color:#b91c1c">Gagal memuat modul. Pastikan file data/complete-modules/${levelId}.json ada.</p>`;
+  }
 }
 
 function showUnlockModal(sid){
@@ -2049,8 +2349,14 @@ async function init(){
 
   $("btnCreateUser").onclick=createUser;
   $("btnCreateUnlock").onclick=createUnlockCode;
-  $("btnBackLevel").onclick=()=>page("home");
-  $("btnBackSession").onclick=()=>{const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession?.id));if(lv)openLevel(lv.id);else page("home")};
+  $("btnBackLevel").onclick=()=>{ stopKaraoke(); page("home"); };
+  $("btnBackSession").onclick=()=>{ stopKaraoke(); const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===currentSession?.id));if(lv)openLevel(lv.id);else page("home")};
+
+  // Sequential bilingual karaoke play/pause
+  if($("btnPlayLesson")) $("btnPlayLesson").onclick = ()=> playLessonPage();
+  if($("btnPauseLesson")) $("btnPauseLesson").onclick = ()=> { pauseKaraoke(); toast("TTS di-pause / stop"); };
+  if($("btnPlayCompleteModule")) $("btnPlayCompleteModule").onclick = ()=> playCompleteModule();
+  if($("btnPauseCompleteModule")) $("btnPauseCompleteModule").onclick = ()=> { pauseKaraoke(); toast("TTS di-pause / stop"); };
   $("btnNextQ").onclick=nextQuestion;
   $("btnFinishQ").onclick=finishQuiz;
   $("btnLogout").onclick=logout;

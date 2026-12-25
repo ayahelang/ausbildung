@@ -192,6 +192,19 @@
     <button class="btn btn-outline mb-2" id="btnBackLevel">← Beranda</button>
     <h2 id="levelTitle">Level</h2>
     <p id="levelSubtitle" style="color:var(--muted);margin-bottom:16px"></p>
+    <div class="complete-module-wrap" style="margin-bottom:14px">
+      <button type="button" class="btn btn-outline btn-block" id="btnToggleCompleteModule" style="border-color:#8b5cf6;color:#6d28d9">
+        📚 Modul Super Lengkap (Standar Goethe / CEFR) — klik untuk tampilkan
+      </button>
+      <div id="completeModulePanel" class="card complete-module-panel hidden" style="margin-top:10px;border:2px solid #c4b5fd;background:#faf5ff">
+        <div id="completeModuleContent"></div>
+        <div class="tts-player-bar" style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <button type="button" class="btn btn-primary" id="btnPlayCompleteModule" title="Putar seluruh modul (bilingual)">▶ Play modul</button>
+          <button type="button" class="btn btn-outline" id="btnPauseCompleteModule" title="Pause / Stop">⏸ Pause</button>
+          <span style="font-size:.8rem;color:var(--muted)">Suara Jerman untuk teks DE · Suara Indonesia untuk teks ID · Highlight karaoke per kata</span>
+        </div>
+      </div>
+    </div>
     <div class="card"><div id="sessionList"></div></div>
   </section>
 
@@ -202,6 +215,11 @@
     <p id="sessionMeta" style="color:var(--muted);margin-bottom:16px;font-size:.9rem"></p>
     <div class="card" style="margin-bottom:12px;padding:10px 14px;font-size:.85rem;background:var(--bg-soft,#f8fafc)">
       🔊 <strong>TTS:</strong> Klik kata Jerman = dengar kata · <kbd>Ctrl</kbd>+klik / double-click / double-tap = dengar kalimat
+      <div class="tts-player-bar" style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <button type="button" class="btn btn-primary btn-sm" id="btnPlayLesson" title="Putar seluruh halaman pelajaran (bilingual)">▶ Play halaman</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnPauseLesson" title="Pause / Stop">⏸ Pause</button>
+        <span style="font-size:.78rem;color:var(--muted)">DE = suara Jerman · ID = suara Indonesia · highlight per kata</span>
+      </div>
     </div>
     <div id="lessonContent"></div>
     <div class="mt-3"><button class="btn btn-primary btn-block" id="btnStartPosttest">Kerjakan Post-Test →</button></div>
