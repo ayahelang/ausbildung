@@ -262,6 +262,18 @@
     </div>
   </section>
 
+  <!-- PRONOUNCE CHALLENGES -->
+  <section id="pronounce" class="page">
+    <div class="hero" style="padding-top:16px">
+      <h2>🎤 Latihan Pengucapan</h2>
+      <p>Ucapkan kata/kalimat pendek (maks 25 kata). Browser mengubah suara jadi teks, lalu dibandingkan dengan target. 100% lokal — tidak diupload.</p>
+    </div>
+    <div class="card" style="margin-bottom:12px">
+      <p style="margin:0;font-size:.88rem;color:var(--muted)">💡 Tips: pakai <strong>Chrome</strong> atau <strong>Edge</strong> (dukungan de-DE terbaik). Izinkan mikrofon. Bicara jelas, tempo sedang.</p>
+    </div>
+    <div id="pronounceChallengeList"><p style="color:var(--muted)">Memuat challenge…</p></div>
+  </section>
+
   <!-- RESULT -->
   <section id="result" class="page">
     <div class="card result-box">
@@ -318,6 +330,7 @@
 <button type="button" id="fabDonate" class="fab-donate" title="Traktir kopi">☕</button>
 <nav class="bottom-nav">
   <button class="nav-item active" data-page="home"><span class="icon">🏠</span>Beranda</button>
+  <button class="nav-item" data-page="pronounce"><span class="icon">🎤</span>Ucap</button>
   <button class="nav-item" data-page="progress"><span class="icon">📊</span>Progress</button>
   <button class="nav-item" data-page="profile"><span class="icon">👤</span>Profil</button>
   <button class="nav-item" data-page="about"><span class="icon">ℹ️</span>Info</button>
@@ -374,6 +387,32 @@
 <script src="js/app.js"></script>
 <!-- Silverhawk Lock -->
 <script src="https://silverhawk.web.id/lock/lock.js"></script>
+
+
+<!-- PRONOUNCE MODAL -->
+<div id="pronounceModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+  <div class="modal-card pronounce-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <h3 style="margin:0">🎤 Latihan Pengucapan</h3>
+      <button type="button" class="btn btn-outline btn-sm" id="btnPronClose">✕</button>
+    </div>
+    <p style="margin:10px 0 4px;font-weight:600;color:var(--muted);font-size:.8rem">Target (ucapkan):</p>
+    <div class="de" id="pronTargetText" style="font-size:1.15rem;line-height:1.45;margin-bottom:4px"></div>
+    <div class="id" id="pronTargetId" style="font-size:.82rem;color:#64748b;margin-bottom:12px"></div>
+    <canvas id="pronWaveCanvas" class="pron-wave" width="300" height="60"></canvas>
+    <div class="pron-timer-row">
+      <span id="pronCountdown">12s</span>
+      <div class="progress-bar" style="flex:1;margin:0"><div class="progress-fill" id="pronProgressFill" style="width:0%"></div></div>
+    </div>
+    <p id="pronLiveText" class="pron-live">Siap merekam…</p>
+    <div class="flex gap-2" style="margin-top:12px">
+      <button type="button" class="btn btn-primary flex-1" id="btnPronStart">Mulai rekam</button>
+      <button type="button" class="btn btn-outline flex-1" id="btnPronStop" disabled>Stop</button>
+    </div>
+    <button type="button" class="btn btn-accent btn-block hidden" id="btnPronRetry" style="margin-top:8px">Coba lagi</button>
+    <div id="pronResultBox" class="pron-result hidden"></div>
+  </div>
+</div>
 
 <div id="confetti" aria-hidden="true"></div>
 <div id="reactOverlay" class="react-overlay" aria-hidden="true"></div>

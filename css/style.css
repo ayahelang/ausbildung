@@ -697,3 +697,44 @@ body, .question-text, .option, .de, .tts-word, .lesson-section, input, textarea 
 .mock-card .progress-fill {
   transition: width .4s ease;
 }
+
+
+/* ===== Pronunciation practice ===== */
+.redemittel-list { display:flex; flex-direction:column; gap:8px; }
+.redemittel-item {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+  padding:8px 10px; background:#f8fafc; border-radius:10px; border:1px solid var(--border);
+}
+.redemittel-item .de { font-weight:600; flex:1; min-width:140px; }
+.redemittel-tip { font-size:.78rem; color:#64748b; width:100%; }
+.btn-pronounce-item { flex-shrink:0; }
+
+.pronounce-modal { max-width:440px; width:94%; }
+.pron-wave {
+  width:100%; height:60px; background:#0f172a; border-radius:10px; display:block; margin:8px 0;
+}
+.pron-timer-row {
+  display:flex; align-items:center; gap:10px; margin:8px 0;
+  font-weight:700; color:#b45309;
+}
+.pron-live {
+  min-height:1.4em; font-size:.9rem; color:var(--muted); font-style:italic;
+  padding:6px 8px; background:#f1f5f9; border-radius:8px;
+}
+.pron-result {
+  margin-top:12px; padding:12px; border-radius:12px;
+  background:#f8fafc; border:1px solid var(--border);
+}
+.pron-wrong-list { display:flex; flex-wrap:wrap; gap:6px; }
+.pron-wrong-word {
+  background:#fee2e2; color:#b91c1c; padding:3px 8px; border-radius:99px;
+  font-size:.85rem; font-weight:600;
+}
+.pron-challenge-item {
+  padding:12px 0; border-bottom:1px solid var(--border);
+}
+.pron-challenge-item:last-child { border-bottom:none; }
+
+/* 5-item bottom nav: slightly tighter */
+.bottom-nav .nav-item { font-size:.72rem; padding:6px 2px; }
+.bottom-nav .nav-item .icon { font-size:1.15rem; }

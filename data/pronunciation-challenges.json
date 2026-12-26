@@ -1,0 +1,158 @@
+{
+  "title": "Latihan Pengucapan A1–B2",
+  "note": "Maks 25 kata per item. Recognition client-side (Chrome/Edge).",
+  "levels": [
+    {
+      "id": "a1",
+      "name": "A1 · Dasar",
+      "emoji": "🌱",
+      "desc": "Salam, perkenalan, angka, tempat.",
+      "items": [
+        {
+          "de": "Guten Tag, ich heiße Anna.",
+          "id": "Selamat siang, nama saya Anna."
+        },
+        {
+          "de": "Ich komme aus Indonesien.",
+          "id": "Saya berasal dari Indonesia."
+        },
+        {
+          "de": "Woher kommst du?",
+          "id": "Dari mana kamu?"
+        },
+        {
+          "de": "Ich wohne in Jakarta.",
+          "id": "Saya tinggal di Jakarta."
+        },
+        {
+          "de": "Können Sie mir bitte helfen?",
+          "id": "Bisakah Anda membantu saya?"
+        },
+        {
+          "de": "Entschuldigung, wo ist der Bahnhof?",
+          "id": "Permisi, di mana stasiun?"
+        },
+        {
+          "de": "Ich möchte einen Kaffee, bitte.",
+          "id": "Saya ingin kopi, tolong."
+        },
+        {
+          "de": "Wie spät ist es?",
+          "id": "Jam berapa sekarang?"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "A2 · Sehari-hari",
+      "emoji": "🌿",
+      "desc": "Pengalaman, rencana, pendapat sederhana.",
+      "items": [
+        {
+          "de": "Am Wochenende habe ich Fußball gespielt.",
+          "id": "Akhir pekan saya main bola."
+        },
+        {
+          "de": "Ich bin nach Hause gegangen.",
+          "id": "Saya pulang ke rumah."
+        },
+        {
+          "de": "Sollen wir ins Kino gehen?",
+          "id": "Maukah kita ke bioskop?"
+        },
+        {
+          "de": "Wie wäre es mit einem Spaziergang?",
+          "id": "Bagaimana kalau jalan-jalan?"
+        },
+        {
+          "de": "Meiner Meinung nach ist das eine gute Idee.",
+          "id": "Menurut saya itu ide bagus."
+        },
+        {
+          "de": "Ein Vorteil ist, dass man viel lernt.",
+          "id": "Salah satu keuntungannya adalah banyak belajar."
+        },
+        {
+          "de": "Ich habe Bauchschmerzen und brauche einen Arzt.",
+          "id": "Saya sakit perut dan butuh dokter."
+        },
+        {
+          "de": "Nächste Woche beginne ich meine Ausbildung.",
+          "id": "Minggu depan saya mulai Ausbildung."
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "name": "B1 · Argumentasi",
+      "emoji": "🌳",
+      "desc": "Usulan, pro-kontra, pendapat formal.",
+      "items": [
+        {
+          "de": "Ich schlage vor, dass wir das Fest im Hof organisieren.",
+          "id": "Saya usulkan kita adakan pesta di halaman."
+        },
+        {
+          "de": "Wie wäre es, wenn wir das Budget teilen?",
+          "id": "Bagaimana kalau kita bagi anggaran?"
+        },
+        {
+          "de": "Ein Vorteil ist die schnelle Kommunikation.",
+          "id": "Keuntungannya komunikasi cepat."
+        },
+        {
+          "de": "Ein Nachteil ist die Ablenkung am Arbeitsplatz.",
+          "id": "Kerugiannya distraksi di tempat kerja."
+        },
+        {
+          "de": "Meiner Meinung nach sollte man Regeln vereinbaren.",
+          "id": "Menurut saya sebaiknya ada kesepakatan aturan."
+        },
+        {
+          "de": "Einerseits spart man Zeit, andererseits verliert man Nähe.",
+          "id": "Di satu sisi hemat waktu, di sisi lain kehilangan kedekatan."
+        },
+        {
+          "de": "Da stimme ich zu, weil es praktischer ist.",
+          "id": "Saya setuju karena lebih praktis."
+        },
+        {
+          "de": "Abschließend möchte ich sagen, dass Teamarbeit wichtig ist.",
+          "id": "Kesimpulannya, kerja sama tim penting."
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "name": "B2 · Profesional",
+      "emoji": "🌲",
+      "desc": "Presentasi, prioritas, argumen kompleks.",
+      "items": [
+        {
+          "de": "Im Folgenden möchte ich auf die wichtigsten Punkte eingehen.",
+          "id": "Berikutnya saya akan bahas poin utama."
+        },
+        {
+          "de": "Ein zentraler Punkt ist die Digitalisierung der Ausbildung.",
+          "id": "Poin pusatnya digitalisasi Ausbildung."
+        },
+        {
+          "de": "Priorität hätte ich die Sicherheit am Arbeitsplatz.",
+          "id": "Prioritas saya adalah keselamatan kerja."
+        },
+        {
+          "de": "Das Argument überzeugt mich, weil es auf Fakten basiert.",
+          "id": "Argumen itu meyakinkan karena berbasis fakta."
+        },
+        {
+          "de": "Trotz der Herausforderungen sehe ich große Chancen.",
+          "id": "Meski ada tantangan, saya melihat peluang besar."
+        },
+        {
+          "de": "Zusammenfassend lässt sich sagen, dass Weiterbildung entscheidend ist.",
+          "id": "Singkatnya, pelatihan lanjutan sangat menentukan."
+        }
+      ]
+    }
+  ]
+}

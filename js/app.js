@@ -1166,7 +1166,16 @@ function renderSprechenPart(){
   $("sprechenProgress").textContent=`${sprechenPos+1} / ${parts.length}`;
   $("btnSprechenNext").classList.add("hidden");
 
-  const red=(part.redemittel||[]).map(r=>`<span class="de">${r}</span>`).join("");
+  // redemittel bisa string ATAU objek {de, id} — fix [object Object]
+  const red=(part.redemittel||[]).map((r,ri)=>{
+    const de = (typeof r === "string") ? r : (r && r.de ? r.de : String(r||""));
+    const id = (typeof r === "object" && r && r.id) ? r.id : "";
+    return `<div class="redemittel-item">
+      <span class="de">${de}</span>
+      ${id?`<span class="id redemittel-tip">${id}</span>`:""}
+      <button type="button" class="btn btn-outline btn-sm btn-pronounce-item" data-text="${de.replace(/"/g,"&quot;")}" title="Latihan pengucapan">🎤 Latih</button>
+    </div>`;
+  }).join("");
   const checks=(part.checklist||[]).map((c,i)=>`
     <label><input type="checkbox" class="sp-check" data-i="${i}"/> <span>${c}</span></label>`).join("");
 
@@ -1195,6 +1204,10 @@ function renderSprechenPart(){
     <p class="offline-note">Latihan berjalan offline di perangkatmu. Skor ikut tersimpan ke database jika koneksi aktif.</p>
   `;
   makeGermanSpeakable($("sprechenBody"));
+  // tombol latih pengucapan per redemittel
+  $("sprechenBody").querySelectorAll(".btn-pronounce-item").forEach(btn=>{
+    btn.onclick = (e)=>{ e.stopPropagation(); openPronouncePractice(btn.dataset.text||""); };
+  });
 
   const tEl=$("sprechenTimer");
   const runTimer=(sec)=>{
@@ -1273,6 +1286,285 @@ function finishSprechen(){
   page("result");
 }
 
+
+
+
+/* ========== PRONUNCIATION PRACTICE (Web Speech Recognition + local only) ========== */
+let pronRec = null;
+let pronActive = false;
+let pronCountdownTimer = null;
+let pronAnalyser = null;
+let pronAudioCtx = null;
+let pronAnimFrame = null;
+let pronTargetText = "";
+let pronMaxSec = 12;
+let pronOnResult = null;
+
+function normalizeDe(s){
+  return String(s||"")
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g,"") // strip combining marks for compare
+    .replace(/[ä]/g,"ae").replace(/[ö]/g,"oe").replace(/[ü]/g,"ue").replace(/[ß]/g,"ss")
+    .replace(/[^a-z0-9\s]/g," ")
+    .replace(/\s+/g," ")
+    .trim();
+}
+
+function tokenizeDe(s){
+  return normalizeDe(s).split(" ").filter(Boolean);
+}
+
+/** Word-level match: exact after normalize, report wrong words */
+function comparePronunciation(target, spoken){
+  const tWords = tokenizeDe(target);
+  const sWords = tokenizeDe(spoken);
+  if(!tWords.length) return {pct:0, correct:[], wrong:tWords, spoken:spoken||"", matched:0, total:0};
+  // greedy sequential match
+  let si = 0, matched = 0;
+  const correct = [], wrong = [];
+  for(const tw of tWords){
+    let found = false;
+    // look ahead a few tokens for minor reordering
+    for(let j=si; j<Math.min(si+3, sWords.length); j++){
+      if(sWords[j] === tw || (tw.length>3 && sWords[j].startsWith(tw.slice(0,3)))){
+        found = true; matched++; correct.push(tw);
+        si = j+1;
+        break;
+      }
+    }
+    if(!found) wrong.push(tw);
+  }
+  const pct = Math.round(matched / tWords.length * 100);
+  return {pct, correct, wrong, spoken: spoken||"", matched, total: tWords.length};
+}
+
+function stopPronounceEngine(){
+  pronActive = false;
+  if(pronCountdownTimer){ clearInterval(pronCountdownTimer); pronCountdownTimer=null; }
+  if(pronAnimFrame){ cancelAnimationFrame(pronAnimFrame); pronAnimFrame=null; }
+  try{ if(pronRec){ pronRec.onresult=null; pronRec.onerror=null; pronRec.onend=null; pronRec.stop(); } }catch(_){}
+  pronRec = null;
+  try{ if(pronAudioCtx){ pronAudioCtx.close(); } }catch(_){}
+  pronAudioCtx = null; pronAnalyser = null;
+}
+
+function drawWaveform(canvas, analyser){
+  if(!canvas || !analyser) return;
+  const ctx = canvas.getContext("2d");
+  const buf = new Uint8Array(analyser.fftSize);
+  const draw = ()=>{
+    if(!pronActive) return;
+    pronAnimFrame = requestAnimationFrame(draw);
+    analyser.getByteTimeDomainData(buf);
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#22c55e";
+    ctx.beginPath();
+    const slice = canvas.width / buf.length;
+    let x = 0;
+    for(let i=0;i<buf.length;i++){
+      const v = buf[i] / 128.0;
+      const y = v * canvas.height / 2;
+      if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+      x += slice;
+    }
+    ctx.stroke();
+  };
+  draw();
+}
+
+function openPronouncePractice(text, opts={}){
+  const raw = String(text||"").trim();
+  if(!raw){ toast("Tidak ada teks untuk dilatih"); return; }
+  const words = raw.split(/\s+/).filter(Boolean);
+  if(words.length > 25){
+    toast("Teks terlalu panjang (maks 25 kata). Dipotong otomatis.");
+  }
+  const target = words.slice(0,25).join(" ");
+  pronTargetText = target;
+  // waktu wajar: ~0.45s/kata, min 5s, max 18s
+  pronMaxSec = Math.min(18, Math.max(5, Math.round(words.slice(0,25).length * 0.5) + 3));
+
+  const modal = $("pronounceModal");
+  if(!modal){ toast("UI latihan pengucapan belum siap"); return; }
+  $("pronTargetText").textContent = target;
+  $("pronTargetId").textContent = opts.hintId || "";
+  $("pronResultBox").classList.add("hidden");
+  $("pronResultBox").innerHTML = "";
+  $("pronCountdown").textContent = pronMaxSec + "s";
+  $("pronProgressFill").style.width = "0%";
+  $("btnPronStart").disabled = false;
+  $("btnPronStop").disabled = true;
+  $("btnPronRetry").classList.add("hidden");
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  document.body.style.overflow = "hidden";
+  stopPronounceEngine();
+}
+
+function closePronounceModal(){
+  stopPronounceEngine();
+  const modal = $("pronounceModal");
+  if(modal){ modal.classList.add("hidden"); modal.style.display=""; }
+  document.body.style.overflow = "";
+}
+
+async function startPronounceRecording(){
+  stopPronounceEngine();
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SR){
+    toast("Browser tidak mendukung Speech Recognition. Pakai Chrome/Edge terbaru.");
+    return;
+  }
+  // waveform via mic
+  try{
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    pronAudioCtx = new (window.AudioContext||window.webkitAudioContext)();
+    const src = pronAudioCtx.createMediaStreamSource(stream);
+    pronAnalyser = pronAudioCtx.createAnalyser();
+    pronAnalyser.fftSize = 256;
+    src.connect(pronAnalyser);
+    const canvas = $("pronWaveCanvas");
+    if(canvas){ canvas.width = canvas.clientWidth||300; canvas.height=60; drawWaveform(canvas, pronAnalyser); }
+    // keep stream ref to stop later
+    window._pronStream = stream;
+  }catch(e){
+    toast("Mikrofon tidak tersedia");
+    return;
+  }
+
+  pronRec = new SR();
+  pronRec.lang = "de-DE";
+  pronRec.interimResults = true;
+  pronRec.continuous = true;
+  pronRec.maxAlternatives = 1;
+
+  let finalTranscript = "";
+  pronRec.onresult = (ev)=>{
+    let interim = "";
+    for(let i=ev.resultIndex; i<ev.results.length; i++){
+      const t = ev.results[i][0].transcript;
+      if(ev.results[i].isFinal) finalTranscript += t + " ";
+      else interim += t;
+    }
+    const live = (finalTranscript + " " + interim).trim();
+    if($("pronLiveText")) $("pronLiveText").textContent = live || "…mendengarkan";
+  };
+  pronRec.onerror = (ev)=>{
+    console.warn("pron error", ev.error);
+    if(ev.error === "not-allowed") toast("Izin mikrofon ditolak");
+  };
+  pronRec.onend = ()=>{
+    // auto-finish if still active (browser stopped)
+    if(pronActive) finishPronounceRecording(finalTranscript);
+  };
+
+  pronActive = true;
+  finalTranscript = "";
+  if($("pronLiveText")) $("pronLiveText").textContent = "…mendengarkan";
+  $("btnPronStart").disabled = true;
+  $("btnPronStop").disabled = false;
+  $("pronResultBox").classList.add("hidden");
+
+  let left = pronMaxSec;
+  $("pronCountdown").textContent = left + "s";
+  $("pronProgressFill").style.width = "0%";
+  pronCountdownTimer = setInterval(()=>{
+    left--;
+    const pct = Math.round((pronMaxSec-left)/pronMaxSec*100);
+    $("pronCountdown").textContent = Math.max(0,left) + "s";
+    $("pronProgressFill").style.width = pct + "%";
+    if(left<=0){
+      clearInterval(pronCountdownTimer); pronCountdownTimer=null;
+      try{ pronRec && pronRec.stop(); }catch(_){}
+    }
+  }, 1000);
+
+  try{ pronRec.start(); toast("Silakan ucapkan sekarang"); }
+  catch(e){ toast("Gagal mulai recognition"); stopPronounceEngine(); }
+}
+
+function finishPronounceRecording(forcedText){
+  if(!pronActive && forcedText==null) return;
+  pronActive = false;
+  if(pronCountdownTimer){ clearInterval(pronCountdownTimer); pronCountdownTimer=null; }
+  if(pronAnimFrame){ cancelAnimationFrame(pronAnimFrame); pronAnimFrame=null; }
+  $("btnPronStart").disabled = false;
+  $("btnPronStop").disabled = true;
+  $("pronProgressFill").style.width = "100%";
+
+  let spoken = forcedText || "";
+  try{
+    // last live text as fallback
+    if(!spoken && $("pronLiveText")) spoken = $("pronLiveText").textContent||"";
+    if(spoken === "…mendengarkan") spoken = "";
+  }catch(_){}
+  try{ if(pronRec) pronRec.stop(); }catch(_){}
+  try{ if(window._pronStream){ window._pronStream.getTracks().forEach(t=>t.stop()); window._pronStream=null; } }catch(_){}
+
+  const result = comparePronunciation(pronTargetText, spoken);
+  showPronResult(result);
+}
+
+function showPronResult(result){
+  const box = $("pronResultBox");
+  if(!box) return;
+  box.classList.remove("hidden");
+  const color = result.pct>=90 ? "var(--success)" : result.pct>=70 ? "#f59e0b" : "#dc2626";
+  const wrongHtml = result.wrong.length
+    ? `<p style="margin:8px 0 4px;font-weight:600">Kata yang masih kurang tepat:</p>
+       <div class="pron-wrong-list">${result.wrong.map(w=>`<span class="pron-wrong-word">${w}</span>`).join("")}</div>`
+    : `<p style="color:var(--success);margin:8px 0">Semua kata terdeteksi dengan baik! 🎉</p>`;
+  box.innerHTML = `
+    <div style="text-align:center;margin-bottom:8px">
+      <div style="font-size:2rem;font-weight:800;color:${color}">${result.pct}%</div>
+      <div style="font-size:.9rem;color:var(--muted)">${result.matched}/${result.total} kata cocok</div>
+    </div>
+    <p style="font-size:.85rem"><strong>Yang terdengar:</strong> <em>${result.spoken || "(tidak terdeteksi)"}</em></p>
+    <p style="font-size:.85rem"><strong>Target:</strong> ${pronTargetText}</p>
+    ${wrongHtml}
+    <p class="offline-note" style="margin-top:10px">Skor hanya di perangkatmu (tidak diupload). Recognition memakai model browser (Chrome/Edge terbaik untuk de-DE).</p>
+  `;
+  $("btnPronRetry").classList.remove("hidden");
+  // simpan skor lokal opsional
+  try{
+    const key = "adp_pron_" + normalizeDe(pronTargetText).slice(0,40);
+    const hist = JSON.parse(localStorage.getItem(key)||"[]");
+    hist.push({t:Date.now(), pct:result.pct});
+    localStorage.setItem(key, JSON.stringify(hist.slice(-10)));
+  }catch(_){}
+  if(result.pct>=90) toast("Pengucapan bagus!");
+  else toast("Coba lagi — fokus ke kata yang masih salah");
+}
+
+/* Challenges menu */
+async function renderPronounceChallenges(){
+  const box = $("pronounceChallengeList");
+  if(!box) return;
+  try{
+    const res = await fetch("data/pronunciation-challenges.json");
+    if(!res.ok) throw 0;
+    const data = await res.json();
+    box.innerHTML = (data.levels||[]).map(lv=>{
+      const items = (lv.items||[]).map((it,idx)=>`
+        <div class="pron-challenge-item">
+          <div class="de">${it.de}</div>
+          ${it.id?`<div class="id" style="font-size:.8rem;margin-top:2px">${it.id}</div>`:""}
+          <div style="display:flex;gap:8px;margin-top:8px;align-items:center">
+            <button type="button" class="btn btn-primary btn-sm btn-chal-start" data-text="${String(it.de).replace(/"/g,"&quot;")}" data-hint="${String(it.id||"").replace(/"/g,"&quot;")}">🎤 Latih</button>
+            <span class="muted-sm">${(String(it.de).split(/\s+/).filter(Boolean).length)} kata</span>
+          </div>
+        </div>`).join("");
+      return `<div class="card"><h3>${lv.emoji||""} ${lv.name}</h3><p class="muted-sm">${lv.desc||""}</p>${items}</div>`;
+    }).join("");
+    box.querySelectorAll(".btn-chal-start").forEach(btn=>{
+      btn.onclick = ()=> openPronouncePractice(btn.dataset.text, {hintId: btn.dataset.hint||""});
+    });
+  }catch(e){
+    box.innerHTML = "<p style='color:var(--muted)'>Gagal memuat challenge. Pastikan data/pronunciation-challenges.json ada.</p>";
+  }
+}
 
 
 /* ========== SOUND + FEEDBACK ANIMATION (style from ayahelang/tes) ========== */
@@ -2405,6 +2697,13 @@ async function init(){
   });
 
   // password visibility toggles
+  // Pronunciation modal
+  if($("btnPronStart")) $("btnPronStart").onclick = ()=> startPronounceRecording();
+  if($("btnPronStop")) $("btnPronStop").onclick = ()=>{ try{ if(pronRec) pronRec.stop(); }catch(_){ finishPronounceRecording(); } };
+  if($("btnPronRetry")) $("btnPronRetry").onclick = ()=> openPronouncePractice(pronTargetText);
+  if($("btnPronClose")) $("btnPronClose").onclick = ()=> closePronounceModal();
+  if($("pronounceModal")) $("pronounceModal").addEventListener("click", e=>{ if(e.target.id==="pronounceModal") closePronounceModal(); });
+
   initPasswordToggles();
 
   // draggable traktir kopi button
@@ -2427,8 +2726,9 @@ async function init(){
     const p=n.dataset.page;
     if(p==="progress"){renderProgress();page("progress")}
     else if(p==="profile"){renderProfile();page("profile")}
-    else if(p==="about")page("about");
-    else if(p==="home"){renderLevels();page("home")}
+    else if(p==="about")page("about")
+    else if(p==="pronounce"){renderPronounceChallenges();page("pronounce")}
+    else if(p==="home"){renderLevels();renderMocks();page("home")}
   });
 }
 
