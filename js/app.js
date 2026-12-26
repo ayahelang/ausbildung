@@ -772,13 +772,21 @@ function openLevel(levelId){
   $("levelTitle").textContent=lv.emoji+" "+lv.name;$("levelSubtitle").textContent=lv.nameId;
   let unlocked=true;
   $("sessionList").innerHTML=lv.sessions.map((s,idx)=>{
-    const p=progress[s.id]||{}, done=!!p.completed;
-    if(idx>0)unlocked=!!(progress[lv.sessions[idx-1].id]?.completed);
-    const locked=!unlocked&&!done;
+    const p=progress[s.id]||{};
+    const done=!!p.completed;                    // hanya true jika skor ≥90%
+    const forcedOpen=!!p.unlockedByCode;
+    if(idx>0){
+      const prev=progress[lv.sessions[idx-1].id]||{};
+      unlocked = !!(prev.completed || prev.unlockedByCode);
+    }
+    const locked = !unlocked && !done && !forcedOpen;
+    const scoreColor = (p.posttest!=null && p.posttest>=90) ? "var(--success)" : "#b45309";
     return`<div class="session-item ${done?"done":""} ${locked?"locked":""}" data-sid="${s.id}" data-locked="${locked}">
       <div class="session-num">${done?"✓":s.order}</div>
       <div class="session-info"><h4>${s.titleId}</h4><p>${s.title} · ${s.duration}</p>
-      ${p.posttest!=null?`<p style="color:var(--success);font-size:.8rem">Post-test: ${p.posttest}%</p>`:""}</div>
+      ${p.posttest!=null?`<p style="color:${scoreColor};font-size:.8rem">Post-test: ${p.posttest}%</p>`:""}
+      ${forcedOpen&&!done?`<p style="color:#7c3aed;font-size:.78rem">🔓 Dibuka via kode (belum lulus skor ≥90%)</p>`:""}
+      </div>
       ${locked?'<span style="margin-left:auto;color:#94a3b8">🔒</span>':""}</div>`;
   }).join("");
   $("sessionList").querySelectorAll(".session-item").forEach(el=>{
@@ -926,15 +934,14 @@ function showUnlockModal(sid){
 async function useUnlockCode(code,sid){
   const res=await api("useUnlockCode",{code:code.trim(),name:currentUser.name});
   if(!res.ok)return toast(res.msg||"Kode tidak valid");
-  // force unlock this session and mark previous as completed if needed
+  // Hanya buka akses, JANGAN set completed=true → progress bar & centang hijau hanya dari skor ≥90%
   if(!progress[sid])progress[sid]={};
-  progress[sid].completed=true;
   progress[sid].unlockedByCode=true;
   progress[sid].posttest=progress[sid].posttest??0;
   saveLocal();
-  // Sync unlock to database (type=unlock) so it persists across devices
-  api("saveProgress",{name:currentUser.name,sessionId:sid,type:"unlock",score:100}).catch(()=>{});
-  toast("Sesi berhasil dibuka dengan kode! ✅");
+  // Sync unlock ke database (score 0 agar tidak dianggap lulus)
+  api("saveProgress",{name:currentUser.name,sessionId:sid,type:"unlock",score:0}).catch(()=>{});
+  toast("Sesi berhasil dibuka dengan kode! ✅ (centang hijau tetap butuh skor ≥90%)");
   // re-render level
   const lv=curriculum.levels.find(l=>l.sessions.some(s=>s.id===sid));
   if(lv)openLevel(lv.id);
@@ -1051,12 +1058,30 @@ async function renderMocks(){
     const list=await res.json();
     box.innerHTML=list.map(m=>{
       const isSp = m.mode==="sprechen" || String(m.id).startsWith("sprechen-");
+      const p = progress[m.id] || {};
+      const score = isSp ? p.sprechen : p.mock;
+      const passed = isSp
+        ? (p.sprechenPassed || (score!=null && score>=90))
+        : (p.mockPassed || (score!=null && score>=90));
+      // Progress bar akurat: 0% jika belum, skor aktual jika sudah, 100% HANYA jika lulus ≥90%
+      const pct = score==null ? 0 : Math.min(100, Math.max(0, Number(score)||0));
+      const barColor = passed ? "var(--success)" : (score!=null ? "#f59e0b" : "var(--border)");
       const meta = isSp ? `${m.count} tugas lisan` : `${m.count} soal`;
-      const prereq = m.prereq ? `<p style="font-size:.8rem;color:#0369a1;margin-top:6px">📚 Prasyarat: ${m.prereq}</p>` : "";
-      return `<div class="mock-card" data-mid="${m.id}" data-mode="${isSp?"sprechen":"written"}">
+      const prereq = m.prereq ? `<p style="font-size:.78rem;color:#0369a1;margin-top:4px">📚 ${m.prereq}</p>` : "";
+      const scoreLine = score!=null
+        ? `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:.82rem">
+             <span style="color:${passed?"var(--success)":"#b45309"};font-weight:600">${passed?"✅ Lulus":"Skor"}: ${score}%</span>
+             <span style="color:var(--muted)">${passed?"Target tercapai":"Target ≥90%"}</span>
+           </div>`
+        : `<div style="margin-top:8px;font-size:.8rem;color:var(--muted)">Belum dikerjakan</div>`;
+      return `<div class="mock-card ${passed?"mock-passed":""}" data-mid="${m.id}" data-mode="${isSp?"sprechen":"written"}">
       <h4>${m.level} · ${m.title}</h4>
       <p>${meta} · target ≥ ${m.passScore}% · ${m.description}</p>
       ${prereq}
+      ${scoreLine}
+      <div class="progress-bar" style="margin-top:8px">
+        <div class="progress-fill" style="width:${pct}%;background:${barColor}"></div>
+      </div>
     </div>`;
     }).join("");
     box.querySelectorAll(".mock-card").forEach(el=>{

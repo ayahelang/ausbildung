@@ -683,3 +683,17 @@ body, .question-text, .option, .de, .tts-word, .lesson-section, input, textarea 
 }
 .btn-sm { padding: 6px 12px; font-size: .85rem; }
 .tts-player-bar .btn { min-width: 110px; }
+
+
+/* Progress akurat Mock & Sprechen */
+.mock-card.mock-passed {
+  border-color: #22c55e;
+  background: #f0fdf4;
+}
+.mock-card .progress-bar {
+  height: 5px;
+  margin-top: 8px;
+}
+.mock-card .progress-fill {
+  transition: width .4s ease;
+}
