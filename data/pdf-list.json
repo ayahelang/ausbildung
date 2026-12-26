@@ -1,26 +1,76 @@
 {
   "title": "Materi PDF Rujukan (Google Drive)",
-  "note": "Klik nama file untuk buka full screen. Ganti URL di bawah dengan link share Google Drive milikmu.",
+  "note": "Klik nama file untuk membuka full screen. File disimpan di Google Drive.",
   "files": [
     {
-      "name": "Materi A1 – Contoh.pdf",
-      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_A1/view",
+      "name": "A1 – Modellsatz (SD1)",
+      "url": "https://drive.google.com/file/d/1pRBTBixuuRBwH1igRdnF4uNjzMuInvXY/view",
       "level": "A1"
     },
     {
-      "name": "Materi A2 – Contoh.pdf",
-      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_A2/view",
+      "name": "A1 – Übungssatz 01",
+      "url": "https://drive.google.com/file/d/1UcKObRsc6BiA6GeChcjiMsC3Yt-oxt4j/view",
+      "level": "A1"
+    },
+    {
+      "name": "A1 – Übungssatz 02",
+      "url": "https://drive.google.com/file/d/1YvsLAVPFqmX8Zg68PGuZs2FLA9oKFKCP/view",
+      "level": "A1"
+    },
+    {
+      "name": "A2 – Modellsatz Erwachsene",
+      "url": "https://drive.google.com/file/d/1Bs0QmNoufCoQ1mCmwkjZnJKhhe6g59LO/view",
       "level": "A2"
     },
     {
-      "name": "Materi B1 – Contoh.pdf",
-      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_B1/view",
+      "name": "A2 – Modellsatz Jugendliche",
+      "url": "https://drive.google.com/file/d/1NILGqtzutW-BLRKGBi0uqSCK2nZQRYrh/view",
+      "level": "A2"
+    },
+    {
+      "name": "A2 – Übungssatz Erwachsene",
+      "url": "https://drive.google.com/file/d/1bAsYPIIco1Ase7RUjHOcoXjeC1FOQV0g/view",
+      "level": "A2"
+    },
+    {
+      "name": "A2 – Übungssatz Jugendliche",
+      "url": "https://drive.google.com/file/d/1EphtRsYTP0O-A9WezSjnAumigjhWePYl/view",
+      "level": "A2"
+    },
+    {
+      "name": "B1 – Modellsatz Erwachsene",
+      "url": "https://drive.google.com/file/d/1SFtWvXZBiVJy8YsjuV6RCOqiXvyKYyIL/view",
       "level": "B1"
     },
     {
-      "name": "Materi B2 – Contoh.pdf",
-      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_B2/view",
+      "name": "B1 – Modellsatz Jugend",
+      "url": "https://drive.google.com/file/d/1RcWFXX9LcMxZgoR-tH-dh57gaA5CjwTg/view",
+      "level": "B1"
+    },
+    {
+      "name": "B1 – Übungssatz Erwachsene",
+      "url": "https://drive.google.com/file/d/1mQljnLpMb1CqWCWLJICIOb_2meEWHlc0/view",
+      "level": "B1"
+    },
+    {
+      "name": "B1 – Übungssatz Jugendliche",
+      "url": "https://drive.google.com/file/d/1A9_PKKoTigZXvgxDoxq9ElzC8H7jYRnW/view",
+      "level": "B1"
+    },
+    {
+      "name": "B2 – Modellsatz Jugendliche",
+      "url": "https://drive.google.com/file/d/17URZfEbxL_0XEke-gukOQiMmD9gsyvd_/view",
       "level": "B2"
+    },
+    {
+      "name": "Fit in Deutsch 1 – Übungssatz 01",
+      "url": "https://drive.google.com/file/d/1NYtZDMj2CL-cXnhPYZIGbcIxJhfQGS6R/view",
+      "level": "A1"
+    },
+    {
+      "name": "Fit in Deutsch 1 – Übungssatz 02",
+      "url": "https://drive.google.com/file/d/11Fszt2i7TtQjVO5jSWqhrU5qn9UOWX57/view",
+      "level": "A1"
     }
   ]
 }

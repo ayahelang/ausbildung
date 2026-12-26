@@ -1,0 +1,12 @@
+REVISI TERBARU – Bahan Recommended + PDF Google Drive (sudah terisi)
+
+File yang diubah:
+- data/pdf-list.json          → sudah diisi dengan semua PDF dari folder Drive kamu
+- data/recommended-links.json → semua link A1–B2 + umum (sudah ada)
+
+Cara pasang:
+1. Copy kedua file JSON di atas ke folder data/ project kamu.
+2. Ikuti PANDUAN-LENGKAP.txt untuk menambahkan HTML + JS
+   (agar card Recommended dan card PDF muncul di beranda + viewer full screen).
+
+PDF akan terbuka full screen via Google Drive preview.
