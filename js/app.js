@@ -3036,7 +3036,7 @@ function openPdfFullscreen(url, name){
   let embed = url;
   if(url.includes("drive.google.com/file/d/")){
     const m = url.match(/\/d\/([^\/]+)/);
-    if(m) embed = `https://drive.google.com/file/d/${m[1]}/preview`;
+    if(m) embed = "https://drive.google.com/file/d/" + m[1] + "/preview";
   }
   const modal = document.getElementById("pdfViewerModal");
   const frame = document.getElementById("pdfViewerFrame");
@@ -3047,13 +3047,19 @@ function openPdfFullscreen(url, name){
   modal.classList.remove("hidden");
   modal.style.display = "flex";
   document.body.style.overflow = "hidden";
+  // pastikan tombol close selalu aktif
+  const btn = document.getElementById("btnClosePdf");
+  if(btn) btn.onclick = closePdfViewer;
 }
 
 function closePdfViewer(){
   const modal = document.getElementById("pdfViewerModal");
   const frame = document.getElementById("pdfViewerFrame");
-  if(modal){ modal.classList.add("hidden"); modal.style.display = ""; }
-  if(frame) frame.src = "";
+  if(modal){
+    modal.classList.add("hidden");
+    modal.style.display = "none";
+  }
+  if(frame) frame.src = "about:blank";
   document.body.style.overflow = "";
 }
 
@@ -3061,6 +3067,17 @@ function refreshHomeExtras(){
   renderRecommended();
   renderPdfList();
 }
+
+// Tutup dengan tombol X atau tekan Escape
+document.addEventListener("click", function(e){
+  if(e.target && (e.target.id === "btnClosePdf" || e.target.closest("#btnClosePdf"))){
+    e.preventDefault();
+    closePdfViewer();
+  }
+});
+document.addEventListener("keydown", function(e){
+  if(e.key === "Escape") closePdfViewer();
+});
 
 // Auto-call when home is shown
 const _origPage = window.page;
@@ -3070,4 +3087,3 @@ if(typeof page === "function"){
     if(p === "home") setTimeout(refreshHomeExtras, 50);
   };
 }
-document.getElementById("btnClosePdf")?.addEventListener("click", closePdfViewer);
