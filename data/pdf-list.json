@@ -1,0 +1,10 @@
+{
+  "title": "Materi PDF Rujukan",
+  "note": "Letakkan file PDF di folder /pdf/ lalu daftar di sini. Viewer full screen siap pakai.",
+  "files": [
+    { "name": "Contoh Materi A1.pdf", "file": "pdf/contoh-a1.pdf", "level": "A1" },
+    { "name": "Contoh Materi A2.pdf", "file": "pdf/contoh-a2.pdf", "level": "A2" },
+    { "name": "Contoh Materi B1.pdf", "file": "pdf/contoh-b1.pdf", "level": "B1" },
+    { "name": "Contoh Materi B2.pdf", "file": "pdf/contoh-b2.pdf", "level": "B2" }
+  ]
+}

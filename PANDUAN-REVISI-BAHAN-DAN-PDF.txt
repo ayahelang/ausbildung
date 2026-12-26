@@ -1,0 +1,111 @@
+# Bahan Belajar & Tes Recommended + Viewer PDF Full Screen
+
+## File yang ditambahkan
+- data/recommended-links.json
+- data/pdf-list.json
+- (snippet HTML & JS di bawah)
+
+## Cara pakai PDF
+1. Buat folder `pdf/` di root project.
+2. Upload file PDF kamu ke folder itu.
+3. Edit `data/pdf-list.json` → sesuaikan nama & path file.
+4. Card “Materi PDF Rujukan” akan muncul di beranda. Klik file → buka full screen.
+
+## Snippet yang perlu ditambahkan
+
+### 1. Di index.html (sebelum </body> atau di dalam section home)
+Tambahkan modal PDF viewer:
+
+```html
+<!-- PDF FULLSCREEN VIEWER -->
+<div id="pdfViewerModal" class="hidden" style="position:fixed;inset:0;z-index:9999;background:#000;display:flex;flex-direction:column">
+  <div style="padding:10px;background:#1e293b;color:#fff;display:flex;justify-content:space-between;align-items:center">
+    <span id="pdfViewerTitle">PDF</span>
+    <button id="btnClosePdf" class="btn btn-outline" style="color:#fff;border-color:#fff">✕ Tutup</button>
+  </div>
+  <iframe id="pdfViewerFrame" style="flex:1;width:100%;border:none;background:#fff"></iframe>
+</div>
+```
+
+### 2. Di js/app.js (tambahkan fungsi ini)
+```javascript
+async function renderRecommended(){
+  const box = document.getElementById("recommendedBox");
+  if(!box) return;
+  try{
+    const res = await fetch("data/recommended-links.json");
+    const data = await res.json();
+    let html = `<div class="card"><h3>📚 Bahan Belajar & Tes Recommended</h3>`;
+    html += `<p class="muted-sm">Sumber resmi & berkualitas tinggi.</p>`;
+    html += `<h4 style="margin:12px 0 6px">Umum</h4>`;
+    data.general.forEach(g=>{
+      html += `<a class="btn btn-outline btn-sm" style="margin:4px;display:inline-block" href="${g.url}" target="_blank" rel="noopener">${g.name}</a>`;
+    });
+    ["A1","A2","B1","B2"].forEach(lv=>{
+      html += `<h4 style="margin:14px 0 6px">${lv}</h4>`;
+      (data.levels[lv]||[]).forEach(item=>{
+        html += `<a class="btn btn-primary btn-sm" style="margin:4px;display:inline-block" href="${item.url}" target="_blank" rel="noopener">${item.skill}</a>`;
+      });
+    });
+    html += `</div>`;
+    box.innerHTML = html;
+  }catch(e){ box.innerHTML = "<p>Gagal memuat daftar recommended.</p>"; }
+}
+
+async function renderPdfList(){
+  const box = document.getElementById("pdfBox");
+  if(!box) return;
+  try{
+    const res = await fetch("data/pdf-list.json");
+    const data = await res.json();
+    let html = `<div class="card"><h3>📄 Materi PDF Rujukan</h3><p class="muted-sm">${data.note||""}</p>`;
+    data.files.forEach(f=>{
+      html += `<button class="btn btn-outline btn-sm btn-open-pdf" data-file="${f.file}" data-name="${f.name}" style="margin:4px">${f.level||""} · ${f.name}</button>`;
+    });
+    html += `</div>`;
+    box.innerHTML = html;
+    box.querySelectorAll(".btn-open-pdf").forEach(btn=>{
+      btn.onclick = ()=> openPdfFullscreen(btn.dataset.file, btn.dataset.name);
+    });
+  }catch(e){ box.innerHTML = "<p class='muted-sm'>Belum ada daftar PDF. Tambahkan file di folder pdf/ dan edit data/pdf-list.json</p>"; }
+}
+
+function openPdfFullscreen(file, name){
+  const modal = document.getElementById("pdfViewerModal");
+  const frame = document.getElementById("pdfViewerFrame");
+  const title = document.getElementById("pdfViewerTitle");
+  if(!modal || !frame) return;
+  title.textContent = name || "PDF";
+  frame.src = file;
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  document.body.style.overflow = "hidden";
+}
+
+function closePdfViewer(){
+  const modal = document.getElementById("pdfViewerModal");
+  const frame = document.getElementById("pdfViewerFrame");
+  if(modal){ modal.classList.add("hidden"); modal.style.display = ""; }
+  if(frame) frame.src = "";
+  document.body.style.overflow = "";
+}
+
+// Panggil saat home aktif
+// di dalam fungsi yang sudah memanggil renderLevels() / renderMocks(), tambahkan:
+// renderRecommended();
+// renderPdfList();
+```
+
+### 3. Di index.html (di dalam section home, setelah levelList atau mock)
+```html
+<div id="recommendedBox"></div>
+<div id="pdfBox"></div>
+```
+
+### 4. Event close
+Tambahkan di init:
+```javascript
+document.getElementById("btnClosePdf")?.addEventListener("click", closePdfViewer);
+```
+
+Setelah ditambahkan, card akan muncul di beranda.

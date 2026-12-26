@@ -1,0 +1,34 @@
+{
+  "title": "Bahan Belajar & Tes Recommended",
+  "general": [
+    { "name": "Zertifly Dashboard", "url": "https://www.zertifly.com/id/dashboard", "desc": "Dashboard latihan & tes" },
+    { "name": "Deutsche Welle – Learn German", "url": "https://learngerman.dw.com/id", "desc": "Materi gratis DW (Indonesia)" },
+    { "name": "Deutsch-Prüfung (Goethe)", "url": "https://deutsch-pruefung.de/de/goethe", "desc": "Info & latihan ujian Goethe" },
+    { "name": "Goethe-Institut Jakarta – Prüfung", "url": "https://www.goethe.de/ins/id/id/sta/jak/prf.html", "desc": "Info ujian resmi Goethe Jakarta" }
+  ],
+  "levels": {
+    "A1": [
+      { "skill": "Hören", "url": "https://bfu.goethe.de/a1_sd1/hoeren.php" },
+      { "skill": "Lesen", "url": "https://bfu.goethe.de/a1_sd1/lesen.php" },
+      { "skill": "Schreiben", "url": "https://bfu.goethe.de/a1_sd1/schreiben.php" }
+    ],
+    "A2": [
+      { "skill": "Lesen", "url": "https://bfu.goethe.de/a2_mod_2MX5/lesen.php" },
+      { "skill": "Hören", "url": "https://bfu.goethe.de/a2_mod_2MX5/hoeren.php" },
+      { "skill": "Schreiben", "url": "https://bfu.goethe.de/a2_mod_2MX5/schreiben.php" },
+      { "skill": "Sprechen", "url": "https://bfu.goethe.de/a2_mod_2MX5/sprechen.php" }
+    ],
+    "B1": [
+      { "skill": "Lesen", "url": "https://bfu.goethe.de/b1_mod/lesen.php" },
+      { "skill": "Hören", "url": "https://bfu.goethe.de/b1_mod/hoeren.php" },
+      { "skill": "Schreiben", "url": "https://bfu.goethe.de/b1_mod/schreiben.php" },
+      { "skill": "Sprechen", "url": "https://bfu.goethe.de/b1_mod/sprechen.php" }
+    ],
+    "B2": [
+      { "skill": "Lesen", "url": "https://bfu.goethe.de/b2_mod_2MX6/lesen.php" },
+      { "skill": "Hören", "url": "https://bfu.goethe.de/b2_mod_2MX6/hoeren.php" },
+      { "skill": "Schreiben", "url": "https://bfu.goethe.de/b2_mod_2MX6/schreiben.php" },
+      { "skill": "Sprechen", "url": "https://bfu.goethe.de/b2_mod_2MX6/sprechen.php" }
+    ]
+  }
+}
