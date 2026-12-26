@@ -185,6 +185,9 @@
       <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal + simulasi modul + <strong>Sprechen</strong>. Target latihan ≥ 90%. Skor tersimpan di database.</p>
       <div id="mockExamList" class="mock-grid"></div>
     </div>
+
+    <div id="recommendedBox"></div>
+    <div id="pdfBox"></div>
 </section>
 
   <!-- LEVEL -->
@@ -417,5 +420,15 @@
 
 <div id="confetti" aria-hidden="true"></div>
 <div id="reactOverlay" class="react-overlay" aria-hidden="true"></div>
+
+<!-- PDF FULLSCREEN VIEWER -->
+<div id="pdfViewerModal" class="hidden" style="position:fixed;inset:0;z-index:9999;background:#000;display:flex;flex-direction:column">
+  <div style="padding:10px 14px;background:#1e293b;color:#fff;display:flex;justify-content:space-between;align-items:center">
+    <span id="pdfViewerTitle">PDF</span>
+    <button id="btnClosePdf" class="btn btn-outline" style="color:#fff;border-color:#fff">✕ Tutup</button>
+  </div>
+  <iframe id="pdfViewerFrame" style="flex:1;width:100%;border:none;background:#fff" allowfullscreen></iframe>
+</div>
+
 </body>
 </html>

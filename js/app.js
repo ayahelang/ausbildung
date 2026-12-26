@@ -744,7 +744,7 @@ function updateUserChip(expand){
 }
 function enterApp(){
   updateUserChip(false);
-  page("home");renderLevels();renderMocks();
+  page("home");renderLevels();renderMocks();refreshHomeExtras();
 }
 function logout(){
   currentUser=null;progress={};adminToken=null;
@@ -2811,7 +2811,7 @@ async function init(){
     else if(p==="profile"){renderProfile();page("profile")}
     else if(p==="about")page("about")
     else if(p==="pronounce"){renderPronounceChallenges();page("pronounce")}
-    else if(p==="home"){renderLevels();renderMocks();page("home")}
+    else if(p==="home"){renderLevels();renderMocks();refreshHomeExtras();page("home")}
   });
 }
 
@@ -2981,3 +2981,93 @@ function initPasswordToggles(){
 
 document.addEventListener("DOMContentLoaded",init);
 })();
+
+
+/* ========== BAHAN RECOMMENDED + PDF DRIVE ========== */
+async function renderRecommended(){
+  const box = document.getElementById("recommendedBox");
+  if(!box) return;
+  try{
+    const res = await fetch("data/recommended-links.json");
+    if(!res.ok) throw 0;
+    const data = await res.json();
+    let html = `<div class="card"><h3>📚 Bahan Belajar dan Tes Recommended</h3>
+      <p class="muted-sm">Sumber resmi Goethe, DW, dan platform latihan berkualitas.</p>
+      <h4 style="margin:12px 0 6px">Umum</h4>`;
+    data.general.forEach(g=>{
+      html += `<a class="btn btn-outline btn-sm" style="margin:4px 6px 4px 0;display:inline-block" href="${g.url}" target="_blank" rel="noopener">${g.name}</a>`;
+    });
+    ["A1","A2","B1","B2"].forEach(lv=>{
+      html += `<h4 style="margin:16px 0 6px">${lv}</h4>`;
+      (data.levels[lv]||[]).forEach(item=>{
+        html += `<a class="btn btn-primary btn-sm" style="margin:4px 6px 4px 0;display:inline-block" href="${item.url}" target="_blank" rel="noopener">${item.skill}</a>`;
+      });
+    });
+    html += `</div>`;
+    box.innerHTML = html;
+  }catch(e){
+    box.innerHTML = `<div class="card"><p style="color:var(--muted)">Gagal memuat daftar recommended.</p></div>`;
+  }
+}
+
+async function renderPdfList(){
+  const box = document.getElementById("pdfBox");
+  if(!box) return;
+  try{
+    const res = await fetch("data/pdf-list.json");
+    if(!res.ok) throw 0;
+    const data = await res.json();
+    let html = `<div class="card"><h3>📄 Materi PDF Rujukan</h3>
+      <p class="muted-sm">${data.note||"Klik untuk buka full screen"}</p>`;
+    data.files.forEach(f=>{
+      html += `<button class="btn btn-outline btn-sm btn-open-pdf" data-url="${f.url}" data-name="${f.name}" style="margin:4px 6px 4px 0">${f.level||""} · ${f.name}</button>`;
+    });
+    html += `</div>`;
+    box.innerHTML = html;
+    box.querySelectorAll(".btn-open-pdf").forEach(btn=>{
+      btn.onclick = ()=> openPdfFullscreen(btn.dataset.url, btn.dataset.name);
+    });
+  }catch(e){
+    box.innerHTML = `<div class="card"><p class="muted-sm">Belum ada daftar PDF.</p></div>`;
+  }
+}
+
+function openPdfFullscreen(url, name){
+  let embed = url;
+  if(url.includes("drive.google.com/file/d/")){
+    const m = url.match(/\/d\/([^\/]+)/);
+    if(m) embed = `https://drive.google.com/file/d/${m[1]}/preview`;
+  }
+  const modal = document.getElementById("pdfViewerModal");
+  const frame = document.getElementById("pdfViewerFrame");
+  const title = document.getElementById("pdfViewerTitle");
+  if(!modal || !frame) return;
+  title.textContent = name || "PDF";
+  frame.src = embed;
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  document.body.style.overflow = "hidden";
+}
+
+function closePdfViewer(){
+  const modal = document.getElementById("pdfViewerModal");
+  const frame = document.getElementById("pdfViewerFrame");
+  if(modal){ modal.classList.add("hidden"); modal.style.display = ""; }
+  if(frame) frame.src = "";
+  document.body.style.overflow = "";
+}
+
+function refreshHomeExtras(){
+  renderRecommended();
+  renderPdfList();
+}
+
+// Auto-call when home is shown
+const _origPage = window.page;
+if(typeof page === "function"){
+  window.page = function(p){
+    _origPage(p);
+    if(p === "home") setTimeout(refreshHomeExtras, 50);
+  };
+}
+document.getElementById("btnClosePdf")?.addEventListener("click", closePdfViewer);
