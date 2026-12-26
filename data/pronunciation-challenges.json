@@ -1,52 +1,42 @@
 {
   "title": "Latihan Pengucapan A1–B2",
-  "note": "Maks 25 kata per item. Skor ≥90% disimpan ke database.",
+  "note": "Kalimat lebih panjang (target 16–25 kata). Skor terbaik disimpan ke database. Target ≥90% agar termotivasi.",
   "levels": [
     {
       "id": "a1",
       "name": "A1 · Dasar",
       "emoji": "🌱",
-      "desc": "Salam, perkenalan, angka, tempat.",
+      "desc": "Salam, perkenalan, tempat, kebutuhan sederhana.",
       "items": [
         {
-          "de": "Guten Tag, ich heiße Anna.",
-          "id": "Selamat siang, nama saya Anna.",
+          "de": "Guten Tag, mein Name ist Anna Müller und ich komme aus Indonesien. Ich wohne jetzt in Jakarta und ich lerne seit drei Monaten Deutsch.",
+          "id": "Selamat siang, nama saya Anna Müller dan saya berasal dari Indonesia. Saya tinggal di Jakarta dan sudah belajar bahasa Jerman selama tiga bulan.",
           "cid": "pron-a1-0"
         },
         {
-          "de": "Ich komme aus Indonesien.",
-          "id": "Saya berasal dari Indonesia.",
+          "de": "Ich heiße Budi Santoso, ich bin zwanzig Jahre alt und ich komme aus Surabaya. Ich möchte in Deutschland eine Ausbildung im Hotel machen.",
+          "id": "Nama saya Budi Santoso, saya dua puluh tahun dan berasal dari Surabaya. Saya ingin mengikuti Ausbildung di bidang hotel di Jerman.",
           "cid": "pron-a1-1"
         },
         {
-          "de": "Woher kommst du?",
-          "id": "Dari mana kamu?",
+          "de": "Entschuldigung, können Sie mir bitte sagen, wo der Bahnhof ist? Ich suche den Zug nach Berlin und ich bin schon etwas spät.",
+          "id": "Permisi, bisakah Anda memberitahu di mana stasiunnya? Saya mencari kereta ke Berlin dan saya sudah agak terlambat.",
           "cid": "pron-a1-2"
         },
         {
-          "de": "Ich wohne in Jakarta.",
-          "id": "Saya tinggal di Jakarta.",
+          "de": "Ich möchte bitte einen Kaffee und ein Stück Apfelkuchen. Wie viel kostet das zusammen und kann ich auch mit Karte bezahlen?",
+          "id": "Saya ingin satu kopi dan sepotong kue apel. Berapa totalnya dan apakah saya bisa bayar dengan kartu?",
           "cid": "pron-a1-3"
         },
         {
-          "de": "Können Sie mir bitte helfen?",
-          "id": "Bisakah Anda membantu saya?",
+          "de": "Können Sie mir bitte helfen? Ich verstehe die Frage nicht und ich brauche eine einfache Erklärung auf Deutsch.",
+          "id": "Bisakah Anda membantu saya? Saya tidak mengerti pertanyaannya dan saya butuh penjelasan sederhana dalam bahasa Jerman.",
           "cid": "pron-a1-4"
         },
         {
-          "de": "Entschuldigung, wo ist der Bahnhof?",
-          "id": "Permisi, di mana stasiun?",
+          "de": "Ich wohne in einer kleinen Wohnung in der Stadtmitte von Jakarta. Die Wohnung ist günstig und liegt sehr nah am Bahnhof.",
+          "id": "Saya tinggal di apartemen kecil di pusat kota Jakarta. Apartemennya murah dan letaknya sangat dekat stasiun.",
           "cid": "pron-a1-5"
-        },
-        {
-          "de": "Ich möchte einen Kaffee, bitte.",
-          "id": "Saya ingin kopi, tolong.",
-          "cid": "pron-a1-6"
-        },
-        {
-          "de": "Wie spät ist es?",
-          "id": "Jam berapa sekarang?",
-          "cid": "pron-a1-7"
         }
       ]
     },
@@ -57,92 +47,72 @@
       "desc": "Pengalaman, rencana, pendapat sederhana.",
       "items": [
         {
-          "de": "Am Wochenende habe ich Fußball gespielt.",
-          "id": "Akhir pekan saya main bola.",
+          "de": "Am letzten Wochenende habe ich mit meinen Freunden Fußball gespielt und danach sind wir zusammen in ein Café gegangen.",
+          "id": "Akhir pekan lalu saya bermain bola dengan teman-teman lalu kami pergi ke kafe bersama.",
           "cid": "pron-a2-0"
         },
         {
-          "de": "Ich bin nach Hause gegangen.",
-          "id": "Saya pulang ke rumah.",
+          "de": "Letztes Jahr bin ich mit meiner Familie nach Bali gefahren und wir haben dort viele schöne Strände und Tempel gesehen.",
+          "id": "Tahun lalu saya pergi ke Bali bersama keluarga dan kami melihat banyak pantai dan pura yang indah.",
           "cid": "pron-a2-1"
         },
         {
-          "de": "Sollen wir ins Kino gehen?",
-          "id": "Maukah kita ke bioskop?",
+          "de": "Meiner Meinung nach ist es eine sehr gute Idee, jeden Tag mindestens zwanzig Minuten Deutsch zu lernen.",
+          "id": "Menurut saya ide yang sangat bagus untuk belajar bahasa Jerman minimal dua puluh menit setiap hari.",
           "cid": "pron-a2-2"
         },
         {
-          "de": "Wie wäre es mit einem Spaziergang?",
-          "id": "Bagaimana kalau jalan-jalan?",
+          "de": "Ein großer Vorteil der Ausbildung ist, dass man gleichzeitig arbeitet und viel praktisches Wissen im Betrieb lernt.",
+          "id": "Keuntungan besar dari Ausbildung adalah bekerja sambil belajar banyak pengetahuan praktis di perusahaan.",
           "cid": "pron-a2-3"
         },
         {
-          "de": "Meiner Meinung nach ist das eine gute Idee.",
-          "id": "Menurut saya itu ide bagus.",
+          "de": "Ich möchte nächstes Jahr nach Deutschland reisen und dort eine Ausbildung im Bereich Hotellerie und Gastronomie machen.",
+          "id": "Saya ingin tahun depan pergi ke Jerman dan mengikuti Ausbildung di bidang perhotelan dan gastronomi.",
           "cid": "pron-a2-4"
         },
         {
-          "de": "Ein Vorteil ist, dass man viel lernt.",
-          "id": "Salah satu keuntungannya adalah banyak belajar.",
+          "de": "Wie wäre es, wenn wir am Samstagnachmittag zusammen ins Kino gehen und danach noch etwas essen gehen?",
+          "id": "Bagaimana kalau Sabtu sore kita pergi ke bioskop bersama lalu makan sesuatu setelahnya?",
           "cid": "pron-a2-5"
-        },
-        {
-          "de": "Ich habe Bauchschmerzen und brauche einen Arzt.",
-          "id": "Saya sakit perut dan butuh dokter.",
-          "cid": "pron-a2-6"
-        },
-        {
-          "de": "Nächste Woche beginne ich meine Ausbildung.",
-          "id": "Minggu depan saya mulai Ausbildung.",
-          "cid": "pron-a2-7"
         }
       ]
     },
     {
       "id": "b1",
-      "name": "B1 · Argumentasi",
+      "name": "B1 · Menengah",
       "emoji": "🌳",
-      "desc": "Usulan, pro-kontra, pendapat formal.",
+      "desc": "Argumen, kelebihan-kekurangan, pengalaman kerja.",
       "items": [
         {
-          "de": "Ich schlage vor, dass wir das Fest im Hof organisieren.",
-          "id": "Saya usulkan kita adakan pesta di halaman.",
+          "de": "Einerseits spart Homeoffice viel Zeit und Geld, andererseits verliert man den direkten persönlichen Kontakt zu den Kollegen im Team.",
+          "id": "Di satu sisi kerja dari rumah menghemat waktu dan uang, di sisi lain kehilangan kontak pribadi langsung dengan rekan tim.",
           "cid": "pron-b1-0"
         },
         {
-          "de": "Wie wäre es, wenn wir das Budget teilen?",
-          "id": "Bagaimana kalau kita bagi anggaran?",
+          "de": "Meiner Meinung nach sollte man klare und faire Regeln für die Nutzung von privaten Handys am Arbeitsplatz vereinbaren.",
+          "id": "Menurut saya sebaiknya ada aturan yang jelas dan adil tentang penggunaan HP pribadi di tempat kerja.",
           "cid": "pron-b1-1"
         },
         {
-          "de": "Ein Vorteil ist die schnelle Kommunikation.",
-          "id": "Keuntungannya komunikasi cepat.",
+          "de": "Ein großer Vorteil der dualen Ausbildung ist, dass man Theorie in der Berufsschule und Praxis im Betrieb direkt verbinden kann.",
+          "id": "Keuntungan besar Ausbildung dual adalah bisa menghubungkan teori di sekolah kejuruan dan praktik di perusahaan secara langsung.",
           "cid": "pron-b1-2"
         },
         {
-          "de": "Ein Nachteil ist die Ablenkung am Arbeitsplatz.",
-          "id": "Kerugiannya distraksi di tempat kerja.",
+          "de": "Ich stimme dieser Meinung zu, weil die Digitalisierung viele Arbeitsprozesse in der Ausbildung schneller und effizienter macht.",
+          "id": "Saya setuju dengan pendapat ini karena digitalisasi membuat banyak proses kerja di Ausbildung lebih cepat dan efisien.",
           "cid": "pron-b1-3"
         },
         {
-          "de": "Meiner Meinung nach sollte man Regeln vereinbaren.",
-          "id": "Menurut saya sebaiknya ada kesepakatan aturan.",
+          "de": "Abschließend möchte ich betonen, dass eine gute und offene Kommunikation im Team für den Erfolg einer Ausbildung sehr wichtig ist.",
+          "id": "Sebagai penutup, saya ingin menekankan bahwa komunikasi yang baik dan terbuka dalam tim sangat penting untuk keberhasilan Ausbildung.",
           "cid": "pron-b1-4"
         },
         {
-          "de": "Einerseits spart man Zeit, andererseits verliert man Nähe.",
-          "id": "Di satu sisi hemat waktu, di sisi lain kehilangan kedekatan.",
+          "de": "Trotz einiger sprachlicher Herausforderungen sehe ich große berufliche Chancen für junge Menschen aus Indonesien in der deutschen dualen Ausbildung.",
+          "id": "Meski ada beberapa tantangan bahasa, saya melihat peluang karier yang besar bagi anak muda dari Indonesia di Ausbildung dual Jerman.",
           "cid": "pron-b1-5"
-        },
-        {
-          "de": "Da stimme ich zu, weil es praktischer ist.",
-          "id": "Saya setuju karena lebih praktis.",
-          "cid": "pron-b1-6"
-        },
-        {
-          "de": "Abschließend möchte ich sagen, dass Teamarbeit wichtig ist.",
-          "id": "Kesimpulannya, kerja sama tim penting.",
-          "cid": "pron-b1-7"
         }
       ]
     },
@@ -150,36 +120,36 @@
       "id": "b2",
       "name": "B2 · Profesional",
       "emoji": "🌲",
-      "desc": "Presentasi, prioritas, argumen kompleks.",
+      "desc": "Presentasi, argumen kompleks, prioritas profesional.",
       "items": [
         {
-          "de": "Im Folgenden möchte ich auf die wichtigsten Punkte eingehen.",
-          "id": "Berikutnya saya akan bahas poin utama.",
+          "de": "Im Folgenden möchte ich auf die wichtigsten Aspekte der Digitalisierung in der dualen Ausbildung eingehen und anschließend mögliche Lösungsansätze diskutieren.",
+          "id": "Berikutnya saya akan membahas aspek-aspek utama digitalisasi dalam Ausbildung dual lalu mendiskusikan pendekatan solusi yang mungkin.",
           "cid": "pron-b2-0"
         },
         {
-          "de": "Ein zentraler Punkt ist die Digitalisierung der Ausbildung.",
-          "id": "Poin pusatnya digitalisasi Ausbildung.",
+          "de": "Ein zentraler Punkt ist die nachhaltige Verbesserung der Arbeitssicherheit durch regelmäßige Schulungen, klare Verantwortlichkeiten und moderne Schutzausrüstung.",
+          "id": "Poin penting adalah peningkatan berkelanjutan keselamatan kerja melalui pelatihan rutin, tanggung jawab yang jelas, dan peralatan pelindung modern.",
           "cid": "pron-b2-1"
         },
         {
-          "de": "Priorität hätte ich die Sicherheit am Arbeitsplatz.",
-          "id": "Prioritas saya adalah keselamatan kerja.",
+          "de": "Das vorgebrachte Argument überzeugt mich, weil es auf belastbaren Daten basiert und gleichzeitig die praktischen Bedürfnisse der Auszubildenden berücksichtigt.",
+          "id": "Argumen yang diajukan meyakinkan saya karena berbasis data yang dapat diandalkan sekaligus mempertimbangkan kebutuhan praktis para peserta pelatihan.",
           "cid": "pron-b2-2"
         },
         {
-          "de": "Das Argument überzeugt mich, weil es auf Fakten basiert.",
-          "id": "Argumen itu meyakinkan karena berbasis fakta.",
+          "de": "Zusammenfassend lässt sich feststellen, dass eine ausgewogene Verbindung von theoretischer Ausbildung und praktischer Erfahrung entscheidend für den langfristigen beruflichen Erfolg ist.",
+          "id": "Singkatnya, dapat disimpulkan bahwa kombinasi seimbang antara pelatihan teoretis dan pengalaman praktis sangat menentukan keberhasilan karier jangka panjang.",
           "cid": "pron-b2-3"
         },
         {
-          "de": "Trotz der Herausforderungen sehe ich große Chancen.",
-          "id": "Meski ada tantangan, saya melihat peluang besar.",
+          "de": "Trotz der bestehenden sprachlichen und kulturellen Herausforderungen bietet die duale Ausbildung jungen Menschen aus dem Ausland ausgezeichnete berufliche Perspektiven.",
+          "id": "Meski ada tantangan bahasa dan budaya yang ada, Ausbildung dual menawarkan prospek karier yang sangat baik bagi anak muda dari luar negeri.",
           "cid": "pron-b2-4"
         },
         {
-          "de": "Zusammenfassend lässt sich sagen, dass Weiterbildung entscheidend ist.",
-          "id": "Singkatnya, pelatihan lanjutan sangat menentukan.",
+          "de": "Höchste Priorität hätte für mich die nachhaltige Integration der Auszubildenden in den Betrieb sowie die kontinuierliche fachliche Weiterbildung der Ausbilderinnen und Ausbilder.",
+          "id": "Prioritas tertinggi saya adalah integrasi berkelanjutan peserta pelatihan di perusahaan serta pelatihan lanjutan profesional bagi para instruktur.",
           "cid": "pron-b2-5"
         }
       ]
