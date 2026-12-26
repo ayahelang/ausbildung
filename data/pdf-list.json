@@ -1,10 +1,26 @@
 {
-  "title": "Materi PDF Rujukan",
-  "note": "Letakkan file PDF di folder /pdf/ lalu daftar di sini. Viewer full screen siap pakai.",
+  "title": "Materi PDF Rujukan (Google Drive)",
+  "note": "Klik nama file untuk buka full screen. Ganti URL di bawah dengan link share Google Drive milikmu.",
   "files": [
-    { "name": "Contoh Materi A1.pdf", "file": "pdf/contoh-a1.pdf", "level": "A1" },
-    { "name": "Contoh Materi A2.pdf", "file": "pdf/contoh-a2.pdf", "level": "A2" },
-    { "name": "Contoh Materi B1.pdf", "file": "pdf/contoh-b1.pdf", "level": "B1" },
-    { "name": "Contoh Materi B2.pdf", "file": "pdf/contoh-b2.pdf", "level": "B2" }
+    {
+      "name": "Materi A1 – Contoh.pdf",
+      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_A1/view",
+      "level": "A1"
+    },
+    {
+      "name": "Materi A2 – Contoh.pdf",
+      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_A2/view",
+      "level": "A2"
+    },
+    {
+      "name": "Materi B1 – Contoh.pdf",
+      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_B1/view",
+      "level": "B1"
+    },
+    {
+      "name": "Materi B2 – Contoh.pdf",
+      "url": "https://drive.google.com/file/d/GANTI_ID_FILE_B2/view",
+      "level": "B2"
+    }
   ]
 }
