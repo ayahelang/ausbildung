@@ -2,7 +2,7 @@
   "id": "sprechen-b2",
   "level": "B2",
   "title": "Sprechen B2 · Latihan lisan + checklist",
-  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "description": "Latihan lisan di aplikasi. Rekaman opsional — skor checklist tersimpan ke database.",
   "passScore": 90,
   "mode": "sprechen",
   "parts": [

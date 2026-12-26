@@ -1139,7 +1139,7 @@ function currentMockModule(){
 }
 
 
-/* ========== SPRECHEN (client-only recording, GAS optional for score) ========== */
+/* ========== SPRECHEN (rekaman opsional, skor ke database) ========== */
 function stopRecordingOnly(){
   try{ if(mediaRecorder && mediaRecorder.state==="recording") mediaRecorder.stop(); }catch(_){}
   try{ if(recStream){ recStream.getTracks().forEach(t=>t.stop()); recStream=null; } }catch(_){}
@@ -1154,7 +1154,7 @@ async function startSprechen(id){
     $("sprechenTitle").textContent=sprechenData.title||"Sprechen";
     renderSprechenPart();
     page("sprechen");
-    toast("Sprechen: rekaman opsional di perangkatmu. Skor checklist tersimpan otomatis.");
+    toast("Sprechen: rekaman opsional. Skor checklist tersimpan otomatis.");
   }catch(e){ toast("Gagal memuat modul Sprechen"); }
 }
 
@@ -1170,10 +1170,18 @@ function renderSprechenPart(){
   const red=(part.redemittel||[]).map((r,ri)=>{
     const de = (typeof r === "string") ? r : (r && r.de ? r.de : String(r||""));
     const id = (typeof r === "object" && r && r.id) ? r.id : "";
-    return `<div class="redemittel-item">
+    const sid = pronSessionId(de);
+    const pr = progress[sid]||{};
+    const sc = pr.pronounce;
+    const passed = pr.pronouncePassed || (sc!=null && sc>=90);
+    const badge = sc==null ? "" : (passed
+      ? `<span class="badge-pass" title="Rekor pengucapan">✅ ${sc}%</span>`
+      : `<span class="badge-fail" title="Rekor pengucapan">${sc}%</span>`);
+    return `<div class="redemittel-item ${passed?"pron-passed":""}">
       <span class="de">${de}</span>
       ${id?`<span class="id redemittel-tip">${id}</span>`:""}
       <button type="button" class="btn btn-outline btn-sm btn-pronounce-item" data-text="${de.replace(/"/g,"&quot;")}" title="Latihan pengucapan">🎤 Latih</button>
+      ${badge}
     </div>`;
   }).join("");
   const checks=(part.checklist||[]).map((c,i)=>`
@@ -1189,7 +1197,7 @@ function renderSprechenPart(){
     <div class="redemittel-list">${red}</div>
     <div class="rec-box">
       <p style="margin:0 0 8px;font-weight:600">🎤 Rekaman latihan (opsional)</p>
-      <p class="listen-hint" style="margin:0 0 8px">Tidak dikirim ke server. Hanya di browser ini. Boleh dilewati.</p>
+      <p class="listen-hint" style="margin:0 0 8px">Rekaman opsional, boleh dilewati.</p>
       <div class="listen-controls">
         <button type="button" class="btn btn-primary btn-sm" id="btnRecStart">Mulai rekam</button>
         <button type="button" class="btn btn-outline btn-sm" id="btnRecStop" disabled>Stop</button>
@@ -1201,7 +1209,7 @@ function renderSprechenPart(){
     <p style="font-weight:600;margin:12px 0 4px">Checklist penilaian mandiri</p>
     <div class="checklist" id="spChecklist">${checks}</div>
     <button type="button" class="btn btn-accent btn-block" id="btnSpSubmitPart" style="margin-top:12px">Simpan skor bagian ini</button>
-    <p class="offline-note">Latihan berjalan offline di perangkatmu. Skor ikut tersimpan ke database jika koneksi aktif.</p>
+    <p class="offline-note">Skor tersimpan ke database jika koneksi aktif.</p>
   `;
   makeGermanSpeakable($("sprechenBody"));
   // tombol latih pengucapan per redemittel
@@ -1300,6 +1308,13 @@ let pronTargetText = "";
 let pronMaxSec = 12;
 let pronOnResult = null;
 
+function pronSessionId(text){
+  const n = normalizeDe(text).replace(/\s+/g,"-").slice(0,48);
+  let h = 0;
+  for(let i=0;i<n.length;i++){ h = ((h<<5)-h) + n.charCodeAt(i); h |= 0; }
+  return "pron-" + Math.abs(h).toString(36) + "-" + n.slice(0,20);
+}
+
 function normalizeDe(s){
   return String(s||"")
     .toLowerCase()
@@ -1383,6 +1398,7 @@ function openPronouncePractice(text, opts={}){
   }
   const target = words.slice(0,25).join(" ");
   pronTargetText = target;
+  window._pronChallengeId = opts.challengeId || null;
   // waktu wajar: ~0.45s/kata, min 5s, max 18s
   pronMaxSec = Math.min(18, Math.max(5, Math.round(words.slice(0,25).length * 0.5) + 3));
 
@@ -1397,6 +1413,21 @@ function openPronouncePractice(text, opts={}){
   $("btnPronStart").disabled = false;
   $("btnPronStop").disabled = true;
   $("btnPronRetry").classList.add("hidden");
+  // tampilkan skor terbaik sebelumnya (motivasi)
+  try{
+    const sid = window._pronChallengeId || pronSessionId(target);
+    const prev = (progress[sid]||{}).pronounce;
+    const passed = !!(progress[sid]||{}).pronouncePassed;
+    if(prev!=null && $("pronPrevScore")){
+      $("pronPrevScore").innerHTML = passed
+        ? `<span style="color:var(--success);font-weight:700">✅ Rekor kamu: ${prev}%</span>`
+        : `<span style="color:#b45309">Rekor sebelumnya: ${prev}% · target ≥90%</span>`;
+      $("pronPrevScore").classList.remove("hidden");
+    } else if($("pronPrevScore")){
+      $("pronPrevScore").classList.add("hidden");
+      $("pronPrevScore").innerHTML = "";
+    }
+  }catch(_){}
   modal.classList.remove("hidden");
   modal.style.display = "flex";
   document.body.style.overflow = "hidden";
@@ -1516,6 +1547,9 @@ function showPronResult(result){
     ? `<p style="margin:8px 0 4px;font-weight:600">Kata yang masih kurang tepat:</p>
        <div class="pron-wrong-list">${result.wrong.map(w=>`<span class="pron-wrong-word">${w}</span>`).join("")}</div>`
     : `<p style="color:var(--success);margin:8px 0">Semua kata terdeteksi dengan baik! 🎉</p>`;
+  const savedNote = result.pct>=90
+    ? `<p class="offline-note" style="margin-top:10px;color:var(--success)">✅ Skor ≥90% disimpan ke database. Besok kamu bisa lihat lagi di sini.</p>`
+    : `<p class="offline-note" style="margin-top:10px">Skor disimpan lokal. Capai ≥90% agar tercatat di database sebagai lulus pengucapan.</p>`;
   box.innerHTML = `
     <div style="text-align:center;margin-bottom:8px">
       <div style="font-size:2rem;font-weight:800;color:${color}">${result.pct}%</div>
@@ -1524,17 +1558,34 @@ function showPronResult(result){
     <p style="font-size:.85rem"><strong>Yang terdengar:</strong> <em>${result.spoken || "(tidak terdeteksi)"}</em></p>
     <p style="font-size:.85rem"><strong>Target:</strong> ${pronTargetText}</p>
     ${wrongHtml}
-    <p class="offline-note" style="margin-top:10px">Skor hanya di perangkatmu (tidak diupload). Recognition memakai model browser (Chrome/Edge terbaik untuk de-DE).</p>
+    ${savedNote}
   `;
   $("btnPronRetry").classList.remove("hidden");
-  // simpan skor lokal opsional
+
+  // Simpan skor pengucapan (lokal + database)
   try{
-    const key = "adp_pron_" + normalizeDe(pronTargetText).slice(0,40);
-    const hist = JSON.parse(localStorage.getItem(key)||"[]");
-    hist.push({t:Date.now(), pct:result.pct});
-    localStorage.setItem(key, JSON.stringify(hist.slice(-10)));
+    const sid = (window._pronChallengeId) || pronSessionId(pronTargetText);
+    if(!progress[sid]) progress[sid] = {};
+    const prev = progress[sid].pronounce;
+    // simpan skor terbaik
+    if(prev==null || result.pct > prev){
+      progress[sid].pronounce = result.pct;
+      progress[sid].pronounceText = pronTargetText;
+      progress[sid].lastPronounce = Date.now();
+    }
+    if(result.pct >= 90) progress[sid].pronouncePassed = true;
+    saveLocal();
+    if(currentUser && currentUser.name){
+      api("saveProgress",{
+        name: currentUser.name,
+        sessionId: sid,
+        type: "pronounce",
+        score: result.pct
+      }).catch(()=>{});
+    }
   }catch(_){}
-  if(result.pct>=90) toast("Pengucapan bagus!");
+
+  if(result.pct>=90) toast("Pengucapan bagus! Skor disimpan 🎉");
   else toast("Coba lagi — fokus ke kata yang masih salah");
 }
 
@@ -1547,19 +1598,29 @@ async function renderPronounceChallenges(){
     if(!res.ok) throw 0;
     const data = await res.json();
     box.innerHTML = (data.levels||[]).map(lv=>{
-      const items = (lv.items||[]).map((it,idx)=>`
-        <div class="pron-challenge-item">
+      const items = (lv.items||[]).map((it,idx)=>{
+        const cid = it.cid || (`pron-${lv.id}-${idx}`);
+        const p = progress[cid] || progress[pronSessionId(it.de)] || {};
+        const sc = p.pronounce;
+        const passed = p.pronouncePassed || (sc!=null && sc>=90);
+        const badge = sc==null ? "" : (passed
+          ? `<span class="badge-pass">✅ ${sc}%</span>`
+          : `<span class="badge-fail">${sc}%</span>`);
+        return `
+        <div class="pron-challenge-item ${passed?"pron-passed":""}">
           <div class="de">${it.de}</div>
           ${it.id?`<div class="id" style="font-size:.8rem;margin-top:2px">${it.id}</div>`:""}
-          <div style="display:flex;gap:8px;margin-top:8px;align-items:center">
-            <button type="button" class="btn btn-primary btn-sm btn-chal-start" data-text="${String(it.de).replace(/"/g,"&quot;")}" data-hint="${String(it.id||"").replace(/"/g,"&quot;")}">🎤 Latih</button>
+          <div style="display:flex;gap:8px;margin-top:8px;align-items:center;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary btn-sm btn-chal-start" data-cid="${cid}" data-text="${String(it.de).replace(/"/g,"&quot;")}" data-hint="${String(it.id||"").replace(/"/g,"&quot;")}">🎤 Latih</button>
             <span class="muted-sm">${(String(it.de).split(/\s+/).filter(Boolean).length)} kata</span>
+            ${badge}
           </div>
-        </div>`).join("");
+        </div>`;
+      }).join("");
       return `<div class="card"><h3>${lv.emoji||""} ${lv.name}</h3><p class="muted-sm">${lv.desc||""}</p>${items}</div>`;
     }).join("");
     box.querySelectorAll(".btn-chal-start").forEach(btn=>{
-      btn.onclick = ()=> openPronouncePractice(btn.dataset.text, {hintId: btn.dataset.hint||""});
+      btn.onclick = ()=> openPronouncePractice(btn.dataset.text, {hintId: btn.dataset.hint||"", challengeId: btn.dataset.cid||null});
     });
   }catch(e){
     box.innerHTML = "<p style='color:var(--muted)'>Gagal memuat challenge. Pastikan data/pronunciation-challenges.json ada.</p>";
@@ -2160,7 +2221,7 @@ function renderProgress(){
     html+=`</div>`;
   });
 
-  // --- Mock & Sprechen scores (visible without opening Sheet) ---
+  // --- Mock & Sprechen scores ---
   const mockIds = ["mock-a1","mock-a2","mock-b1","mock-b2"];
   const sprechenIds = ["sprechen-a1","sprechen-a2","sprechen-b1","sprechen-b2"];
   const labels = {
@@ -2202,7 +2263,7 @@ function renderProgress(){
 
   html += `<div class="card mock-progress-card">
     <h3>🎯 Simulasi Mock Exam</h3>
-    <p class="muted-sm">Target latihan ≥ 90%. Skor tersimpan di perangkatmu dan database.</p>
+    <p class="muted-sm">Target latihan ≥ 90%. Skor tersimpan di database.</p>
     ${mockHtml || "<p class='empty-note'>Belum ada skor mock. Kerjakan simulasi di beranda.</p>"}
     ${mockTotalDone ? `<p class="pass-summary">${mockPassCount}/${mockTotalDone} mock ≥90%</p>` : ""}
   </div>`;
@@ -2214,7 +2275,29 @@ function renderProgress(){
     ${spTotalDone ? `<p class="pass-summary">${spPassCount}/${spTotalDone} Sprechen ≥90%</p>` : ""}
   </div>`;
 
-  $("progressSummary").textContent=`${done} / ${total} sesi selesai · Mock ≥90%: ${mockPassCount} · Sprechen ≥90%: ${spPassCount}`;
+  // --- Pengucapan (pronounce) ---
+  let pronHtml = "", pronPass = 0, pronDone = 0;
+  Object.keys(progress).filter(k=>k.startsWith("pron-")).forEach(k=>{
+    const p = progress[k]||{};
+    if(p.pronounce==null) return;
+    pronDone++;
+    const passed = p.pronouncePassed || p.pronounce>=90;
+    if(passed) pronPass++;
+    const label = p.pronounceText || k;
+    const badge = passed ? `<span class="badge-pass">✅ ${p.pronounce}%</span>` : `<span class="badge-fail">${p.pronounce}%</span>`;
+    pronHtml += `<div class="progress-row">
+      <span style="max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${String(label).replace(/"/g,"&quot;")}">${label}</span>
+      <span>${badge}</span>
+    </div>`;
+  });
+  html += `<div class="card">
+    <h3>🎤 Latihan Pengucapan</h3>
+    <p class="muted-sm">Skor terbaik per frasa. Target ≥ 90% agar tercatat lulus.</p>
+    ${pronHtml || "<p class='empty-note'>Belum ada skor pengucapan. Coba menu Ucap atau tombol Latih di Redemittel.</p>"}
+    ${pronDone ? `<p class="pass-summary">${pronPass}/${pronDone} frasa ≥90%</p>` : ""}
+  </div>`;
+
+  $("progressSummary").textContent=`${done} / ${total} sesi selesai · Mock ≥90%: ${mockPassCount} · Sprechen ≥90%: ${spPassCount} · Ucap ≥90%: ${pronPass}`;
   $("progressContent").innerHTML=html;
 }
 
@@ -2312,7 +2395,7 @@ async function loadDbStatus(){
   }
   statusEl.innerHTML=`📊 Database terhubung<br>
     <strong>${res.userCount}</strong> peserta · <strong>${res.progressRows}</strong> progress · <strong>${res.scoreRows}</strong> skor<br>
-    <span style="font-size:.75rem;opacity:.8">Database: ${res.spreadsheetName || "aktif"}</span>
+    <span style="font-size:.75rem;opacity:.8">Database: aktif</span>
     ${res.userCount===0?'<br><span style="color:#b45309">Belum ada user di database. Hubungi admin jika data seharusnya sudah ada.</span>':''}`;
 }
 
@@ -2516,7 +2599,7 @@ function trackVisitOncePerDay(){
   s.visits[todayKey()] = (s.visits[todayKey()]||0)+1;
   s.totalVisits = (s.totalVisits||0)+1;
   saveLocalStats(s);
-  // fire-and-forget to GAS (wajib agar admin panel melihat data dari Sheet)
+  // fire-and-forget ke server (agar admin panel melihat data)
   api("trackVisit",{date:todayKey()}).catch(()=>{});
 }
 
@@ -2552,7 +2635,7 @@ function closeDonateModal(){
   document.body.style.overflow = "";
 }
 async function loadAdminStats(){
-  // pastikan visit hari ini ikut terkirim ke Sheet sebelum baca
+  // pastikan visit hari ini ikut terkirim ke database sebelum baca
   syncVisitToServer();
   const res=await api("adminGetStats",{adminToken});
   const local=getLocalStats();
@@ -2585,7 +2668,7 @@ async function init(){
     curriculum=await res.json();
   }catch(e){console.error(e);toast("Gagal muat kurikulum")}
 
-  // Hitung kunjungan (sekali per hari per perangkat) → simpan ke Google Sheet
+  // Hitung kunjungan (sekali per hari per perangkat) → simpan ke database
   trackVisitOncePerDay();
 
   // restore session

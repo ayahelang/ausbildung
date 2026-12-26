@@ -182,7 +182,7 @@
   
     <div class="card mt-3" id="mockSection">
       <h3 style="margin:0 0 6px">🎯 Simulasi Ujian Penuh (Mock)</h3>
-      <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal + simulasi modul + <strong>Sprechen</strong>. Target latihan ≥ 90%. Skor tersimpan di perangkatmu dan database jika online.</p>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:.9rem">Bank soal + simulasi modul + <strong>Sprechen</strong>. Target latihan ≥ 90%. Skor tersimpan di database.</p>
       <div id="mockExamList" class="mock-grid"></div>
     </div>
 </section>
@@ -266,7 +266,7 @@
   <section id="pronounce" class="page">
     <div class="hero" style="padding-top:16px">
       <h2>🎤 Latihan Pengucapan</h2>
-      <p>Ucapkan kata/kalimat pendek (maks 25 kata). Browser mengubah suara jadi teks, lalu dibandingkan dengan target. 100% lokal — tidak diupload.</p>
+      <p>Ucapkan kata/kalimat pendek (maks 25 kata). Suara diubah menjadi teks lalu dibandingkan dengan target. Skor ≥90% disimpan ke database.</p>
     </div>
     <div class="card" style="margin-bottom:12px">
       <p style="margin:0;font-size:.88rem;color:var(--muted)">💡 Tips: pakai <strong>Chrome</strong> atau <strong>Edge</strong> (dukungan de-DE terbaik). Izinkan mikrofon. Bicara jelas, tempo sedang.</p>
@@ -397,6 +397,7 @@
       <button type="button" class="btn btn-outline btn-sm" id="btnPronClose">✕</button>
     </div>
     <p style="margin:10px 0 4px;font-weight:600;color:var(--muted);font-size:.8rem">Target (ucapkan):</p>
+    <p id="pronPrevScore" class="pron-prev-score hidden" style="margin:0 0 8px;font-size:.88rem"></p>
     <div class="de" id="pronTargetText" style="font-size:1.15rem;line-height:1.45;margin-bottom:4px"></div>
     <div class="id" id="pronTargetId" style="font-size:.82rem;color:#64748b;margin-bottom:12px"></div>
     <canvas id="pronWaveCanvas" class="pron-wave" width="300" height="60"></canvas>

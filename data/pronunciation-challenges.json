@@ -1,6 +1,6 @@
 {
   "title": "Latihan Pengucapan A1–B2",
-  "note": "Maks 25 kata per item. Recognition client-side (Chrome/Edge).",
+  "note": "Maks 25 kata per item. Skor ≥90% disimpan ke database.",
   "levels": [
     {
       "id": "a1",
@@ -10,35 +10,43 @@
       "items": [
         {
           "de": "Guten Tag, ich heiße Anna.",
-          "id": "Selamat siang, nama saya Anna."
+          "id": "Selamat siang, nama saya Anna.",
+          "cid": "pron-a1-0"
         },
         {
           "de": "Ich komme aus Indonesien.",
-          "id": "Saya berasal dari Indonesia."
+          "id": "Saya berasal dari Indonesia.",
+          "cid": "pron-a1-1"
         },
         {
           "de": "Woher kommst du?",
-          "id": "Dari mana kamu?"
+          "id": "Dari mana kamu?",
+          "cid": "pron-a1-2"
         },
         {
           "de": "Ich wohne in Jakarta.",
-          "id": "Saya tinggal di Jakarta."
+          "id": "Saya tinggal di Jakarta.",
+          "cid": "pron-a1-3"
         },
         {
           "de": "Können Sie mir bitte helfen?",
-          "id": "Bisakah Anda membantu saya?"
+          "id": "Bisakah Anda membantu saya?",
+          "cid": "pron-a1-4"
         },
         {
           "de": "Entschuldigung, wo ist der Bahnhof?",
-          "id": "Permisi, di mana stasiun?"
+          "id": "Permisi, di mana stasiun?",
+          "cid": "pron-a1-5"
         },
         {
           "de": "Ich möchte einen Kaffee, bitte.",
-          "id": "Saya ingin kopi, tolong."
+          "id": "Saya ingin kopi, tolong.",
+          "cid": "pron-a1-6"
         },
         {
           "de": "Wie spät ist es?",
-          "id": "Jam berapa sekarang?"
+          "id": "Jam berapa sekarang?",
+          "cid": "pron-a1-7"
         }
       ]
     },
@@ -50,35 +58,43 @@
       "items": [
         {
           "de": "Am Wochenende habe ich Fußball gespielt.",
-          "id": "Akhir pekan saya main bola."
+          "id": "Akhir pekan saya main bola.",
+          "cid": "pron-a2-0"
         },
         {
           "de": "Ich bin nach Hause gegangen.",
-          "id": "Saya pulang ke rumah."
+          "id": "Saya pulang ke rumah.",
+          "cid": "pron-a2-1"
         },
         {
           "de": "Sollen wir ins Kino gehen?",
-          "id": "Maukah kita ke bioskop?"
+          "id": "Maukah kita ke bioskop?",
+          "cid": "pron-a2-2"
         },
         {
           "de": "Wie wäre es mit einem Spaziergang?",
-          "id": "Bagaimana kalau jalan-jalan?"
+          "id": "Bagaimana kalau jalan-jalan?",
+          "cid": "pron-a2-3"
         },
         {
           "de": "Meiner Meinung nach ist das eine gute Idee.",
-          "id": "Menurut saya itu ide bagus."
+          "id": "Menurut saya itu ide bagus.",
+          "cid": "pron-a2-4"
         },
         {
           "de": "Ein Vorteil ist, dass man viel lernt.",
-          "id": "Salah satu keuntungannya adalah banyak belajar."
+          "id": "Salah satu keuntungannya adalah banyak belajar.",
+          "cid": "pron-a2-5"
         },
         {
           "de": "Ich habe Bauchschmerzen und brauche einen Arzt.",
-          "id": "Saya sakit perut dan butuh dokter."
+          "id": "Saya sakit perut dan butuh dokter.",
+          "cid": "pron-a2-6"
         },
         {
           "de": "Nächste Woche beginne ich meine Ausbildung.",
-          "id": "Minggu depan saya mulai Ausbildung."
+          "id": "Minggu depan saya mulai Ausbildung.",
+          "cid": "pron-a2-7"
         }
       ]
     },
@@ -90,35 +106,43 @@
       "items": [
         {
           "de": "Ich schlage vor, dass wir das Fest im Hof organisieren.",
-          "id": "Saya usulkan kita adakan pesta di halaman."
+          "id": "Saya usulkan kita adakan pesta di halaman.",
+          "cid": "pron-b1-0"
         },
         {
           "de": "Wie wäre es, wenn wir das Budget teilen?",
-          "id": "Bagaimana kalau kita bagi anggaran?"
+          "id": "Bagaimana kalau kita bagi anggaran?",
+          "cid": "pron-b1-1"
         },
         {
           "de": "Ein Vorteil ist die schnelle Kommunikation.",
-          "id": "Keuntungannya komunikasi cepat."
+          "id": "Keuntungannya komunikasi cepat.",
+          "cid": "pron-b1-2"
         },
         {
           "de": "Ein Nachteil ist die Ablenkung am Arbeitsplatz.",
-          "id": "Kerugiannya distraksi di tempat kerja."
+          "id": "Kerugiannya distraksi di tempat kerja.",
+          "cid": "pron-b1-3"
         },
         {
           "de": "Meiner Meinung nach sollte man Regeln vereinbaren.",
-          "id": "Menurut saya sebaiknya ada kesepakatan aturan."
+          "id": "Menurut saya sebaiknya ada kesepakatan aturan.",
+          "cid": "pron-b1-4"
         },
         {
           "de": "Einerseits spart man Zeit, andererseits verliert man Nähe.",
-          "id": "Di satu sisi hemat waktu, di sisi lain kehilangan kedekatan."
+          "id": "Di satu sisi hemat waktu, di sisi lain kehilangan kedekatan.",
+          "cid": "pron-b1-5"
         },
         {
           "de": "Da stimme ich zu, weil es praktischer ist.",
-          "id": "Saya setuju karena lebih praktis."
+          "id": "Saya setuju karena lebih praktis.",
+          "cid": "pron-b1-6"
         },
         {
           "de": "Abschließend möchte ich sagen, dass Teamarbeit wichtig ist.",
-          "id": "Kesimpulannya, kerja sama tim penting."
+          "id": "Kesimpulannya, kerja sama tim penting.",
+          "cid": "pron-b1-7"
         }
       ]
     },
@@ -130,27 +154,33 @@
       "items": [
         {
           "de": "Im Folgenden möchte ich auf die wichtigsten Punkte eingehen.",
-          "id": "Berikutnya saya akan bahas poin utama."
+          "id": "Berikutnya saya akan bahas poin utama.",
+          "cid": "pron-b2-0"
         },
         {
           "de": "Ein zentraler Punkt ist die Digitalisierung der Ausbildung.",
-          "id": "Poin pusatnya digitalisasi Ausbildung."
+          "id": "Poin pusatnya digitalisasi Ausbildung.",
+          "cid": "pron-b2-1"
         },
         {
           "de": "Priorität hätte ich die Sicherheit am Arbeitsplatz.",
-          "id": "Prioritas saya adalah keselamatan kerja."
+          "id": "Prioritas saya adalah keselamatan kerja.",
+          "cid": "pron-b2-2"
         },
         {
           "de": "Das Argument überzeugt mich, weil es auf Fakten basiert.",
-          "id": "Argumen itu meyakinkan karena berbasis fakta."
+          "id": "Argumen itu meyakinkan karena berbasis fakta.",
+          "cid": "pron-b2-3"
         },
         {
           "de": "Trotz der Herausforderungen sehe ich große Chancen.",
-          "id": "Meski ada tantangan, saya melihat peluang besar."
+          "id": "Meski ada tantangan, saya melihat peluang besar.",
+          "cid": "pron-b2-4"
         },
         {
           "de": "Zusammenfassend lässt sich sagen, dass Weiterbildung entscheidend ist.",
-          "id": "Singkatnya, pelatihan lanjutan sangat menentukan."
+          "id": "Singkatnya, pelatihan lanjutan sangat menentukan.",
+          "cid": "pron-b2-5"
         }
       ]
     }

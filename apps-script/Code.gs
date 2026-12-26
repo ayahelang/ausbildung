@@ -300,8 +300,20 @@ function getProgress(name) {
       const type = data[i][2];
       const score = Number(data[i][3]) || 0;
       if (!progress[sid]) progress[sid] = {};
-      progress[sid][type] = score;
-      if ((type === "posttest" && score >= 90) || type === "unlock") progress[sid].completed = true;
+      // untuk skor berulang (pronounce/mock/sprechen), simpan nilai terbaik
+      if (type === "pronounce" || type === "mock" || type === "sprechen") {
+        if (progress[sid][type] == null || score > progress[sid][type]) {
+          progress[sid][type] = score;
+        }
+        if (type === "pronounce" && score >= 90) progress[sid].pronouncePassed = true;
+        if (type === "mock" && score >= 90) progress[sid].mockPassed = true;
+        if (type === "sprechen" && score >= 90) progress[sid].sprechenPassed = true;
+      } else {
+        progress[sid][type] = score;
+      }
+      // completed HANYA dari post-test ≥90 (bukan unlock code)
+      if (type === "posttest" && score >= 90) progress[sid].completed = true;
+      if (type === "unlock") progress[sid].unlockedByCode = true;
     }
   }
   return { ok: true, progress: progress };

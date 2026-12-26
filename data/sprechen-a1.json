@@ -2,7 +2,7 @@
   "id": "sprechen-a1",
   "level": "A1",
   "title": "Sprechen A1 · Latihan lisan + checklist",
-  "description": "Berjalan 100% di browser (GitHub Pages). Rekaman opsional hanya di perangkatmu — tidak wajib upload ke Sheet.",
+  "description": "Latihan lisan di aplikasi. Rekaman opsional — skor checklist tersimpan ke database.",
   "passScore": 90,
   "mode": "sprechen",
   "parts": [

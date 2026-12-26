@@ -738,3 +738,19 @@ body, .question-text, .option, .de, .tts-word, .lesson-section, input, textarea 
 /* 5-item bottom nav: slightly tighter */
 .bottom-nav .nav-item { font-size:.72rem; padding:6px 2px; }
 .bottom-nav .nav-item .icon { font-size:1.15rem; }
+
+.pron-passed {
+  border-left: 3px solid #22c55e;
+  padding-left: 8px;
+  background: #f0fdf4;
+  border-radius: 8px;
+}
+.badge-pass {
+  background: #dcfce7; color: #166534; padding: 2px 8px; border-radius: 99px;
+  font-size: .78rem; font-weight: 700;
+}
+.badge-fail {
+  background: #ffedd5; color: #9a3412; padding: 2px 8px; border-radius: 99px;
+  font-size: .78rem; font-weight: 700;
+}
+.pron-prev-score { padding: 6px 10px; background: #f0fdf4; border-radius: 8px; }
